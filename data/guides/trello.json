@@ -1,0 +1,2951 @@
+{
+  "schemaVersion": 1,
+  "slug": "trello",
+  "input": "Trello",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "Trello has public developer docs and a Power-Ups admin portal where API keys are created."
+  },
+  "answerDowngrades": {
+    "partnerOrSalesRequired": "The claims tie the Joint Developer's Agreement only to public listing review and say outside users can connect without it, which contradicts the yes answer."
+  },
+  "answerWeak": {
+    "userCapBeforeReview": "The claims say no cap on users, installs or workspaces was found, which is an absence-based statement.",
+    "customerAdminApproval": "The claims say the docs describe no admin install step, but that detail is unverified and absence-based."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-12T20:12:40.022Z",
+  "runId": "trello-mxkujot0",
+  "provider": {
+    "name": "Trello",
+    "website": "https://trello.com",
+    "developerDocsUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+    "developerConsoleUrl": "https://trello.com/power-ups/admin"
+  },
+  "summary": "Setting up Trello is quick: you create a Power-Up, generate an API key and secret yourself, and no review gates your users.",
+  "overview": {
+    "howItWorks": "You create a Power-Up in Trello's admin portal and generate an API key and secret yourself; each Trello user then grants their own token.[[1]][[14]][[15]]",
+    "surprises": "The OAuth app is a Power-Up, so you must fill in a Power-Up form (including an Iframe connector URL) even when you build no Power-Up UI.[[2]]",
+    "decideFirst": "Decide the app name your users will see on Trello's authorize screen, and whether you will ever seek the optional public Power-Up listing, which needs a signed agreement and a review.[[3]][[16]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "Composio connects Trello with OAuth 1.0a using your API key as consumer key and secret as consumer secret. Trello also offers a newer OAuth 2.0 system.",
+    "claim": {
+      "text": "Composio connects Trello with OAuth 1.0a using your own API key and secret.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Composio connects Trello with OAuth 1.0a. Use your own Trello API key and secret when you want the authorization screen to show your app name.",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...-managed OAuth available?** Yes - **Tools:** 336 - **Triggers:** 43 - **Slug:** `TRELLO` - **Version:** 20261201_00 ## Frequently Asked Questions ### How do I set up custom credentials for Trello? Composio connects Trello with OAuth 1.0a. Use your own Trello API key and secret when you want the authorization screen to show your app name. Your Trello API key is the auth config's consumer key, and the Trello secret is its consumer secret. ### Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin po...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states Composio connects Trello with OAuth 1.0a and to use your own API key and secret for your app name on the authorization screen.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    "endpointClaims": []
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "A signed-in user is told to click New in the Power-Ups admin portal and fill in the form with an Iframe connector URL, and a placeholder such as https://example.com works if you aren't building a Power-Up UI.",
+        "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+        "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+        "endpointUrl": null,
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote shows the New button and placeholder URL, but not that anyone signed in can do it; only 'any workspace you belong to' and sign-in step appear.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        },
+        "originalText": "Anyone signed in can click New in the Power-Ups admin portal and create a Power-Up with a placeholder iframe URL.",
+        "correctionReason": "Quote shows the New button and placeholder URL, but not that anyone signed in can do it; only 'any workspace you belong to' and sign-in step appear.",
+        "correctionKind": "split",
+        "extraQuote": {
+          "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+          "quote": "Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin)."
+        },
+        "splitOff": [
+          {
+            "id": "c2s1",
+            "text": "Anyone, not only the signed-in user the steps address, can do this.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:11:57.512Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "yes",
+      "claim": {
+        "text": "You can generate a token for yourself with your API key; no provider action is mentioned.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+        "quote": "you can generate a token for yourself using your API key and the following URL:",
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...f access and scope of permissions are all configurable via query params (documented below). For instance, if you're just getting started with Trello's API and you'd like to explore what is possible, you can generate a token for yourself using your API key and the following URL: https://trello.com/1/authorize?expiration=1day&scope=read&response_type=token&key={YourAPIKey} After visiting this page and clicking the green Allow button, you'll be redirected to a page with your...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states you can generate a token for yourself with your API key; the passage shows the URL and Allow click with no provider action or review.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "no",
+      "claim": {
+        "text": "Trello documents rate limits per API key and per token; no cap on users, installs or workspaces was found.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/rate-limits/",
+        "quote": "There is a limit of 300 requests per 10 seconds for each API key and 100 requests per 10 second interval for each token .",
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-12T20:11:31.701Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote proves per-key and per-token limits, but the absence of any cap on users, installs or workspaces is not proven by a page about rate limits.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        },
+        "originalText": "Trello documents rate limits per API key and per token; no cap on users, installs or workspaces was found.",
+        "correctionReason": "Quote proves per-key and per-token limits, but the absence of any cap on users, installs or workspaces is not proven by a page about rate limits.",
+        "correctionKind": "unverified"
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "no",
+      "claim": {
+        "text": "Users grant access to an application themselves, and the application is then given a token that can make requests to the Trello API on behalf of the user.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+        "quote": "Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user.",
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...ed With client.js Last updated Oct 1, 2026 Authorizing With Trello's REST API Introduction Trello's API uses token-based authentication to grant third-party applications access to the Trello API. Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user. There are two ways to authorize a client and receive a User Token. The first is via our 1/authorize route, the second is via basic OAuth1.0. We'll cover the former now. If you'd rather use OAuth, yo...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote shows users grant access and the app gets a token, but says nothing about whether review is needed; the absence is only an inference.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        },
+        "originalText": "Users grant tokens themselves to an application; the docs describe no review before outside users can do so. This is an inference from the docs.",
+        "correctionReason": "Quote shows users grant access and the app gets a token, but says nothing about whether review is needed; the absence is only an inference.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c5s1",
+            "text": "The docs describe no review before outside users can grant tokens.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:11:57.512Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c5s2",
+            "text": "This is an inference from the docs.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:11:57.512Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "optionalListingReview": {
+      "answer": "yes",
+      "claim": {
+        "text": "A public Power-Up listing is reviewed, and the review usually takes two or more weeks.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+        "quote": "The review process usually takes two or more weeks depending on the amount of feedback provided and the speed at which you make changes based on the feedback.",
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...ail to you. Feel free to ask questions if anything is unclear in our feedback. Unless we instruct otherwise, after you've addressed everything, let us know via email and we'll re-review your changes The review process usually takes two or more weeks depending on the amount of feedback provided and the speed at which you make changes based on the feedback. While the Power-Up is under review, go ahead and start preparing it for launch by checking out the materials we'll need from you to launch the Power-Up below! Prepare for Launch Prior to launching...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says the review usually takes two or more weeks, and the passage is about submitting a Power-Up for review, which covers the listing.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    },
+    "securityAssessment": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No list of review requirements naming a security assessment was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "paidAudit": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No paid audit requirement was found, but no full list of review requirements was found either.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "businessVerification": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No business verification requirement was found, but no full list of review requirements was found either.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "yes",
+      "claim": {
+        "text": "For the public listing only: public Power-Ups must have all fields completed, including Support Email and Privacy Policy.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+        "quote": "We only require the set of \"Required Fields\" for creating a Power-Up. However, public Power-Ups are required to have all fields completed, including Support Email and Privacy Policy .",
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...approved by our team. This typically takes 5-10 business days. - Complete Power-Up Admin Fields: In the Power-Up admin portal for your Power-Up, make sure that you have all of the fields filled out. We only require the set of \"Required Fields\" for creating a Power-Up. However, public Power-Ups are required to have all fields completed, including Support Email and Privacy Policy . - Ensure GDPR Compliance: If you haven't yet, review Trello's practices and policies regarding storing personal data and GDPR . If your Power-Up stores personal data from Trello users, you may need...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states public Power-Ups must have all fields completed, including Support Email and Privacy Policy.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No demo video requirement was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "no",
+      "claim": {
+        "text": "Users grant access to their own Trello account and data, and the application is given a token that can make requests on the user's behalf.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+        "quote": "Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user.",
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...ed With client.js Last updated Oct 1, 2026 Authorizing With Trello's REST API Introduction Trello's API uses token-based authentication to grant third-party applications access to the Trello API. Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user. There are two ways to authorize a client and receive a User Token. The first is via our 1/authorize route, the second is via basic OAuth1.0. We'll cover the former now. If you'd rather use OAuth, yo...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote shows users grant access and the app gets a token, but a page saying nothing about an admin install step does not prove none exists.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        },
+        "originalText": "Users grant their own tokens; no admin install step is described in the docs.",
+        "correctionReason": "Quote shows users grant access and the app gets a token, but a page saying nothing about an admin install step does not prove none exists.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c12s1",
+            "text": "The docs describe no admin install step.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:11:57.512Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "For the public listing only: you must sign a Joint Developer's Agreement before Trello can review the Power-Up.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+        "quote": "You will need to register your Power-Up and sign a Joint Developer's Agreement via trello.com/apps/admin before we can review the Power-Up.",
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...the Power-Up Guidelines and make sure your Power-Up follows them. - Review the Atlassian Brand Guidelines . - Ensure you have highly available, responsible, and scalable hosting for your Power-Up. You will need to register your Power-Up and sign a Joint Developer's Agreement via trello.com/apps/admin before we can review the Power-Up. Come Say Hello! We're excited to hear what you are building. If you have questions, want feedback, or want to meet some other Trello developers, make a post in the Trello developer community ! Sub...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states you must register and sign a Joint Developer's Agreement before Trello can review the Power-Up.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No official statement on API fees was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "Your own Trello account.",
+      "entryRequirements": [
+        "A Trello account",
+        "A workspace you belong to"
+      ],
+      "claims": [
+        {
+          "text": "You can generate a token for yourself using your API key.",
+          "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+          "quote": "you can generate a token for yourself using your API key and the following URL:",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...f access and scope of permissions are all configurable via query params (documented below). For instance, if you're just getting started with Trello's API and you'd like to explore what is possible, you can generate a token for yourself using your API key and the following URL: https://trello.com/1/authorize?expiration=1day&scope=read&response_type=token&key={YourAPIKey} After visiting this page and clicking the green Allow button, you'll be redirected to a page with your...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states you can generate a token for yourself with your API key and a URL.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "Any Trello user who grants a token; no user cap was found.",
+      "entryRequirements": [
+        "The same API key and secret"
+      ],
+      "claims": [
+        {
+          "text": "Trello documents rate limits per API key and per token: 300 requests per 10 seconds for each API key and 100 requests per 10 second interval for each token.",
+          "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/rate-limits/",
+          "quote": "There is a limit of 300 requests per 10 seconds for each API key and 100 requests per 10 second interval for each token .",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...Reference - Getting Started With client.js Last updated Oct 1, 2026 Rate Limits Limits To help prevent strain on Trello’s servers, our API imposes rate limits per API key for all issued tokens. There is a limit of 300 requests per 10 seconds for each API key and 100 requests per 10 second interval for each token . Additionally, there is a limit on requests to /1/members/ of 100 requests per 900 seconds . If a request exceeds the limit, Trello will return a 429 error along with a message corresponding to which...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "Quote gives per-key and per-token limits. It doesn't state that there is no per-user cap, but the claim's wording is about what Trello documents, and the quote shows limits only per key and token. The passage also lists a /1/members/ limit, so the quote is only part of the picture.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          },
+          "originalText": "Trello documents rate limits per API key and token, not a user cap.",
+          "correctionReason": "Quote gives per-key and per-token limits. It doesn't state that there is no per-user cap, but the claim's wording is about what Trello documents, and the quote shows limits only per key and token. The passage also lists a /1/members/ limit, so the quote is only part of the picture.",
+          "correctionKind": "split",
+          "splitOff": [
+            {
+              "id": "c16s1",
+              "text": "Trello documents no per-user cap.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-12T20:11:57.513Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Any Trello user who grants a token.",
+      "entryRequirements": [
+        "Nothing more; the public Power-Up listing is optional"
+      ],
+      "claims": [
+        {
+          "text": "Users grant a token to an application via the authorize flow.",
+          "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+          "quote": "Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user.",
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...ed With client.js Last updated Oct 1, 2026 Authorizing With Trello's REST API Introduction Trello's API uses token-based authentication to grant third-party applications access to the Trello API. Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user. There are two ways to authorize a client and receive a User Token. The first is via our 1/authorize route, the second is via basic OAuth1.0. We'll cover the former now. If you'd rather use OAuth, yo...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says that once a user grants access, the application is given a token. That matches the claim, which mentions the authorize flow only loosely.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 15,
+          "max": 30,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: create a Power-Up, copy a key and secret, create an auth config and connect."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "own_account",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "You can generate a token for yourself with your API key at once; no review is mentioned.",
+            "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+            "quote": "you can generate a token for yourself using your API key and the following URL:",
+            "endpointUrl": null,
+            "id": "c18",
+            "evidence": {
+              "checkedAt": "2026-12-12T20:10:55.855Z",
+              "excerpt": "...f access and scope of permissions are all configurable via query params (documented below). For instance, if you're just getting started with Trello's API and you'd like to explore what is possible, you can generate a token for yourself using your API key and the following URL: https://trello.com/1/authorize?expiration=1day&scope=read&response_type=token&key={YourAPIKey} After visiting this page and clicking the green Allow button, you'll be redirected to a page with your...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "supported",
+              "reason": "Quote shows self-generated token with API key; the passage shows the user clicks Allow and gets the token right away, with no review.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T20:10:57.428Z"
+            }
+          }
+        }
+      ]
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 15,
+          "max": 30,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: outside users use the same key, so no extra setup is needed."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Users grant their own tokens; the docs describe no review before they can do so.",
+            "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+            "quote": "Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user.",
+            "endpointUrl": null,
+            "id": "c19",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_quote",
+              "checkedAt": "2026-12-12T20:11:31.701Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "The quote on file is not about this question, so it does not support this statement."
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "Quote shows users grant access, but silence about review does not prove the docs describe none beyond this page.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T20:10:57.428Z"
+            },
+            "originalText": "Users grant their own tokens; the docs describe no review before they can do so.",
+            "correctionReason": "Quote shows users grant access, but silence about review does not prove the docs describe none beyond this page.",
+            "correctionKind": "unverified"
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Sign in to the Trello Power-Ups admin portal",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [trello.com/power-ups/admin](https://trello.com/power-ups/admin).",
+          "paste": null
+        },
+        {
+          "text": "Sign in with the Trello account that will own the app.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the **Your Apps** page opens.",
+      "role": "account",
+      "url": "https://trello.com/power-ups/admin",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Sign in to the admin portal with the Trello account that will own the app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "2 minutes",
+      "time": {
+        "min": 2,
+        "max": 2,
+        "unit": "minutes"
+      },
+      "images": [
+        {
+          "url": "https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp",
+          "caption": "The Power-Ups admin portal Your Apps page with the New button.",
+          "pageUrl": "https://docs.composio.dev/toolkits/trello"
+        }
+      ],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Create the Power-Up",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Click **New**.",
+          "paste": null
+        },
+        {
+          "text": "Enter the app name your users will see on Trello's authorize screen.",
+          "paste": null
+        },
+        {
+          "text": "Select a workspace you belong to.",
+          "paste": null
+        },
+        {
+          "text": "Enter an email and a support contact, and an author.",
+          "paste": null
+        },
+        {
+          "text": "In **Iframe connector URL**, enter a placeholder such as `https://example.com` if you build no Power-Up UI.",
+          "paste": null
+        },
+        {
+          "text": "Click **Create**.",
+          "paste": null
+        }
+      ],
+      "why": "Trello ties API keys to a Power-Up.",
+      "finishedWhen": "the new Power-Up is listed under **Your Apps**.",
+      "role": "create_app",
+      "url": "https://trello.com/power-ups/admin",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Fill in the New app form and create the Power-Up."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [
+        {
+          "url": "https://docs.composio.dev/images/toolkits/trello/new-app-form.webp",
+          "caption": "The New App form with app name, workspace, email, support contact, author and Iframe connector URL.",
+          "pageUrl": "https://docs.composio.dev/toolkits/trello"
+        }
+      ],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The form asks for an app name, workspace, email and support contact, author and Iframe connector URL; a placeholder works.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+          "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+          "endpointUrl": null,
+          "id": "c28",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote lists exactly these form fields and says a placeholder URL works.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Generate the API key and secret",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open the Power-Up and click the **API Key** tab.",
+          "paste": null
+        },
+        {
+          "text": "Click **Generate a new API Key**.",
+          "paste": null
+        },
+        {
+          "text": "Copy the **API Key**, to paste later as the consumer key in Composio.",
+          "paste": null
+        },
+        {
+          "text": "Reveal and copy the **Secret**, to paste later as the consumer secret in Composio.",
+          "paste": null
+        },
+        {
+          "text": "Under **Allowed origins**, add the Composio origin. Check that it matches the redirect shown in your Composio auth config.",
+          "paste": null
+        },
+        {
+          "text": "Paste this origin:",
+          "paste": "https://backend.composio.dev"
+        }
+      ],
+      "why": "Trello blocks redirects to origins not on the Allowed origins list.[[1]]",
+      "finishedWhen": "the API key and secret are copied and **Allowed origins** lists the Composio origin.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Generate the key, copy the key and secret, and add Composio's allowed origin."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [
+        {
+          "url": "https://docs.composio.dev/images/toolkits/trello/generate-api-key.webp",
+          "caption": "The Power-Up API key tab with the Generate a new API Key button.",
+          "pageUrl": "https://docs.composio.dev/toolkits/trello"
+        },
+        {
+          "url": "https://docs.composio.dev/images/toolkits/trello/api-key-secret.webp",
+          "caption": "The API key page with the API key, Allowed origins and Secret fields.",
+          "pageUrl": "https://docs.composio.dev/toolkits/trello"
+        }
+      ],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Trello blocks redirects to any origin not on the Allowed origins list.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+          "quote": "Trello blocks redirects to any origin not on the list.",
+          "endpointUrl": null,
+          "id": "c29",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...and Secret fields (redacted) | https://docs.composio.dev/images/toolkits/trello/api-key-secret.webp] 5. **Allowed origins** lists the origins Trello may redirect users back to after they authorize. Trello blocks redirects to any origin not on the list. If authorization fails at the redirect step, add `https://backend.composio.dev`. ### Create the auth config in Composio 1. In the [Composio dashboard](https://dashboard.composio.dev/~/project/auth-...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says Trello blocks redirects to origins not on the list, and the passage shows the list is Allowed origins.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the Composio auth config",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open the [Composio dashboard](https://dashboard.composio.dev) and go to **Auth Configs**, then click **Create**.",
+          "paste": null
+        },
+        {
+          "text": "Select **Trello** and choose your own credentials.",
+          "paste": null
+        },
+        {
+          "text": "Paste the API key in **consumer_key** and the secret in **consumer_secret**.",
+          "paste": null
+        },
+        {
+          "text": "Click **Create Auth Config**.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the auth config is listed with an ID that starts with `ac_`. Copy that ID; you need it in step 6.",
+      "role": "auth_config",
+      "url": "https://dashboard.composio.dev",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Create the auth config with your own key and secret."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "3 minutes",
+      "time": {
+        "min": 3,
+        "max": 3,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Connect your own account",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the auth config, click **Connect Account**.",
+          "paste": null
+        },
+        {
+          "text": "Click **Allow** on Trello's authorization screen.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the account shows **Active**.",
+      "role": "connect_account",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Connect your Trello account through Composio."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "2 minutes",
+      "time": {
+        "min": 2,
+        "max": 2,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Use your auth config in your code",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "url": "https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app",
+      "commonMistake": "Accounts connected before this change keep using the old config. Reconnect them.",
+      "actions": [
+        {
+          "text": "Pass the auth config ID when your code creates a Composio session."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [],
+      "clicks": [
+        {
+          "text": "Pass the ID when you create a session. Replace `ac_your_trello_config` with your ID from step 4.",
+          "paste": null
+        }
+      ],
+      "why": "Creating the auth config does nothing on its own. Composio uses it only when your code passes its ID. Without this step, your users still connect through Composio's shared Trello app.",
+      "finishedWhen": "a new user who connects Trello sees your app's name on the consent screen, not Composio's.",
+      "role": null,
+      "sessionCode": {
+        "toolkit": "trello"
+      }
+    }
+  ],
+  "beforeYouStart": [
+    "A Trello account and a workspace you belong to[[23]][[24]]",
+    "An email and support contact for the Power-Up form[[25]]",
+    "A privacy policy URL and support email, only for the optional public listing[[26]]"
+  ],
+  "timeNotes": "Using your own API key needs no wait: you can [generate a token for yourself](https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/) right after creating the key.[[5]][[19]]\n\nOnly the optional public Power-Up listing is reviewed. Trello says the review usually takes ==two or more weeks==, [per its submission guide](https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/).[[6]][[20]][[21]] Marketing content review typically takes ==5-10 business days==.[[7]]\n\nFor an integration on its integrations page, Trello says its [review process](https://developer.atlassian.com/cloud/trello/guides/community/submit-your-integration/) usually takes ==a few days==.[[8]]\n\nWhat developers report:\n- On 2026-05-16, Vašek Burian [described the Trello review](https://community.atlassian.com/forums/discussion/3235908/built-a-trello-power-up-as-a-non-developer-anyone-else-tried-this) as thorough with a helpful team, giving no duration.[[9]]",
+  "costNotes": "No price for creating a Power-Up or API key is published in the pages read, and no required third-party assessor was found. The [authorization guide](https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/) says an API key is tied to a Power-Up and states no fee.[[10]][[22]]\n\nTrello's [MCP server](https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/) needs no paid plan.[[11]]",
+  "otherWays": null,
+  "alternateMethods": [
+    {
+      "id": "trello-mcp-server",
+      "name": "Trello MCP server",
+      "description": "Trello's official MCP server is added by URL to an AI client.[[1]] It works with all Trello plans.[[2]] Composio lists a Trello MCP toolkit.[[3]] Choose it when your AI client should talk to Trello directly instead of through your own app.",
+      "where": "https://mcp.trello.com/v1",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Add the Trello MCP server URL to your AI client's MCP settings.",
+          "sourceUrl": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+          "quote": "Add the Trello MCP server URL to your AI client’s MCP settings: https://mcp.trello.com/v1",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...ly from the ChatGPT or Claude listing pages. Listing on other AI platform marketplaces may become available over time. Until then, you can connect by manually adding the MCP URL in your AI client. - Add the Trello MCP server URL to your AI client’s MCP settings: https://mcp.trello.com/v1 - Start the connection flow from your AI client. - On the consent screen, select the Trello workspace(s) you want to authorise from the workspace drop-down menu. You can select multiple workspaces....",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says exactly to add the MCP server URL to the AI client's MCP settings.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        },
+        {
+          "text": "Trello MCP works with all Trello plans.",
+          "sourceUrl": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+          "quote": "Do I need a paid Trello plan to use Trello MCP? No. Trello MCP works with all Trello plans.",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...kspaces | Atlassian cloud site scope In a future release, Trello data may also be available through the Atlassian Rovo MCP server for customers who use Trello alongside other Atlassian products. FAQ Do I need a paid Trello plan to use Trello MCP? No. Trello MCP works with all Trello plans. However, creating focus time in Planner requires Trello Premium or Enterprise. Reading calendar events from a connected Google or Outlook calendar in Planner is available more broadly. What is a Trel...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote directly states Trello MCP works with all Trello plans.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        },
+        {
+          "text": "Composio has a Trello MCP toolkit.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null,
+            "label": "unverified",
+            "reason": "no_source"
+          },
+          "check": null
+        }
+      ]
+    },
+    {
+      "id": "trello-oauth-2-0",
+      "name": "Trello OAuth 2.0",
+      "description": "Trello OAuth 2.0 is Trello's newest API authorization system.[[1]] This guide uses Composio's OAuth 1.0a flow instead.[[2]]",
+      "where": "https://developer.atlassian.com/cloud/trello/guides/rest-api/oauth-2-getting-started/",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Trello OAuth 2.0 is Trello's newest API authorization system.",
+          "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/oauth-2-getting-started/",
+          "quote": "Trello OAuth 2.0 is Trello's newest API authorization system.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...Automating Exports - Action Types - Status Codes - Client.js - client.js Reference - Getting Started With client.js Last updated Oct 1, 2026 Getting Started with OAuth 2.0 What is OAuth 2.0? Trello OAuth 2.0 is Trello's newest API authorization system. It uses slightly different mechanisms compared to our previous authorization system, but boasts extra security and flexibility. If you've built apps before using OAuth 2.0 on other platforms, such a...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the claim verbatim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        },
+        {
+          "text": "Composio connects Trello with OAuth 1.0a.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+          "quote": "Composio connects Trello with OAuth 1.0a. Use your own Trello API key and secret when you want the authorization screen to show your app name.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...-managed OAuth available?** Yes - **Tools:** 336 - **Triggers:** 43 - **Slug:** `TRELLO` - **Version:** 20261201_00 ## Frequently Asked Questions ### How do I set up custom credentials for Trello? Composio connects Trello with OAuth 1.0a. Use your own Trello API key and secret when you want the authorization screen to show your app name. Your Trello API key is the auth config's consumer key, and the Trello secret is its consumer secret. ### Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin po...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states Composio uses OAuth 1.0a for Trello, verbatim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "personal-token",
+      "name": "Personal token",
+      "description": "With your API key you can generate a token for yourself from an authorize URL.[[1]] It gives access to your own account only.[[2]][[3]]",
+      "where": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "extras": [],
+      "claims": [
+        {
+          "text": "You can generate a token for yourself using your API key and the authorize URL.",
+          "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+          "quote": "you can generate a token for yourself using your API key and the following URL:",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...f access and scope of permissions are all configurable via query params (documented below). For instance, if you're just getting started with Trello's API and you'd like to explore what is possible, you can generate a token for yourself using your API key and the following URL: https://trello.com/1/authorize?expiration=1day&scope=read&response_type=token&key={YourAPIKey} After visiting this page and clicking the green Allow button, you'll be redirected to a page with your...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states you can generate a token for yourself using your API key and the URL.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        },
+        {
+          "text": "You can generate a token for yourself with your API key; no provider action is mentioned.",
+          "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+          "quote": "you can generate a token for yourself using your API key and the following URL:",
+          "endpointUrl": null,
+          "id": "c3",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...f access and scope of permissions are all configurable via query params (documented below). For instance, if you're just getting started with Trello's API and you'd like to explore what is possible, you can generate a token for yourself using your API key and the following URL: https://trello.com/1/authorize?expiration=1day&scope=read&response_type=token&key={YourAPIKey} After visiting this page and clicking the green Allow button, you'll be redirected to a page with your...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states you can generate a token for yourself with your API key; the passage shows the URL and Allow click with no provider action or review.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        },
+        {
+          "text": "You can generate a token for yourself using your API key and the authorize URL.",
+          "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+          "quote": "you can generate a token for yourself using your API key and the following URL:",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...f access and scope of permissions are all configurable via query params (documented below). For instance, if you're just getting started with Trello's API and you'd like to explore what is possible, you can generate a token for yourself using your API key and the following URL: https://trello.com/1/authorize?expiration=1day&scope=read&response_type=token&key={YourAPIKey} After visiting this page and clicking the green Allow button, you'll be redirected to a page with your...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states you can generate a token for yourself using your API key and the URL.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "test": "No fee found",
+    "launch": "No fee found",
+    "items": [],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 15,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "About 30 minutes, no approval",
+      "short": "15 to 30 min",
+      "cases": []
+    },
+    "launch": {
+      "work": {
+        "min": 15,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "About 30 minutes, no approval",
+      "short": "15 to 30 min",
+      "cases": []
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "easy",
+    "reason": "You create the Power-Up and API key yourself and no one has to approve anything; only the optional public listing is reviewed.[[4]][[17]][[18]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "easy",
+      "reason": "You create a Power-Up and generate the API key and secret yourself."
+    },
+    {
+      "goal": "To test with others",
+      "level": "easy",
+      "reason": "Other users grant their own tokens with the same key; no cap was found."
+    },
+    {
+      "goal": "To launch",
+      "level": "easy",
+      "reason": "No review gates users; the directory listing is optional."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get Trello working with your own account and your users",
+      "time": "15 to 30 minutes"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "Once a Trello user has granted an application access, the application is given a token to make requests on the user's behalf.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "quote": "Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user.",
+      "endpointUrl": null,
+      "id": "c36",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...ed With client.js Last updated Oct 1, 2026 Authorizing With Trello's REST API Introduction Trello's API uses token-based authentication to grant third-party applications access to the Trello API. Once a Trello user has granted an application access to their Trello account and data, the application is given a token that can be used to make requests to the Trello API on behalf of the user. There are two ways to authorize a client and receive a User Token. The first is via our 1/authorize route, the second is via basic OAuth1.0. We'll cover the former now. If you'd rather use OAuth, yo...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote restates the claim nearly word for word.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "The create form asks for an app name, workspace, email and support contact, author and an Iframe connector URL, and a placeholder works if you build no Power-Up UI.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+      "endpointUrl": null,
+      "id": "c37",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote matches the claim's form fields and placeholder note.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "Registering a Power-Up and signing a Joint Developer's Agreement is needed before Trello can review a Power-Up for public listing.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "quote": "You will need to register your Power-Up and sign a Joint Developer's Agreement via trello.com/apps/admin before we can review the Power-Up.",
+      "endpointUrl": null,
+      "id": "c38",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...the Power-Up Guidelines and make sure your Power-Up follows them. - Review the Atlassian Brand Guidelines . - Ensure you have highly available, responsible, and scalable hosting for your Power-Up. You will need to register your Power-Up and sign a Joint Developer's Agreement via trello.com/apps/admin before we can review the Power-Up. Come Say Hello! We're excited to hear what you are building. If you have questions, want feedback, or want to meet some other Trello developers, make a post in the Trello developer community ! Sub...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says registering and signing the agreement are needed before review; the page is about submitting for listing.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "The Power-Up review process usually takes two or more weeks, depending on the amount of feedback provided and the speed at which you make changes based on the feedback.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "quote": "The review process usually takes two or more weeks depending on the amount of feedback provided and the speed at which you make changes based on the feedback.",
+      "endpointUrl": null,
+      "id": "c39",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...ail to you. Feel free to ask questions if anything is unclear in our feedback. Unless we instruct otherwise, after you've addressed everything, let us know via email and we'll re-review your changes The review process usually takes two or more weeks depending on the amount of feedback provided and the speed at which you make changes based on the feedback. While the Power-Up is under review, go ahead and start preparing it for launch by checking out the materials we'll need from you to launch the Power-Up below! Prepare for Launch Prior to launching...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote proves the two or more weeks review time but not that it is separate from using your own API key.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      },
+      "originalText": "Public Power-Up listing review usually takes two or more weeks; it is separate from using your own API key.",
+      "correctionReason": "Quote proves the two or more weeks review time but not that it is separate from using your own API key.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c39s1",
+          "text": "The review is separate from using your own API key.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:11:57.513Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "You can generate a token for yourself using your API key.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "quote": "you can generate a token for yourself using your API key and the following URL:",
+      "endpointUrl": null,
+      "id": "c40",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...f access and scope of permissions are all configurable via query params (documented below). For instance, if you're just getting started with Trello's API and you'd like to explore what is possible, you can generate a token for yourself using your API key and the following URL: https://trello.com/1/authorize?expiration=1day&scope=read&response_type=token&key={YourAPIKey} After visiting this page and clicking the green Allow button, you'll be redirected to a page with your...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states you can generate a token for yourself with your API key and a URL.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "The Power-Up review usually takes two or more weeks.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "quote": "The review process usually takes two or more weeks depending on the amount of feedback provided and the speed at which you make changes based on the feedback.",
+      "endpointUrl": null,
+      "id": "c41",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...ail to you. Feel free to ask questions if anything is unclear in our feedback. Unless we instruct otherwise, after you've addressed everything, let us know via email and we'll re-review your changes The review process usually takes two or more weeks depending on the amount of feedback provided and the speed at which you make changes based on the feedback. While the Power-Up is under review, go ahead and start preparing it for launch by checking out the materials we'll need from you to launch the Power-Up below! Prepare for Launch Prior to launching...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the review usually takes two or more weeks, matching the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "Marketing content review typically takes 5-10 business days.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "quote": "This typically takes 5-10 business days.",
+      "endpointUrl": null,
+      "id": "c42",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...he new Power-Up via newsletter, blog, social, and/or press release. If you choose to do this, we'll ask you to share links to those pieces of content so they can be reviewed and approved by our team. This typically takes 5-10 business days. - Complete Power-Up Admin Fields: In the Power-Up admin portal for your Power-Up, make sure that you have all of the fields filled out. We only require the set of \"Required Fields\" for creating a Po...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+        "quote": "we'll ask you to share links to those pieces of content so they can be reviewed and approved by our team. This typically takes 5-10 business days."
+      }
+    },
+    {
+      "text": "Review of an integration for the integrations page usually takes only a few days.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/community/submit-your-integration/",
+      "quote": "Our review process usually takes only a few days.",
+      "endpointUrl": null,
+      "id": "c43",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...t it matches with the documentation you submit. Once we've confirmed that the integration works as expected and have finished testing it, we will add a listing for it to Trello's integrations page . Our review process usually takes only a few days. Once you submit your app, our review team should reach out within 48 hours to begin a conversation. Questions? Send us your questions at go.trello.com/dev-support and we'll answer them. Rate this...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says the review usually takes only a few days, and the page is about integration submission for the integrations page.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "A developer posted on 2026-05-16 that the review was thorough and the team helpful.",
+      "sourceUrl": "https://community.atlassian.com/forums/discussion/3235908/built-a-trello-power-up-as-a-non-developer-anyone-else-tried-this",
+      "quote": "[Vašek Burian, 2026-05-16] ... The Trello review process was thorough, CSP headers, GDPR compliance polling API, console errors, but the team was helpful throughout.",
+      "endpointUrl": null,
+      "id": "c44",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...Find more posts tagged with - cloud - trello - developer - automation - schedule - power-up - productivity - trello-cloud Built a Trello Power-Up as a non-developer, anyone else tried this? [Vašek Burian, 2026-05-16] Hi Trello community 👋 I'm a graphic designer and 3D artist. I use Trello every day for project management, and for a long time I had one specific frustration, I'd write a comment at 10pm knowing it should go out Monday morning at 9am. There was no native way to do that. Every alternative I found was either too expensive,… Built a Trello Power-Up as a non-developer, anyone else tried this? [Vašek Burian, 2026-05-16] Hi Trello community 👋 I'm a graphic designer and 3D artist. I use Trello every day for project management, and for a long time I had one specific frustration, I'd write a comment at 10pm knowing it should go out Monday morning at 9am. There was no native way to do that. Every alternative I found was either too expensive, required Zapier, or needed a separate login. So I built one myself. PrimeScheduler is a Trello Power-Up that lets you schedule card comments to send automatically at the right time, directly from the card, without leaving Trello. The honest truth: I'm not a developer. I'm a designer who knows his way around Git and can read code, but I'd never built a backend service or published anything to a marketplace before. Here's what made it possible: * Claude (AI), pair programmed the entire thing with me, from architecture to edge cases * Upstash, serverless Redis for storing tokens + QStash for scheduling the actual comment delivery * Vercel, serverless functions for the backend, zero infrastructure to manage * Paddle, handles all payments and VAT globally as Merchant of Record * GitHub Pages → Vercel, started on GitHub Pages, moved to Vercel when Trello required CSP headers The Trello review process was thorough, CSP headers, GDPR compliance polling API, console errors, but the team was helpful throughout. The Power-Up is free for the first 5 comments, then $4.99/month or $47.90/year for unlimited. If you've ever wished you could schedule a Trello comment, give it a try: 👉 https://prime-scheduler.ve...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote has the author and date and says the review was thorough and the team helpful, matching the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "An API key is tied to a Power-Up and you generate it from the admin page.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "quote": "As an API key is tied to a Power-Up, you can visit the https://trello.com/apps/admin page, access your Power-Up, navigate to the Trello Auth tab and select the option Generate a new API Key",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...s via basic OAuth1.0. We'll cover the former now. If you'd rather use OAuth, you can skip ahead to Using Basic OAuth . Authorizing A Client To begin the authentication process, you need an API key. As an API key is tied to a Power-Up, you can visit the https://trello.com/apps/admin page, access your Power-Up, navigate to the Trello Auth tab and select the option Generate a new API Key if you haven't generated the API key yet. Once you have an API key, you will use it to ask a Trello user to grant access to your application. To do so, you should direct a user to the authorize URL...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says the key is tied to a Power-Up and is generated from the admin page's Trello Auth tab.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "Trello MCP works with all Trello plans; no paid plan is needed.",
+      "sourceUrl": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+      "quote": "Do I need a paid Trello plan to use Trello MCP? No. Trello MCP works with all Trello plans.",
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...kspaces | Atlassian cloud site scope In a future release, Trello data may also be available through the Atlassian Rovo MCP server for customers who use Trello alongside other Atlassian products. FAQ Do I need a paid Trello plan to use Trello MCP? No. Trello MCP works with all Trello plans. However, creating focus time in Planner requires Trello Premium or Enterprise. Reading calendar events from a connected Google or Outlook calendar in Planner is available more broadly. What is a Trel...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says no paid plan is needed and it works with all plans. The passage adds a Planner focus-time exception, which is a separate feature and doesn't affect MCP use for this claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "The form asks for an app name, any workspace you belong to, an email and support contact, an author and an Iframe connector URL.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists exactly the form fields in the claim, from the Composio docs.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "Public Power-Ups must complete all fields including Support Email and Privacy Policy.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "quote": "We only require the set of \"Required Fields\" for creating a Power-Up. However, public Power-Ups are required to have all fields completed, including Support Email and Privacy Policy .",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...approved by our team. This typically takes 5-10 business days. - Complete Power-Up Admin Fields: In the Power-Up admin portal for your Power-Up, make sure that you have all of the fields filled out. We only require the set of \"Required Fields\" for creating a Power-Up. However, public Power-Ups are required to have all fields completed, including Support Email and Privacy Policy . - Ensure GDPR Compliance: If you haven't yet, review Trello's practices and policies regarding storing personal data and GDPR . If your Power-Up stores personal data from Trello users, you may need...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states this requirement verbatim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "A signed-in user is told to click New in the Power-Ups admin portal and fill in the form with an Iframe connector URL, and a placeholder such as https://example.com works if you aren't building a Power-Up UI.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+      "endpointUrl": null,
+      "id": "c2",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote shows the New button and placeholder URL, but not that anyone signed in can do it; only 'any workspace you belong to' and sign-in step appear.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      },
+      "originalText": "Anyone signed in can click New in the Power-Ups admin portal and create a Power-Up with a placeholder iframe URL.",
+      "correctionReason": "Quote shows the New button and placeholder URL, but not that anyone signed in can do it; only 'any workspace you belong to' and sign-in step appear.",
+      "correctionKind": "split",
+      "extraQuote": {
+        "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+        "quote": "Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin)."
+      },
+      "splitOff": [
+        {
+          "id": "c2s1",
+          "text": "Anyone, not only the signed-in user the steps address, can do this.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:11:57.512Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "An API key is tied to a Power-Up and you generate it from the admin page.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "quote": "As an API key is tied to a Power-Up, you can visit the https://trello.com/apps/admin page, access your Power-Up, navigate to the Trello Auth tab and select the option Generate a new API Key",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...s via basic OAuth1.0. We'll cover the former now. If you'd rather use OAuth, you can skip ahead to Using Basic OAuth . Authorizing A Client To begin the authentication process, you need an API key. As an API key is tied to a Power-Up, you can visit the https://trello.com/apps/admin page, access your Power-Up, navigate to the Trello Auth tab and select the option Generate a new API Key if you haven't generated the API key yet. Once you have an API key, you will use it to ask a Trello user to grant access to your application. To do so, you should direct a user to the authorize URL...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says the key is tied to a Power-Up and is generated from the admin page's Trello Auth tab.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "Composio connects Trello with OAuth 1.0a.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Composio connects Trello with OAuth 1.0a. Use your own Trello API key and secret when you want the authorization screen to show your app name.",
+      "endpointUrl": null,
+      "id": "c34",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...-managed OAuth available?** Yes - **Tools:** 336 - **Triggers:** 43 - **Slug:** `TRELLO` - **Version:** 20261201_00 ## Frequently Asked Questions ### How do I set up custom credentials for Trello? Composio connects Trello with OAuth 1.0a. Use your own Trello API key and secret when you want the authorization screen to show your app name. Your Trello API key is the auth config's consumer key, and the Trello secret is its consumer secret. ### Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin po...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states Composio uses OAuth 1.0a for Trello, verbatim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "An API key is tied to a Power-Up and you generate it from the admin page.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "quote": "As an API key is tied to a Power-Up, you can visit the https://trello.com/apps/admin page, access your Power-Up, navigate to the Trello Auth tab and select the option Generate a new API Key",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...s via basic OAuth1.0. We'll cover the former now. If you'd rather use OAuth, you can skip ahead to Using Basic OAuth . Authorizing A Client To begin the authentication process, you need an API key. As an API key is tied to a Power-Up, you can visit the https://trello.com/apps/admin page, access your Power-Up, navigate to the Trello Auth tab and select the option Generate a new API Key if you haven't generated the API key yet. Once you have an API key, you will use it to ask a Trello user to grant access to your application. To do so, you should direct a user to the authorize URL...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says the key is tied to a Power-Up and is generated from the admin page's Trello Auth tab.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "A signed-in user is told to click New in the Power-Ups admin portal and fill in the form with an Iframe connector URL, and a placeholder such as https://example.com works if you aren't building a Power-Up UI.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+      "endpointUrl": null,
+      "id": "c2",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote shows the New button and placeholder URL, but not that anyone signed in can do it; only 'any workspace you belong to' and sign-in step appear.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      },
+      "originalText": "Anyone signed in can click New in the Power-Ups admin portal and create a Power-Up with a placeholder iframe URL.",
+      "correctionReason": "Quote shows the New button and placeholder URL, but not that anyone signed in can do it; only 'any workspace you belong to' and sign-in step appear.",
+      "correctionKind": "split",
+      "extraQuote": {
+        "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+        "quote": "Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin)."
+      },
+      "splitOff": [
+        {
+          "id": "c2s1",
+          "text": "Anyone, not only the signed-in user the steps address, can do this.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:11:57.512Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "You can generate a token for yourself with your API key at once; no review is mentioned.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "quote": "you can generate a token for yourself using your API key and the following URL:",
+      "endpointUrl": null,
+      "id": "c18",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...f access and scope of permissions are all configurable via query params (documented below). For instance, if you're just getting started with Trello's API and you'd like to explore what is possible, you can generate a token for yourself using your API key and the following URL: https://trello.com/1/authorize?expiration=1day&scope=read&response_type=token&key={YourAPIKey} After visiting this page and clicking the green Allow button, you'll be redirected to a page with your...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote shows self-generated token with API key; the passage shows the user clicks Allow and gets the token right away, with no review.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "A public Power-Up listing is reviewed, and the review usually takes two or more weeks.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "quote": "The review process usually takes two or more weeks depending on the amount of feedback provided and the speed at which you make changes based on the feedback.",
+      "endpointUrl": null,
+      "id": "c6",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...ail to you. Feel free to ask questions if anything is unclear in our feedback. Unless we instruct otherwise, after you've addressed everything, let us know via email and we'll re-review your changes The review process usually takes two or more weeks depending on the amount of feedback provided and the speed at which you make changes based on the feedback. While the Power-Up is under review, go ahead and start preparing it for launch by checking out the materials we'll need from you to launch the Power-Up below! Prepare for Launch Prior to launching...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says the review usually takes two or more weeks, and the passage is about submitting a Power-Up for review, which covers the listing.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "Registering a Power-Up and signing a Joint Developer's Agreement is needed before Trello can review a Power-Up for public listing.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "quote": "You will need to register your Power-Up and sign a Joint Developer's Agreement via trello.com/apps/admin before we can review the Power-Up.",
+      "endpointUrl": null,
+      "id": "c38",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...the Power-Up Guidelines and make sure your Power-Up follows them. - Review the Atlassian Brand Guidelines . - Ensure you have highly available, responsible, and scalable hosting for your Power-Up. You will need to register your Power-Up and sign a Joint Developer's Agreement via trello.com/apps/admin before we can review the Power-Up. Come Say Hello! We're excited to hear what you are building. If you have questions, want feedback, or want to meet some other Trello developers, make a post in the Trello developer community ! Sub...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says registering and signing the agreement are needed before review; the page is about submitting for listing.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "id": "u1",
+      "text": "The authorization guide states no fee for an API key.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T20:12:34.227Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "A signed-in user is told to click New in the Power-Ups admin portal and fill in the form with an Iframe connector URL, and a placeholder such as https://example.com works if you aren't building a Power-Up UI.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+      "endpointUrl": null,
+      "id": "c2",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote shows the New button and placeholder URL, but not that anyone signed in can do it; only 'any workspace you belong to' and sign-in step appear.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      },
+      "originalText": "Anyone signed in can click New in the Power-Ups admin portal and create a Power-Up with a placeholder iframe URL.",
+      "correctionReason": "Quote shows the New button and placeholder URL, but not that anyone signed in can do it; only 'any workspace you belong to' and sign-in step appear.",
+      "correctionKind": "split",
+      "extraQuote": {
+        "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+        "quote": "Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin)."
+      },
+      "splitOff": [
+        {
+          "id": "c2s1",
+          "text": "Anyone, not only the signed-in user the steps address, can do this.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:11:57.512Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "The form asks for an app name, any workspace you belong to, an email and support contact, an author and an Iframe connector URL.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists exactly the form fields in the claim, from the Composio docs.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "The form asks for an app name, workspace, email and support contact, author and Iframe connector URL; a placeholder works.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+      "quote": "Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI.",
+      "endpointUrl": null,
+      "id": "c28",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...## Create the Trello Power-Up and API key 1. Sign in to Trello and open the [Power-Ups admin portal](https://trello.com/power-ups/admin). The old `https://trello.com/app-key` page redirects here. 2. Click **New** and fill in the form: an app name, any workspace you belong to, an email and support contact, an author, and an **Iframe connector URL**. A placeholder such as `https://example.com` works if you aren't building a Power-Up UI. Click **Create**. [Image: Trello Power-Ups admin portal Your Apps page with the New button | https://docs.composio.dev/images/toolkits/trello/power-ups-admin.webp] [Image: Trello New App form with...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists exactly these form fields and says a placeholder URL works.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    },
+    {
+      "text": "For the public listing only: public Power-Ups must have all fields completed, including Support Email and Privacy Policy.",
+      "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "quote": "We only require the set of \"Required Fields\" for creating a Power-Up. However, public Power-Ups are required to have all fields completed, including Support Email and Privacy Policy .",
+      "endpointUrl": null,
+      "id": "c10",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:10:55.855Z",
+        "excerpt": "...approved by our team. This typically takes 5-10 business days. - Complete Power-Up Admin Fields: In the Power-Up admin portal for your Power-Up, make sure that you have all of the fields filled out. We only require the set of \"Required Fields\" for creating a Power-Up. However, public Power-Ups are required to have all fields completed, including Support Email and Privacy Policy . - Ensure GDPR Compliance: If you haven't yet, review Trello's practices and policies regarding storing personal data and GDPR . If your Power-Up stores personal data from Trello users, you may need...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states public Power-Ups must have all fields completed, including Support Email and Privacy Policy.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:10:57.428Z"
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "Authorization fails at the redirect step.[[1]]",
+      "why": "Trello blocks redirects to any origin not on the Allowed origins list.[[2]]",
+      "fix": "Add https://backend.composio.dev under Allowed origins of the API key page, and check it against your Composio auth config.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "If authorization fails at the redirect step, add https://backend.composio.dev.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+          "quote": "If authorization fails at the redirect step, add `https://backend.composio.dev`.",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...ev/images/toolkits/trello/api-key-secret.webp] 5. **Allowed origins** lists the origins Trello may redirect users back to after they authorize. Trello blocks redirects to any origin not on the list. If authorization fails at the redirect step, add `https://backend.composio.dev`. ### Create the auth config in Composio 1. In the [Composio dashboard](https://dashboard.composio.dev/~/project/auth-configs?utm_source=docs&utm_medium=content&utm_campaign=toolkits-trello), go to *...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states this verbatim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          }
+        },
+        {
+          "text": "Allowed origins lists the origins Trello may redirect users back to; Trello blocks others.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+          "quote": "Trello blocks redirects to any origin not on the list.",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": "...and Secret fields (redacted) | https://docs.composio.dev/images/toolkits/trello/api-key-secret.webp] 5. **Allowed origins** lists the origins Trello may redirect users back to after they authorize. Trello blocks redirects to any origin not on the list. If authorization fails at the redirect step, add `https://backend.composio.dev`. ### Create the auth config in Composio 1. In the [Composio dashboard](https://dashboard.composio.dev/~/project/auth-...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote and the text beside it on the page state the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:10:57.428Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+            "quote": "**Allowed origins** lists the origins Trello may redirect users back to after they authorize."
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "A managed Enterprise member cannot create a token.[[1]]",
+      "why": "Enterprise admins may restrict token creation; this was not confirmed on an opened page.[[1]]",
+      "fix": "Ask the customer's Trello admin. See Alternate methods.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "Enterprise admins can block token creation for managed members (unconfirmed).",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c22",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:10:55.855Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null,
+            "label": "unverified",
+            "reason": "no_source"
+          },
+          "check": null
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "read",
+      "purpose": "Read boards, lists and cards.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "Composio's default requests read, write and account.",
+        "sourceUrl": "https://docs.composio.dev/toolkits/trello",
+        "quote": "The default auth config requests `read`, `write`, and `account`:",
+        "endpointUrl": null,
+        "id": "c23",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...ick **Allow** on Trello's authorization screen and check that the account shows **Active**. See [custom auth configs](/docs/auth-configuration/custom-auth-configs) for the general flow. ### Scopes The default auth config requests `read`, `write`, and `account`: - `read`: read boards, lists, and cards - `write`: create, update, and move cards - `account`: read basic account information Request only what you need, for example `read` alone for read-only acce...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states the default auth config requests read, write, and account, matching the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    },
+    {
+      "name": "write",
+      "purpose": "Create, update and move cards.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "Trello's classic scopes are read, write, account.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+        "quote": "Comma-separated list of one or more of read , write , account .",
+        "endpointUrl": null,
+        "id": "c24",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...en. | return_url string | A valid URL that the token should be returned to. | Defines where the token is returned to you. Must be used in conjuction with callback_method (see above). | scope string | Comma-separated list of one or more of read , write , account . | Read : reading of boards, organizations, etc. on behalf of the user Write : writing of boards, organizations, etc. on behalf of the user Account : read member email, writing of member info, and m...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote gives the scope parameter's allowed values read, write, account; the passage calls them the scope list, though 'classic' is not stated, it is the same set.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    },
+    {
+      "name": "account",
+      "purpose": "Read basic account information, including member email.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "Trello's classic scopes are read, write, account.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+        "quote": "Comma-separated list of one or more of read , write , account .",
+        "endpointUrl": null,
+        "id": "c25",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...en. | return_url string | A valid URL that the token should be returned to. | Defines where the token is returned to you. Must be used in conjuction with callback_method (see above). | scope string | Comma-separated list of one or more of read , write , account . | Read : reading of boards, organizations, etc. on behalf of the user Write : writing of boards, organizations, etc. on behalf of the user Account : read member email, writing of member info, and m...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote gives the scope parameter's allowed values read, write, account; the passage calls them the scope list, though 'classic' is not stated, it is the same set.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "Support form or email",
+      "name": "Trello developer contact form",
+      "url": "https://go.trello.com/dev-support",
+      "useFor": "Questions to Trello's developer team about your Power-Up or API key.",
+      "claim": {
+        "text": "Trello says to contact its developers at go.trello.com/dev-support.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/index.md",
+        "quote": "Have questions? Visit our [developer community forums](https://community.developer.atlassian.com/c/trello/42). Need to contact us? Visit https://go.trello.com/dev-support.",
+        "endpointUrl": null,
+        "id": "c26",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...ows, others give you a new view into the data you have stored in cards. Need to register a new Power-Up or manage an existing one? [Managing Power-Ups](/cloud/trello/guides/power-ups/managing-apps) Have questions? Visit our [developer community forums](https://community.developer.atlassian.com/c/trello/42). Need to contact us? Visit https://go.trello.com/dev-support. --- ## Get Started In Five Minutes Not sure where to start with building Power-Ups? We've got you covered. Head on over to [Your First Power-Up](/cloud/trello/guides/power-ups/your-first-power-up)...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says to visit go.trello.com/dev-support to contact them.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    },
+    {
+      "kind": "Q and A forum",
+      "name": "Developer community forums",
+      "url": "https://community.developer.atlassian.com/c/trello/42",
+      "useFor": "Public questions about the Trello API and Power-Ups.",
+      "claim": {
+        "text": "Trello points developers with questions to its developer community forums.",
+        "sourceUrl": "https://developer.atlassian.com/cloud/trello/index.md",
+        "quote": "Have questions? Visit our [developer community forums](https://community.developer.atlassian.com/c/trello/42). Need to contact us? Visit https://go.trello.com/dev-support.",
+        "endpointUrl": null,
+        "id": "c27",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:10:55.855Z",
+          "excerpt": "...ows, others give you a new view into the data you have stored in cards. Need to register a new Power-Up or manage an existing one? [Managing Power-Ups](/cloud/trello/guides/power-ups/managing-apps) Have questions? Visit our [developer community forums](https://community.developer.atlassian.com/c/trello/42). Need to contact us? Visit https://go.trello.com/dev-support. --- ## Get Started In Five Minutes Not sure where to start with building Power-Ups? We've got you covered. Head on over to [Your First Power-Up](/cloud/trello/guides/power-ups/your-first-power-up)...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote directs those with questions to the developer community forums.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:10:57.428Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "Is there any cap on users, installs or workspaces for an API key?",
+      "whoToAsk": "Trello developer support",
+      "whereToLook": "https://go.trello.com/dev-support"
+    },
+    {
+      "question": "Can Enterprise admins block managed members from creating tokens?",
+      "whoToAsk": "Trello Enterprise admin",
+      "whereToLook": "https://support.atlassian.com/trello/docs/enterprise-admin-dashboard"
+    },
+    {
+      "question": "Does the public listing review require a demo video, security assessment or audit?",
+      "whoToAsk": "Trello developer support",
+      "whereToLook": "https://developer.atlassian.com/cloud/trello/guides/power-ups/public-power-up-guidelines/"
+    },
+    {
+      "question": "Is the Trello API free to use for real customers?",
+      "whoToAsk": "Trello developer support",
+      "whereToLook": "https://developer.atlassian.com/cloud/trello/developer-terms/"
+    }
+  ],
+  "logo": {
+    "file": "trello.ico",
+    "sourceUrl": "https://trello.com/favicon.ico"
+  },
+  "composio": {
+    "managedOAuth": "yes",
+    "toolkitUrl": "https://docs.composio.dev/toolkits/trello",
+    "answer": "Composio has a shared Trello app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Trello rate limits are shared with other Composio customers. Use this guide when you want your own Trello app.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps has Trello under \"Composio-managed OAuth available\".",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-12T20:07:40.635Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-12T20:07:40.635Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": null,
+    "relatedToolkits": [
+      {
+        "name": "Trello MCP",
+        "url": "https://docs.composio.dev/toolkits/trello_mcp",
+        "sharedApp": false
+      }
+    ]
+  },
+  "difficulty": {
+    "rating": "Self-serve",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": "Gated",
+    "headline": "Self-serve: you can create the app and outside users can connect without a provider review. Could be up to Gated: some facts are not confirmed.",
+    "unknownCount": 1,
+    "needsCustomerAdmin": false,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Only an optional marketplace or directory listing is reviewed. Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "A privacy policy URL is needed, which rarely blocks anyone. Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Gated."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 50,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 39,
+      "endpoint_checked": 1,
+      "source_cited": 0,
+      "unverified": 10
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "sonnet",
+      "sampled": 41,
+      "supported": 34,
+      "partlySupported": 7,
+      "notSupported": 0,
+      "contradicted": 0,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "removedClaims": [],
+  "endpointChecks": [
+    {
+      "url": "https://mcp.trello.com/.well-known/oauth-authorization-server",
+      "status": 503,
+      "contentType": "application/json",
+      "bodyExcerpt": "{\"message\":\"Temporarily Unavailable\",\"status\":503}\n",
+      "error": null,
+      "checkedAt": "2026-12-12T20:08:02.830Z"
+    },
+    {
+      "url": "https://mcp.trello.com/.well-known/oauth-protected-resource",
+      "status": 503,
+      "contentType": "application/json",
+      "bodyExcerpt": "{\"message\":\"Temporarily Unavailable\",\"status\":503}\n",
+      "error": null,
+      "checkedAt": "2026-12-12T20:08:03.497Z"
+    }
+  ],
+  "registration": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.atlassian.com/v1/register",
+    "status": 201,
+    "message": null,
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "composioToolkit": {
+      "name": "Trello MCP",
+      "url": "https://docs.composio.dev/toolkits/trello_mcp"
+    }
+  },
+  "consoleLook": {
+    "url": "https://trello.com/power-ups/admin",
+    "checkedAt": "2026-12-12T20:10:57.427Z",
+    "screenshot": "trello.jpg",
+    "result": "unclear",
+    "why": "The page mentions sign-in, but it is not clear that it requires it.",
+    "pageText": "Log in with Atlassian account",
+    "finalUrl": "https://id.atlassian.com/login",
+    "status": 200,
+    "title": "Log in with Atlassian account"
+  },
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/trello",
+      "finalUrl": "https://docs.composio.dev/toolkits/trello",
+      "status": 200,
+      "chars": 339818,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "status": 200,
+      "chars": 11196,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/authorization/",
+      "status": 200,
+      "chars": 11196,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/submitting-your-power-up/",
+      "status": 200,
+      "chars": 7145,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://community.atlassian.com/forums/Trello-questions/Built-a-Trello-Power-Up-as-a-non-developer-anyone-else-tried/qaq-p/3235908",
+      "finalUrl": "https://community.atlassian.com/forums/discussion/3235908/built-a-trello-power-up-as-a-non-developer-anyone-else-tried-this",
+      "status": 200,
+      "chars": 10639,
+      "checkable": true,
+      "note": "Read from the text the page carries for readers without JavaScript (its noscript copy and structured data). Tried first: the page's HTML (0 characters of text); the site's plain-data form (none).",
+      "readBy": "agent",
+      "method": "hidden_text"
+    },
+    {
+      "url": "https://community.developer.atlassian.com/t/trello-developer-support-is-moving-to-devhelp/52272",
+      "finalUrl": "https://community.developer.atlassian.com/t/trello-developer-support-is-moving-to-devhelp/52272",
+      "status": 200,
+      "chars": 2116,
+      "checkable": true,
+      "note": "Read through the Discourse plain-data version (.json). Each post shows the author, whether the author is forum staff, and the date.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/community/submit-your-integration/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/community/submit-your-integration/",
+      "status": 200,
+      "chars": 2844,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/rest-api/oauth-2-0/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/oauth-2-0/",
+      "status": 404,
+      "chars": 522,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/power-ups/managing-power-ups/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/managing-power-ups/",
+      "status": 404,
+      "chars": 522,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/power-ups/public-power-up-guidelines/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/power-ups/public-power-up-guidelines/",
+      "status": 200,
+      "chars": 7186,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/rest-api/rate-limits/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/rate-limits/",
+      "status": 200,
+      "chars": 6896,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+      "finalUrl": "https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/",
+      "status": 200,
+      "chars": 24715,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/index.md",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/index.md",
+      "status": 200,
+      "chars": 1987,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/rest-api/api-introduction/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/api-introduction/",
+      "status": 200,
+      "chars": 14136,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://jira.atlassian.com/browse/TRELLO-1753",
+      "finalUrl": "https://jira.atlassian.com/browse/TRELLO-1753",
+      "status": 200,
+      "chars": 2698,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://support.atlassian.com/trello/docs/trello-pricing-changes/",
+      "finalUrl": "https://support.atlassian.com/trello/docs/trello-pricing-changes/",
+      "status": 200,
+      "chars": 15986,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/rest-api/oauth-2-client-configuration/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/oauth-2-client-configuration/",
+      "status": 200,
+      "chars": 7533,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://support.atlassian.com/trello/docs/getting-started-with-trello-rest-api/",
+      "finalUrl": "https://support.atlassian.com/trello/docs/getting-started-with-trello-rest-api/",
+      "status": 200,
+      "chars": 19102,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.atlassian.com/cloud/trello/guides/rest-api/oauth-2-getting-started/",
+      "finalUrl": "https://developer.atlassian.com/cloud/trello/guides/rest-api/oauth-2-getting-started/",
+      "status": 200,
+      "chars": 4484,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 1.4987,
+    "durationMs": 302203,
+    "turns": 63,
+    "stopReason": "success"
+  },
+  "walkthrough": {
+    "slug": "trello",
+    "provider": "Trello",
+    "startedAt": "2026-12-12T20:12:40.025Z",
+    "model": "sonnet",
+    "calls": [],
+    "durationMs": 51469,
+    "costUsd": 0.0984392,
+    "failure": null,
+    "summary": "I checked the guide without an account, then started sign-up. The Trello allow page answered 404 \"App not found\" for the made-up key. The Power-Ups admin address sends a visitor to an Atlassian login page. I entered the test email on the Atlassian sign-up page and a Trello welcome screen appeared, but opening the admin page again still showed the login page. No email arrived, so I never got a signed-in account and made no app or client ID. The Trello MCP settings file answered 503. I did not try the OAuth 2.0 or personal token methods.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Sign in to the Trello Power-Ups admin portal",
+        "reached": "sign_in",
+        "guide": "matches",
+        "whatWasTried": "Opened https://trello.com/power-ups/admin with no account.",
+        "whatHappened": "It redirected to the Atlassian login page. The Your Apps page was not reached.",
+        "difference": null,
+        "proof": [
+          "s1",
+          "s10",
+          "s11"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Create the Power-Up",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, because step 1 needs an account.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 3,
+        "title": "Generate the API key and secret",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, because it needs a signed-in account.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 4,
+        "title": "Create the Composio auth config",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, because it needs the key and secret from step 3.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 5,
+        "title": "Connect your own account",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, because it needs the auth config from step 4.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 6,
+        "title": "Use your auth config in your code",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, because it needs the auth config ID from step 4.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      }
+    ],
+    "tries": [
+      {
+        "kind": "allow_page",
+        "target": "https://trello.com/1/authorize?key=made-up-client-id-for-a-test",
+        "reached": "opened",
+        "guide": "cannot_tell",
+        "whatWasTried": "Fetched the Trello authorize address with the made-up key and the Composio redirect address.",
+        "whatHappened": "HTTP 404 with the text 'App not found'. The address is real and rejects an unknown key.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "kind": "sign_up_page",
+        "target": "https://trello.com/signup",
+        "reached": "opened",
+        "guide": "adds",
+        "whatWasTried": "Opened trello.com/signup in the browser.",
+        "whatHappened": "It went to id.atlassian.com/signup, an Atlassian sign-up with an email field and Google, Microsoft, Apple and Slack options. Anyone can join. After I entered an email, a Trello welcome screen showed, but I was still not logged in.",
+        "difference": "The guide should say that Trello accounts are Atlassian accounts, created at id.atlassian.com/signup.",
+        "proof": [
+          "s4",
+          "s5",
+          "s9"
+        ]
+      },
+      {
+        "kind": "create_app_page",
+        "target": "https://trello.com/power-ups/admin",
+        "reached": "sign_in",
+        "guide": "matches",
+        "whatWasTried": "Opened the Power-Ups admin address without an account.",
+        "whatHappened": "It redirected to the Atlassian login page 'Log in to continue'.",
+        "difference": null,
+        "proof": [
+          "s1",
+          "s11"
+        ]
+      }
+    ],
+    "signUp": {
+      "startUrl": "https://trello.com/power-ups/admin",
+      "outcome": "stuck",
+      "stop": null,
+      "label": "Sign-up not completed, no app created",
+      "summary": "I checked the guide without an account, then started sign-up. The Trello allow page answered 404 \"App not found\" for the made-up key. The Power-Ups admin address sends a visitor to an Atlassian login page. I entered the test email on the Atlassian sign-up page and a Trello welcome screen appeared, but opening the admin page again still showed the login page. No email arrived, so I never got a signed-in account and made no app or client ID. The Trello MCP settings file answered 503. I did not try the OAuth 2.0 or personal token methods.",
+      "emailsReceived": 0,
+      "emailLinksOpened": 0,
+      "finalUrl": "https://id.atlassian.com/login?application=trello&continue=https%3A%2F%2Ftrello.com%2Fauth%2Fatlassian%2Fcallback%3FreturnUrl%3D%252Fpower-ups%252Fadmin%26aaOnboarding%3D%26updateEmail%3D%26traceId%3D%26ssoVerified%3D%26createMember%3D%26jiraInviteLink%3D",
+      "costUsd": 0.0984392,
+      "failure": null,
+      "appCreatedAt": null,
+      "calls": [
+        {
+          "id": "s1",
+          "startedAt": "2026-12-12T20:12:52.152Z",
+          "at": "2026-12-12T20:12:52.494Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Method \"Browser\" starts now: code gives it about 2 minutes.\nScreenshot of https://id.atlassian.com/login",
+          "screenshot": "s1.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s2",
+          "startedAt": "2026-12-12T20:12:54.536Z",
+          "at": "2026-12-12T20:12:54.945Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://trello.com/1/authorize?key=made-up-client-id-for-a-test&callback_method=postMessage&return_url=https://backend.composio.dev/api/v3/toolkits/auth/callback&scope=read&expiration=1day&response_type=token",
+            "method": "steps"
+          },
+          "output": "Asked for: https://trello.com/1/authorize?key=made-up-client-id-for-a-test&callback_method=postMessage&return_url=https://backend.composio.dev/api/v3/toolkits/auth/callback&scope=read&expiration=1day&response_type=token\nEnded at: https://trello.com/1/authorize?key=made-up-client-id-for-a-test&callback_method=postMessage&return_url=https://backend.composio.dev/api/v3/toolkits/auth/callback&scope=read&expiration=1day&response_type=token\nHTTP status: 404\nContent type: text/plain; charset=utf-8\nStart of the answer:\nApp not found\nCode's verdict on this page: sign in.",
+          "verdict": "sign_in",
+          "method": "Browser"
+        },
+        {
+          "id": "s3",
+          "startedAt": "2026-12-12T20:12:54.964Z",
+          "at": "2026-12-12T20:12:55.898Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.trello.com/.well-known/oauth-authorization-server",
+            "method": "Trello MCP server"
+          },
+          "output": "Method \"Trello MCP server\" starts now: code gives it about 3 minutes.\nAsked for: https://mcp.trello.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.trello.com/.well-known/oauth-authorization-server\nHTTP status: 503\nContent type: application/json\nStart of the answer:\n{\"message\":\"Temporarily Unavailable\",\"status\":503}\n\nCode's verdict on this page: sign in.",
+          "verdict": "sign_in",
+          "method": "Trello MCP server"
+        },
+        {
+          "id": "s4",
+          "startedAt": "2026-12-12T20:12:57.610Z",
+          "at": "2026-12-12T20:13:02.307Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://trello.com/signup",
+            "method": "main"
+          },
+          "output": "Method \"Sign up\" starts now: code gives it about 10 minutes.\nNavigated to https://id.atlassian.com/signup\nCode's verdict on this page: sign in.",
+          "screenshot": "s4.jpg",
+          "verdict": "sign_in"
+        },
+        {
+          "id": "s5",
+          "startedAt": "2026-12-12T20:13:03.214Z",
+          "at": "2026-12-12T20:13:03.237Z",
+          "tool": "read_page",
+          "input": {},
+          "output": "ref_1 input(email) \"Email\"\nref_2 a \"Atlassian Privacy Policy , (opens new window)\"\nref_3 button(submit) \"Sign up\"\nref_4 button(button) \"Google\"\nref_5 button(button) \"Microsoft\"\nref_6 button(button) \"Apple\"\nref_7 button(button) \"Slack\"\nref_8 a \"Already have an Atlassian account? Log in\"\nref_9 a \"One account , (opens new window)\""
+        },
+        {
+          "id": "s6",
+          "startedAt": "2026-12-12T20:13:04.577Z",
+          "at": "2026-12-12T20:13:05.336Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_1"
+            },
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 242
+          }
+        },
+        {
+          "id": "s7",
+          "startedAt": "2026-12-12T20:13:05.350Z",
+          "at": "2026-12-12T20:13:06.387Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s7.jpg",
+          "stage": "sign up"
+        },
+        {
+          "id": "s8",
+          "startedAt": "2026-12-12T20:13:06.413Z",
+          "at": "2026-12-12T20:13:07.325Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_3"
+            },
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 338
+          }
+        },
+        {
+          "id": "s9",
+          "startedAt": "2026-12-12T20:13:08.624Z",
+          "at": "2026-12-12T20:13:08.856Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://id.atlassian.com/signup",
+          "screenshot": "s9.jpg"
+        },
+        {
+          "id": "s10",
+          "startedAt": "2026-12-12T20:13:10.557Z",
+          "at": "2026-12-12T20:13:16.530Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://trello.com/power-ups/admin",
+            "stage": "admin",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Navigated to https://trello.com/power-ups/admin\nCode's verdict on this page: sign in.",
+          "screenshot": "s10.jpg",
+          "verdict": "sign_in",
+          "step": 1,
+          "stage": "admin"
+        },
+        {
+          "id": "s11",
+          "startedAt": "2026-12-12T20:13:17.459Z",
+          "at": "2026-12-12T20:13:17.622Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://id.atlassian.com/login",
+          "screenshot": "s11.jpg"
+        },
+        {
+          "id": "s12",
+          "startedAt": "2026-12-12T20:13:18.764Z",
+          "at": "2026-12-12T20:13:19.354Z",
+          "tool": "check_inbox",
+          "input": {},
+          "output": "No email yet."
+        }
+      ],
+      "stoppedAtStep": null
+    },
+    "methodResults": [
+      {
+        "name": "main",
+        "reason": "I could not get a signed-in account in the time given. The admin page still showed the Atlassian login after sign-up, and no email arrived.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s8",
+          "s10",
+          "s11",
+          "s12"
+        ]
+      },
+      {
+        "name": "Trello MCP server",
+        "reason": "The settings file at mcp.trello.com/.well-known/oauth-authorization-server answered 503 Temporarily Unavailable.",
+        "status": "blocked",
+        "extras": [],
+        "proof": [
+          "s3"
+        ]
+      },
+      {
+        "name": "Trello OAuth 2.0",
+        "reason": "I ran out of time, and it needs an account I did not get.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": []
+      },
+      {
+        "name": "Personal token",
+        "reason": "I ran out of time, and it needs an API key from an account I did not get.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": []
+      }
+    ],
+    "stoppedAtStep": 1,
+    "problems": [
+      {
+        "where": "allow_page https://trello.com/1/authorize?key=made-up-client-id-for-a-test",
+        "what": "Says it opened, but code saw s2: sign_in."
+      }
+    ],
+    "videos": [
+      {
+        "method": "Sign up",
+        "file": "video-signup.mp4",
+        "durationMs": 18750,
+        "bytes": 66457,
+        "moments": []
+      },
+      {
+        "method": "Browser",
+        "file": "video-browser.mp4",
+        "durationMs": 4250,
+        "bytes": 20207,
+        "moments": []
+      }
+    ],
+    "stepShots": [
+      {
+        "step": 1,
+        "callId": "s10",
+        "screenshot": "s10.jpg",
+        "method": "Sign up",
+        "atMs": 14000
+      }
+    ],
+    "stages": [
+      {
+        "name": "sign up",
+        "step": null,
+        "callIds": [
+          "s7"
+        ],
+        "screenshot": "s7.jpg",
+        "method": "Sign up",
+        "atMs": 4000
+      },
+      {
+        "name": "admin",
+        "step": 1,
+        "callIds": [
+          "s10"
+        ],
+        "screenshot": "s10.jpg",
+        "method": "Sign up",
+        "atMs": 14000
+      }
+    ]
+  }
+}

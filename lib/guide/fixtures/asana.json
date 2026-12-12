@@ -1,0 +1,3158 @@
+{
+  "schemaVersion": 1,
+  "slug": "asana",
+  "input": "Asana",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "Asana has public developer docs at developers.asana.com and a developer console at app.asana.com/0/my-apps."
+  },
+  "answerWeak": {
+    "userCapBeforeReview": "Claim 5 only says no numeric user cap is stated, which is an absence-based statement.",
+    "paidAudit": "Claim 13 says a paid third-party audit is not among Asana's listed requirements, but it is unverified and absence-based.",
+    "paidPlanRequired": "Claims 20 and 45 only say no developer fee was stated or found, which is an absence-based statement."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-10T15:13:50.734Z",
+  "runId": "asana-mxhoyuaz",
+  "provider": {
+    "name": "Asana",
+    "website": "https://asana.com",
+    "developerDocsUrl": "https://developers.asana.com/docs/oauth",
+    "developerConsoleUrl": "https://app.asana.com/0/my-apps"
+  },
+  "summary": "Setting up your own Asana OAuth app is quick and self-serve: you register it in the developer console, and users from any workspace can authorize it without review.",
+  "overview": {
+    "howItWorks": "You register the app yourself in Asana's developer console, and users from any workspace can authorize it through your authorization URL without a review.[[1]][[2]][[19]]",
+    "surprises": "A new app is not visible to any workspace until you choose how to share it, and a customer's super admin can block it with approval mode.[[18]][[5]][[20]][[21]][[22]]",
+    "decideFirst": "Decide whether you need the optional App Directory listing or will share your authorization URL directly, because directory apps must be shared to Any workspace.[[6]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 authorization with a client ID and client secret. Scopes are granular resource:action scopes or a Full permissions toggle. The redirect URL must be https for non-native apps.",
+    "claim": {
+      "text": "Register an app in the developer console to get a client ID and client secret, by visiting the developer console and selecting Create new app.",
+      "sourceUrl": "https://developers.asana.com/docs/oauth",
+      "quote": "You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...ication 📘 Authorization code grant For additional details and a diagram of the authorization code grant flow, see Authorization Code Grant in the OAuth 2.0 specification. Register an application You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app , as shown below: [Image: no description | https://files.readme.io/ce590a8-createapp.png] To build a proper OAuth flow, you must supply your new application with three key details: - App name - Th...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "The quote gives the registration steps for getting a client ID and secret but never says anyone is allowed to register.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      },
+      "originalText": "Anyone can register an app in the developer console to get a client ID and client secret.",
+      "correctionReason": "The quote gives the registration steps for getting a client ID and secret but never says anyone is allowed to register.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c1s1",
+          "text": "Anyone can register an app.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:12.977Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    "endpointClaims": []
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "Register an app in the developer console with Create new app to get a client ID and secret.",
+        "sourceUrl": "https://developers.asana.com/docs/oauth",
+        "quote": "You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app",
+        "endpointUrl": null,
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...ication 📘 Authorization code grant For additional details and a diagram of the authorization code grant flow, see Authorization Code Grant in the OAuth 2.0 specification. Register an application You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app , as shown below: [Image: no description | https://files.readme.io/ce590a8-createapp.png] To build a proper OAuth flow, you must supply your new application with three key details: - App name - Th...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "The quote covers registering via Create new app to get a client ID and secret, but nothing says anyone can do it.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "originalText": "Anyone can register an app in the developer console with Create new app to get a client ID and secret.",
+        "correctionReason": "The quote covers registering via Create new app to get a client ID and secret, but nothing says anyone can do it.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c2s1",
+            "text": "Anyone can register an app.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-10T15:13:12.978Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "yes",
+      "claim": {
+        "text": "You can create and use an OAuth app for an internal tool or testing without submitting it for review.",
+        "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+        "quote": "If you're building an internal tool or testing your integration, you can create and use an OAuth app without submitting it for review.",
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...it your app if you intend to: - Make your app available to users in any Asana workspace, beyond your own organization or development environment - List your app publicly on the Asana app directory If you're building an internal tool or testing your integration, you can create and use an OAuth app without submitting it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote states that an OAuth app can be created and used without review for an internal tool or testing.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        }
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "no",
+      "claim": {
+        "text": "With Any workspace sharing, users from any Asana workspace can authorize the app given the authorization URL. No numeric user cap is stated.",
+        "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+        "quote": "select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL .",
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...which to distribute your app: [Image: no description | https://files.readme.io/d9aea68-Screenshot_2023-03-21_at_11.17.57_AM.png] Any workspace If your app is intended to be shared with many users, select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be sha...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote states that Any workspace lets users from any Asana workspace authorize the app given the authorization URL; it names no cap, matching the claim.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        }
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "no",
+      "claim": {
+        "text": "Users from any Asana workspace can authorize the app if they are given the authorization URL, when the app is shared to Any workspace.",
+        "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+        "quote": "select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL .",
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...which to distribute your app: [Image: no description | https://files.readme.io/d9aea68-Screenshot_2023-03-21_at_11.17.57_AM.png] Any workspace If your app is intended to be shared with many users, select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be sha...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "The quote says nothing about review, and the passage says making an app available beyond your own organization requires submission for review, which contradicts the claim.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "originalText": "Outside users from any workspace can authorize the app without a review when given the authorization URL.",
+        "correctionReason": "The quote says nothing about review, and the passage says making an app available beyond your own organization requires submission for review, which contradicts the claim.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c5s1",
+            "text": "Authorization happens without a review.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-10T15:13:12.978Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "optionalListingReview": {
+      "answer": "yes",
+      "claim": {
+        "text": "Apps submitted for publication to the app directory must be shared to Any workspace.",
+        "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+        "quote": "All apps submitted for publication to the app directory must be shared to Any workspace .",
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...pace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be shared to Any workspace . App listing details When you are read to share you app, it's important to add information about who built the app and what the app can do so that users and admins understand the value your app prov...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "The quote supports the Any workspace requirement for directory apps, but the passage does not state that directory apps must go through Asana's review.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "originalText": "Apps submitted for the app directory (an optional listing) must be shared to Any workspace and go through Asana's review.",
+        "correctionReason": "The quote supports the Any workspace requirement for directory apps, but the passage does not state that directory apps must go through Asana's review.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c6s1",
+            "text": "The app directory listing is optional.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-10T15:13:12.978Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c6s2",
+            "text": "Directory apps must go through Asana's review.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-10T15:13:12.978Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "securityAssessment": {
+      "answer": "yes",
+      "claim": {
+        "text": "For the directory listing only: apps that use app components go through a security review and QA process before they are listed.",
+        "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+        "quote": "Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery.",
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...ing it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery. You can track the status of your app submission on the same Submit for review page. If your app submission passes requirements, you'll receive an email notification that your app is ready to publish...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote states that apps using app components go through a security review and QA before listing in the in-product app gallery.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        }
+      }
+    },
+    "paidAudit": {
+      "answer": "no",
+      "claim": {
+        "text": "Asana's security review and QA process applies to apps that use app components, before they are listed in the in-product app gallery.",
+        "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+        "quote": "Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery.",
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...ing it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery. You can track the status of your app submission on the same Submit for review page. If your app submission passes requirements, you'll receive an email notification that your app is ready to publish...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "The quote mentions a security review and QA process but says nothing about a paid third-party audit, so the claimed absence is not shown.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "originalText": "A paid third-party audit is not among the requirements Asana lists for its QA and security review of listed apps.",
+        "correctionReason": "The quote mentions a security review and QA process but says nothing about a paid third-party audit, so the claimed absence is not shown.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c8s1",
+            "text": "A paid third-party audit is not among the requirements Asana lists.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-10T15:13:12.979Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c8s2",
+            "text": "The review and QA process applies to all listed apps.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-10T15:13:12.979Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "businessVerification": {
+      "answer": "no",
+      "claim": {
+        "text": "Business verification is not among the submission checklist items Asana lists; the list covers listing details such as the privacy policy URL.",
+        "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+        "quote": "Adding your app’s privacy policy URL.",
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-10T15:12:49.250Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "The quote lists only the privacy policy URL item and does not address business verification, so the claimed absence is not shown.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "originalText": "Business verification is not among the submission checklist items Asana lists; the list covers listing details such as the privacy policy URL.",
+        "correctionReason": "The quote lists only the privacy policy URL item and does not address business verification, so the claimed absence is not shown.",
+        "correctionKind": "unverified"
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "yes",
+      "claim": {
+        "text": "For the directory listing only: the pre-flight checklist includes adding the app's privacy policy URL.",
+        "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+        "quote": "Adding your app’s privacy policy URL.",
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...at least 250 characters) to tell users about the features of your app. - Adding information about your company to build trust with users. - Adding a support page URL so that users can seek help. - Adding your app’s privacy policy URL. Along with building or providing the above features, you'll be able to submit additional app details through the submit form, such as setup instructions, a screencast video link, and other listing d...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+          "quote": "From there, you'll review an interactive \"pre-flight\" checklist of app features before submitting an app."
+        }
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A demo video is not among the required checklist items Asana lists; the listing guidelines ask only for test account credentials if the app needs them.",
+        "sourceUrl": "https://developers.asana.com/docs/app-listing-guidelines",
+        "quote": "Provide any test account credentials necessary for your app (this is only used for the review process and will not be published publicly)",
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-10T15:12:49.250Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "The quote only mentions test account credentials and says nothing excluding a demo video or saying credentials are the only requirement.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "originalText": "A demo video is not among the required checklist items Asana lists; the listing guidelines ask only for test account credentials if the app needs them.",
+        "correctionReason": "The quote only mentions test account credentials and says nothing excluding a demo video or saying credentials are the only requirement.",
+        "correctionKind": "unverified"
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "no",
+      "claim": {
+        "text": "By default users may authenticate and connect Asana to external platforms themselves; super admins can restrict this.",
+        "sourceUrl": "https://help.asana.com/s/article/app-management-and-integrations",
+        "quote": "By default, users may authenticate and connect Asana to both corporate and personal accounts on these external platforms.",
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...or and control the integrations, personal access tokens (PATs) and service accounts that are active in their domain. Integrations enable data exchange between Asana and third-party services via API. By default, users may authenticate and connect Asana to both corporate and personal accounts on these external platforms. Please note that data shared with third-party integrations is subject to the terms and privacy policies of those specific providers. Customers retain full control over the availability of integratio...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://help.asana.com/s/article/app-management-and-integrations",
+          "quote": "Customers retain full control over the availability of integrations."
+        }
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "No partner agreement or sales contact is among the items Asana lists for submission and review.",
+        "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+        "quote": "Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery.",
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-10T15:12:49.250Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "The quote covers security review and QA only and says nothing about partner agreements or sales contacts, so the claimed absence is not shown.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "originalText": "No partner agreement or sales contact is among the items Asana lists for submission and review.",
+        "correctionReason": "The quote covers security review and QA only and says nothing about partner agreements or sales contacts, so the claimed absence is not shown.",
+        "correctionKind": "unverified"
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "Asana says an OAuth app can be created and used for an internal tool or testing without submitting it for review; no developer fee is stated.",
+        "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+        "quote": "If you're building an internal tool or testing your integration, you can create and use an OAuth app without submitting it for review.",
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...it your app if you intend to: - Make your app available to users in any Asana workspace, beyond your own organization or development environment - List your app publicly on the Asana app directory If you're building an internal tool or testing your integration, you can create and use an OAuth app without submitting it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote states that an OAuth app can be created and used without review for internal tools or testing; the no-fee part is a note about absence.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        }
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "Members of a workspace you belong to and have shared the app with.",
+      "entryRequirements": [
+        "An Asana account that can open the developer console",
+        "An app registered with an https redirect URL"
+      ],
+      "claims": [
+        {
+          "text": "New apps are not visible to any workspace until you decide how to share them.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace.",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ples - App component examples - Custom field analysis - Portfolio to CSV export - Script action examples - Triage bot - Using bots - Postman Collection - Changelog Powered by Share your app After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace. Apps can be shared with a specific workspace that you belong to, any workspace (public), and if made public, they can also be submitted to Asana so that they can be published in our App Directory ....",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says the app is not visible to any particular workspace after creation until the developer decides how to share it.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "Asana has no separate beta stage. Any member of a workspace you share the app with can authorize it, with no numeric cap stated.",
+      "entryRequirements": [
+        "No extra requirements"
+      ],
+      "claims": [
+        {
+          "text": "Specific workspace sharing allows any member of that workspace to authorize the app when given an authorization URL.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "This will allow any member of that workspace to authorize the app when given an authorization URL",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...Once saved, select + Add workspace : [Image: no description | https://files.readme.io/7f0e3b4-Screenshot_2023-03-21_at_11.14.50_AM.png] - Choose a workspace from the dropdown menu and select Add . This will allow any member of that workspace to authorize the app when given an authorization URL or the user authorization endpoint . [Image: no description | https://files.readme.io/c26be14-Screenshot_2023-03-21_at_11.17.09_AM.png] 📘 Which workspace(s) am I member of? Along with seeing your...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that specific-workspace sharing lets any member of that workspace authorize the app given an authorization URL.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Users from any Asana workspace who are given the authorization URL.",
+      "entryRequirements": [
+        "Manage distribution set to Any workspace"
+      ],
+      "claims": [
+        {
+          "text": "Any workspace sharing allows users from any Asana workspace to authorize the app if given the authorization URL.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL .",
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...which to distribute your app: [Image: no description | https://files.readme.io/d9aea68-Screenshot_2023-03-21_at_11.17.57_AM.png] Any workspace If your app is intended to be shared with many users, select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be sha...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that Any workspace sharing lets users from any Asana workspace authorize the app if given the authorization URL.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 30,
+          "max": 45,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: create the app, add the redirect URL, scopes and sharing, then set up Composio and connect."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "own_account",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "You can create and use an OAuth app for an internal tool or testing without submitting it for review.",
+            "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+            "quote": "If you're building an internal tool or testing your integration, you can create and use an OAuth app without submitting it for review.",
+            "endpointUrl": null,
+            "id": "c18",
+            "evidence": {
+              "checkedAt": "2026-12-10T15:12:10.738Z",
+              "excerpt": "...it your app if you intend to: - Make your app available to users in any Asana workspace, beyond your own organization or development environment - List your app publicly on the Asana app directory If you're building an internal tool or testing your integration, you can create and use an OAuth app without submitting it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "supported",
+              "reason": "The quote states that an OAuth app can be created and used without review for an internal tool or testing.",
+              "model": "haiku",
+              "checkedAt": "2026-12-10T15:12:11.101Z"
+            }
+          }
+        }
+      ]
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 45,
+          "max": 60,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: the own-account work plus switching Manage distribution to Any workspace."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Any workspace sharing lets users from any Asana workspace authorize the app if given the authorization URL, with no review step stated.",
+            "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+            "quote": "select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL .",
+            "endpointUrl": null,
+            "id": "c19",
+            "evidence": {
+              "checkedAt": "2026-12-10T15:12:10.738Z",
+              "excerpt": "...which to distribute your app: [Image: no description | https://files.readme.io/d9aea68-Screenshot_2023-03-21_at_11.17.57_AM.png] Any workspace If your app is intended to be shared with many users, select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be sha...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "supported",
+              "reason": "The quote says Any workspace lets users from any Asana workspace authorize the app given the authorization URL, and it mentions no review step.",
+              "model": "haiku",
+              "checkedAt": "2026-12-10T15:12:11.101Z"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Open the Asana developer console",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open the [Asana developer console](https://app.asana.com/0/my-apps) and sign in with the account that will own the app.[[1]][[2]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the developer console (My apps) opens.",
+      "composioRole": null,
+      "url": "https://app.asana.com/0/my-apps",
+      "agentNote": "The agent can open the console once a person has signed in.",
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "human",
+          "text": "Sign in to Asana with the account that will own the app, entering any password or code."
+        },
+        {
+          "who": "agent",
+          "text": "Open the developer console at app.asana.com/0/my-apps."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "2 to 5 minutes",
+      "time": {
+        "min": 2,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "To register an app, visit the developer console and select Create new app.",
+          "sourceUrl": "https://developers.asana.com/docs/oauth",
+          "quote": "You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ication 📘 Authorization code grant For additional details and a diagram of the authorization code grant flow, see Authorization Code Grant in the OAuth 2.0 specification. Register an application You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app , as shown below: [Image: no description | https://files.readme.io/ce590a8-createapp.png] To build a proper OAuth flow, you must supply your new application with three key details: - App name - Th...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states to visit the developer console and select Create new app to register an app.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "id": "u4",
+          "text": "The app is owned by the account that signs in to the developer console.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:41.993Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the app",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Click **Create new app**.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Enter the **App name** your users will see.",
+          "paste": null
+        },
+        {
+          "text": "Confirm to create the app.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the new app opens in the developer console.",
+      "composioRole": null,
+      "url": "https://app.asana.com/0/my-apps",
+      "agentNote": "The agent can fill the form once the name is decided.",
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "human",
+          "text": "Decide the app name your users will see on Asana's consent screen."
+        },
+        {
+          "who": "agent",
+          "text": "Click Create new app and enter the chosen name."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 3,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "To register an app, visit the developer console and select Create new app.",
+          "sourceUrl": "https://developers.asana.com/docs/oauth",
+          "quote": "You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ication 📘 Authorization code grant For additional details and a diagram of the authorization code grant flow, see Authorization Code Grant in the OAuth 2.0 specification. Register an application You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app , as shown below: [Image: no description | https://files.readme.io/ce590a8-createapp.png] To build a proper OAuth flow, you must supply your new application with three key details: - App name - Th...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states to visit the developer console and select Create new app to register an app.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Add the redirect URL and scopes",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open the app's OAuth settings.",
+          "paste": null
+        },
+        {
+          "text": "Paste this redirect URL and add it:[[1]]",
+          "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+        },
+        {
+          "text": "Check that it matches the redirect URI shown in your Composio auth config. Asana requires an https URL for non-native apps.[[2]]",
+          "paste": null
+        },
+        {
+          "text": "Under scopes, tick only what your integration uses, for example `tasks:read` and `projects:read`.[[3]][[5]]",
+          "paste": null
+        },
+        {
+          "text": "If you need an endpoint that has no scopes yet, toggle on **Full permissions**.[[4]]",
+          "paste": null
+        },
+        {
+          "text": "Save the settings.",
+          "paste": null
+        }
+      ],
+      "why": "Any scope you request that is not registered in the app fails on the authorization page.",
+      "finishedWhen": "the redirect URL is saved and your scopes are listed in the app's OAuth settings.",
+      "composioRole": null,
+      "url": "https://app.asana.com/0/my-apps",
+      "agentNote": "The agent can add the redirect URL and tick scopes.",
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "human",
+          "text": "Decide which permissions to ask your users for, using least privilege."
+        },
+        {
+          "who": "agent",
+          "text": "Add the Composio redirect URL, tick the chosen scopes and save."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Add the redirect URL https://backend.composio.dev/api/v1/auth-apps/add in the app's OAuth settings.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/asana",
+          "quote": "add the redirect URL `https://backend.composio.dev/api/v1/auth-apps/add`",
+          "endpointUrl": null,
+          "id": "c22",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ion`. The app website is optional. [Image: Asana Create new app dialog with the app name filled in | https://docs.composio.dev/images/toolkits/asana/create-app.webp] 3. In the app's OAuth settings, add the redirect URL `https://backend.composio.dev/api/v1/auth-apps/add`. It must exactly match the `oauth_redirect_uri` field in your Composio auth config. 4. Save the app and copy the **Client ID** and **Client Secret**. [Image: Asana app Basic information page showin...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote and the text beside it on the page state the claim.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://docs.composio.dev/toolkits/asana",
+            "quote": "In the app's OAuth settings, add the redirect URL"
+          }
+        },
+        {
+          "text": "Non-native applications must supply an https URL.",
+          "sourceUrl": "https://developers.asana.com/docs/oauth",
+          "quote": "For security reasons, non-native applications must supply a \"https\" URL",
+          "endpointUrl": null,
+          "id": "c23",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...callback URL , this is where the user will be redirected upon successful or failed authentication. Native or command line applications should use the special redirect URL urn:ietf:wg:oauth:2.0:oob . For security reasons, non-native applications must supply a \"https\" URL ( more on this below ). [Image: no description | https://files.readme.io/5ce2e0c-Screenshot_2023-04-20_at_3.53.11_PM.png] ❗️ Client secret Your client secret is a secret , and it should never be s...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote directly states that non-native applications must supply a https URL.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "A scope not in the app's registered list causes a forbidden_scopes error.",
+          "sourceUrl": "https://developers.asana.com/docs/oauth",
+          "quote": "If you request a scope that is not in your app's approved (i.e., registered) list, the user will see a forbidden_scopes error on the authorization page.",
+          "endpointUrl": null,
+          "id": "c24",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...e . That is, OAuth scopes define which parts of the Asana API your app can access. This helps users trust your app and ensures their data is protected. 📘 Register for scopes before requesting them If you request a scope that is not in your app's approved (i.e., registered) list, the user will see a forbidden_scopes error on the authorization page. You can update the scopes your app is allowed to request by editing your app's settings in the developer console. Visit the developer console , navigate to OAuth in the sidebar, then select your pref...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that a requested scope not in the registered list produces a forbidden_scopes error on the authorization page.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "A Full permissions toggle exists for endpoints without scopes.",
+          "sourceUrl": "https://developers.asana.com/docs/oauth",
+          "quote": "scopes are not yet available for every Asana API endpoint. If you need to use an endpoint which does not yet have scopes associated with it, you can toggle on Full permissions",
+          "endpointUrl": null,
+          "id": "c25",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ission scopes . 📘 What scopes are available? To view all scopes currently available view its documentation . Full permissions: Opting out of scopes Using scopes is strongly recommended, however, scopes are not yet available for every Asana API endpoint. If you need to use an endpoint which does not yet have scopes associated with it, you can toggle on Full permissions in the Developer Console under OAuth > Permission Scopes . A full list of scopes is available here . [Image: no description | https://files.readme.io/4c7afe7d552d539133fbcd8bc12d14ec90107045f4a94cf7...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that for endpoints without scopes you can toggle on Full permissions.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "id": "u5",
+          "text": "The scopes tasks:read and projects:read exist and can be ticked under the app's scopes.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:41.993Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Share the app with your own workspace",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the app settings, open **Manage distribution**.[[1]][[3]]",
+          "paste": null
+        },
+        {
+          "text": "Choose a specific workspace that you belong to.[[2]][[4]]",
+          "paste": null
+        },
+        {
+          "text": "Save the change.",
+          "paste": null
+        }
+      ],
+      "why": "A new app is not visible to any workspace until you choose how to share it.",
+      "finishedWhen": "your workspace is shown as the app's distribution.",
+      "composioRole": null,
+      "url": "https://app.asana.com/0/my-apps",
+      "agentNote": "The agent can set the distribution after you name the workspace.",
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "human",
+          "text": "Decide which workspace you belong to will test the app."
+        },
+        {
+          "who": "agent",
+          "text": "Set Manage distribution to that workspace and save."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "3 to 5 minutes",
+      "time": {
+        "min": 3,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "After you create your app, it is not visible to any particular workspace yet.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace.",
+          "endpointUrl": null,
+          "id": "c26",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ples - App component examples - Custom field analysis - Portfolio to CSV export - Script action examples - Triage bot - Using bots - Postman Collection - Changelog Powered by Share your app After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace. Apps can be shared with a specific workspace that you belong to, any workspace (public), and if made public, they can also be submitted to Asana so that they can be published in our App Directory ....",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that after creating the app it is not visible to any particular workspace yet.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "Sharing with a specific workspace allows any member of that workspace to authorize the app.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "This will allow any member of that workspace to authorize the app when given an authorization URL",
+          "endpointUrl": null,
+          "id": "c27",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...Once saved, select + Add workspace : [Image: no description | https://files.readme.io/7f0e3b4-Screenshot_2023-03-21_at_11.14.50_AM.png] - Choose a workspace from the dropdown menu and select Add . This will allow any member of that workspace to authorize the app when given an authorization URL or the user authorization endpoint . [Image: no description | https://files.readme.io/c26be14-Screenshot_2023-03-21_at_11.17.09_AM.png] 📘 Which workspace(s) am I member of? Along with seeing your...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that a specific workspace lets any member of that workspace authorize the app.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "id": "u6",
+          "text": "The Manage distribution section is found in the app settings.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:41.993Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        },
+        {
+          "id": "u7",
+          "text": "The user choosing a workspace must be a member of that workspace.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:41.993Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Copy the client ID and client secret",
+      "stage": "build",
+      "owner": "agent",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the sidebar of the developer console, open the **Basic information** tab.[[1]][[2]]",
+          "paste": null
+        },
+        {
+          "text": "Copy the **Client ID**. You paste it into **Client ID** in the Composio auth config in the next step.",
+          "paste": null
+        },
+        {
+          "text": "Copy the **Client secret**. You paste it into **Client Secret** in the Composio auth config in the next step.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "you have the client ID and client secret ready to paste.",
+      "composioRole": null,
+      "url": "https://app.asana.com/0/my-apps",
+      "agentNote": "The agent can read both values from the page.",
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "agent",
+          "text": "Copy the client ID and client secret from the app's Basic information page."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "2 minutes",
+      "time": {
+        "min": 1,
+        "max": 3,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "You register your application to receive a client ID and client secret.",
+          "sourceUrl": "https://developers.asana.com/docs/oauth",
+          "quote": "You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app",
+          "endpointUrl": null,
+          "id": "c28",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ication 📘 Authorization code grant For additional details and a diagram of the authorization code grant flow, see Authorization Code Grant in the OAuth 2.0 specification. Register an application You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app , as shown below: [Image: no description | https://files.readme.io/ce590a8-createapp.png] To build a proper OAuth flow, you must supply your new application with three key details: - App name - Th...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that the app must be registered to receive a client ID and client secret.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "id": "u8",
+          "text": "The Basic information tab is in the sidebar of the developer console.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:41.993Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the Composio auth config",
+      "stage": "build",
+      "owner": "agent",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the Composio dashboard, open **Auth Configs** and click **Create Auth Config**.",
+          "paste": null
+        },
+        {
+          "text": "Select **Asana**, set the authentication type to **OAuth2** and choose **Use your own developer authentication**.",
+          "paste": null
+        },
+        {
+          "text": "Paste the client ID into **Client ID** and the client secret into **Client Secret**.",
+          "paste": null
+        },
+        {
+          "text": "Add the same scopes you registered in the Asana app to the **Scopes** field.",
+          "paste": null
+        },
+        {
+          "text": "Click **Create Asana Auth Config** and check that its redirect URI matches the one you added in Asana.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the auth config is listed with an ID that starts with `ac_`. Copy that ID; you need it in step 8.",
+      "composioRole": "auth_config",
+      "url": null,
+      "agentNote": "The agent can do this in the Composio dashboard.",
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "agent",
+          "text": "Create the Asana auth config with your own credentials and scopes."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Connect your own Asana account",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In Composio, click **Connect Account** on the auth config.",
+          "paste": null
+        },
+        {
+          "text": "Sign in to Asana and approve access to your workspace.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the account shows as **Active** in Composio.",
+      "composioRole": "connect_account",
+      "url": null,
+      "agentNote": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "human",
+          "text": "Sign in to Asana and click Allow on the consent screen."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 3,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Use your auth config in your code",
+      "stage": "build",
+      "owner": "agent",
+      "details": "",
+      "url": "https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app",
+      "agentNote": null,
+      "commonMistake": "Accounts connected before this change keep using the old config. Reconnect them.",
+      "actions": [
+        {
+          "who": "agent",
+          "text": "Pass the auth config ID when your code creates a Composio session."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [],
+      "clicks": [
+        {
+          "text": "Pass the ID when you create a session. Replace `ac_your_asana_config` with your ID from step 6.",
+          "paste": null
+        }
+      ],
+      "why": "Creating the auth config does nothing on its own. Composio uses it only when your code passes its ID. Without this step, your users still connect through Composio's shared Asana app.",
+      "finishedWhen": "a new user who connects Asana sees your app's name on the consent screen, not Composio's.",
+      "composioRole": null,
+      "sessionCode": {
+        "toolkit": "asana"
+      }
+    },
+    {
+      "title": "Let users from any workspace connect",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the app settings, open **Manage distribution**.",
+          "paste": null
+        },
+        {
+          "text": "Select **Any workspace**.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Save the change and share your authorization URL with users.",
+          "paste": null
+        }
+      ],
+      "why": "Any workspace sharing means any Asana user with the link can install the app.",
+      "finishedWhen": "**Any workspace** is shown as the app's distribution.",
+      "composioRole": null,
+      "url": "https://app.asana.com/0/my-apps",
+      "agentNote": "The agent can change the distribution setting.",
+      "commonMistake": "Customers whose super admin uses approval mode will see a message to request admin approval instead of connecting.[[2]]",
+      "actions": [
+        {
+          "who": "human",
+          "text": "Decide you are ready for users from any workspace to authorize the app."
+        },
+        {
+          "who": "agent",
+          "text": "Set Manage distribution to Any workspace and save."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Selecting Any workspace allows users from any Asana workspace to authorize the app if given the authorization URL.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL .",
+          "endpointUrl": null,
+          "id": "c29",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...which to distribute your app: [Image: no description | https://files.readme.io/d9aea68-Screenshot_2023-03-21_at_11.17.57_AM.png] Any workspace If your app is intended to be shared with many users, select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be sha...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that Any workspace lets users from any Asana workspace authorize the app given the authorization URL.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "In approval mode users cannot connect unapproved integrations and see a message with an option to request admin approval.",
+          "sourceUrl": "https://help.asana.com/s/article/app-management-and-integrations",
+          "quote": "users will be prevented from connecting any integrations that are not on the approved list which super admins can manage. Users will instead see a message with an option to request admin approval.",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...m/0736abc4-4f1d-4f50-ba66-c5e5d5d611fe/productui-helpcenter-security_and_permissions-app-management-and-integrations-005-en-us.png] If the organization is in the “require integration approval” mode, users will be prevented from connecting any integrations that are not on the approved list which super admins can manage. Users will instead see a message with an option to request admin approval. [Image: email | https://assets.asana.biz/transform/fafbdbda-292e-48de-96ca-c2b760b4bf91/productui-helpcenter-security_and_permissions-app-management-and-integrations-006-en-us.png] If the user clic...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that in approval mode users are prevented from connecting unapproved integrations and see a message with an option to request admin approval.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Prepare the App Directory listing",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [Publish your app](https://developers.asana.com/docs/publish-your-app) and work through the pre-flight checklist.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Add your app's privacy policy URL, which is on the checklist.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Prepare any test account credentials the reviewers need.[[2]]",
+          "paste": null
+        },
+        {
+          "text": "Make sure the app is shared to **Any workspace**.[[3]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "every item on Asana's pre-flight checklist is ready.",
+      "composioRole": null,
+      "url": "https://developers.asana.com/docs/publish-your-app",
+      "agentNote": "The agent can draft the descriptions.",
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "human",
+          "text": "Provide the company details, support URL and privacy policy URL for the listing."
+        },
+        {
+          "who": "agent",
+          "text": "Draft the app description and fill in the listing fields."
+        }
+      ],
+      "condition": "Only if you list on the Asana App Directory",
+      "costText": null,
+      "timeText": "1 to 2 hours",
+      "time": {
+        "min": 1,
+        "max": 2,
+        "unit": "hours"
+      },
+      "images": [],
+      "draft": {
+        "label": "App description",
+        "text": "[App name] connects your Asana workspace to [product]. It reads your tasks and projects so [product] can [purpose]. It only asks for the permissions it needs."
+      },
+      "claims": [
+        {
+          "text": "The pre-flight checklist includes adding the app's privacy policy URL.",
+          "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+          "quote": "Adding your app’s privacy policy URL.",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...at least 250 characters) to tell users about the features of your app. - Adding information about your company to build trust with users. - Adding a support page URL so that users can seek help. - Adding your app’s privacy policy URL. Along with building or providing the above features, you'll be able to submit additional app details through the submit form, such as setup instructions, a screencast video link, and other listing d...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote is an item in the list introduced by 'This includes' under the pre-flight checklist.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "Reviewers can be given test account credentials, used only for review.",
+          "sourceUrl": "https://developers.asana.com/docs/app-listing-guidelines",
+          "quote": "Provide any test account credentials necessary for your app (this is only used for the review process and will not be published publicly)",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...y prerequisites, such as account setup or API keys. - Use screenshots or GIFs to illustrate key steps. - Be sure to mention any specific Asana permissions or settings that need to be configured. - Provide any test account credentials necessary for your app (this is only used for the review process and will not be published publicly) Example How to connect TaskFlow + Asana Getting started with TaskFlow and Asana is quick and easy. Follow these simple steps to connect the two and start automating your task management today: -...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that test account credentials are provided for the review process only and not published publicly.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "Apps submitted to the app directory must be shared to Any workspace.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "All apps submitted for publication to the app directory must be shared to Any workspace .",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...pace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be shared to Any workspace . App listing details When you are read to share you app, it's important to add information about who built the app and what the app can do so that users and admins understand the value your app prov...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote directly states that apps submitted to the app directory must be shared to Any workspace.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Submit the app for review",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Follow the submission steps in [Publish your app](https://developers.asana.com/docs/publish-your-app); the submission form's own address was not found.[[1]][[2]][[3]][[4]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "Asana shows the submission as received.",
+      "composioRole": null,
+      "url": "https://developers.asana.com/docs/publish-your-app",
+      "agentNote": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "human",
+          "text": "Review the listing details and click submit on the application."
+        }
+      ],
+      "condition": "Only if you list on the Asana App Directory",
+      "costText": null,
+      "timeText": "10 minutes",
+      "time": {
+        "min": 5,
+        "max": 15,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Asana aims to provide an initial response on app submissions within one week.",
+          "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+          "quote": "We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...required fields show an error - Can cancel app action form - Created automation displays in customize menu Security - The app passes all requirements in the security checklist Review timelines We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app. For apps built using app components, the review process may take longer due to the additional complexity involved, including security and QA review. While we strive to adhere to these timelines, ple...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states Asana aims to give an initial response within one week, with timelines that may vary.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "Apps submitted for publication to the app directory must be shared to Any workspace.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "All apps submitted for publication to the app directory must be shared to Any workspace .",
+          "endpointUrl": null,
+          "id": "c6",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...pace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be shared to Any workspace . App listing details When you are read to share you app, it's important to add information about who built the app and what the app can do so that users and admins understand the value your app prov...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "The quote supports the Any workspace requirement for directory apps, but the passage does not state that directory apps must go through Asana's review.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          },
+          "originalText": "Apps submitted for the app directory (an optional listing) must be shared to Any workspace and go through Asana's review.",
+          "correctionReason": "The quote supports the Any workspace requirement for directory apps, but the passage does not state that directory apps must go through Asana's review.",
+          "correctionKind": "split",
+          "splitOff": [
+            {
+              "id": "c6s1",
+              "text": "The app directory listing is optional.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-10T15:13:12.978Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            },
+            {
+              "id": "c6s2",
+              "text": "Directory apps must go through Asana's review.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-10T15:13:12.978Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            }
+          ]
+        },
+        {
+          "text": "For the directory listing only: apps that use app components go through a security review and QA process before they are listed.",
+          "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+          "quote": "Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery.",
+          "endpointUrl": null,
+          "id": "c7",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ing it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery. You can track the status of your app submission on the same Submit for review page. If your app submission passes requirements, you'll receive an email notification that your app is ready to publish...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that apps using app components go through a security review and QA before listing in the in-product app gallery.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "id": "u9",
+          "text": "The submission steps on the Publish your app page are not stated.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:41.993Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Wait for Asana's directory review",
+      "stage": "launch",
+      "owner": "provider",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Wait for Asana's response. It aims to reply within one week, and the timeline may vary with the app's complexity.[[1]][[2]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "Asana tells you the app is approved and listed.",
+      "composioRole": null,
+      "url": null,
+      "agentNote": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "who": "provider",
+          "text": "Asana reviews the submission."
+        }
+      ],
+      "condition": "Only if you list on the Asana App Directory",
+      "costText": null,
+      "timeText": "Aims for 1 week; reports show longer",
+      "time": {
+        "min": null,
+        "max": 1,
+        "unit": "weeks"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Asana aims to provide an initial response within one week; the review timeline may vary.",
+          "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+          "quote": "We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app.",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...required fields show an error - Can cancel app action form - Created automation displays in customize menu Security - The app passes all requirements in the security checklist Review timelines We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app. For apps built using app components, the review process may take longer due to the additional complexity involved, including security and QA review. While we strive to adhere to these timelines, ple...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states the one-week initial response aim and that the review timeline may vary by app complexity.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "id": "u10",
+          "text": "The timeline may vary with the app's complexity.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:41.993Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    }
+  ],
+  "beforeYouStart": [
+    "A privacy policy URL on your own domain, only if you list the app in the App Directory[[10]][[28]][[29]]"
+  ],
+  "timeNotes": "Asana does not review apps before users can connect: you can use an OAuth app for testing without review.[[3]][[24]] Users from any workspace can authorize it when given the authorization URL.[[2]]\n\nOnly the optional App Directory listing is reviewed. Asana says it aims to give an initial response within ==one week==, and the timeline may vary with the app's complexity.[[7]][[25]][[26]][[27]] Source: [Publish your app](https://developers.asana.com/docs/publish-your-app).\n\nWhat developers report (listing review only):\n- 2024-08-25: one developer reported submitting about ==6 weeks== earlier with no reply and the status still showing as being reviewed.[[8]] [Forum thread](https://forum.asana.com/t/app-approval-taking-too-long/900643.md)\n- 2025-03-19: one developer reported that it had been \"many months\" without a response.[[9]] [Forum thread](https://forum.asana.com/t/our-app-submission-is-stuck-in-the-review-process/1039359)",
+  "costNotes": "No fee for creating an OAuth app or submitting it for review was found on Asana's pages.[[11]] Asana says an OAuth app can be created and used for testing without submitting it for review.[[3]] Nothing is paid to test or to launch.[[11]] See [Publish your app](https://developers.asana.com/docs/publish-your-app).",
+  "otherWays": "- **V2 MCP server**: needs a pre-registered MCP app from the developer console, and dynamic client registration is not supported.[[12]] Its tokens work only with the MCP server, not the REST API.[[13]] See [Integrating with Asana's MCP server](https://developers.asana.com/docs/integrating-with-asanas-mcp-server).\n- **Personal access token**: Asana says apps acting on behalf of users should use OAuth instead.[[14]] See [Personal access token](https://developers.asana.com/docs/personal-access-token).\n- **Command MCP server**: each user needs a Command license.[[15]] See [Using Asana's Command MCP server](https://developers.asana.com/docs/using-asanas-command-mcp-server).\n\nComposio support for these routes was not confirmed.[[16]]",
+  "cost": {
+    "test": "Free",
+    "launch": "Free",
+    "items": [],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 30,
+        "max": 45,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "About 30 to 45 minutes, no approval",
+      "short": "30 to 45 min",
+      "cases": []
+    },
+    "launch": {
+      "work": {
+        "min": 45,
+        "max": 60,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "About an hour, no approval",
+      "short": "45 to 60 min",
+      "cases": [
+        {
+          "when": "if you share the authorization URL without a directory listing",
+          "time": "45 to 60 min"
+        },
+        {
+          "when": "if you also list on the App Directory (optional)",
+          "time": "About 1 week for a first reply"
+        }
+      ]
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "easy",
+    "reason": "You register the app yourself and users from any workspace can authorize it without a review.[[2]][[23]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "easy",
+      "reason": "You create the app yourself and it works with your own workspace once you share it."
+    },
+    {
+      "goal": "To test with others",
+      "level": "easy",
+      "reason": "You share the app with a workspace you belong to and its members can authorize it."
+    },
+    {
+      "goal": "To launch",
+      "level": "easy",
+      "reason": "You switch distribution to Any workspace and no review is needed."
+    },
+    {
+      "goal": "To list in the App Directory",
+      "level": "hard",
+      "reason": "Asana reviews the submission and can refuse it, and the listing is optional."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get it working with your own Asana workspace",
+      "time": "30 to 45 minutes"
+    },
+    {
+      "stage": "launch",
+      "heading": "Let users from any Asana workspace connect",
+      "time": "5 to 10 minutes"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "Register an app in the developer console to get a client ID and client secret, by visiting the developer console and selecting Create new app.",
+      "sourceUrl": "https://developers.asana.com/docs/oauth",
+      "quote": "You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app",
+      "endpointUrl": null,
+      "id": "c36",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...ication 📘 Authorization code grant For additional details and a diagram of the authorization code grant flow, see Authorization Code Grant in the OAuth 2.0 specification. Register an application You must first register your application with Asana to receive a client ID and client secret . To do so, first visit the developer console and select Create new app , as shown below: [Image: no description | https://files.readme.io/ce590a8-createapp.png] To build a proper OAuth flow, you must supply your new application with three key details: - App name - Th...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "The quote says the app must be registered to get the credentials but does not say anyone can register one.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      },
+      "originalText": "Anyone can register an app in the developer console to get a client ID and secret.",
+      "correctionReason": "The quote says the app must be registered to get the credentials but does not say anyone can register one.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c36s1",
+          "text": "Anyone can register an app.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-10T15:13:12.979Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "Any workspace sharing allows users from any Asana workspace to authorize the app if given the authorization URL.",
+      "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+      "quote": "select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL .",
+      "endpointUrl": null,
+      "id": "c37",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...which to distribute your app: [Image: no description | https://files.readme.io/d9aea68-Screenshot_2023-03-21_at_11.17.57_AM.png] Any workspace If your app is intended to be shared with many users, select Any workspace . This will allow users from any Asana workspace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be sha...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that Any workspace sharing lets users from any Asana workspace authorize the app if given the authorization URL.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "You can create and use an OAuth app for an internal tool or testing without submitting it for review.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "If you're building an internal tool or testing your integration, you can create and use an OAuth app without submitting it for review.",
+      "endpointUrl": null,
+      "id": "c38",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...it your app if you intend to: - Make your app available to users in any Asana workspace, beyond your own organization or development environment - List your app publicly on the Asana app directory If you're building an internal tool or testing your integration, you can create and use an OAuth app without submitting it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that an OAuth app can be created and used without review for an internal tool or testing.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "Any Asana user can install your app if they have the link.",
+      "sourceUrl": "https://forum.asana.com/t/new-options-for-sharing-your-oauth-app/393131",
+      "quote": "Any Asana user can install your app if they have the link.",
+      "endpointUrl": null,
+      "id": "c39",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...authorize the app. This option is useful when testing or building apps that are meant for your workspace only. - Any workspace: Use the authorization link to share your app with any Asana workspace. Any Asana user can install your app if they have the link. This is a good option for apps that are meant to be used by many workspaces or for easy sharing. If you wish for your app to be easily discoverable by any Asana user, take the additional step of pub...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The forum post states verbatim that any Asana user can install the app with the link.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "In approval mode users are prevented from connecting integrations not on the approved list and can request admin approval.",
+      "sourceUrl": "https://help.asana.com/s/article/app-management-and-integrations",
+      "quote": "users will be prevented from connecting any integrations that are not on the approved list which super admins can manage. Users will instead see a message with an option to request admin approval.",
+      "endpointUrl": null,
+      "id": "c40",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...m/0736abc4-4f1d-4f50-ba66-c5e5d5d611fe/productui-helpcenter-security_and_permissions-app-management-and-integrations-005-en-us.png] If the organization is in the “require integration approval” mode, users will be prevented from connecting any integrations that are not on the approved list which super admins can manage. Users will instead see a message with an option to request admin approval. [Image: email | https://assets.asana.biz/transform/fafbdbda-292e-48de-96ca-c2b760b4bf91/productui-helpcenter-security_and_permissions-app-management-and-integrations-006-en-us.png] If the user clic...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that users are blocked from unapproved integrations in approval mode and see an option to request admin approval.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "All apps submitted to the app directory must be shared to Any workspace.",
+      "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+      "quote": "All apps submitted for publication to the app directory must be shared to Any workspace .",
+      "endpointUrl": null,
+      "id": "c41",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...pace to authorize the app if they are given the authorization URL . [Image: no description | https://files.readme.io/9a01fdc-Screenshot_2023-03-21_at_10.21.14_AM.png] 🚧 App directory distribution All apps submitted for publication to the app directory must be shared to Any workspace . App listing details When you are read to share you app, it's important to add information about who built the app and what the app can do so that users and admins understand the value your app prov...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote directly states that all apps submitted to the app directory must be shared to Any workspace.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "Asana aims to provide an initial response on app submissions within one week.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app.",
+      "endpointUrl": null,
+      "id": "c42",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...required fields show an error - Can cancel app action form - Created automation displays in customize menu Security - The app passes all requirements in the security checklist Review timelines We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app. For apps built using app components, the review process may take longer due to the additional complexity involved, including security and QA review. While we strive to adhere to these timelines, ple...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states Asana aims to give an initial response within one week, with timelines that may vary.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "One developer reported submitting an app about 6 weeks earlier with no reply, the status still showing as being reviewed (2024-08-25).",
+      "sourceUrl": "https://forum.asana.com/t/app-approval-taking-too-long/900643.md",
+      "quote": "I have submitted our app about 6 weeks ago. I have not heard anything back and the status is still showing as being reviewed.",
+      "endpointUrl": null,
+      "id": "c43",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "Topic: App Approval taking too long Created: 2024-08-25 [Post 1] Bulent_Dogan (not staff), 2024-08-25: I have submitted our app about 6 weeks ago. I have not heard anything back and the status is still showing as being reviewed. Is there a way to get more details on what is taking too long? We would like to get our app on the Asana marketplace. Thanks! [Post 2] Phil_Seeman (not staff), 2024-08-26: @John_Baldo @David_Neal [...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The forum post dated 2024-08-25 reports submission about 6 weeks earlier with no reply and status still under review.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "One developer reported many months without a response despite the one-week statement (2025-03-19).",
+      "sourceUrl": "https://forum.asana.com/t/our-app-submission-is-stuck-in-the-review-process/1039359",
+      "quote": "it says we should receive a response within a week, but it’s been many months, and we still haven’t received one.",
+      "endpointUrl": null,
+      "id": "c44",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...he review process Created: 2025-03-19 [Post 1] ivelum (not staff), 2025-03-19: Hi there! We submitted our Asana app quite a while ago and have yet to receive a response. On the app submission page, it says we should receive a response within a week, but it’s been many months, and we still haven’t received one. Could anyone please advise on how to proceed? [Post 2] Rashad_Issa (not staff), 2025-03-19: Sorry to hear that @ivelum I am aware that Asana is dealing with a backlog @ambforumleader anyone has an...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The forum post dated 2025-03-19 reports many months without a response despite the one-week statement.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "The pre-flight checklist includes adding the app's privacy policy URL.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "Adding your app’s privacy policy URL.",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...at least 250 characters) to tell users about the features of your app. - Adding information about your company to build trust with users. - Adding a support page URL so that users can seek help. - Adding your app’s privacy policy URL. Along with building or providing the above features, you'll be able to submit additional app details through the submit form, such as setup instructions, a screencast video link, and other listing d...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote is an item in the list introduced by 'This includes' under the pre-flight checklist.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "No fee for creating an OAuth app or submitting it for review was found on Asana's pages.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": null,
+        "label": "unverified",
+        "reason": "no_source"
+      },
+      "check": null
+    },
+    {
+      "text": "The V2 MCP server needs pre-registered clients and does not support dynamic client registration.",
+      "sourceUrl": "https://developers.asana.com/docs/integrating-with-asanas-mcp-server",
+      "quote": "clients must still pre-register to get a client id and client secret as described above. Dynamic client registration is not supported with Asana’s V2 MCP Server.",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...uthorization server metadata includes OAuth endpoints for authorization, token exchange, revocation, and supported grant types. Although these documents can be used to dynamically discover endpoints, clients must still pre-register to get a client id and client secret as described above. Dynamic client registration is not supported with Asana’s V2 MCP Server. Available MCP tools The Asana and Command MCP servers expose different tool sets. To view all available tools and their current parameters, use the tools/list MCP command. This ensures your client...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that clients must pre-register and that dynamic client registration is not supported with the V2 MCP Server.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "Tokens issued for MCP apps only work with the MCP server.",
+      "sourceUrl": "https://developers.asana.com/docs/integrating-with-asanas-mcp-server",
+      "quote": "Tokens issued for MCP apps only work with the MCP server. This separation follows MCP security best practices",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...sing Asana's Command MCP Server . 🚧 V1 Beta Deprecation Notice The V1 Beta MCP server https://mcp.asana.com/sse is deprecated. Learn more and get migration steps in this changelog post Important: Tokens issued for MCP apps only work with the MCP server. This separation follows MCP security best practices, if a token is compromised, the blast radius is contained. If you need to make standard Asana API requests, create a separate API app and obtain tokens through the standard OAuth or PAT flow. Create...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states word for word that tokens issued for MCP apps only work with the MCP server.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "Apps that act on behalf of users should use OAuth rather than a personal access token.",
+      "sourceUrl": "https://developers.asana.com/docs/personal-access-token",
+      "quote": "If you build an app, and the app needs to perform actions on behalf of users (e.g., getting data from Asana or making changes within Asana), you should use OAuth",
+      "endpointUrl": null,
+      "id": "c49",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...tion. A user can create many, but not unlimited, personal access tokens. When creating a token, you must give it a description to help you remember what you created the token for. 📘 PAT or OAuth? If you build an app, and the app needs to perform actions on behalf of users (e.g., getting data from Asana or making changes within Asana), you should use OAuth . Generating a PAT You can generate a personal access token from the Asana developer console . [Image: no description | https://files.readme.io/6952d53-Screenshot_2022-12-01_at_11.21.52_AM.png] \ud83d...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that apps acting on behalf of users should use OAuth, which implies OAuth over a PAT.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "Each Command MCP user needs a Command license.",
+      "sourceUrl": "https://developers.asana.com/docs/using-asanas-command-mcp-server",
+      "quote": "Each user needs a Command license and access to the Teamspace they want to use.",
+      "endpointUrl": null,
+      "id": "c50",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...amspaces, tickets, and releases. You can search, create, and update tickets, add comments, manage blocking dependencies, and read release status. Learn more about Command by Asana . Requirements - Each user needs a Command license and access to the Teamspace they want to use. - An MCP client that supports OAuth authentication and Streamable HTTP. - An Asana MCP app allowed in your workspace through app management . Connecting to Asana's Command MCP Server Server URL:...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that each user needs a Command license.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "Composio support for Asana personal access tokens or MCP apps was not confirmed.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "id": "c51",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": null,
+        "label": "unverified",
+        "reason": "no_source"
+      },
+      "check": null
+    },
+    {
+      "text": "By default users may authenticate and connect Asana to external platforms.",
+      "sourceUrl": "https://help.asana.com/s/article/app-management-and-integrations",
+      "quote": "By default, users may authenticate and connect Asana to both corporate and personal accounts on these external platforms.",
+      "endpointUrl": null,
+      "id": "c52",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...or and control the integrations, personal access tokens (PATs) and service accounts that are active in their domain. Integrations enable data exchange between Asana and third-party services via API. By default, users may authenticate and connect Asana to both corporate and personal accounts on these external platforms. Please note that data shared with third-party integrations is subject to the terms and privacy policies of those specific providers. Customers retain full control over the availability of integratio...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that by default users may connect Asana to external platforms, which is less specific than the claim.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "After you create your app, it is not visible to any particular workspace yet.",
+      "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+      "quote": "After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace.",
+      "endpointUrl": null,
+      "id": "c53",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...ples - App component examples - Custom field analysis - Portfolio to CSV export - Script action examples - Triage bot - Using bots - Postman Collection - Changelog Powered by Share your app After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace. Apps can be shared with a specific workspace that you belong to, any workspace (public), and if made public, they can also be submitted to Asana so that they can be published in our App Directory ....",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that after creating the app it is not visible to any particular workspace yet.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "For the directory listing only: apps that use app components go through a security review and QA process before they are listed.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...ing it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery. You can track the status of your app submission on the same Submit for review page. If your app submission passes requirements, you'll receive an email notification that your app is ready to publish...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that apps using app components go through a security review and QA before listing in the in-product app gallery.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "New apps are not visible to any workspace until you decide how to share them.",
+      "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+      "quote": "After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace.",
+      "endpointUrl": null,
+      "id": "c15",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...ples - App component examples - Custom field analysis - Portfolio to CSV export - Script action examples - Triage bot - Using bots - Postman Collection - Changelog Powered by Share your app After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace. Apps can be shared with a specific workspace that you belong to, any workspace (public), and if made public, they can also be submitted to Asana so that they can be published in our App Directory ....",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says the app is not visible to any particular workspace after creation until the developer decides how to share it.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "By default users may authenticate and connect Asana to external platforms themselves; super admins can restrict this.",
+      "sourceUrl": "https://help.asana.com/s/article/app-management-and-integrations",
+      "quote": "By default, users may authenticate and connect Asana to both corporate and personal accounts on these external platforms.",
+      "endpointUrl": null,
+      "id": "c12",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...or and control the integrations, personal access tokens (PATs) and service accounts that are active in their domain. Integrations enable data exchange between Asana and third-party services via API. By default, users may authenticate and connect Asana to both corporate and personal accounts on these external platforms. Please note that data shared with third-party integrations is subject to the terms and privacy policies of those specific providers. Customers retain full control over the availability of integratio...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://help.asana.com/s/article/app-management-and-integrations",
+        "quote": "Customers retain full control over the availability of integrations."
+      }
+    },
+    {
+      "id": "u1",
+      "text": "Approval mode is set by a customer's super admin.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-10T15:13:41.993Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "For the directory listing only: apps that use app components go through a security review and QA process before they are listed.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...ing it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery. You can track the status of your app submission on the same Submit for review page. If your app submission passes requirements, you'll receive an email notification that your app is ready to publish...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that apps using app components go through a security review and QA before listing in the in-product app gallery.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "For the directory listing only: apps that use app components go through a security review and QA process before they are listed.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...ing it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery. You can track the status of your app submission on the same Submit for review page. If your app submission passes requirements, you'll receive an email notification that your app is ready to publish...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that apps using app components go through a security review and QA before listing in the in-product app gallery.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "For the directory listing only: apps that use app components go through a security review and QA process before they are listed.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...ing it for review. App review process Once your app has been submitted on the Submit for review page, the review process will begin. At this point, the app will no longer be open for further edits. Note that if your app uses app components your submission will go through a security review and QA process before it’s listed in the in-product app gallery. You can track the status of your app submission on the same Submit for review page. If your app submission passes requirements, you'll receive an email notification that your app is ready to publish...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that apps using app components go through a security review and QA before listing in the in-product app gallery.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "text": "Asana aims to provide an initial response within one week; the review timeline may vary.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app.",
+      "endpointUrl": null,
+      "id": "c35",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...required fields show an error - Can cancel app action form - Created automation displays in customize menu Security - The app passes all requirements in the security checklist Review timelines We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app. For apps built using app components, the review process may take longer due to the additional complexity involved, including security and QA review. While we strive to adhere to these timelines, ple...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states the one-week initial response aim and that the review timeline may vary by app complexity.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      }
+    },
+    {
+      "id": "u2",
+      "text": "The timeline may vary with the app's complexity.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-10T15:13:41.993Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "For the directory listing only: the pre-flight checklist includes adding the app's privacy policy URL.",
+      "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+      "quote": "Adding your app’s privacy policy URL.",
+      "endpointUrl": null,
+      "id": "c10",
+      "evidence": {
+        "checkedAt": "2026-12-10T15:12:10.738Z",
+        "excerpt": "...at least 250 characters) to tell users about the features of your app. - Adding information about your company to build trust with users. - Adding a support page URL so that users can seek help. - Adding your app’s privacy policy URL. Along with building or providing the above features, you'll be able to submit additional app details through the submit form, such as setup instructions, a screencast video link, and other listing d...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "haiku",
+        "checkedAt": "2026-12-10T15:12:11.101Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+        "quote": "From there, you'll review an interactive \"pre-flight\" checklist of app features before submitting an app."
+      }
+    },
+    {
+      "id": "u3",
+      "text": "The privacy policy URL must be on your own domain.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-10T15:13:41.993Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "A customer's users see a message with an option to request admin approval instead of connecting.",
+      "why": "The customer's super admin put the domain in approval mode, so integrations not on the approved list are blocked.[[1]]",
+      "fix": "Ask the customer's super admin to approve your app in their admin console.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "In approval mode users are prevented from connecting integrations not on the approved list and see a message to request admin approval.",
+          "sourceUrl": "https://help.asana.com/s/article/app-management-and-integrations",
+          "quote": "users will be prevented from connecting any integrations that are not on the approved list which super admins can manage. Users will instead see a message with an option to request admin approval.",
+          "endpointUrl": null,
+          "id": "c54",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...m/0736abc4-4f1d-4f50-ba66-c5e5d5d611fe/productui-helpcenter-security_and_permissions-app-management-and-integrations-005-en-us.png] If the organization is in the “require integration approval” mode, users will be prevented from connecting any integrations that are not on the approved list which super admins can manage. Users will instead see a message with an option to request admin approval. [Image: email | https://assets.asana.biz/transform/fafbdbda-292e-48de-96ca-c2b760b4bf91/productui-helpcenter-security_and_permissions-app-management-and-integrations-006-en-us.png] If the user clic...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that users are blocked from unapproved integrations in approval mode and see an option to request admin approval.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "A forbidden_scopes error on the authorization page.",
+      "why": "The app requested a scope that is not in its registered list.[[1]]",
+      "fix": "Register the scope in the Asana app's OAuth settings and add the same scope to the Composio auth config.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "If you request a scope not in your app's registered list, the user sees a forbidden_scopes error.",
+          "sourceUrl": "https://developers.asana.com/docs/oauth",
+          "quote": "If you request a scope that is not in your app's approved (i.e., registered) list, the user will see a forbidden_scopes error on the authorization page.",
+          "endpointUrl": null,
+          "id": "c55",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...e . That is, OAuth scopes define which parts of the Asana API your app can access. This helps users trust your app and ensures their data is protected. 📘 Register for scopes before requesting them If you request a scope that is not in your app's approved (i.e., registered) list, the user will see a forbidden_scopes error on the authorization page. You can update the scopes your app is allowed to request by editing your app's settings in the developer console. Visit the developer console , navigate to OAuth in the sidebar, then select your pref...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that a scope not on the registered list causes a forbidden_scopes error on the authorization page.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "Users from other workspaces cannot make API calls or authorize the app.",
+      "why": "A new app is not visible to any workspace until you decide how to share it.[[1]][[2]]",
+      "fix": "Set Manage distribution to a workspace you belong to, or to Any workspace.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "After you create your app, it is not visible to any particular workspace yet.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace.",
+          "endpointUrl": null,
+          "id": "c56",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ples - App component examples - Custom field analysis - Portfolio to CSV export - Script action examples - Triage bot - Using bots - Postman Collection - Changelog Powered by Share your app After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace. Apps can be shared with a specific workspace that you belong to, any workspace (public), and if made public, they can also be submitted to Asana so that they can be published in our App Directory ....",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that after creating the app it is not visible to any particular workspace yet.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "New apps are not visible to any workspace until you decide how to share them.",
+          "sourceUrl": "https://developers.asana.com/docs/share-your-app",
+          "quote": "After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace.",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...ples - App component examples - Custom field analysis - Portfolio to CSV export - Script action examples - Triage bot - Using bots - Postman Collection - Changelog Powered by Share your app After you create your app, it is not visible to any particular workspace yet. You will need to decide how to share your app so that you can make API calls to a workspace. Apps can be shared with a specific workspace that you belong to, any workspace (public), and if made public, they can also be submitted to Asana so that they can be published in our App Directory ....",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says the app is not visible to any particular workspace after creation until the developer decides how to share it.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "The App Directory submission stays in review for a long time.",
+      "why": "Asana aims for a reply within one week, but developers report longer waits.[[1]][[2]]",
+      "fix": "Follow up with Asana on the forum.",
+      "workaround": "Share your authorization URL directly with Any workspace, which needs no review.",
+      "claims": [
+        {
+          "text": "Asana aims to provide an initial response within one week.",
+          "sourceUrl": "https://developers.asana.com/docs/publish-your-app",
+          "quote": "We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app.",
+          "endpointUrl": null,
+          "id": "c57",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...required fields show an error - Can cancel app action form - Created automation displays in customize menu Security - The app passes all requirements in the security checklist Review timelines We aim to provide an initial response on app submissions within one week . However, the review timeline may vary depending on the complexity of the app. For apps built using app components, the review process may take longer due to the additional complexity involved, including security and QA review. While we strive to adhere to these timelines, ple...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says Asana aims to provide an initial response on app submissions within one week.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          }
+        },
+        {
+          "text": "One developer reported waiting many months (2025-03-19).",
+          "sourceUrl": "https://forum.asana.com/t/our-app-submission-is-stuck-in-the-review-process/1039359",
+          "quote": "it says we should receive a response within a week, but it’s been many months, and we still haven’t received one.",
+          "endpointUrl": null,
+          "id": "c58",
+          "evidence": {
+            "checkedAt": "2026-12-10T15:12:10.738Z",
+            "excerpt": "...he review process Created: 2025-03-19 [Post 1] ivelum (not staff), 2025-03-19: Hi there! We submitted our Asana app quite a while ago and have yet to receive a response. On the app submission page, it says we should receive a response within a week, but it’s been many months, and we still haven’t received one. Could anyone please advise on how to proceed? [Post 2] Rashad_Issa (not staff), 2025-03-19: Sorry to hear that @ivelum I am aware that Asana is dealing with a backlog @ambforumleader anyone has an...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says the developer has waited many months without a response; the 2025-03-19 date appears in the passage header and Post 1.",
+            "model": "haiku",
+            "checkedAt": "2026-12-10T15:12:11.101Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://forum.asana.com/t/our-app-submission-is-stuck-in-the-review-process/1039359",
+            "quote": "[Post 1] ivelum (not staff), 2025-03-19: Hi there! We submitted our Asana app quite a while ago"
+          }
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "tasks:read, projects:read, users:read",
+      "purpose": "Granular read scopes in the resource:action form; actions are read, write or delete.",
+      "sensitivity": "normal",
+      "effectOnReview": "No sensitive or restricted scope tier is documented.",
+      "claim": {
+        "text": "Scopes take the form resource:action, where the action is read, write or delete.",
+        "sourceUrl": "https://developers.asana.com/docs/oauth",
+        "quote": "<action> is one of: read , write , or delete",
+        "endpointUrl": null,
+        "id": "c59",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...a08f4b690c-Screenshot_2025-07-31_at_9.18.56_AM.png] Scope structure Each scope follows the format: <resource>:<action> Where: - <resource> refers to an object (e.g., tasks , projects , users ) - <action> is one of: read , write , or delete - Note: these do not imply inheritance (e.g., write does not grant read access) For example: - tasks:read – View basic task information like name and assignee - projects:write – Create or modify...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://developers.asana.com/docs/oauth",
+          "quote": "Each scope follows the format: <resource>:<action>"
+        }
+      }
+    },
+    {
+      "name": "Full permissions",
+      "purpose": "A toggle for endpoints that do not yet have scopes.",
+      "sensitivity": "unknown",
+      "effectOnReview": null,
+      "claim": {
+        "text": "Full permissions can be toggled on for endpoints without scopes.",
+        "sourceUrl": "https://developers.asana.com/docs/oauth",
+        "quote": "scopes are not yet available for every Asana API endpoint. If you need to use an endpoint which does not yet have scopes associated with it, you can toggle on Full permissions",
+        "endpointUrl": null,
+        "id": "c60",
+        "evidence": {
+          "checkedAt": "2026-12-10T15:12:10.738Z",
+          "excerpt": "...ission scopes . 📘 What scopes are available? To view all scopes currently available view its documentation . Full permissions: Opting out of scopes Using scopes is strongly recommended, however, scopes are not yet available for every Asana API endpoint. If you need to use an endpoint which does not yet have scopes associated with it, you can toggle on Full permissions in the Developer Console under OAuth > Permission Scopes . A full list of scopes is available here . [Image: no description | https://files.readme.io/4c7afe7d552d539133fbcd8bc12d14ec90107045f4a94cf7...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote states that Full permissions can be toggled on for endpoints that do not yet have scopes.",
+          "model": "haiku",
+          "checkedAt": "2026-12-10T15:12:11.101Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "Is there any numeric cap on users or workspaces for an app that is not listed?",
+      "whoToAsk": "Asana developer support",
+      "whereToLook": "Asana developer forum at forum.asana.com, API category"
+    },
+    {
+      "question": "What is the address of the App Directory submission form?",
+      "whoToAsk": "Asana developer support",
+      "whereToLook": "The Publish your app page at developers.asana.com/docs/publish-your-app"
+    },
+    {
+      "question": "Does Composio support Asana personal access tokens or MCP apps?",
+      "whoToAsk": "Composio support",
+      "whereToLook": "Composio's documentation for auth configs"
+    },
+    {
+      "question": "Are there any fees for developers, such as seat plans needed to test?",
+      "whoToAsk": "Asana sales or support",
+      "whereToLook": "asana.com/pricing and the developer sandbox page at developers.asana.com/docs/developer-sandbox"
+    }
+  ],
+  "logo": {
+    "file": "asana.ico",
+    "sourceUrl": "https://asana.com/assets/img/brand/asana-logo-favicon.ico"
+  },
+  "composio": {
+    "managedOAuth": "yes",
+    "toolkitUrl": "https://docs.composio.dev/toolkits/asana",
+    "answer": "Composio has a shared Asana app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Asana rate limits are shared with other Composio customers. Use this guide when you want your own Asana app.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps has Asana under \"Composio-managed OAuth available\".",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-10T15:08:09.740Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-10T15:08:09.740Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": "https://backend.composio.dev/api/v1/auth-apps/add",
+    "relatedToolkits": []
+  },
+  "difficulty": {
+    "rating": "Self-serve",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": null,
+    "headline": "Self-serve: you can create the app and outside users can connect without a provider review.",
+    "unknownCount": 0,
+    "needsCustomerAdmin": false,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Only an optional marketplace or directory listing is reviewed. Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "This applies only to an optional listing, not to outside users connecting. Does not change the tier."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "A privacy policy URL is needed, which rarely blocks anyone. Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 71,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 55,
+      "endpoint_checked": 1,
+      "source_cited": 0,
+      "unverified": 15
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "haiku",
+      "sampled": 58,
+      "supported": 49,
+      "partlySupported": 4,
+      "notSupported": 5,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "endpointChecks": [
+    {
+      "url": "https://app.asana.com/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json; charset=UTF-8",
+      "bodyExcerpt": "{\"issuer\":\"https://app.asana.com\",\"authorization_endpoint\":\"https://app.asana.com/-/oauth_authorize\",\"token_endpoint\":\"https://app.asana.com/-/oauth_token\",\"revocation_endpoint\":\"https://app.asana.com/-/oauth_revoke\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\",\"urn:ietf:params:oauth:grant-type:jwt-bearer\"],\"authorization_grant_profiles_supported\":[\"urn:ietf:params:oauth:grant-profile:id-jag\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_post\",\"client_secret_basic\"],\"code_challenge_methods_supported\":[\"S256\"]}",
+      "error": null,
+      "checkedAt": "2026-12-10T15:08:24.888Z"
+    }
+  ],
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/asana",
+      "finalUrl": "https://docs.composio.dev/toolkits/asana",
+      "status": 200,
+      "chars": 350325,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://developers.asana.com/docs/integrating-with-asanas-mcp-server",
+      "finalUrl": "https://developers.asana.com/docs/integrating-with-asanas-mcp-server",
+      "status": 200,
+      "chars": 10862,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developers.asana.com/docs/publish-your-app",
+      "finalUrl": "https://developers.asana.com/docs/publish-your-app",
+      "status": 200,
+      "chars": 10697,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://forum.asana.com/t/app-approval-taking-too-long/900643.md",
+      "finalUrl": "https://forum.asana.com/t/app-approval-taking-too-long/900643.md",
+      "status": 200,
+      "chars": 728,
+      "checkable": true,
+      "note": "Read through the Discourse plain-data version (.json). Each post shows the author, whether the author is forum staff, and the date.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://developers.asana.com/docs/share-your-app",
+      "finalUrl": "https://developers.asana.com/docs/share-your-app",
+      "status": 200,
+      "chars": 7769,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://forum.asana.com/t/our-app-submission-is-stuck-in-the-review-process/1039359",
+      "finalUrl": "https://forum.asana.com/t/our-app-submission-is-stuck-in-the-review-process/1039359",
+      "status": 200,
+      "chars": 3488,
+      "checkable": true,
+      "note": "Read through the Discourse plain-data version (.json). Each post shows the author, whether the author is forum staff, and the date.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://developers.asana.com/docs/personal-access-token",
+      "finalUrl": "https://developers.asana.com/docs/personal-access-token",
+      "status": 200,
+      "chars": 5034,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developers.asana.com/docs/oauth",
+      "finalUrl": "https://developers.asana.com/docs/oauth",
+      "status": 200,
+      "chars": 29282,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developers.asana.com/docs/oauth-scopes",
+      "finalUrl": "https://developers.asana.com/docs/oauth-scopes",
+      "status": 200,
+      "chars": 12610,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developers.asana.com/reference/rate-limits",
+      "finalUrl": "https://developers.asana.com/docs/rate-limits",
+      "status": 200,
+      "chars": 15188,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developers.asana.com/docs/app-review-process",
+      "finalUrl": "https://developers.asana.com/docs/publish-your-app",
+      "status": 200,
+      "chars": 10697,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://forum.asana.com/t/new-options-for-sharing-your-oauth-app/393131",
+      "finalUrl": "https://forum.asana.com/t/new-options-for-sharing-your-oauth-app/393131",
+      "status": 200,
+      "chars": 1520,
+      "checkable": true,
+      "note": "Read through the Discourse plain-data version (.json). Each post shows the author, whether the author is forum staff, and the date.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://developers.asana.com/docs/using-asanas-command-mcp-server",
+      "finalUrl": "https://developers.asana.com/docs/using-asanas-command-mcp-server",
+      "status": 200,
+      "chars": 6526,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developers.asana.com/docs/faq",
+      "finalUrl": "https://developers.asana.com/docs/faq",
+      "status": 200,
+      "chars": 26512,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developers.asana.com/docs/quick-start",
+      "finalUrl": "https://developers.asana.com/docs/quick-start",
+      "status": 200,
+      "chars": 25966,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.asana.com/s/article/manage-app-integrations",
+      "finalUrl": "https://help.asana.com/s/article/manage-app-integrations?language=en_US",
+      "status": 200,
+      "chars": 8904,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the page's HTML (47 characters of text); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://developers.asana.com/docs/app-listing-guidelines",
+      "finalUrl": "https://developers.asana.com/docs/app-listing-guidelines",
+      "status": 200,
+      "chars": 12018,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://asana.com/pricing.md",
+      "finalUrl": "https://asana.com/pricing.md",
+      "status": 200,
+      "chars": 19724,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.asana.com/s/article/app-management-and-integrations",
+      "finalUrl": "https://help.asana.com/s/article/app-management-and-integrations?language=en_US",
+      "status": 200,
+      "chars": 36561,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the page's HTML (47 characters of text); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://forum.asana.com/t/impact-of-manage-apps-settings-on-api-responses-what-happens-when-admins-disable-third-party-apps/423581",
+      "finalUrl": "https://forum.asana.com/t/impact-of-manage-apps-settings-on-api-responses-what-happens-when-admins-disable-third-party-apps/423581",
+      "status": 404,
+      "chars": 1890,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the site's plain-data form (none); the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://developers.asana.com/docs/developer-sandbox",
+      "finalUrl": "https://developers.asana.com/docs/developer-sandbox",
+      "status": 200,
+      "chars": 3162,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 1.3543,
+    "durationMs": 342178,
+    "turns": 64,
+    "stopReason": "success"
+  }
+}

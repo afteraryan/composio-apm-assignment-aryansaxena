@@ -1,0 +1,27 @@
+/* The one agent button beside a guide's title (components/AgentMenu.tsx). Site colours from app/globals.css. */
+.agent-menu { position: relative; flex: none; margin-left: auto; }
+.am-split { display: inline-flex; border: 1px solid var(--line-2); border-radius: 6px; background: var(--surface); overflow: hidden; }
+.am-split button { border: 0; background: transparent; color: var(--t1); cursor: pointer; min-height: 40px; font: 500 14px/1.2 var(--sans); }
+.am-split button:hover { background: var(--surface-2); }
+.am-split button:focus-visible, .am-item:focus-visible { outline: 2px solid var(--t1); outline-offset: -2px; }
+.am-main { display: inline-flex; align-items: center; gap: 8px; padding: 0 14px; white-space: nowrap; }
+.am-main .owner-icon { margin: 0; vertical-align: 0; }
+.am-toggle { width: 40px; display: inline-flex; align-items: center; justify-content: center; border-left: 1px solid var(--line-2) !important; }
+.am-icon { width: 16px; height: 16px; display: block; }
+.am-chev { display: block; transition: transform 0.15s; }
+.am-chev-up { transform: rotate(180deg); }
+.am-list { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; width: 340px; max-width: calc(100vw - 32px); padding: 6px; background: var(--surface); border: 1px solid var(--line-2); border-radius: 10px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5); }
+.am-item { display: flex; gap: 10px; align-items: flex-start; width: 100%; padding: 9px 10px; border: 0; border-radius: 6px; background: transparent; color: var(--t1); text-align: left; text-decoration: none; cursor: pointer; min-height: 44px; font-family: var(--sans); }
+.am-item:hover { background: var(--surface-2); }
+.am-item-icon { flex: none; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line-2); border-radius: 6px; }
+.am-item-icon .owner-icon { margin: 0; vertical-align: 0; }
+.am-item-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.am-item-label { font-size: 14px; font-weight: 500; line-height: 1.35; }
+.am-item-hint { font-size: 12px; line-height: 1.35; color: var(--t3); }
+@media (prefers-reduced-motion: reduce) { .am-chev { transition: none; } }
+@media (max-width: 640px) { .agent-menu { margin-left: 0; } .am-list { left: 0; right: auto; } }
+.guide-head:has(.agent-menu) { flex-wrap: wrap; margin-bottom: 24px; }
+.am-item-note { color: var(--t2); }
+.am-steady { display: grid; }
+.am-steady > span { grid-area: 1 / 1; text-align: center; }
+.am-steady > .am-off { visibility: hidden; }

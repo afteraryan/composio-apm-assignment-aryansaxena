@@ -1,0 +1,2832 @@
+{
+  "schemaVersion": 1,
+  "slug": "typeform",
+  "input": "Typeform",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "Typeform publishes OAuth 2.0 developer docs and a Developer Apps page in its admin panel."
+  },
+  "answerWeak": {
+    "reviewBeforeOutsideUsers": "Claims say no review step is listed in registration, but this is inferred from the step list rather than stated as a documented rule.",
+    "securityAssessment": "Only absence-based: the security assessment is not among the registration steps or fields listed.",
+    "paidAudit": "Only absence-based: a paid audit is not among the registration steps listed.",
+    "businessVerification": "Only absence-based: business verification is not among the registration steps listed.",
+    "privacyPolicyRequired": "Only absence-based: a privacy policy URL is not among the registration fields listed.",
+    "demoVideoRequired": "Only absence-based: a demo video is not among the registration steps listed.",
+    "customerAdminApproval": "Claims describe each user granting access on a consent screen and no customer admin install step, but the admin install absence is marked unverified.",
+    "partnerOrSalesRequired": "Only absence-based: no partner agreement or sales contact is among the registration steps, though a partner application review is mentioned secondhand.",
+    "paidPlanRequired": "Free plan includes API access, which implies no paid plan is needed, but paid plan details and fees were not confirmed and the 10 responses per month limit is not addressed."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-12T20:17:15.518Z",
+  "runId": "typeform-mxkureo0",
+  "provider": {
+    "name": "Typeform",
+    "website": "https://www.typeform.com",
+    "developerDocsUrl": "https://www.typeform.com/developers/get-started/applications/",
+    "developerConsoleUrl": "https://www.typeform.com/developers/get-started/applications/"
+  },
+  "summary": "Setting up Typeform means registering an OAuth app yourself in the admin panel, with no documented review, user cap or fee.",
+  "overview": {
+    "howItWorks": "You register the app yourself under Developer Apps in your Typeform account, and each user grants consent on Typeform's own consent screen.[[1]][[2]]",
+    "surprises": "The client secret is shown only once after you save the app, and OAuth clients are region-specific, so an EU data center app is registered separately.[[3]][[4]]",
+    "decideFirst": "Decide the app name and homepage URL your users will see, and whether you need the offline scope so Typeform returns a refresh token.[[5]][[13]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 authorization code flow. Authorize URL https://api.typeform.com/oauth/authorize and token URL https://api.typeform.com/oauth/token. Access tokens last 1 week by default; the offline scope returns a refresh token, and each refresh invalidates the old refresh token.",
+    "claim": {
+      "text": "Typeform uses OAuth 2.0 and the default access token expiry is 1 week.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "NOTE: The default expiration period for the access tokens is 1 week.",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...ou specified the offline scope during the authorization code request. Applications that use the Create and Responses APIs must pass a valid access token in the Authorization header of every request. NOTE: The default expiration period for the access tokens is 1 week. After the token expires, your application won't be able to make requests with that token. You will need to get a new token either through the OAuth2 authentication process or by using the token refre...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The first quote gives the 1 week default expiry and the second quote says Typeform uses OAuth 2.0, so together they prove the whole claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:19.964Z"
+      },
+      "correctionReason": "Quote gives the 1 week default expiry, but does not say Typeform uses OAuth 2.0 itself.",
+      "correctionKind": "better_quote",
+      "extraQuote": {
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "Typeform uses OAuth 2.0 to secure the endpoints"
+      }
+    },
+    "endpointClaims": []
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "A developer registers an app themselves in the admin panel under Developer Apps.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "Click Developer Apps . - Click Register a new app .",
+        "endpointUrl": null,
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...n application in the Typeform admin panel - Log in to your account at Typeform . - In the upper-left corner, click icon drop-down menu next to your organization name. - Under Organization section, click Developer Apps . - Click Register a new app . - In the App Name field, type the name for your new app. - In the App website field, type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL f...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote gives the two clicks, and the passage shows they are in the admin panel under Organization; the developer registers the app.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "yes",
+      "claim": {
+        "text": "The docs describe no provider action or delay between registering the app and using it. This is inferred from the registration steps, which end at Register app.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No user, install or test-user cap is documented for Typeform OAuth apps.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "no",
+      "claim": {
+        "text": "The registration steps list only the app name, website, redirect URIs and Register app. A review before outside users connect is not among them.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The page was readable, but the quote was not found on it word for word.",
+          "label": "source_cited",
+          "reason": "quote_not_found"
+        },
+        "check": null
+      }
+    },
+    "optionalListingReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No optional public listing with its own review was found for Typeform OAuth apps.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "securityAssessment": {
+      "answer": "no",
+      "claim": {
+        "text": "A security assessment is not among the registration steps Typeform lists.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The page was readable, but the quote was not found on it word for word.",
+          "label": "source_cited",
+          "reason": "quote_not_found"
+        },
+        "check": null
+      }
+    },
+    "paidAudit": {
+      "answer": "no",
+      "claim": {
+        "text": "A paid audit is not among the registration steps Typeform lists.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The page was readable, but the quote was not found on it word for word.",
+          "label": "source_cited",
+          "reason": "quote_not_found"
+        },
+        "check": null
+      }
+    },
+    "businessVerification": {
+      "answer": "no",
+      "claim": {
+        "text": "Business verification is not among the registration steps Typeform lists.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The page was readable, but the quote was not found on it word for word.",
+          "label": "source_cited",
+          "reason": "quote_not_found"
+        },
+        "check": null
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A privacy policy URL is not among the registration fields Typeform lists.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The page was readable, but the quote was not found on it word for word.",
+          "label": "source_cited",
+          "reason": "quote_not_found"
+        },
+        "check": null
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A demo video is not among the registration steps Typeform lists.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The page was readable, but the quote was not found on it word for word.",
+          "label": "source_cited",
+          "reason": "quote_not_found"
+        },
+        "check": null
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "no",
+      "claim": {
+        "text": "Each end user sees a consent screen that lists the scope of access and prompts them to grant or deny access to the app.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "they'll see a consent screen that lists the scope of access and prompts them to grant or deny access to your app.",
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...at the user sees. | Required Clicking the https://api.typeform.com/oauth/authorize link in your app should redirect to the Typeform login screen so users can log in to their Typeform accounts. Then, they'll see a consent screen that lists the scope of access and prompts them to grant or deny access to your app. Here's an example consent screen: [Image: Image of example app consent screen | https://public-assets.typeform.com/public/devportal-apps/auth.png] If the user grants access to your app, Typeform ge...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote shows users see a consent screen to grant or deny; absence of an admin install step is not proven by this quote.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        },
+        "originalText": "Each end user grants access on a consent screen; no customer admin install step is described.",
+        "correctionReason": "Quote shows users see a consent screen to grant or deny; absence of an admin install step is not proven by this quote.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c12s1",
+            "text": "No customer admin install step is described.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:16:41.921Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A partner agreement or sales contact is not among the registration steps Typeform lists.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The page was readable, but the quote was not found on it word for word.",
+          "label": "source_cited",
+          "reason": "quote_not_found"
+        },
+        "check": null
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "The free plan includes API access.",
+        "sourceUrl": "https://www.typeform.com/pricing",
+        "quote": "It includes unlimited forms, 10 responses per month across all your forms combined, templates with your own images and colors, logic (including branching, scores, and calculations), custom endings, embedding, response exports, basic reports, integrations, API access, and Typeform AI for building forms.",
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...See the plan comparison for what each plan includes. What’s included in the free plan? The free plan is a great way to explore Typeform and get a feel for how Typeform can help grow your business. It includes unlimited forms, 10 responses per month across all your forms combined, templates with your own images and colors, logic (including branching, scores, and calculations), custom endings, embedding, response exports, basic reports, integrations, API access, and Typeform AI for building forms. Your response allowance resets monthly, and unused responses don't roll over. You can try paid features in trial mode, but you'll need a paid plan to publish a form that uses them. Can I upgrade, do...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The free plan list includes API access.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "Your own Typeform account.",
+      "entryRequirements": [
+        "A Typeform account"
+      ],
+      "claims": [
+        {
+          "text": "Registering an app is done in the admin panel under Developer Apps with Register a new app.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+          "quote": "Click Developer Apps . - Click Register a new app .",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...n application in the Typeform admin panel - Log in to your account at Typeform . - In the upper-left corner, click icon drop-down menu next to your organization name. - Under Organization section, click Developer Apps . - Click Register a new app . - In the App Name field, type the name for your new app. - In the App website field, type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL f...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote gives the clicks, and the passage places them in the admin panel under Organization.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "Other Typeform users who accept the consent screen. No cap or test-user list is documented.",
+      "entryRequirements": [
+        "No documented requirement"
+      ],
+      "claims": [
+        {
+          "text": "Each user sees a consent screen and grants or denies access.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+          "quote": "they'll see a consent screen that lists the scope of access and prompts them to grant or deny access to your app.",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...at the user sees. | Required Clicking the https://api.typeform.com/oauth/authorize link in your app should redirect to the Typeform login screen so users can log in to their Typeform accounts. Then, they'll see a consent screen that lists the scope of access and prompts them to grant or deny access to your app. Here's an example consent screen: [Image: Image of example app consent screen | https://public-assets.typeform.com/public/devportal-apps/auth.png] If the user grants access to your app, Typeform ge...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states users see a consent screen that prompts them to grant or deny access.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Anyone with a Typeform account who accepts the consent screen.",
+      "entryRequirements": [
+        "No documented review or approval"
+      ],
+      "claims": [
+        {
+          "text": "No review step is listed in Typeform's registration steps. This is inferred from the list.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null,
+            "label": "unverified",
+            "reason": "no_source"
+          },
+          "check": null
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 15,
+          "max": 30,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: fill one registration form, create the Composio auth config and connect once."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "own_account",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Registration ends at Register app, with no review step listed.",
+            "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+            "quote": "In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+            "endpointUrl": null,
+            "id": "c18",
+            "evidence": {
+              "checkedAt": "2026-12-12T20:16:05.577Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "The page was readable, but the quote was not found on it word for word.",
+              "label": "source_cited",
+              "reason": "quote_not_found"
+            },
+            "check": null
+          }
+        }
+      ]
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 0,
+          "max": 10,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: nothing extra is documented, so only a quick check that the app name and homepage are final."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Registration ends at Register app, with no review step listed.",
+            "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+            "quote": "In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+            "endpointUrl": null,
+            "id": "c19",
+            "evidence": {
+              "checkedAt": "2026-12-12T20:16:05.577Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "The page was readable, but the quote was not found on it word for word.",
+              "label": "source_cited",
+              "reason": "quote_not_found"
+            },
+            "check": null
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Sign in to Typeform",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [typeform.com](https://www.typeform.com) and log in with the account that will own the app.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "you see your Typeform workspace.",
+      "role": "account",
+      "url": "https://www.typeform.com",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Sign in with the Typeform account whose organization will own the OAuth app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "2 minutes",
+      "time": {
+        "min": 2,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Register the OAuth app",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the upper-left corner, click the drop-down menu next to your organization name.[[1]][[3]]",
+          "paste": null
+        },
+        {
+          "text": "Under the **Organization** section, click **Developer Apps**.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Click **Register a new app**.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "In the **App Name** field, type the name your users will see.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "In the **App website** field, type the complete URL of your app's homepage.[[1]][[4]]",
+          "paste": null
+        },
+        {
+          "text": "In the **Redirect URI(s)** field, type the redirect URI shown in your Composio auth config.[[1]][[5]]",
+          "paste": null
+        },
+        {
+          "text": "Click **Register app**.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Copy the client secret shown now and store it safely; it is shown only once.[[2]]",
+          "paste": null
+        }
+      ],
+      "why": "The redirect URI must match the one in your Composio auth config, character for character.",
+      "finishedWhen": "your app is listed under **Developer Apps** and you have copied the client secret.",
+      "role": "create_app",
+      "url": "https://www.typeform.com",
+      "commonMistake": "Closing the page without copying the client secret.",
+      "actions": [
+        {
+          "text": "Decide the app name and homepage your users will see."
+        },
+        {
+          "text": "Register the app with the Composio redirect URI and copy the client secret."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Typeform's registration steps: open Developer Apps, click Register a new app, fill App Name, App website and Redirect URI(s), click Register app.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+          "quote": "Under Organization section, click Developer Apps . ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The page was readable, but the quote was not found on it word for word.",
+            "label": "source_cited",
+            "reason": "quote_not_found"
+          },
+          "check": null
+        },
+        {
+          "text": "The client secret is shown only once after you save the app.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+          "quote": "After you save your app, the app's client_secret will be shown only once.",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "..., type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL for your app. - Click Register app . 2. Find your app's client_id and client_secret After you save your app, the app's client_secret will be shown only once. Make sure you copy it and store it somewhere safe. After that, you'll be able to see the client_id in the Developer Apps panel. NOTE: If you didn't copy the client_secret , lost it, or suspect that i...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly this.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "id": "u4",
+          "text": "In the upper-left corner, click the drop-down menu next to your organization name.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:17:03.095Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        },
+        {
+          "id": "u5",
+          "text": "The App website field takes the complete URL of your app's homepage.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+          "quote": "In the App website field, type the complete URL for your app's homepage.",
+          "endpointUrl": null,
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states the same instruction: type the complete URL for your app's homepage in the App website field.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:17:10.616Z"
+          },
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-12T20:17:14.836Z",
+            "excerpt": "...client_secret codes safe ! Also, don't commit to source control with access or refresh tokens, or your client_id or client_secret in your code — use a placeholder like CLIENT_ID (or CLIENT_SECRET ) instead. Let's walk through the steps to register your application and start working with Typeform's APIs. Here's the code for the example we're using to illustrate the steps. 1. Create an application in the Typeform admin panel - Log in to your account at Typeform . - In the upper-left corner, click icon drop-down menu next to your organization name. - Under Organization section, click Developer Apps . - Click Register a new app . - In the App Name field, type the name for your new app. - In the App website field, type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL for your app. - Click Register app . 2. Find your app's client_id and client_secret After you save your app, the app's client_secret will be shown only once. Make sure you copy it and store it somewhere safe. After that, you'll be able to see the client_id in the Developer Apps panel. NOTE: If you didn't copy the client_secret , lost it, or suspect that it could be compromised, you can regenerate it. In the Edit app panel, click the Regenerate client secret button to generate a new one. 3. Write your application Now that you've created your app with Typeform, you can write the application itself. Your application will need...",
+            "endpoint": null,
+            "note": null
+          }
+        },
+        {
+          "id": "u6",
+          "text": "The redirect URI to type is the one shown in your Composio auth config.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:17:03.095Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the Composio auth config",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In Composio, create an auth config for Typeform that uses your own credentials.",
+          "paste": null
+        },
+        {
+          "text": "Paste the client ID, shown in the **Developer Apps** panel, and the client secret into the matching fields.",
+          "paste": null
+        },
+        {
+          "text": "Add only the scopes your agent needs, for example `forms:read` and `responses:read`, plus `offline` for a refresh token.[[1]][[2]][[3]]",
+          "paste": null
+        },
+        {
+          "text": "Check that the redirect URI shown in the auth config matches the one you saved in Typeform.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the auth config is listed with an ID that starts with `ac_`. Copy that ID; you need it in step 5.",
+      "role": "auth_config",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Create the auth config with your client ID, client secret and scopes."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Always add the offline scope to receive a refresh token.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/scopes/",
+          "quote": "NOTE: Always add the offline scope to receive a refresh token .",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...rant or deny access to your app. Here's an example consent screen: [Image: Image of example app consent screen | https://public-assets.typeform.com/public/devportal-apps/typeform-oauth-consent.png] NOTE: Always add the offline scope to receive a refresh token . Here's a list of the scopes you can specify for Typeform's APIs: | API | Path | HTTP method | Scope | Description | Create | /me | GET | accounts:read | Retrieve basic information from your Typeform...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says always add offline scope to receive a refresh token.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "text": "forms:read retrieves a list of forms from the account.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/scopes/",
+          "quote": "forms:read | Retrieve a list of forms from your Typeform account.",
+          "endpointUrl": null,
+          "id": "c24",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...eate | /me | GET | accounts:read | Retrieve basic information from your Typeform account. | Create | /forms | POST | forms:write | Create new forms in your Typeform account. | Create | /forms | GET | forms:read | Retrieve a list of forms from your Typeform account. | Create | /forms/{form_id} | PUT | forms:write | Update existing forms in your Typeform account, overwriting the previously stored forms. | Create | /forms/{form_id} | GET | forms:read | Retrieve fo...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states forms:read retrieves a list of forms from the account.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "text": "responses:read returns form responses and submission information.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/scopes/",
+          "quote": "responses:read | Return form responses and landing and submission information.",
+          "endpointUrl": null,
+          "id": "c25",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...specified themes in your Typeform account. | Create | /themes/{theme_id} | DELETE | themes:write | Delete specified themes from your Typeform account. | Responses | /forms/{form_id}/responses | GET | responses:read | Return form responses and landing and submission information. | Responses | /forms/{form_id}/responses | DELETE | responses:write | Delete form responses and landing and submission information. | Webhooks | /forms/{form_id}/webhooks | GET | webhooks:read | Retr...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states responses:read returns form responses and submission information.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Connect your own account",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In Composio, click **Connect** on the Typeform auth config.",
+          "paste": null
+        },
+        {
+          "text": "Log in to Typeform if asked, then grant access on the consent screen.[[1]][[2]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "Composio shows your Typeform account as connected.",
+      "role": "connect_account",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Connect your own Typeform account through the consent screen."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "3 minutes",
+      "time": {
+        "min": 3,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Users see a consent screen and grant or deny access to your app.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+          "quote": "they'll see a consent screen that lists the scope of access and prompts them to grant or deny access to your app.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...at the user sees. | Required Clicking the https://api.typeform.com/oauth/authorize link in your app should redirect to the Typeform login screen so users can log in to their Typeform accounts. Then, they'll see a consent screen that lists the scope of access and prompts them to grant or deny access to your app. Here's an example consent screen: [Image: Image of example app consent screen | https://public-assets.typeform.com/public/devportal-apps/auth.png] If the user grants access to your app, Typeform ge...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states users see a consent screen and are prompted to grant or deny access to your app.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "id": "u7",
+          "text": "Users log in to Typeform if asked before they grant access on the consent screen.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:17:03.095Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Use your auth config in your code",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "url": "https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app",
+      "commonMistake": "Accounts connected before this change keep using the old config. Reconnect them.",
+      "actions": [
+        {
+          "text": "Pass the auth config ID when your code creates a Composio session."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [],
+      "clicks": [
+        {
+          "text": "Pass the ID when you create a session. Replace `ac_your_typeform_config` with your ID from step 3.",
+          "paste": null
+        }
+      ],
+      "why": "Creating the auth config does nothing on its own. Composio uses it only when your code passes its ID. Without this step, your users still connect through Composio's shared Typeform app.",
+      "finishedWhen": "a new user who connects Typeform sees your app's name on the consent screen, not Composio's.",
+      "role": null,
+      "sessionCode": {
+        "toolkit": "typeform"
+      }
+    }
+  ],
+  "beforeYouStart": [
+    "A Typeform account with an organization",
+    "A public homepage URL for your app[[15]][[16]]"
+  ],
+  "timeNotes": "Typeform's [application guide](https://www.typeform.com/developers/get-started/applications/) lists no review or approval step, so no review time is published.[[7]]\n\nWhat developers report:\n\n- No developer reports of OAuth app review times were found.\n- On Nov 28, 2022 a community advocate relayed that the Partnerships team said a Service Partner Application can take ==5-7 days==. This is the agency partner programme, not OAuth app registration.[[8]][[14]]",
+  "costNotes": "Registering an app is done in the admin panel and no fee or review is mentioned.[[9]] The [pricing page](https://www.typeform.com/pricing) says the free plan includes API access and ==10 responses per month== across all forms.[[10]] Paid plan prices were not recorded, and which plan you need for your users' response volume or for features such as webhooks was not confirmed.[[11]]",
+  "otherWays": null,
+  "alternateMethods": [
+    {
+      "id": "typeform-mcp-connector",
+      "name": "Typeform MCP connector",
+      "description": "Typeform's MCP server registers connectors with a Client ID Metadata Document that you host at an HTTPS URL, with no allowlist request.[[1]] A client that cannot do this may exceptionally be added to the Dynamic Client Registration allowlist on request.[[2]] Composio lists a Typeform MCP toolkit; whether it supports these registration routes was not checked.[[3]] Choose this when you build an MCP connector rather than call the REST API.",
+      "where": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "extras": [
+        {
+          "label": "Approval needed",
+          "type": "yes_no",
+          "value": "no"
+        }
+      ],
+      "claims": [
+        {
+          "text": "Connectors use Client ID Metadata Documents to register, with no allowlist request and no dynamic registration call.",
+          "sourceUrl": "https://www.typeform.com/developers/mcp/build-a-connector/",
+          "quote": "Connectors use Client ID Metadata Documents (CIMD) to register with the Typeform authorization server. You host a small JSON file at an HTTPS URL you control, and that URL becomes your client_id . No allowlist request, no dynamic registration call",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...ed Library - -- Inline embed - -- Modal embeds - -- Configuration - -- Hidden Fields - -- Callbacks - React Embed Library - Contributing - Mobile apps - Custom embeds Build an MCP connector Connectors use Client ID Metadata Documents (CIMD) to register with the Typeform authorization server. You host a small JSON file at an HTTPS URL you control, and that URL becomes your client_id . No allowlist request, no dynamic registration call, the authorization server fetches your document and trusts it. Your client doesn't support CIMD yet? CIMD is the recommended way to connect, but we know not every MCP client supports it. If yours do...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states CIMD registration with a hosted JSON file and no allowlist request or dynamic registration call.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "text": "Typeform may exceptionally add a client to the DCR allowlist after a request.",
+          "sourceUrl": "https://www.typeform.com/developers/mcp/build-a-connector/",
+          "quote": "If yours doesn't, we may exceptionally add you to our Dynamic Client Registration (DCR) allowlist. Submit your request here and we'll get back to you.",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...ration call, the authorization server fetches your document and trusts it. Your client doesn't support CIMD yet? CIMD is the recommended way to connect, but we know not every MCP client supports it. If yours doesn't, we may exceptionally add you to our Dynamic Client Registration (DCR) allowlist. Submit your request here and we'll get back to you. 💡 Just want to use Typeform from an AI client yourself? You don't need these docs, see the Help Center links on the overview . Step 1: Host a client metadata document Create a JSON file and serv...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says Typeform may exceptionally add the client to the DCR allowlist after a request is submitted.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "text": "Composio's toolkit support for these MCP registration routes was not checked.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c36",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null,
+            "label": "unverified",
+            "reason": "no_source"
+          },
+          "check": null
+        }
+      ]
+    },
+    {
+      "id": "personal-access-token",
+      "name": "Personal access token",
+      "description": "A personal access token is unique to you and only lets you reach your own typeforms and results.[[1]] It is not supported for MCP connections.[[2]] Choose it only for your own account, not for your users.",
+      "where": "https://www.typeform.com/developers/get-started/personal-access-token/",
+      "extras": [],
+      "claims": [
+        {
+          "text": "The access token identifies you and only you can access your typeforms and results.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/personal-access-token/",
+          "quote": "Your access token is unique to you. We use it to identify you and make sure that only you can access your typeforms and results.",
+          "endpointUrl": null,
+          "id": "c37",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...ader of your requests. Our Embed SDK doesn't require an access token. Access tokens are long strings of random characters that look something like this: tfp_943af478d3ff3d4d760020c11af102b79c440513 . Your access token is unique to you. We use it to identify you and make sure that only you can access your typeforms and results. To use our APIs, you need a Typeform account, if you don't have one, head to www.typeform.com to register before you get started here. NOTE: Anyone with your personal access token can read, update,...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote is from the personal access token page and says the token identifies you and only you can access your typeforms.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "text": "Personal access tokens aren't supported for MCP connections.",
+          "sourceUrl": "https://help.typeform.com/hc/en-us/articles/50533862636308",
+          "quote": "Personal access tokens aren’t supported for MCP connections.",
+          "endpointUrl": null,
+          "id": "c38",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...e an AI tool access to your Typeform account without sharing your password. Compatible AI tools provide a CIMD (Client ID Metadata Document), which Typeform reads and validates during the OAuth flow. Personal access tokens aren’t supported for MCP connections. Before you start You’ll need: - A Typeform account - An account with an AI tool that supports custom MCP connectors - Your Typeform MCP server URL: https://api.typeform.com/mcp Server address for...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states this exactly, about MCP connections.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "test": "Free",
+    "launch": "Free",
+    "items": [],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 20,
+        "max": 40,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "About 30 minutes, no approval",
+      "short": "20 to 40 min",
+      "cases": []
+    },
+    "launch": {
+      "work": {
+        "min": 20,
+        "max": 50,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "About 30 minutes, no approval",
+      "short": "20 to 50 min",
+      "cases": []
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "easy",
+    "reason": "You register the app yourself and Typeform documents no review, security assessment or approval step.[[6]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "easy",
+      "reason": "You fill in one form with an app name, homepage and redirect URI."
+    },
+    {
+      "goal": "To test with others",
+      "level": "easy",
+      "reason": "No test-user list or cap is documented; users grant consent themselves."
+    },
+    {
+      "goal": "To launch",
+      "level": "easy",
+      "reason": "No review is documented, so anyone with a Typeform account can connect."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get it working with your own Typeform account",
+      "time": "20 to 40 minutes"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "You register your application in your Typeform account for it to work with Typeform OAuth 2.0.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "You need to register your application in your Typeform account for it work with the Typeform OAuth 2.0 mechanism.",
+      "endpointUrl": null,
+      "id": "c39",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...tion should redirect after users log in and grant access. | urlAuthorize | https://api.typeform.com/oauth/authorize | urlAccessToken | https://api.typeform.com/oauth/token For more details, read on! You need to register your application in your Typeform account for it work with the Typeform OAuth 2.0 mechanism. When you register your app, you'll receive the client_id and client_secret for your application, which are used during the OAuth 2.0 process to generate an access token. Here's a diagram of Typeform'...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states this almost word for word.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      }
+    },
+    {
+      "text": "Each user sees a consent screen and grants or denies access to your app themselves.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "they'll see a consent screen that lists the scope of access and prompts them to grant or deny access to your app.",
+      "endpointUrl": null,
+      "id": "c40",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...at the user sees. | Required Clicking the https://api.typeform.com/oauth/authorize link in your app should redirect to the Typeform login screen so users can log in to their Typeform accounts. Then, they'll see a consent screen that lists the scope of access and prompts them to grant or deny access to your app. Here's an example consent screen: [Image: Image of example app consent screen | https://public-assets.typeform.com/public/devportal-apps/auth.png] If the user grants access to your app, Typeform ge...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says users see a consent screen and are prompted to grant or deny access to the app, which matches the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      }
+    },
+    {
+      "text": "The client secret is shown only once after you save the app.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "After you save your app, the app's client_secret will be shown only once.",
+      "endpointUrl": null,
+      "id": "c41",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "..., type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL for your app. - Click Register app . 2. Find your app's client_id and client_secret After you save your app, the app's client_secret will be shown only once. Make sure you copy it and store it somewhere safe. After that, you'll be able to see the client_id in the Developer Apps panel. NOTE: If you didn't copy the client_secret , lost it, or suspect that i...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states exactly this.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      }
+    },
+    {
+      "text": "OAuth clients are region-specific: the EU data center has its own separate authorization server.",
+      "sourceUrl": "https://nango.dev/docs/api-integrations/typeform/how-to-register-your-own-typeform-api-oauth-app.md",
+      "quote": "OAuth clients are region-specific: the new EU data center (`api.typeform.eu`) has its own separate authorization server",
+      "endpointUrl": null,
+      "id": "c42",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...app registration is the same, but you'll also need to set the Authorization host and API host when connecting, see the [connect guide](https://nango.dev/docs/api-integrations/typeform/connect). > > OAuth clients are region-specific: the new EU data center (`api.typeform.eu`) has its own separate authorization server, so a Client ID and Client Secret registered under the standard region (or the older EU data center) won't work there, and vice versa. If you need to support accounts on both, register a separate OAu...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states that OAuth clients are region-specific and the new EU data center has its own separate authorization server.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      }
+    },
+    {
+      "text": "Always add the offline scope to receive a refresh token.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/scopes/",
+      "quote": "NOTE: Always add the offline scope to receive a refresh token .",
+      "endpointUrl": null,
+      "id": "c43",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...rant or deny access to your app. Here's an example consent screen: [Image: Image of example app consent screen | https://public-assets.typeform.com/public/devportal-apps/typeform-oauth-consent.png] NOTE: Always add the offline scope to receive a refresh token . Here's a list of the scopes you can specify for Typeform's APIs: | API | Path | HTTP method | Scope | Description | Create | /me | GET | accounts:read | Retrieve basic information from your Typeform...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says always add offline scope to receive a refresh token.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      }
+    },
+    {
+      "text": "The registration steps list only the app name, website, redirect URIs and Register app.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+      "endpointUrl": null,
+      "id": "c44",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The page was readable, but the quote was not found on it word for word.",
+        "label": "source_cited",
+        "reason": "quote_not_found"
+      },
+      "check": null
+    },
+    {
+      "text": "The registration steps list only the app name, website, redirect URIs and Register app.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "In the App Name field, type the name for your new app. ... In the Redirect URI(s) field, type the complete callback URL for your app. ... Click Register app .",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The page was readable, but the quote was not found on it word for word.",
+        "label": "source_cited",
+        "reason": "quote_not_found"
+      },
+      "check": null
+    },
+    {
+      "text": "A community advocate relayed on Nov 28, 2022 that the Partnerships team said partner application review can take 5-7 days.",
+      "sourceUrl": "https://community.typeform.com/manage-your-typeform-account-48/how-long-for-partner-application-approval-7625",
+      "quote": "Nov 28, 2022 3:34 PM UTC ... They said it can take 5-7 days, though a little bit longer for anything last week because of the holiday in the US.",
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...1 person likes this - Like - K - KandCo - Author - Explorer - - 4 years ago Nov 28, 2022 3:29 PM UTC Thank you! - Like - +5 - Liz - Tech Community Advocate - - Answer - 4 years ago Nov 28, 2022 3:34 PM UTC It’s me again, @KandCo ! They said it can take 5-7 days, though a little bit longer for anything last week because of the holiday in the US. They also mentioned they can also go back and retroactively add referred clients. Life is a series of awkward moments separated by snacks. - Like - K - KandCo - Author - Explorer - - 4 years...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://community.typeform.com/manage-your-typeform-account-48/how-long-for-partner-application-approval-7625",
+        "quote": "It’s me again, @KandCo ! They said it can take 5-7 days"
+      }
+    },
+    {
+      "text": "Registering an app is done under Developer Apps by clicking Register a new app.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "Click Developer Apps . - Click Register a new app .",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...n application in the Typeform admin panel - Log in to your account at Typeform . - In the upper-left corner, click icon drop-down menu next to your organization name. - Under Organization section, click Developer Apps . - Click Register a new app . - In the App Name field, type the name for your new app. - In the App website field, type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL f...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "The quote shows Developer Apps and Register a new app steps, but it doesn't say this is in the admin panel, and it doesn't cover the no-fee part. The passage heading names the admin panel, but nothing in it rules out a fee.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      },
+      "originalText": "Registering an app is done in the admin panel under Developer Apps, with no fee mentioned.",
+      "correctionReason": "The quote shows Developer Apps and Register a new app steps, but it doesn't say this is in the admin panel, and it doesn't cover the no-fee part. The passage heading names the admin panel, but nothing in it rules out a fee.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c47s1",
+          "text": "Registering an app is done in the admin panel.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:16:41.921Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        },
+        {
+          "id": "c47s2",
+          "text": "No fee is mentioned.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:16:41.921Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "The free plan includes API access and 10 responses per month.",
+      "sourceUrl": "https://www.typeform.com/pricing",
+      "quote": "It includes unlimited forms, 10 responses per month across all your forms combined, templates with your own images and colors, logic (including branching, scores, and calculations), custom endings, embedding, response exports, basic reports, integrations, API access, and Typeform AI for building forms.",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...See the plan comparison for what each plan includes. What’s included in the free plan? The free plan is a great way to explore Typeform and get a feel for how Typeform can help grow your business. It includes unlimited forms, 10 responses per month across all your forms combined, templates with your own images and colors, logic (including branching, scores, and calculations), custom endings, embedding, response exports, basic reports, integrations, API access, and Typeform AI for building forms. Your response allowance resets monthly, and unused responses don't roll over. You can try paid features in trial mode, but you'll need a paid plan to publish a form that uses them. Can I upgrade, do...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists both API access and 10 responses per month in the free plan.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      }
+    },
+    {
+      "text": "Paid plan prices and plan limits for users' data were not confirmed.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "id": "c49",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": null,
+        "label": "unverified",
+        "reason": "no_source"
+      },
+      "check": null
+    },
+    {
+      "text": "Registering an app starts from the Developer Apps item under your organization and asks for an App website.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "In the App website field, type the complete URL for your app's homepage.",
+      "endpointUrl": null,
+      "id": "c50",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...ck icon drop-down menu next to your organization name. - Under Organization section, click Developer Apps . - Click Register a new app . - In the App Name field, type the name for your new app. - In the App website field, type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL for your app. - Click Register app . 2. Find your app's client_id and client_secret After you save your app, the app's client_secret...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "Under Organization section, click Developer Apps . - Click Register a new app . - In the App Name field, type the name for your new app. - In the App website field"
+      }
+    },
+    {
+      "id": "u1",
+      "text": "The app name and the homepage URL you enter are what your users will see.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T20:17:03.095Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "id": "u2",
+      "text": "The 5-7 day review is for a Service Partner Application, which is the agency partner programme and not OAuth app registration.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T20:17:03.095Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "Registering an app starts from the Developer Apps item under your organization and asks for an App website.",
+      "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "quote": "In the App website field, type the complete URL for your app's homepage.",
+      "endpointUrl": null,
+      "id": "c50",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:16:05.577Z",
+        "excerpt": "...ck icon drop-down menu next to your organization name. - Under Organization section, click Developer Apps . - Click Register a new app . - In the App Name field, type the name for your new app. - In the App website field, type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL for your app. - Click Register app . 2. Find your app's client_id and client_secret After you save your app, the app's client_secret...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:16:05.711Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+        "quote": "Under Organization section, click Developer Apps . - Click Register a new app . - In the App Name field, type the name for your new app. - In the App website field"
+      }
+    },
+    {
+      "id": "u3",
+      "text": "The homepage URL for your app must be public.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T20:17:03.095Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "Your users are on Typeform's EU data center and the app does not work for them.[[1]]",
+      "why": "OAuth clients are region-specific, and the EU data center has its own separate authorization server.[[1]]",
+      "fix": "Register a separate app for the EU region as well.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "OAuth clients are region-specific and the EU data center has its own separate authorization server.",
+          "sourceUrl": "https://nango.dev/docs/api-integrations/typeform/how-to-register-your-own-typeform-api-oauth-app.md",
+          "quote": "OAuth clients are region-specific: the new EU data center (`api.typeform.eu`) has its own separate authorization server",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...app registration is the same, but you'll also need to set the Authorization host and API host when connecting, see the [connect guide](https://nango.dev/docs/api-integrations/typeform/connect). > > OAuth clients are region-specific: the new EU data center (`api.typeform.eu`) has its own separate authorization server, so a Client ID and Client Secret registered under the standard region (or the older EU data center) won't work there, and vice versa. If you need to support accounts on both, register a separate OAu...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states OAuth clients are region-specific and the new EU data center has its own separate authorization server.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "You did not copy the client secret after saving the app.[[1]]",
+      "why": "The client secret is shown only once.[[2]]",
+      "fix": "In the **Edit app** panel, click **Regenerate client secret** and update your Composio auth config.[[1]][[3]]",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "You can regenerate a lost client secret in the Edit app panel.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+          "quote": "In the Edit app panel, click the Regenerate client secret button to generate a new one.",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "...afe. After that, you'll be able to see the client_id in the Developer Apps panel. NOTE: If you didn't copy the client_secret , lost it, or suspect that it could be compromised, you can regenerate it. In the Edit app panel, click the Regenerate client secret button to generate a new one. 3. Write your application Now that you've created your app with Typeform, you can write the application itself. Your application will need to generate an access token (and possibly also a refresh to...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says the Regenerate client secret button in the Edit app panel generates a new secret; the passage covers the lost case.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "text": "The client secret is shown only once.",
+          "sourceUrl": "https://www.typeform.com/developers/get-started/applications/",
+          "quote": "After you save your app, the app's client_secret will be shown only once.",
+          "endpointUrl": null,
+          "id": "c22",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:16:05.577Z",
+            "excerpt": "..., type the complete URL for your app's homepage. - In the Redirect URI(s) field, type the complete callback URL for your app. - Click Register app . 2. Find your app's client_id and client_secret After you save your app, the app's client_secret will be shown only once. Make sure you copy it and store it somewhere safe. After that, you'll be able to see the client_id in the Developer Apps panel. NOTE: If you didn't copy the client_secret , lost it, or suspect that i...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the client secret is shown only once.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:16:05.711Z"
+          }
+        },
+        {
+          "id": "u8",
+          "text": "Update your Composio auth config after you regenerate the client secret.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:17:03.095Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "offline",
+      "purpose": "Returns a refresh token so access continues without asking the user again.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "Always add the offline scope to receive a refresh token.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/scopes/",
+        "quote": "NOTE: Always add the offline scope to receive a refresh token .",
+        "endpointUrl": null,
+        "id": "c23",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...rant or deny access to your app. Here's an example consent screen: [Image: Image of example app consent screen | https://public-assets.typeform.com/public/devportal-apps/typeform-oauth-consent.png] NOTE: Always add the offline scope to receive a refresh token . Here's a list of the scopes you can specify for Typeform's APIs: | API | Path | HTTP method | Scope | Description | Create | /me | GET | accounts:read | Retrieve basic information from your Typeform...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says always add offline scope to receive a refresh token.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    },
+    {
+      "name": "forms:read",
+      "purpose": "Retrieve a list of forms from the user's account.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "forms:read retrieves a list of forms from the account.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/scopes/",
+        "quote": "forms:read | Retrieve a list of forms from your Typeform account.",
+        "endpointUrl": null,
+        "id": "c24",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...eate | /me | GET | accounts:read | Retrieve basic information from your Typeform account. | Create | /forms | POST | forms:write | Create new forms in your Typeform account. | Create | /forms | GET | forms:read | Retrieve a list of forms from your Typeform account. | Create | /forms/{form_id} | PUT | forms:write | Update existing forms in your Typeform account, overwriting the previously stored forms. | Create | /forms/{form_id} | GET | forms:read | Retrieve fo...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states forms:read retrieves a list of forms from the account.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    },
+    {
+      "name": "responses:read",
+      "purpose": "Read form responses and submission information.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "responses:read returns form responses and submission information.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/scopes/",
+        "quote": "responses:read | Return form responses and landing and submission information.",
+        "endpointUrl": null,
+        "id": "c25",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...specified themes in your Typeform account. | Create | /themes/{theme_id} | DELETE | themes:write | Delete specified themes from your Typeform account. | Responses | /forms/{form_id}/responses | GET | responses:read | Return form responses and landing and submission information. | Responses | /forms/{form_id}/responses | DELETE | responses:write | Delete form responses and landing and submission information. | Webhooks | /forms/{form_id}/webhooks | GET | webhooks:read | Retr...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states responses:read returns form responses and submission information.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    },
+    {
+      "name": "webhooks:write",
+      "purpose": "Create or update webhooks on a form.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "webhooks:write creates or updates a webhook.",
+        "sourceUrl": "https://www.typeform.com/developers/get-started/scopes/",
+        "quote": "webhooks:write | Create or update specified webhook in your Typeform account.",
+        "endpointUrl": null,
+        "id": "c26",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...pecific form. | Webhooks | /forms/{form_id}/webhooks/{tag} | GET | webhooks:read | Retrieve data about specified webhook in your Typeform account. | Webhooks | /forms/{form_id}/webhooks/{tag} | PUT | webhooks:write | Create or update specified webhook in your Typeform account. | Webhooks | /forms/{form_id}/webhooks/{tag} | DELETE | webhooks:write | Delete specified webhook in your Typeform account. | Webhooks | /forms/{form_id}/webhooks/{tag}/deliveries | GET | webhooks:re...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states webhooks:write creates or updates the specified webhook.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "Q and A forum",
+      "name": "Typeform developers community board",
+      "url": "https://community.typeform.com/typeform-developers-44",
+      "useFor": "Questions about APIs, SDKs and implementations.",
+      "claim": {
+        "text": "The board is for APIs, SDK, hacks and implementations.",
+        "sourceUrl": "https://community.typeform.com/typeform-developers-44",
+        "quote": "The place to talk about APIs, SDK, hacks and implementations.",
+        "endpointUrl": null,
+        "id": "c27",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...ypeform Customer Stories 26 - VideoAsk Customer Stories 29 - Product Updates - Events - Create a post - Log in - Community - Typeform conversations - Typeform developers Typeform developers The place to talk about APIs, SDK, hacks and implementations. - 770 Conversations - 3,313 Replies 770 Conversations Recently active Newest first Most replies Most views L Leora Explorer asked in Typeform developers Design and user experience issues - Drop...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote is the board description and matches the claim exactly.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    },
+    {
+      "kind": "Support form or email",
+      "name": "Contact Support form",
+      "url": "https://help.typeform.com/hc/en-us/articles/360060659492",
+      "useFor": "Account or app problems that the community cannot solve; login is required.",
+      "claim": {
+        "text": "You are prompted to log in before the Contact Support form.",
+        "sourceUrl": "https://help.typeform.com/hc/en-us/articles/360060659492",
+        "quote": "you'll be prompted to log into your account b efore being redirected to the Contact Support form",
+        "endpointUrl": null,
+        "id": "c28",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...ing logic? - Results: how to analyze your responses Contact Support (customer service) If troubleshooting and the above resources didn’t help, just reach out directly to Contact Support . Note that you'll be prompted to log into your account b efore being redirected to the Contact Support form . After selecting your category, try to be mindful of the following: - Add all relevant information, like your form ID , to your email. - Show us your error code or attach a screen recording. You c...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says you are prompted to log in before being redirected to the Contact Support form.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    },
+    {
+      "kind": "Status page",
+      "name": "Status Page",
+      "url": "https://help.typeform.com/hc/en-us/articles/360060659492",
+      "useFor": "Checking for system updates; this link is the help article that points to it.",
+      "claim": {
+        "text": "Typeform points to its Status Page for system updates.",
+        "sourceUrl": "https://help.typeform.com/hc/en-us/articles/360060659492",
+        "quote": "Check our Status Page for system updates",
+        "endpointUrl": null,
+        "id": "c29",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:16:05.577Z",
+          "excerpt": "...of operation per timezone: - Central European Time (CET): 10:00 AM - Midnight - Eastern Standard Time (EST): 4:00 AM - 6:00 PM - Pacific Standard Time (PST): 1:00 AM - 3:00 PM Other resources - Check our Status Page for system updates - Ask the members of our Online Community - Find some inspiration on our Blog - Check our Developer Portal for technical documentation",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote lists the Status Page for system updates among Typeform's resources.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:16:05.711Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "Is there any cap on users or installs for a Typeform OAuth app?",
+      "whoToAsk": "Typeform developer support",
+      "whereToLook": "Typeform developers board on community.typeform.com"
+    },
+    {
+      "question": "Which Typeform plan do your users need for the data or features your app uses (for example webhooks)?",
+      "whoToAsk": "Typeform support",
+      "whereToLook": "Typeform pricing page and the Plans and feature access page in the developer docs"
+    },
+    {
+      "question": "What redirect URI does Composio use for Typeform?",
+      "whoToAsk": "Composio",
+      "whereToLook": "The auth config screen in your Composio dashboard"
+    },
+    {
+      "question": "Is there any optional public listing for OAuth apps that has its own review?",
+      "whoToAsk": "Typeform developer support",
+      "whereToLook": "Typeform developers board on community.typeform.com"
+    }
+  ],
+  "logo": {
+    "file": "typeform.png",
+    "sourceUrl": "https://cdn.prod.website-files.com/66ffe2174aa8e8d5661c2708/68b6f00951eb33cd19b77288_Frame%201867174.png"
+  },
+  "composio": {
+    "managedOAuth": "yes",
+    "toolkitUrl": "https://docs.composio.dev/toolkits/typeform",
+    "answer": "Composio has a shared Typeform app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Typeform rate limits are shared with other Composio customers. Use this guide when you want your own Typeform app.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps has Typeform under \"Composio-managed OAuth available\".",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-12T20:13:38.999Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-12T20:13:38.999Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": null,
+    "relatedToolkits": [
+      {
+        "name": "Typeform MCP",
+        "url": "https://docs.composio.dev/toolkits/typeform_mcp",
+        "sharedApp": false
+      }
+    ]
+  },
+  "difficulty": {
+    "rating": "Self-serve",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": "Capped until review",
+    "headline": "Self-serve: you can create the app and outside users can connect without a provider review. Could be up to Capped until review: some facts are not confirmed.",
+    "unknownCount": 1,
+    "needsCustomerAdmin": false,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "yes",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Capped until review."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 59,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 33,
+      "endpoint_checked": 1,
+      "source_cited": 12,
+      "unverified": 13
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "sonnet",
+      "sampled": 32,
+      "supported": 30,
+      "partlySupported": 2,
+      "notSupported": 0,
+      "contradicted": 0,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "removedClaims": [],
+  "endpointChecks": [
+    {
+      "url": "https://api.typeform.com/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json",
+      "bodyExcerpt": "{\"issuer\":\"https://api.typeform.com\",\"authorization_endpoint\":\"https://api.typeform.com/oauth/authorize\",\"token_endpoint\":\"https://api.typeform.com/oauth/token\",\"registration_endpoint\":\"https://api.typeform.com/oauth/register\",\"jwks_uri\":\"https://api.typeform.com/.well-known/jwks.json\",\"scopes_supported\":[\"offline_access\",\"accounts:read\",\"automations:read\",\"automations:write\",\"contacts:read\",\"contacts:write\",\"forms:read\",\"forms:write\",\"pages:read\",\"pages:write\",\"images:read\",\"images:write\",\"insights:read\",\"packages:read\",\"subscriptions:read\",\"themes:read\",\"themes:write\",\"responses:read\",\"respo",
+      "error": null,
+      "checkedAt": "2026-12-12T20:13:56.446Z"
+    }
+  ],
+  "registration": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://www.typeform.com/.well-known/oauth-authorization-server",
+        "answer": "no_answer",
+        "status": 403
+      },
+      {
+        "url": "https://www.typeform.com/.well-known/openid-configuration",
+        "answer": "no_answer",
+        "status": 403
+      },
+      {
+        "url": "[hidden]/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "[hidden]/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://typeform.com/.well-known/oauth-authorization-server",
+        "answer": "no_answer",
+        "status": 403
+      },
+      {
+        "url": "https://typeform.com/.well-known/openid-configuration",
+        "answer": "no_answer",
+        "status": 403
+      },
+      {
+        "url": "https://auth.typeform.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://auth.typeform.com/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.typeform.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.typeform.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-12T02:57:55.911Z",
+    "metadataUrl": "[hidden]/.well-known/oauth-authorization-server",
+    "endpoint": "[hidden]/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null,
+    "method": "Typeform MCP connector",
+    "composioToolkit": {
+      "name": "Typeform MCP",
+      "url": "https://docs.composio.dev/toolkits/typeform_mcp"
+    }
+  },
+  "consoleLook": {
+    "url": "https://www.typeform.com/developers/get-started/applications/",
+    "checkedAt": "2026-12-12T20:16:05.711Z",
+    "screenshot": "typeform.jpg",
+    "result": "opened",
+    "why": "The page opened and does not ask for sign-in.",
+    "pageText": "Create applications that integrate with Typeform's APIs",
+    "finalUrl": "https://www.typeform.com/developers/get-started/applications/",
+    "status": 200,
+    "title": "Create applications that integrate with Typeform's APIs"
+  },
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/typeform",
+      "finalUrl": "https://docs.composio.dev/toolkits/typeform",
+      "status": 200,
+      "chars": 38837,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "finalUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "status": 200,
+      "chars": 15300,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.typeform.com/developers/get-started/scopes/",
+      "finalUrl": "https://www.typeform.com/developers/get-started/scopes/",
+      "status": 200,
+      "chars": 9148,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://community.typeform.com/manage-your-typeform-account-48/how-long-for-partner-application-approval-7625",
+      "finalUrl": "https://community.typeform.com/manage-your-typeform-account-48/how-long-for-partner-application-approval-7625",
+      "status": 200,
+      "chars": 3685,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.typeform.com/developers/mcp/plans-and-feature-access/",
+      "finalUrl": "https://www.typeform.com/developers/mcp/plans-and-feature-access/",
+      "status": 404,
+      "chars": 181,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://www.typeform.com/developers/mcp/core-concepts/",
+      "finalUrl": "https://www.typeform.com/developers/mcp/core-concepts/",
+      "status": 200,
+      "chars": 15973,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://nango.dev/docs/api-integrations/typeform/how-to-register-your-own-typeform-api-oauth-app.md",
+      "finalUrl": "https://nango.dev/docs/api-integrations/typeform/how-to-register-your-own-typeform-api-oauth-app.md",
+      "status": 200,
+      "chars": 2824,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/typeform.md",
+      "finalUrl": "https://docs.composio.dev/toolkits/typeform.md",
+      "status": 200,
+      "chars": 38844,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://community.typeform.com/questions/1350",
+      "finalUrl": "https://community.typeform.com/typeform-developers-44/is-a-free-account-enough-to-may-test-typeform-api-1634",
+      "status": 200,
+      "chars": 2846,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.typeform.com/developers/mcp-server/build-an-mcp-connector/",
+      "finalUrl": "https://www.typeform.com/developers/mcp-server/build-an-mcp-connector/",
+      "status": 404,
+      "chars": 181,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://www.typeform.com/developers/get-started/personal-access-token/",
+      "finalUrl": "https://www.typeform.com/developers/get-started/personal-access-token/",
+      "status": 200,
+      "chars": 7668,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.typeform.com/hc/en-us/articles/50533862636308",
+      "finalUrl": "https://help.typeform.com/hc/en-us/articles/50533862636308",
+      "status": 200,
+      "chars": 8467,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://www.typeform.com/developers/mcp/",
+      "finalUrl": "https://www.typeform.com/developers/mcp/",
+      "status": 200,
+      "chars": 6335,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.typeform.com/pricing/",
+      "finalUrl": "https://www.typeform.com/pricing",
+      "status": 200,
+      "chars": 25936,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "finalUrl": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "status": 200,
+      "chars": 11786,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://community.typeform.com/developers-corner-44",
+      "finalUrl": "https://community.typeform.com/typeform-developers-44",
+      "status": 200,
+      "chars": 18495,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.typeform.com/hc/en-us/articles/360060659492",
+      "finalUrl": "https://help.typeform.com/hc/en-us/articles/360060659492",
+      "status": 200,
+      "chars": 2345,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 1.4394,
+    "durationMs": 217592,
+    "turns": 71,
+    "stopReason": "success"
+  },
+  "walkthrough": {
+    "slug": "typeform",
+    "provider": "Typeform",
+    "startedAt": "2026-12-12T20:17:15.522Z",
+    "model": "sonnet",
+    "calls": [],
+    "durationMs": 117310,
+    "costUsd": 0.15796079999999998,
+    "failure": null,
+    "summary": "I checked the guide's pages without an account, then tried to sign up with email. Sign-up failed twice with \"Something went wrong. You might already have an account registered with this email\", and no email arrived, so I never reached [hidden]. The Typeform MCP route did work: the settings file lists a registration endpoint, and register_app got a client ID back with HTTP 201. The personal access token docs were read but needed an account.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Sign in to Typeform",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Opened typeform.com and the login redirect.",
+        "whatHappened": "The login page exists, as the guide says. I did not sign in.",
+        "difference": null,
+        "proof": [
+          "s3"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Register the OAuth app",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Read the applications doc.",
+        "whatHappened": "The doc lists the same click path (organization menu, [hidden], Register a new app, name, website, redirect URIs, Register app). It says the client secret is shown only once.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Create the Composio auth config",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs a Typeform client ID from step 2.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 4,
+        "title": "Connect your own account",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs the auth config.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 5,
+        "title": "Use your auth config in your code",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs the auth config ID.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      }
+    ],
+    "tries": [
+      {
+        "kind": "create_by_code",
+        "target": "[hidden]/oauth/register",
+        "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+        "difference": "An app can be created by code, with no account.",
+        "proof": [
+          "s21"
+        ],
+        "reached": "opened",
+        "guide": "adds",
+        "whatHappened": "The provider created an app and returned a client ID."
+      },
+      {
+        "kind": "allow_page",
+        "target": "[hidden]/oauth/authorize?client_id=made-up-client-id-for-a-test",
+        "reached": "sign_in",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened the authorize address with the made-up client ID and the Composio redirect.",
+        "whatHappened": "It redirected to admin.typeform.com/login, a sign-in page, so no client error was shown.",
+        "difference": null,
+        "proof": [
+          "s3"
+        ]
+      },
+      {
+        "kind": "sign_up_page",
+        "target": "https://www.typeform.com/signup/",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Opened the sign-up page.",
+        "whatHappened": "It redirected to admin.typeform.com/signup, where anyone can sign up with Google, Microsoft or email. No sales contact is needed.",
+        "difference": null,
+        "proof": [
+          "s4",
+          "s5"
+        ]
+      },
+      {
+        "kind": "create_app_page",
+        "target": "https://www.typeform.com/developers/get-started/applications/",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Opened the developer docs page given as the console.",
+        "whatHappened": "It is a docs page, not a console. Apps are made inside the signed-in admin panel under [hidden].",
+        "difference": null,
+        "proof": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "signUp": {
+      "startUrl": "https://www.typeform.com/developers/get-started/applications/",
+      "outcome": "app_created",
+      "stop": null,
+      "label": "Sign-up refused, no account made",
+      "summary": "I checked the guide's pages without an account, then tried to sign up with email. Sign-up failed twice with \"Something went wrong. You might already have an account registered with this email\", and no email arrived, so I never reached [hidden]. The Typeform MCP route did work: the settings file lists a registration endpoint, and register_app got a client ID back with HTTP 201. The personal access token docs were read but needed an account.",
+      "emailsReceived": 0,
+      "emailLinksOpened": 0,
+      "finalUrl": "https://www.typeform.com/developers/get-started/personal-access-token/",
+      "costUsd": 0.15796079999999998,
+      "failure": null,
+      "appCreatedAt": "s18",
+      "agentOutcome": "blocked_by_site",
+      "calls": [
+        {
+          "id": "s1",
+          "startedAt": "2026-12-12T20:17:24.461Z",
+          "at": "2026-12-12T20:17:24.838Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Method \"Browser\" starts now: code gives it about 3 minutes.\nScreenshot of https://www.typeform.com/developers/get-started/applications/",
+          "screenshot": "s1.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s2",
+          "startedAt": "2026-12-12T20:17:26.432Z",
+          "at": "2026-12-12T20:17:32.719Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.typeform.com/developers/get-started/applications/",
+            "find": "Register",
+            "method": "steps"
+          },
+          "output": "Asked for: https://www.typeform.com/developers/get-started/applications/\nEnded at: https://www.typeform.com/developers/get-started/applications/\nHTTP status: 200\nTitle: Create applications that integrate with Typeform's APIs\nr Typeform admin panel.\n| clientSecret | Unique secret identifier for Typeform clients. Find in the Applications section of your Typeform admin panel.\n| redirectUri | URL where the application should redirect after users log in and grant access.\n| urlAuthorize | [hidden]/oauth/authorize\n| urlAccessToken | [hidden]/oauth/token\n\nFor more details, read on!\nYou need to register your application in your Typeform account for it work with the Typeform OAuth 2.0 mechanism. When you register your app, you'll receive the client_id and client_secret for your application, which are used during the OAuth 2.0 process to generate an access token. Here's a diagram of Typeform's OAuth 2.0 flow to illustrate how it works:\n\n[Image: Typeform's OAuth 2.0 authentication flow | ht\n---\ns section of your Typeform admin panel.\n| redirectUri | URL where the application should redirect after users log in and grant access.\n| urlAuthorize | [hidden]/oauth/authorize\n| urlAccessToken | [hidden]/oauth/token\n\nFor more details, read on!\nYou need to register your application in your Typeform account for it work with the Typeform OAuth 2.0 mechanism. When you register your app, you'll receive the client_id and client_secret for your application, which are used during the OAuth 2.0 process to generate an access token. Here's a diagram of Typeform's OAuth 2.0 flow to illustrate how it works:\n\n[Image: Typeform's OAuth 2.0 authentication flow | https://public-assets.typeform.com/public/devportal-apps/[hidden].png]\n\nAccess tokens are long [hidden]\n---\nc440513.\nNOTE: Anyone with the access token can read, update, and delete your app users' typeforms and data, so keep access and refresh tokens and client_id and client_secret codes safe ! Also, don't commit to source control with access or refresh tokens, or your client_id or client_secret in your code — use a placeholder like CLIENT_ID (or CLIENT_SECRET ) instead.\nLet's walk through the steps to register your application and start working with Typeform's APIs. Here's the code for the example we're using to illustrate the steps.\n1. Create an application in the Typeform admin panel\n\n- Log in to your account at Typeform .\n\n- In the upper-left corner, click icon drop-down menu next to your organization name.\n\n- Under Organization section, click [hidden] .\n\n- Click Register a new app .\n\n\n---\n through the steps to register your application and start working with Typeform's APIs. Here's the code for the example we're using to illustrate the steps.\n1. Create an application in the Typeform admin panel\n\n- Log in to your account at Typeform .\n\n- In the upper-left corner, click icon drop-down menu next to your organization name.\n\n- Under Organization section, click [hidden] .\n\n- Click Register a new app .\n\n- In the App Name field, type the name for your new app.\n\n- In the App website field, type the complete URL for your app's homepage.\n\n- In the Redirect URI(s) field, type the complete callback URL for your app.\n\n- Click Register app .\n\n2. Find your app's client_id and client_secret\n\nAfter you save your app, the app's client_secret will be shown only once. Make sure you copy i\n---\neform .\n\n- In the upper-left corner, click icon drop-down menu next to your organization name.\n\n- Under Organization section, click [hidden] .\n\n- Click Register a new app .\n\n- In the App Name field, type the name for your new app.\n\n- In the App website field, type the complete URL for your app's homepage.\n\n- In the Redirect URI(s) field, type the complete callback URL for your app.\n\n- Click Register app .\n\n2. Find your app's client_id and client_secret\n\nAfter you save your app, the app's client_secret will be shown only once. Make sure you copy it and store it somewhere ",
+          "screenshot": "s2.jpg",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s3",
+          "startedAt": "2026-12-12T20:17:32.734Z",
+          "at": "2026-12-12T20:17:40.650Z",
+          "tool": "navigate",
+          "input": {
+            "url": "[hidden]/oauth/authorize?client_id=made-up-client-id-for-a-test&[hidden]=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code&scope=forms:read",
+            "method": "steps"
+          },
+          "output": "Navigated to https://admin.typeform.com/login\nCode's verdict on this page: sign in.",
+          "screenshot": "s3.jpg",
+          "verdict": "sign_in",
+          "method": "Browser"
+        },
+        {
+          "id": "s4",
+          "startedAt": "2026-12-12T20:17:42.179Z",
+          "at": "2026-12-12T20:17:47.873Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://www.typeform.com/signup/",
+            "method": "steps"
+          },
+          "output": "Navigated to https://admin.typeform.com/signup\nCode's verdict on this page: opened.",
+          "screenshot": "s4.jpg",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s5",
+          "startedAt": "2026-12-12T20:17:48.822Z",
+          "at": "2026-12-12T20:17:48.832Z",
+          "tool": "read_page",
+          "input": {},
+          "output": "ref_1 button(button) \"Previous slide\"\nref_2 button(button) \"Stop auto play\"\nref_3 button(button) \"Go to item 1\"\nref_4 button(button) \"Current item\"\nref_5 button(button) \"Go to item 3\"\nref_6 button(button) \"Next slide\"\nref_7 button(button) \"English\"\nref_8 button(button) \"Log in\"\nref_9 a(link) \"\"\nref_10 button(button) \"Sign up with Google\"\nref_11 button(button) \"Sign up with Microsoft\"\nref_12 button(submit) \"Sign up with email\"\nref_13 a \", opens in a new tab\"\nref_14 button \"Cookie settings, Opens the preference center dialog\"\nref_15 button \"Accept all cookies\"",
+          "method": "Browser"
+        },
+        {
+          "id": "s6",
+          "startedAt": "2026-12-12T20:17:50.265Z",
+          "at": "2026-12-12T20:17:56.123Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_12"
+            },
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Method \"Sign up\" starts now: code gives it about 11 minutes.\nClicked.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 605
+          },
+          "stage": "sign up"
+        },
+        {
+          "id": "s7",
+          "startedAt": "2026-12-12T20:17:57.148Z",
+          "at": "2026-12-12T20:17:57.299Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://admin.typeform.com/signup-email",
+          "screenshot": "s7.jpg"
+        },
+        {
+          "id": "s8",
+          "startedAt": "2026-12-12T20:17:58.818Z",
+          "at": "2026-12-12T20:18:04.774Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                960,
+                384
+              ]
+            },
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 384
+          }
+        },
+        {
+          "id": "s9",
+          "startedAt": "2026-12-12T20:18:04.873Z",
+          "at": "2026-12-12T20:18:11.401Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s9.jpg",
+          "stage": "sign up"
+        },
+        {
+          "id": "s10",
+          "startedAt": "2026-12-12T20:18:11.480Z",
+          "at": "2026-12-12T20:18:17.231Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                940,
+                443
+              ]
+            },
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s10.jpg",
+          "after": "s10-after.jpg",
+          "point": {
+            "x": 940,
+            "y": 443
+          }
+        },
+        {
+          "id": "s11",
+          "startedAt": "2026-12-12T20:18:17.247Z",
+          "at": "2026-12-12T20:18:22.905Z",
+          "tool": "type",
+          "input": {
+            "text": "{{PASSWORD}}",
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s11.jpg",
+          "stage": "sign up"
+        },
+        {
+          "id": "s12",
+          "startedAt": "2026-12-12T20:18:22.922Z",
+          "at": "2026-12-12T20:18:28.678Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                770,
+                498
+              ]
+            },
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s12.jpg",
+          "after": "s12-after.jpg",
+          "point": {
+            "x": 770,
+            "y": 498
+          },
+          "stage": "sign up"
+        },
+        {
+          "id": "s13",
+          "startedAt": "2026-12-12T20:18:28.699Z",
+          "at": "2026-12-12T20:18:34.474Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                960,
+                614
+              ]
+            },
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s13.jpg",
+          "after": "s13-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 614
+          },
+          "stage": "sign up"
+        },
+        {
+          "id": "s14",
+          "startedAt": "2026-12-12T20:18:35.429Z",
+          "at": "2026-12-12T20:18:35.626Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://admin.typeform.com/signup-email",
+          "screenshot": "s14.jpg"
+        },
+        {
+          "id": "s15",
+          "startedAt": "2026-12-12T20:18:37.039Z",
+          "at": "2026-12-12T20:18:37.478Z",
+          "tool": "check_inbox",
+          "input": {},
+          "output": "No email yet."
+        },
+        {
+          "id": "s16",
+          "startedAt": "2026-12-12T20:18:38.875Z",
+          "at": "2026-12-12T20:18:44.627Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                960,
+                669
+              ]
+            },
+            "stage": "sign up",
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s16.jpg",
+          "after": "s16-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 669
+          }
+        },
+        {
+          "id": "s17",
+          "startedAt": "2026-12-12T20:18:45.623Z",
+          "at": "2026-12-12T20:18:45.768Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://admin.typeform.com/signup-email",
+          "screenshot": "s17.jpg"
+        },
+        {
+          "id": "s18",
+          "startedAt": "2026-12-12T20:18:47.574Z",
+          "at": "2026-12-12T20:18:53.235Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+            "method": "Typeform MCP connector"
+          },
+          "output": "Method \"Typeform MCP connector\" starts now: code gives it about 8 minutes.\nAsked for: https://www.typeform.com/developers/mcp/build-a-connector/\nEnded at: https://www.typeform.com/developers/mcp/build-a-connector/\nHTTP status: 200\nTitle: Build an MCP connector\nDevelopers Search Ctrl K\n\n- Documentation\n\n- Community\n\n- Troubleshooting\n\n- Changelog\n\n- Get Involved\n\n- Support\n\nLogin\nSign up\n\n×\nLogin\nSign up\n\nGet Started Guides\n\n- Run in Postman\n\n- Applications\n\n- Login button script\n\n- OAuth 2.0 scopes\n\n- Personal access token\n\n- EU Responses Data Center\n\n- Get hands-on\n\n- Data portability\n\nMCP Server Guides\n\n- Build an MCP connector\n\n- Core concepts\n\n- Supported tools\n\n- Plans and feature access\n\n- Testing\n\n- Submit feedback\n\nCreate API Guides\n\n- Walkthroughs\n\n- Translations\n\n- URL Parameters\n\n- Logic Jumps\n\n- Image sizes\n\n- Score and price\n\n- Recall Information\n\n- Workspaces\n\nReference\n\n- Retrieve account workspaces\n\n- Create account workspace\n\n- Retrieve workspaces\n\n- Create workspace\n\n- Delete workspace\n\n- Retrieve workspace\n\n- Update workspace\n\n- Retrieve forms\n\n- Create form\n\n- Delete form\n\n- Retrieve form\n\n- Update form (patch)\n\n- Update form\n\n- Retrieve custom form messages\n\n- Update custom messages\n\n- Retrieve translation payload\n\n- Retrieve translation statuses\n\n- Delete form translation\n\n- Retrieve form translation\n\n- Update form translation\n\n- Auto-translate form\n\n- Retrieve images collection\n\n- Create image\n\n- Delete image\n\n- Retrieve image\n\n- Retrieve background by size\n\n- Retrieve choice image by size\n\n- Retrieve image by size\n\n- Upload a video file\n\n- Batch fetch videos with clip configurations\n\n- Retrieve themes\n\n- Create theme\n\n- Delete theme\n\n- Retrieve theme\n\n- Update theme (partial update)\n\n- Update theme (whole definition)\n\nResponses API Guides\n\n- Walkthroughs\n\n- JSON response explanation\n\n- Right To Be Forgotten (RTBF)\n\n- RTBF custom script\n\nReference\n\n- Delete responses\n\n- Retrieve responses\n\n- Search responses using advanced filters\n\n- Download all files uploaded by respondents for a form\n\n- Get a file from a response\n\n- Get [hidden]io master file (download)\n\n- Request [hidden]io master file generation\n\n- Get video master file (download)\n\n- Request video master file generation\n\nWebhooks API Guides\n\n- Walkthroughs\n\n- Example webhook payload\n\n- Secure your webhooks\n\nReference\n\n- Retrieve webhooks\n\n- Delete webhook\n\n- Retrieve single webhook\n\n- Create or update webhook\n\nEmbed Guides\n\n-\n\n- Vanilla Embed Library\n\n- -- Inline embed\n\n- -- Modal embeds\n\n- -- Configuration\n\n- -- Hidden Fields\n\n- -- Callbacks\n\n- React Embed Library\n\n- Contributing\n\n- Mobile apps\n\n- Custom embeds\n\nBuild an MCP connector\nConnectors use Client ID Metadata Documents (CIMD) to register with the Typeform authorization server. You host a small JSON file at an HTTPS URL you control, and that URL becomes your client_id . No allowlist request, no dynamic registration call — the authorization server fetches your document and trusts it.\nYour client doesn't support CIMD yet? CIMD is the recommended way to connect, but we know not every MCP client supports it. If yours doesn't, we may exceptionally add you to our Dynamic Client Registration (DCR) allowlist. Submit your request here and we'll get back to you.\n\n💡 Just want to use Typeform from an AI client yourself? You don't need these docs — see the Help Center links on the overview .\n\nStep 1: Host a client metadata document\n\nCreate a JSON file and serve it at a stable, publicly reachable HTTPS URL. Example:\n{\n\"client_id\" : \"https://[hidden]/oauth/client-metadata.json\" ,\n\"client_name\" : \"Acme Connector\" ,\n\"[hidden]s\" : [\n\"https://[hidden]/oauth/callback\" ,\n\"http://[hidden]:8080/oauth/callback\"\n] ,\n\"token_endpoint_auth_method\" : \"none\"\n}\nCopy\n\nThe URL you serve the document from and the client_id value inside it [hidden] — including scheme, host, and path.\nDocument requirements\n| Field | Requirement\n| client_id | The exact HTTPS URL the document is served from. Must have a non-empty path (not jus",
+          "screenshot": "s18.jpg",
+          "verdict": "opened",
+          "key": "App registered",
+          "method": "Typeform MCP connector"
+        },
+        {
+          "id": "s19",
+          "startedAt": "2026-12-12T20:18:53.246Z",
+          "at": "2026-12-12T20:18:54.423Z",
+          "tool": "open_address",
+          "input": {
+            "url": "[hidden]/.well-known/oauth-authorization-server",
+            "method": "Typeform MCP connector"
+          },
+          "output": "Asked for: [hidden]/.well-known/oauth-authorization-server\nEnded at: [hidden]/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"[hidden]\",\"authorization_endpoint\":\"[hidden]/oauth/authorize\",\"token_endpoint\":\"[hidden]/oauth/token\",\"registration_endpoint\":\"[hidden]/oauth/register\",\"jwks_uri\":\"[hidden]/.well-known/jwks.json\",\"scopes_supported\":[\"offline_access\",\"accounts:read\",\"automations:read\",\"automations:write\",\"contacts:read\",\"contacts:write\",\"forms:read\",\"forms:write\",\"pages:read\",\"pages:write\",\"images:read\",\"images:write\",\"insights:read\",\"packages:read\",\"subscriptions:read\",\"themes:read\",\"themes:write\",\"responses:read\",\"responses:write\",\"webhooks:read\",\"webhooks:write\",\"workspaces:read\",\"workspaces:write\",\"studies:read\",\"sessions:read\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"[hidden]\"],\"code_challenge_methods_supported\":[\"S256\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_post\",\"client_secret_basic\",\"none\",\"private_key_jwt\"],\"token_endpoint_auth_signing_alg_values_supported\":[\"RS256\"],\"client_id_metadata_document_supported\":true}\n\nCode's verdict on this page: opened.",
+          "verdict": "opened",
+          "method": "Typeform MCP connector"
+        },
+        {
+          "id": "s20",
+          "startedAt": "2026-12-12T20:18:54.437Z",
+          "at": "2026-12-12T20:18:59.210Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.typeform.com/developers/get-started/personal-access-token/",
+            "method": "Personal access token"
+          },
+          "output": "Method \"Personal access token\" starts now: code gives it about 17 minutes.\nAsked for: https://www.typeform.com/developers/get-started/personal-access-token/\nEnded at: https://www.typeform.com/developers/get-started/personal-access-token/\nHTTP status: 200\nTitle: Personal access token\nDevelopers Search Ctrl K\n\n- Documentation\n\n- Community\n\n- Troubleshooting\n\n- Changelog\n\n- Get Involved\n\n- Support\n\nLogin\nSign up\n\n×\nLogin\nSign up\n\nGet Started Guides\n\n- Run in Postman\n\n- Applications\n\n- Login button script\n\n- OAuth 2.0 scopes\n\n- Personal access token\n\n- EU Responses Data Center\n\n- Get hands-on\n\n- Data portability\n\nMCP Server Guides\n\n- Build an MCP connector\n\n- Core concepts\n\n- Supported tools\n\n- Plans and feature access\n\n- Testing\n\n- Submit feedback\n\nCreate API Guides\n\n- Walkthroughs\n\n- Translations\n\n- URL Parameters\n\n- Logic Jumps\n\n- Image sizes\n\n- Score and price\n\n- Recall Information\n\n- Workspaces\n\nReference\n\n- Retrieve account workspaces\n\n- Create account workspace\n\n- Retrieve workspaces\n\n- Create workspace\n\n- Delete workspace\n\n- Retrieve workspace\n\n- Update workspace\n\n- Retrieve forms\n\n- Create form\n\n- Delete form\n\n- Retrieve form\n\n- Update form (patch)\n\n- Update form\n\n- Retrieve custom form messages\n\n- Update custom messages\n\n- Retrieve translation payload\n\n- Retrieve translation statuses\n\n- Delete form translation\n\n- Retrieve form translation\n\n- Update form translation\n\n- Auto-translate form\n\n- Retrieve images collection\n\n- Create image\n\n- Delete image\n\n- Retrieve image\n\n- Retrieve background by size\n\n- Retrieve choice image by size\n\n- Retrieve image by size\n\n- Upload a video file\n\n- Batch fetch videos with clip configurations\n\n- Retrieve themes\n\n- Create theme\n\n- Delete theme\n\n- Retrieve theme\n\n- Update theme (partial update)\n\n- Update theme (whole definition)\n\nResponses API Guides\n\n- Walkthroughs\n\n- JSON response explanation\n\n- Right To Be Forgotten (RTBF)\n\n- RTBF custom script\n\nReference\n\n- Delete responses\n\n- Retrieve responses\n\n- Search responses using advanced filters\n\n- Download all files uploaded by respondents for a form\n\n- Get a file from a response\n\n- Get [hidden]io master file (download)\n\n- Request [hidden]io master file generation\n\n- Get video master file (download)\n\n- Request video master file generation\n\nWebhooks API Guides\n\n- Walkthroughs\n\n- Example webhook payload\n\n- Secure your webhooks\n\nReference\n\n- Retrieve webhooks\n\n- Delete webhook\n\n- Retrieve single webhook\n\n- Create or update webhook\n\nEmbed Guides\n\n-\n\n- Vanilla Embed Library\n\n- -- Inline embed\n\n- -- Modal embeds\n\n- -- Configuration\n\n- -- Hidden Fields\n\n- -- Callbacks\n\n- React Embed Library\n\n- Contributing\n\n- Mobile apps\n\n- Custom embeds\n\nPersonal access token for Typeform's APIs\nTo use the Typeform Create, Responses, and Webhooks APIs, you need to pass your personal access token in the Authorization header of your requests. Our Embed SDK doesn't require an access token.\nAccess tokens are long [hidden]s of random characters that look something like this: [hidden] . Your access token is unique to you. We use it to identify you and make sure that only you can access your typeforms and results.\nTo use our APIs, you need a Typeform account — if you don't have one, head to www.typeform.com to register before you get started here.\nNOTE: Anyone with your personal access token can read, update, and delete your typeforms and data, so keep access tokens and your client_id and client_secret codes safe ! Also, don't commit to source control with your access token, client_id , or client_secret in your code — use a placeholder like ACCESS_TOKEN instead.\nTo use the Create and Responses APIs or set up a webhook (for example, with cURL or Postman), you need a personal access token. You must pass a valid personal access token in the Authorization header of every request.\nYou can generate personal access tokens in your Typeform account. Here's how:\n\n- Log in to your account at Typeform .\n\n- In the upper-left corner, in the drop-down menu next to your username, click Acco",
+          "screenshot": "s20.jpg",
+          "verdict": "opened",
+          "key": "Account created",
+          "method": "Personal access token"
+        },
+        {
+          "id": "s21",
+          "startedAt": "2026-12-12T20:19:00.820Z",
+          "at": "2026-12-12T20:19:00.828Z",
+          "tool": "register_app",
+          "input": {
+            "address": "[hidden]/oauth/register",
+            "method": "Typeform MCP connector"
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden).",
+          "method": "Typeform MCP connector"
+        }
+      ],
+      "stoppedAtStep": null
+    },
+    "methodResults": [
+      {
+        "name": "main",
+        "reason": "Sign-up with the given email showed 'Something went wrong. You might already have an account registered with this email' twice, and the inbox stayed empty. [hidden] was never reached.",
+        "status": "blocked",
+        "extras": [],
+        "proof": [
+          "s14",
+          "s17",
+          "s15"
+        ]
+      },
+      {
+        "name": "Typeform MCP connector",
+        "reason": "The settings file lists a registration_endpoint and client_id_metadata_document_supported: true. register_app at [hidden]/oauth/register returned HTTP 201 with a client ID, so open dynamic registration worked. The CIMD docs also need no allowlist.",
+        "status": "worked",
+        "extras": [
+          {
+            "label": "Registration route",
+            "type": "text",
+            "value": "Dynamic registration at /oauth/register gave a client ID with no account (HTTP 201)"
+          },
+          {
+            "label": "CIMD",
+            "type": "text",
+            "value": "Documented: host a JSON file at an HTTPS URL, PKCE required, no client secret, no allowlist"
+          },
+          {
+            "label": "Settings file",
+            "type": "link",
+            "value": "[hidden]/.well-known/oauth-authorization-server"
+          }
+        ],
+        "proof": [
+          "s18",
+          "s19",
+          "s21"
+        ]
+      },
+      {
+        "name": "Personal access token",
+        "reason": "It needs a signed-in account, and sign-up was refused. The docs describe it as generated under Account, Personal tokens, and unique to the owner.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s20"
+        ]
+      }
+    ],
+    "stoppedAtStep": 3,
+    "problems": [
+      {
+        "where": "step 1",
+        "what": "Says it opened, but code saw s3: sign_in."
+      }
+    ],
+    "videos": [
+      {
+        "method": "Sign up",
+        "file": "video-signup.mp4",
+        "durationMs": 49500,
+        "bytes": 78782,
+        "moments": []
+      },
+      {
+        "method": "Typeform MCP connector",
+        "file": "video-typeformmcpconnector.mp4",
+        "durationMs": 3000,
+        "bytes": 39618,
+        "moments": [
+          {
+            "callId": "s18",
+            "key": "App registered",
+            "atMs": 0,
+            "step": 2
+          }
+        ]
+      },
+      {
+        "method": "Personal access token",
+        "file": "video-personalaccesstoken.mp4",
+        "durationMs": 1500,
+        "bytes": 33563,
+        "moments": [
+          {
+            "callId": "s20",
+            "key": "Account created",
+            "atMs": 0,
+            "step": 1
+          }
+        ]
+      },
+      {
+        "method": "Browser",
+        "file": "video-browser.mp4",
+        "durationMs": 24500,
+        "bytes": 117314,
+        "moments": []
+      }
+    ],
+    "stages": [
+      {
+        "name": "sign up",
+        "step": null,
+        "callIds": [
+          "s6",
+          "s9",
+          "s11",
+          "s12",
+          "s13"
+        ],
+        "screenshot": "s13-after.jpg",
+        "method": "Sign up",
+        "atMs": 37000
+      }
+    ]
+  }
+}

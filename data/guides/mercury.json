@@ -1,0 +1,3176 @@
+{
+  "schemaVersion": 1,
+  "slug": "mercury",
+  "input": "Mercury",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "Mercury is a real business bank with public API docs describing an approval-only OAuth2 integration process."
+  },
+  "answerWeak": {
+    "securityAssessment": "Claim 8 only says a security assessment is not among the items listed for the request form, which is absence-based and does not cover the review itself.",
+    "paidAudit": "Claim 9 only says a paid audit is not among the form's listed items, and claim 16 notes no fee was found, so the evidence is absence-based.",
+    "businessVerification": "Claim 10 says business verification is not among the form's items, an absence-based statement about the form rather than the review.",
+    "demoVideoRequired": "Claim 13 only says a demo video is not among the form's listed items, which is absence-based evidence."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-12T19:57:58.470Z",
+  "runId": "mercury-mxku0hkd",
+  "provider": {
+    "name": "Mercury",
+    "website": "https://mercury.com",
+    "developerDocsUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+    "developerConsoleUrl": null
+  },
+  "summary": "Mercury does not let you register an OAuth app yourself: you submit a request form, wait for approval of unpublished length, and Mercury then creates the client and sends you the credentials.",
+  "overview": {
+    "howItWorks": "You cannot create the OAuth app yourself: you submit a request form and Mercury creates the client and sends you its credentials once it approves.[[1]][[12]][[13]]",
+    "surprises": "This OAuth flow is for companies building integrations for Mercury customers, so even testing needs Mercury's approval first.[[2]][[14]]",
+    "decideFirst": "Decide how you will describe your product and your use of the API in the form, because Mercury approves based on security, use case fit and regulatory considerations.[[3]][[15]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 Authorization Code grant, with or without PKCE. Refresh tokens need the offline_access scope. Access tokens are short-lived. Access is by Mercury's approval only.",
+    "claim": {
+      "text": "Mercury's OAuth2 implementation supports the Authorization Code grant and the Authorization Code flow with PKCE.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Mercury's OAuth2 implementation supports the Authorization Code Grant Type and Authorization Code Flow with Proof Key for Code Exchange (PKCE)",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...als Once your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox . OAuth2 Authorization Flow Mercury's OAuth2 implementation supports the Authorization Code Grant Type and Authorization Code Flow with Proof Key for Code Exchange (PKCE) . Authorizing users through OAuth2 involves four high-level steps: - Your app redirects users to Mercury to verify their identity and authorize the request. - Mercury redirects users back to your...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states exactly both supported grant and flow.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    "endpointClaims": []
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "no",
+      "claim": {
+        "text": "OAuth access to Mercury's API requires prior approval, requested by submitting a form.",
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+        "endpointUrl": null,
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Prior approval via a form is stated, but the page does not say a developer 'cannot create the app alone'; it only implies Mercury creates the client after approval.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        },
+        "originalText": "A developer cannot create the OAuth app alone: access requires prior approval through a form.",
+        "correctionReason": "Prior approval via a form is stated, but the page does not say a developer 'cannot create the app alone'; it only implies Mercury creates the client after approval.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c2s1",
+            "text": "A developer cannot create the OAuth app alone.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:57:15.584Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "no",
+      "claim": {
+        "text": "OAuth access needs Mercury's prior approval, so even your own account cannot connect through OAuth until Mercury acts.",
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "If you want to connect your own Mercury account, follow the Getting Started guide instead."
+        }
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No published user or install cap was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "yes",
+      "claim": {
+        "text": "OAuth access to the API needs Mercury's prior approval, so no one can connect through OAuth before it.",
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states OAuth access requires prior approval, so no OAuth use before it follows.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        }
+      }
+    },
+    "optionalListingReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No optional listing with its own review was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "securityAssessment": {
+      "answer": "no",
+      "claim": {
+        "text": "A security assessment or questionnaire is not among the items the provider lists for the request form.",
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "Your company name and website ... Company address ... A short description of your company ... Details about the product you plan to integrate with Mercury ... How you plan to use Mercury’s API",
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...cury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security,...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote lists the full set of form items, and none is a security assessment or questionnaire.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        }
+      }
+    },
+    "paidAudit": {
+      "answer": "no",
+      "claim": {
+        "text": "A paid audit is not among the items the provider lists for the request form.",
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "Your company name and website ... Company address ... A short description of your company ... Details about the product you plan to integrate with Mercury ... How you plan to use Mercury’s API",
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...cury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security,...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The full form list contains no paid audit.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        }
+      }
+    },
+    "businessVerification": {
+      "answer": "no",
+      "claim": {
+        "text": "Business verification is not among the items the form asks for.",
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "Your company name and website ... Company address ... A short description of your company ... Details about the product you plan to integrate with Mercury ... How you plan to use Mercury’s API",
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...cury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security,...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Form list omits business verification, but the claim says only four items while the list also has product details and API use description.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        },
+        "originalText": "Business verification is not among the items the provider lists; the form asks only for company name, website, address and description.",
+        "correctionReason": "Form list omits business verification, but the claim says only four items while the list also has product details and API use description.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c9s1",
+            "text": "The form asks only for company name, website, address and description.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:57:15.584Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "yes",
+      "claim": {
+        "text": "After approval, Mercury asks for links to your app's terms of service, privacy policy and logo.",
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "Links to your app’s terms of service, privacy policy, and logo ... Your GPG public key so we can securely send client credentials",
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...ntegration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client - Redirect URIs for development or testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox . OAuth2 Authorization Flow Mer...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote lists links to terms of service, privacy policy and logo as items to provide if approved.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "If your integration is approved, please be prepared to provide technical set up information:"
+        }
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A demo video is not among the items the provider lists for the request form.",
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "Your company name and website ... Company address ... A short description of your company ... Details about the product you plan to integrate with Mercury ... How you plan to use Mercury’s API",
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...cury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security,...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The full form list contains no demo video.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        }
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No Mercury page on customer admin approval of third-party apps was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "The docs do not say whether a partner agreement is required; someone from Mercury's team follows up after the form.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No fee for OAuth access was found, and no page says whether a paid plan is needed to serve real customers.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "Only you, with the sandbox test client Mercury sends after it approves your request.",
+      "entryRequirements": [
+        "Mercury approves your request form",
+        "Mercury sends your client credentials and test client credentials"
+      ],
+      "claims": [
+        {
+          "text": "Mercury shares the client ID, client secret and test client credentials for its sandbox once the client is created.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox . OAuth2 Authorization Flow Mercury's OAuth2 implementation supports the Authorization Code Grant Type and Authorization Code Flow with Proof Key for Code Exchange (PKCE) . Authorizing users throu...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly what Mercury shares once the client is created.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "No separate beta stage or user cap is published.",
+      "entryRequirements": [],
+      "claims": []
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Mercury customers who authorize your app, using your production client.",
+      "entryRequirements": [
+        "A production redirect URI registered with Mercury",
+        "Links to your terms of service, privacy policy and logo"
+      ],
+      "claims": [
+        {
+          "text": "Mercury asks for the production client's redirect URI after approval.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "The redirect URI for your production client",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ty, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client - Redirect URIs for development or testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote and the text beside it on the page state the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+            "quote": "If your integration is approved, please be prepared to provide technical set up information:"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 4,
+          "max": 8,
+          "unit": "hours"
+        },
+        "basis": "Estimate: about an hour for the form and setup details, the rest to build and test the OAuth flow in your own code."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "own_account",
+          "range": null,
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Mercury gives no fixed approval time; approval timelines vary depending on integration complexity.",
+            "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+            "quote": "Approval timelines vary depending on integration complexity",
+            "endpointUrl": null,
+            "id": "c17",
+            "evidence": {
+              "checkedAt": "2026-12-12T19:56:25.505Z",
+              "excerpt": "...r company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepa...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "Quote says timelines vary with complexity; that no fixed time is given follows, though the quote omits other factors.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T19:56:25.648Z"
+            },
+            "originalText": "Mercury gives no fixed approval time; timelines vary with integration complexity.",
+            "correctionReason": "Quote says timelines vary with complexity; that no fixed time is given follows, though the quote omits other factors.",
+            "correctionKind": "split",
+            "splitOff": []
+          }
+        }
+      ]
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 5,
+          "max": 10,
+          "unit": "hours"
+        },
+        "basis": "Estimate: the own-account work plus swapping in production credentials."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": null,
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Mercury gives no fixed approval time; approval timelines vary depending on integration complexity.",
+            "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+            "quote": "Approval timelines vary depending on integration complexity",
+            "endpointUrl": null,
+            "id": "c18",
+            "evidence": {
+              "checkedAt": "2026-12-12T19:56:25.505Z",
+              "excerpt": "...r company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepa...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "Quote says timelines vary with complexity; that no fixed time is given follows, though the quote omits other factors.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T19:56:25.648Z"
+            },
+            "originalText": "Mercury gives no fixed approval time; timelines vary with integration complexity.",
+            "correctionReason": "Quote says timelines vary with complexity; that no fixed time is given follows, though the quote omits other factors.",
+            "correctionKind": "split",
+            "splitOff": []
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Submit the OAuth access request form",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [Integrations with OAuth2](https://docs.mercury.com/docs/integrations-with-oauth2).",
+          "paste": null
+        },
+        {
+          "text": "Under **Requesting Access**, open the access request form linked from that page; its own address was not found.",
+          "paste": null
+        },
+        {
+          "text": "Enter your company name and website, and your company address.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Enter a short description of your company.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Describe the product you plan to integrate with Mercury and how you plan to use Mercury's API.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Submit the form.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the form is submitted and you wait for Mercury's team to reply.",
+      "role": "create_app",
+      "url": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Gather your company details and decide how to describe your product and its use of Mercury's API."
+        },
+        {
+          "text": "Open the request form linked from Mercury's OAuth guide and fill it in."
+        },
+        {
+          "text": "Submit it."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "30 to 60 minutes",
+      "time": {
+        "min": 30,
+        "max": 60,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": {
+        "label": "Use case description",
+        "text": "We build [product], which [what it does] for businesses that bank with Mercury. With each customer's consent, our app reads their account and transaction data through the Mercury API to [purpose]. We request only the read scope, plus offline_access so the connection continues without asking the customer to sign in again. Our terms of service, privacy policy and logo are available on request."
+      },
+      "claims": [
+        {
+          "text": "The form asks for company name, website, address, company description, product details and how you plan to use the API.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "Your company name and website ... Company address ... A short description of your company ... Details about the product you plan to integrate with Mercury ... How you plan to use Mercury’s API",
+          "endpointUrl": null,
+          "id": "c26",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...cury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security,...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote lists all items: name and website, address, description, product details, API use. Matches the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Wait for Mercury's decision",
+      "stage": "build",
+      "owner": "provider",
+      "details": "",
+      "clicks": [],
+      "why": null,
+      "finishedWhen": "someone from Mercury's team replies with next steps or approval.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Wait for Mercury's team to review your request and reply."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "No published time",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Someone from Mercury's team gets back after submission; timelines vary with integration complexity.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "Approval timelines vary depending on integration complexity",
+          "endpointUrl": null,
+          "id": "c27",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...r company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepa...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote and the text beside it on the page state the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+            "quote": "After submission, someone from our team will get back to you with potential next steps."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Send Mercury your technical setup information",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Generate a GPG key pair if you do not have one, and keep the private key secret.",
+          "paste": null
+        },
+        {
+          "text": "Send Mercury the callback URL of your own app as the redirect URI for your production client.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Send any redirect URIs for development or testing environments.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Send links to your app's terms of service, privacy policy and logo.[[2]]",
+          "paste": null
+        },
+        {
+          "text": "Send your GPG public key.[[2]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "Mercury has your redirect URIs, links and GPG public key.",
+      "role": null,
+      "url": null,
+      "commonMistake": "Sending a redirect URI that differs from your app's real callback URL, which breaks the flow later.",
+      "actions": [
+        {
+          "text": "Provide the technical setup details Mercury asks for after approval."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "30 to 60 minutes",
+      "time": {
+        "min": 30,
+        "max": 60,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Mercury asks for the production redirect URI and any development or testing redirect URIs.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "The redirect URI for your production client ... Redirect URIs for development or testing environments (if any)",
+          "endpointUrl": null,
+          "id": "c28",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ty, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client - Redirect URIs for development or testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your cl...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote lists production redirect URI and dev/test redirect URIs, matching the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Mercury asks for links to terms of service, privacy policy and logo, and a GPG public key.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "Links to your app’s terms of service, privacy policy, and logo ... Your GPG public key so we can securely send client credentials",
+          "endpointUrl": null,
+          "id": "c29",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ntegration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client - Redirect URIs for development or testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox . OAuth2 Authorization Flow Mer...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote lists links to terms, privacy policy, logo and GPG public key as claimed.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Receive your client credentials",
+      "stage": "build",
+      "owner": "provider",
+      "details": "",
+      "clicks": [],
+      "why": null,
+      "finishedWhen": "Mercury has sent your client ID, client secret and the sandbox test client credentials.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Wait for Mercury to create your OAuth2 client and securely share the credentials."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "No published time",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Mercury shares the client ID, client secret and test client credentials for its sandbox once the client is created.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox . OAuth2 Authorization Flow Mercury's OAuth2 implementation supports the Authorization Code Grant Type and Authorization Code Flow with Proof Key for Code Exchange (PKCE) . Authorizing users throu...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly what Mercury shares once the client is created.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Build the OAuth flow in your own code",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Decrypt the credentials with your GPG private key and store the client ID and client secret in your app's secure configuration.",
+          "paste": null
+        },
+        {
+          "text": "Redirect the user's browser to Mercury's authorize URL.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this authorize URL:",
+          "paste": "https://oauth2.mercury.com/oauth2/auth"
+        },
+        {
+          "text": "Add the query parameters `client_id`, `redirect_url`, `scope` and `state`.[[2]]",
+          "paste": null
+        },
+        {
+          "text": "Set `redirect_url` to the callback URL you registered, since it must match the registered client URL.[[2]]",
+          "paste": null
+        },
+        {
+          "text": "Set `state` to a random value of at least eight characters, store it, and check it when Mercury sends the user back.[[2]][[6]]",
+          "paste": null
+        },
+        {
+          "text": "Paste these scopes, separated by a space, into the `scope` parameter:",
+          "paste": "read offline_access"
+        },
+        {
+          "text": "Add `offline_access` only if you need refresh tokens.[[3]]",
+          "paste": null
+        },
+        {
+          "text": "If you use PKCE, store a random code verifier and send the base64 SHA256 hash of it as `code_challenge`.[[4]]",
+          "paste": null
+        },
+        {
+          "text": "After the user allows access, exchange the returned code at Mercury's token URL, as described under **Obtain the tokens** in the docs menu.[[5]][[7]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this token URL:",
+          "paste": "https://oauth2.mercury.com/oauth2/token"
+        }
+      ],
+      "why": "Composio cannot connect Mercury, so your own code runs the OAuth flow.",
+      "finishedWhen": "your app redirects to Mercury's consent screen and can exchange the returned code for tokens.",
+      "role": null,
+      "url": "https://docs.mercury.com/docs/start-oauth2-flow",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Send users to the authorize URL with your client ID, redirect URL, scopes and state."
+        },
+        {
+          "text": "Exchange the returned code at the token URL and store the tokens."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "3 to 6 hours",
+      "time": {
+        "min": 3,
+        "max": 6,
+        "unit": "hours"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Mercury's public OAuth server metadata lists https://oauth2.mercury.com/oauth2/auth as the authorize URL.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": "https://oauth2.mercury.com/.well-known/oauth-authorization-server",
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": null,
+            "endpoint": {
+              "url": "https://oauth2.mercury.com/.well-known/oauth-authorization-server",
+              "status": 200,
+              "contentType": "application/json; charset=utf-8",
+              "bodyExcerpt": "{\"issuer\":\"https://oauth2.mercury.com/\",\"authorization_endpoint\":\"https://oauth2.mercury.com/oauth2/auth\",\"device_authorization_endpoint\":\"https://oauth2.mercury.com/oauth2/device/auth\",\"token_endpoint\":\"https://oauth2.mercury.com/oauth2/token\",\"jwks_uri\":\"https://oauth2.mercury.com/.well-known/jwks.json\",\"subject_types_supported\":[\"public\",\"pairwise\"],\"response_types_supported\":[\"code\",\"code id_token\",\"id_token\",\"token id_token\",\"token\",\"token id_token code\"],\"claims_supported\":[\"sub\",\"email\",\"username\"],\"grant_types_supported\":[\"authorization_code\",\"implicit\",\"client_credentials\",\"refresh_to",
+              "error": null,
+              "checkedAt": "2026-12-12T19:54:13.636Z"
+            },
+            "note": "GET returned HTTP 200.",
+            "label": "endpoint_checked",
+            "reason": "endpoint_response"
+          },
+          "check": null
+        },
+        {
+          "text": "The authorization URL takes client_id, redirect_url, scope and state; redirect_url should match the registered client URL and state should be at least eight characters.",
+          "sourceUrl": "https://docs.mercury.com/docs/start-oauth2-flow",
+          "quote": "client_id - uniquely identifies your client. ... state - random value that should be at least eight characters long.",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The page was readable, but the quote was not found on it word for word.",
+            "label": "source_cited",
+            "reason": "quote_not_found"
+          },
+          "check": null
+        },
+        {
+          "text": "offline_access is required for refresh tokens.",
+          "sourceUrl": "https://docs.mercury.com/docs/start-oauth2-flow",
+          "quote": "\"offline_access\", required for refresh tokens.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ast eight characters long. The scope parameter contains a space-separated list of scopes that your client requests. Mercury supports two scopes: - \"read\", access the accounts and transactions. - \"offline_access\", required for refresh tokens. Note: An access token has a short lifespan. A refresh token lets a client request a new access token without any user interaction. Add this scope if a client needs to maintain continuous access to t...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "not_supported",
+            "reason": "The passage is empty, so there is nothing to confirm the quote on this page.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "With PKCE, the base64 SHA256 hash of the stored random string is the code_challenge value.",
+          "sourceUrl": "https://docs.mercury.com/docs/start-oauth2-flow",
+          "quote": "Calculate its SHA256 hash and convert it to base64. This is the value of the code_challenge query parameter.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...client has PKCE, do the following as well: - Generate a cryptographic random string that satisfies these requirements and store it. It's going to be used as code_verifier when obtaining a token. - Calculate its SHA256 hash and convert it to base64. This is the value of the code_challenge query parameter. Updated about 1 year ago Integrations with OAuth2 Obtain the tokens",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the SHA256 hash converted to base64 is the code_challenge value, of the stored random string.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Mercury's public OAuth server metadata lists https://oauth2.mercury.com/oauth2/token as the token URL.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": "https://oauth2.mercury.com/.well-known/oauth-authorization-server",
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": null,
+            "endpoint": {
+              "url": "https://oauth2.mercury.com/.well-known/oauth-authorization-server",
+              "status": 200,
+              "contentType": "application/json; charset=utf-8",
+              "bodyExcerpt": "{\"issuer\":\"https://oauth2.mercury.com/\",\"authorization_endpoint\":\"https://oauth2.mercury.com/oauth2/auth\",\"device_authorization_endpoint\":\"https://oauth2.mercury.com/oauth2/device/auth\",\"token_endpoint\":\"https://oauth2.mercury.com/oauth2/token\",\"jwks_uri\":\"https://oauth2.mercury.com/.well-known/jwks.json\",\"subject_types_supported\":[\"public\",\"pairwise\"],\"response_types_supported\":[\"code\",\"code id_token\",\"id_token\",\"token id_token\",\"token\",\"token id_token code\"],\"claims_supported\":[\"sub\",\"email\",\"username\"],\"grant_types_supported\":[\"authorization_code\",\"implicit\",\"client_credentials\",\"refresh_to",
+              "error": null,
+              "checkedAt": "2026-12-12T19:54:13.636Z"
+            },
+            "note": "GET returned HTTP 200.",
+            "label": "endpoint_checked",
+            "reason": "endpoint_response"
+          },
+          "check": null
+        },
+        {
+          "id": "u7",
+          "text": "Store the state value and check it when Mercury sends the user back.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:44.247Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        },
+        {
+          "id": "u8",
+          "text": "After the user allows access, exchange the returned code at Mercury's token URL, as described under Obtain the tokens in the docs menu.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:44.247Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Connect with the sandbox test client",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Put the test client's ID and secret into your app's configuration in place of the production ones.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Check the docs page **Using the Mercury Sandbox for Testing** for the sandbox addresses.",
+          "paste": null
+        },
+        {
+          "text": "Start the flow in your app and sign in to Mercury's consent screen.",
+          "paste": null
+        },
+        {
+          "text": "Click **Allow**.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "your app receives an access token from the sandbox.",
+      "role": "connect_account",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Run the whole flow once with the sandbox test client."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "30 to 60 minutes",
+      "time": {
+        "min": 30,
+        "max": 60,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Mercury provides credentials for a test client that can be used in its sandbox.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "credentials for a test client that can be used in our sandbox",
+          "endpointUrl": null,
+          "id": "c36",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ice, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox . OAuth2 Authorization Flow Mercury's OAuth2 implementation supports the Authorization Code Grant Type and Authorization Code Flow with Proof Key for Code Exchange (PKCE) . Authorizing users throu...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states credentials for a test client usable in the sandbox are shared; the claim matches.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Switch to the production client",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Replace the test client credentials in your app with the production client ID and client secret Mercury sent.",
+          "paste": null
+        },
+        {
+          "text": "Check that the production callback URL you gave Mercury matches the `redirect_url` your app sends.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Run the flow once with a real account.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "a real Mercury user can authorize your app and your app receives tokens.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Use the production credentials so real customers can connect."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "15 to 30 minutes",
+      "time": {
+        "min": 15,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "redirect_url should match the registered client URL.",
+          "sourceUrl": "https://docs.mercury.com/docs/start-oauth2-flow",
+          "quote": "redirect_url - should match the registered client URL.",
+          "endpointUrl": null,
+          "id": "c37",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...y OAuth2 server that will verify client identity and let them confirm the authorization request. The query parameters of the authorization URL are: - client_id - uniquely identifies your client. - redirect_url - should match the registered client URL. It is also known as the Authorization callback URL. - scope - specifies what type of access you need. - state - random value that should be at least eight characters long. The scope parameter cont...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly that redirect_url should match the registered client URL.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        }
+      ]
+    }
+  ],
+  "beforeYouStart": [
+    "Your company name, website, address and a short company description.[[9]]",
+    "A description of the product you will connect and how you will use Mercury's API.[[9]]",
+    "Links to your app's terms of service, privacy policy and logo.[[10]]",
+    "A GPG public key, so Mercury can send you the client credentials securely.[[10]]",
+    "The callback URL of your own app, for production and for any test environments.[[11]]"
+  ],
+  "timeNotes": "Mercury publishes no fixed review time. Its docs say approval timelines vary depending on integration complexity.[[6]][[17]] The one wait covers both your own testing and public launch, because no OAuth client exists before approval.[[7]][[18]][[19]][[20]]\n\nWhat developers report: no dated developer reports of how long Mercury's OAuth approval took were found.",
+  "costNotes": "No fee for OAuth approval, no third-party assessor and no per-connection fee was found. Mercury's paid plans are optional for customers and start at ==$35/month== for advanced payment workflows, per [Mercury pricing](https://mercury.com/pricing).[[8]]",
+  "otherWays": null,
+  "alternateMethods": [
+    {
+      "id": "mercury-mcp-server",
+      "name": "Mercury MCP server",
+      "description": "Mercury runs a hosted MCP server at https://mcp.mercury.com/mcp.[[1]][[6]] Nothing needs to be set up on Mercury's side, because your AI tool registers itself the first time it connects.[[2]] You can write your own client, since Mercury supports OAuth 2.0 Dynamic Client Registration.[[3]] Mercury offers only a hosted server.[[4]] Composio has a Mercury MCP toolkit, which is not Composio-managed and uses custom DCR OAuth credentials.[[5]] Choose it when an AI tool, not a banking-API integration, needs access.",
+      "where": "https://mcp.mercury.com/mcp",
+      "extras": [
+        {
+          "label": "Approval needed",
+          "type": "yes_no",
+          "value": "no"
+        },
+        {
+          "label": "Docs",
+          "type": "link",
+          "value": "https://docs.mercury.com/docs/connecting-mercury-mcp"
+        }
+      ],
+      "claims": [
+        {
+          "text": "The Mercury MCP server URL is https://mcp.mercury.com/mcp.",
+          "sourceUrl": "https://docs.mercury.com/docs/connecting-mercury-mcp",
+          "quote": "The Mercury MCP server URL is https://mcp.mercury.com/mcp",
+          "endpointUrl": null,
+          "id": "c38",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ctices Copy Page Connecting Mercury MCP Learn how to get started and plug Mercury into your AI tool. This guide shows how to connect your AI tool to Mercury with the Model Context Protocol (MCP). The Mercury MCP server URL is https://mcp.mercury.com/mcp . Before you start Nothing to set up on Mercury's side. Your AI tool registers itself the first time it connects. Adding the server grants no access on its own. Your browser opens Mercury's sign-i...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the MCP server URL exactly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Nothing is set up on Mercury's side; the tool registers itself on first connect.",
+          "sourceUrl": "https://docs.mercury.com/docs/connecting-mercury-mcp",
+          "quote": "Nothing to set up on Mercury's side. Your AI tool registers itself the first time it connects.",
+          "endpointUrl": null,
+          "id": "c39",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...cury into your AI tool. This guide shows how to connect your AI tool to Mercury with the Model Context Protocol (MCP). The Mercury MCP server URL is https://mcp.mercury.com/mcp . Before you start Nothing to set up on Mercury's side. Your AI tool registers itself the first time it connects. Adding the server grants no access on its own. Your browser opens Mercury's sign-in page. Review the account and requested permissions before selecting Allow . Mercury issues a token with the permis...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states nothing to set up on Mercury's side and the tool registers itself on first connect.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Mercury supports OAuth 2.0 Dynamic Client Registration.",
+          "sourceUrl": "https://docs.mercury.com/docs/connecting-mercury-mcp",
+          "quote": "Mercury supports OAuth 2.0 Dynamic Client Registration (RFC 7591)",
+          "endpointUrl": null,
+          "id": "c40",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ssion lasts about 3 days on the same chat thread. Command line tools last longer, because Mercury returns a refresh token to any client that requests the offline_access scope. Build your own client Mercury supports OAuth 2.0 Dynamic Client Registration (RFC 7591) . Your client asks Mercury for its own credentials at runtime. Nobody has to create an app for you first. The three endpoints | Endpoint | URL | When you use it | Registration | https://mcp.mercury...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states this directly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Mercury offers only a hosted MCP server.",
+          "sourceUrl": "https://docs.mercury.com/docs/connecting-mercury-mcp",
+          "quote": "Mercury does not offer a non-hosted MCP at this time.",
+          "endpointUrl": null,
+          "id": "c41",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ct your Mercury data to a third party and grant supported write permissions. Payment and transfer requests and reimbursement approvals require approval in Mercury. Other changes apply immediately. - Mercury does not offer a non-hosted MCP at this time. - We verified the command line steps on this page with Claude Code 2.1.220 and codex-cli 0.145.0. Updated 5 days ago What’s Next Learn what tools the Mercury MCP can use - Supported tools on Merc...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Saying Mercury offers no non-hosted MCP means only a hosted one is offered.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Composio's Mercury MCP toolkit is not Composio-managed and uses custom DCR OAuth credentials.",
+          "sourceUrl": "https://composio.dev/toolkits/mercury_mcp.md",
+          "quote": "\"is_composio_managed\": false, ... **Dcr Oauth** - Type: `custom` ... Use the credentials when creating an auth config in Composio.",
+          "endpointUrl": null,
+          "id": "c42",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...olkits/mercury_mcp\", \"markdown_url\": \"https://composio.dev/toolkits/mercury_mcp.md\", \"logo_url\": \"https://logos.composio.dev/api/mercury_mcp\", \"categories\": [ \"finance & accounting\" ], \"is_composio_managed\": false, \"updated_at\": \"2026-12-01T07:07:11.487Z\" } ``` ![Mercury MCP logo](https://logos.composio.dev/api/mercury_mcp) ## Description Securely connect your AI agents and chatbots (Claude, ChatGPT, Cursor, etc) with Mercury MCP or direct API to list accounts, check balances, review transactions, and fetch statements through natural language. ## Summary Mercury MCP is Mercury's official MCP server for read-only business banking data. Use it to safely inspect accounts, balances, transactions, cards, statements, and treasury data. ## Categories - finance & accounting ## Toolkit Details - Tools: 30 ## Images - Logo: https://logos.composio.dev/api/mercury_mcp ## Authentication - **Dcr Oauth** - Type: `custom` - Description: Dcr Oauth authentication for Mercury MCP. - Setup: - Configure Dcr Oauth credentials for Mercury MCP. - Use the credentials when creating an auth config in Composio. ## Suggested Prompts - List Mercury accounts and current balances - Summarize recent Mercury card transactions - Find last month’s Mercury bank statements ## Supported Tools | Tool slug | Name |...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote shows is_composio_managed false and custom Dcr Oauth credentials; the pieces together prove the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Mercury offers only a hosted MCP server.",
+          "sourceUrl": "https://docs.mercury.com/docs/connecting-mercury-mcp",
+          "quote": "Mercury does not offer a non-hosted MCP at this time.",
+          "endpointUrl": null,
+          "id": "c41",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ct your Mercury data to a third party and grant supported write permissions. Payment and transfer requests and reimbursement approvals require approval in Mercury. Other changes apply immediately. - Mercury does not offer a non-hosted MCP at this time. - We verified the command line steps on this page with Claude Code 2.1.220 and codex-cli 0.145.0. Updated 5 days ago What’s Next Learn what tools the Mercury MCP can use - Supported tools on Merc...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Saying Mercury offers no non-hosted MCP means only a hosted one is offered.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "own-account-api-token",
+      "name": "Own-account API token",
+      "description": "You can create an API token on the Tokens page in Mercury to connect your own account.[[1]][[3]] Creating a token needs a user with enough permissions.[[2]] It gives access to your own account only, not to your customers' accounts. No Composio toolkit for it was listed.[[4]]",
+      "where": "https://docs.mercury.com/docs/getting-started",
+      "extras": [
+        {
+          "label": "Approval needed",
+          "type": "yes_no",
+          "value": "no"
+        }
+      ],
+      "claims": [
+        {
+          "text": "The Tokens page has a Create an API Token button.",
+          "sourceUrl": "https://docs.mercury.com/docs/getting-started",
+          "quote": "On the Tokens page, click Create an API Token to bring up the Token creation modal",
+          "endpointUrl": null,
+          "id": "c43",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...t-hand navigation bar, look for Tokens: [Image: no description | https://files.readme.io/9330c058528ef6dc63fe5e97043e4dbbbe963b239371c7c0493a889dddd32cc4-Screenshot_2026-06-12_at_10.10.57_AM.png] - On the Tokens page, click Create an API Token to bring up the Token creation modal: [Image: no description | https://files.readme.io/0d087c04324d7a31eef59cd1cb1835a370308e9ab964aed95830b4f23e8eac0d-Screenshot_2026-06-12_at_10.12.21_AM.png] [Image: no description | https://files.r...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to click Create an API Token on the Tokens page, which shows the button.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Creating an API token needs a user with the correct permissions.",
+          "sourceUrl": "https://docs.mercury.com/docs/getting-started.md",
+          "quote": "it means the user you are signed in as does not have the correct permissions to create an API token.",
+          "endpointUrl": null,
+          "id": "c44",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...g\" /> <Image align=\"center\" width=\"400px\" src=\"https://files.readme.io/8648ade-small-createToken.png\" /> <Callout icon=\"📘\"> If you do not see the option to add an API token in the settings page, it means the user you are signed in as does not have the correct permissions to create an API token. Please sign in to a user that has higher level permissions, or get your user permissions updated by an admin on your account. This is a setting that can be fully controlled by an admin from your comp...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says the signed-in user lacking correct permissions cannot create an API token, so permissions are needed.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "id": "u4",
+          "text": "You can create an API token on the Tokens page in Mercury to connect your own account.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:44.247Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        },
+        {
+          "id": "u5",
+          "text": "The API token gives access to your own account only, not to your customers' accounts.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:44.247Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mercury-cli",
+      "name": "Mercury CLI",
+      "description": "Mercury has an official command-line tool that runs your finances from a terminal.[[1]] It is aimed at your own account, not at your customers' accounts.[[2]]",
+      "where": "https://mercury.com/api",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Mercury offers an official CLI.",
+          "sourceUrl": "https://mercury.com/api",
+          "quote": "Use the Mercury CLI to run your finances from your terminal",
+          "endpointUrl": null,
+          "id": "c45",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...at&fit=crop] Programmable finances for developers & agents Automate your financial operations with a full banking API, terminal-native CLI, and AI-ready MCP server. Get your API token Open account Use the Mercury CLI to run your finances from your terminal Install CLI - Run Mercury operations from your terminal, a script, or a CI pipeline - Human-readable output, structured for piping, scripting, and LLM consumption - Write actions such as making pa...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The Mercury page itself offers a Mercury CLI with an Install CLI option, so it is an official CLI.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "id": "u6",
+          "text": "Mercury's command-line tool is aimed at your own account, not at your customers' accounts.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:44.247Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "test": "No fee published",
+    "launch": "No fee published",
+    "items": [],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 4,
+        "max": 8,
+        "unit": "hours"
+      },
+      "wait": {
+        "min": null,
+        "max": null,
+        "unit": "days"
+      },
+      "text": "Hours of work, then approval of unknown length",
+      "short": "Unknown",
+      "cases": []
+    },
+    "launch": {
+      "work": {
+        "min": 5,
+        "max": 10,
+        "unit": "hours"
+      },
+      "wait": {
+        "min": null,
+        "max": null,
+        "unit": "days"
+      },
+      "text": "Hours of work, then approval of unknown length",
+      "short": "Unknown",
+      "cases": []
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "hard",
+    "reason": "Mercury must approve your request before any OAuth client exists,[[4]][[16]] and it can decide on security, use case fit and regulatory grounds.[[5]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "hard",
+      "reason": "There is no console to create an app in: you submit a form and wait for Mercury to create the client."
+    },
+    {
+      "goal": "To test with others",
+      "level": "hard",
+      "reason": "No user cap is published, but Mercury's approval comes first, and it supplies a sandbox test client."
+    },
+    {
+      "goal": "To launch",
+      "level": "hard",
+      "reason": "Mercury decides on security, use case fit and regulatory factors, and you then supply terms, privacy policy, logo and a GPG key."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get Mercury's approval and make the flow work with the sandbox test client",
+      "time": "Hours, then unknown wait"
+    },
+    {
+      "stage": "launch",
+      "heading": "Switch to Mercury production credentials for real customers",
+      "time": "Under an hour"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "Mercury's OAuth access to its API is by prior approval through a submitted form.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says OAuth access needs prior approval and to submit a form, which matches the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "The OAuth2 flow is for companies building integrations for Mercury customers, not for connecting your own account.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Note: This OAuth2 flow is for companies building integrations for Mercury customers.",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ccess token Model Context Protocol (MCP) - Beta - What is Mercury MCP? - Connecting Mercury MCP - Supported tools on Mercury's MCP - Security best practices Copy Page Integrations with OAuth2 Note: This OAuth2 flow is for companies building integrations for Mercury customers. If you want to connect your own Mercury account, follow the Getting Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that inte...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "If you want to connect your own Mercury account, follow the Getting Started guide instead."
+      }
+    },
+    {
+      "text": "Approval is based on security, use case fit and regulatory considerations.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...r company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client -...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the approval factors exactly.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "OAuth access to Mercury's API requires prior approval.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+      "endpointUrl": null,
+      "id": "c49",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the approval requirement word for word.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "Approval is based on security, use case fit and regulatory considerations.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations",
+      "endpointUrl": null,
+      "id": "c50",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...r company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client -...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the approval factors exactly.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "Mercury says approval timelines vary depending on integration complexity.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Approval timelines vary depending on integration complexity",
+      "endpointUrl": null,
+      "id": "c51",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...r company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepa...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the timelines vary with integration complexity, exactly as claimed.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "OAuth access to Mercury's API requires prior approval, requested by submitting a form.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+      "endpointUrl": null,
+      "id": "c52",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote covers only prior approval; Mercury creating the client and sharing credentials is a later sentence.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      },
+      "originalText": "OAuth access requires prior approval, and Mercury then creates the client and shares credentials.",
+      "correctionReason": "Quote covers only prior approval; Mercury creating the client and sharing credentials is a later sentence.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c52s1",
+          "text": "Mercury then creates the client.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:15.585Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        },
+        {
+          "id": "c52s2",
+          "text": "Mercury then shares credentials.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:15.585Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "Customers can choose a paid plan starting at $35/month for advanced payment workflows.",
+      "sourceUrl": "https://mercury.com/pricing",
+      "quote": "Customers have the option to select a paid plan (starting at $35/month) for access to advanced payment workflows",
+      "endpointUrl": null,
+      "id": "c53",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...rcury Treasury account management, making non-USD business debit or credit card transactions, exchanging money in non-USD currencies, and sending USD internationally with optional premium processing. Customers have the option to select a paid plan (starting at $35/month) for access to advanced payment workflows, including more invoicing features, our enriched NetSuite automations, and reimbursing out-of-pocket expenses for more than 5 active users per month. Learn more about pricing here . If your business...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the paid plan, the $35/month start and advanced payment workflows.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "The form asks for company details, product details and how you plan to use the API.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Your company name and website ... Company address ... A short description of your company ... Details about the product you plan to integrate with Mercury ... How you plan to use Mercury’s API",
+      "endpointUrl": null,
+      "id": "c54",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...cury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security,...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists company name, website, address, description, product details and API use, covering the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "After approval Mercury asks for terms, privacy policy, logo links and a GPG public key.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Links to your app’s terms of service, privacy policy, and logo ... Your GPG public key so we can securely send client credentials",
+      "endpointUrl": null,
+      "id": "c55",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ntegration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client - Redirect URIs for development or testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox . OAuth2 Authorization Flow Mer...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists terms, privacy policy, logo links and GPG key; the passage shows these are requested if the integration is approved.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "Mercury asks for the production redirect URI and any development or testing redirect URIs.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "The redirect URI for your production client ... Redirect URIs for development or testing environments (if any)",
+      "endpointUrl": null,
+      "id": "c56",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ty, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client - Redirect URIs for development or testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your cl...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists production redirect URI and dev/test redirect URIs, matching the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "text": "Mercury shares the client ID, client secret and test client credentials for its sandbox once the client is created.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox",
+      "endpointUrl": null,
+      "id": "c15",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...testing environments (if any) - Links to your app’s terms of service, privacy policy, and logo - Your GPG public key so we can securely send client credentials Once your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox . OAuth2 Authorization Flow Mercury's OAuth2 implementation supports the Authorization Code Grant Type and Authorization Code Flow with Proof Key for Code Exchange (PKCE) . Authorizing users throu...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states exactly what Mercury shares once the client is created.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "id": "u1",
+      "text": "Mercury creates the OAuth client after it approves your request, so you cannot create the OAuth app yourself.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:57:44.246Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "OAuth access needs Mercury's prior approval, so even your own account cannot connect through OAuth until Mercury acts.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+      "endpointUrl": null,
+      "id": "c3",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "If you want to connect your own Mercury account, follow the Getting Started guide instead."
+      }
+    },
+    {
+      "text": "The form asks for company name, website, address, company description, product details and how you plan to use the API.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Your company name and website ... Company address ... A short description of your company ... Details about the product you plan to integrate with Mercury ... How you plan to use Mercury’s API",
+      "endpointUrl": null,
+      "id": "c26",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...cury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security,...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists all items: name and website, address, description, product details, API use. Matches the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "id": "u2",
+      "text": "Mercury must approve your request before any OAuth client exists.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:57:44.247Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "Mercury gives no fixed approval time; approval timelines vary depending on integration complexity.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "Approval timelines vary depending on integration complexity",
+      "endpointUrl": null,
+      "id": "c17",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...r company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepa...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote says timelines vary with complexity; that no fixed time is given follows, though the quote omits other factors.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      },
+      "originalText": "Mercury gives no fixed approval time; timelines vary with integration complexity.",
+      "correctionReason": "Quote says timelines vary with complexity; that no fixed time is given follows, though the quote omits other factors.",
+      "correctionKind": "split",
+      "splitOff": []
+    },
+    {
+      "text": "OAuth access needs Mercury's prior approval, so even your own account cannot connect through OAuth until Mercury acts.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+      "endpointUrl": null,
+      "id": "c3",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+        "quote": "If you want to connect your own Mercury account, follow the Getting Started guide instead."
+      }
+    },
+    {
+      "text": "OAuth access to the API needs Mercury's prior approval, so no one can connect through OAuth before it.",
+      "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+      "endpointUrl": null,
+      "id": "c5",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:56:25.505Z",
+        "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states OAuth access requires prior approval, so no OAuth use before it follows.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:56:25.648Z"
+      }
+    },
+    {
+      "id": "u3",
+      "text": "No OAuth client exists before approval.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:57:44.247Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "There is no developer console or Create app button to register an OAuth app.",
+      "why": "Mercury creates OAuth clients itself after approving a request.[[1]][[2]]",
+      "fix": "Submit the request form described in the first step and wait for Mercury's reply.",
+      "workaround": "See Alternate methods.",
+      "claims": [
+        {
+          "text": "OAuth access to Mercury's API requires prior approval, requested by submitting a form.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:",
+          "endpointUrl": null,
+          "id": "c19",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...ing Started guide instead. Typical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users. Requesting Access OAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information: - Your company name and website - Company address - A short description of your company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "Quote proves prior approval only; client creation and credential sharing are in the later passage text.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          },
+          "originalText": "OAuth access requires prior approval; Mercury then creates the client and shares credentials.",
+          "correctionReason": "Quote proves prior approval only; client creation and credential sharing are in the later passage text.",
+          "correctionKind": "split",
+          "splitOff": [
+            {
+              "id": "c19s1",
+              "text": "Mercury then creates the client.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-12T19:57:15.584Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            },
+            {
+              "id": "c19s2",
+              "text": "Mercury then shares credentials.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-12T19:57:15.584Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            }
+          ]
+        },
+        {
+          "id": "u9",
+          "text": "Mercury creates OAuth clients itself after approving a request.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:44.247Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "No reply, or Mercury asks for more information or declines.",
+      "why": "Approval is based on security, use case fit and regulatory considerations,[[1]] and Mercury may ask for more information during review.[[2]]",
+      "fix": "Describe your product and exact API use clearly in the form and answer follow-up questions.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "Approval is based on security, use case fit and regulatory considerations.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...r company - Details about the product you plan to integrate with Mercury - How you plan to use Mercury’s API After submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client -...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the approval factors exactly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        },
+        {
+          "text": "Mercury may request additional information during review.",
+          "sourceUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+          "quote": "We may request additional information during review.",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:56:25.505Z",
+            "excerpt": "...get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review. If your integration is approved, please be prepared to provide technical set up information: - The redirect URI for your production client - Redirect URIs for development or testing environments (...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states this directly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:56:25.648Z"
+          }
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "read",
+      "purpose": "Access the accounts and transactions.",
+      "sensitivity": "unknown",
+      "effectOnReview": null,
+      "claim": {
+        "text": "The read scope gives access to accounts and transactions.",
+        "sourceUrl": "https://docs.mercury.com/docs/start-oauth2-flow",
+        "quote": "\"read\", access the accounts and transactions.",
+        "endpointUrl": null,
+        "id": "c22",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...need. - state - random value that should be at least eight characters long. The scope parameter contains a space-separated list of scopes that your client requests. Mercury supports two scopes: - \"read\", access the accounts and transactions. - \"offline_access\", required for refresh tokens. Note: An access token has a short lifespan. A refresh token lets a client request a new access token without any user interaction. Add this scope i...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says the read scope accesses accounts and transactions.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        }
+      }
+    },
+    {
+      "name": "offline_access",
+      "purpose": "Needed to get refresh tokens, so your app keeps access without the user returning.",
+      "sensitivity": "unknown",
+      "effectOnReview": null,
+      "claim": {
+        "text": "offline_access is required for refresh tokens.",
+        "sourceUrl": "https://docs.mercury.com/docs/start-oauth2-flow",
+        "quote": "\"offline_access\", required for refresh tokens.",
+        "endpointUrl": null,
+        "id": "c23",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...ast eight characters long. The scope parameter contains a space-separated list of scopes that your client requests. Mercury supports two scopes: - \"read\", access the accounts and transactions. - \"offline_access\", required for refresh tokens. Note: An access token has a short lifespan. A refresh token lets a client request a new access token without any user interaction. Add this scope if a client needs to maintain continuous access to t...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "The passage is empty, so there is nothing to confirm the quote on this page.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "Support form or email",
+      "name": "api@mercury.com",
+      "url": "mailto:api@mercury.com",
+      "useFor": "Questions about the API and your OAuth access request.",
+      "claim": {
+        "text": "Mercury's API docs name api@mercury.com for questions.",
+        "sourceUrl": "https://docs.mercury.com/docs/welcome.md",
+        "quote": "If you have any questions, just send us an email at <api@mercury.com>.",
+        "endpointUrl": null,
+        "id": "c24",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...cover the available endpoints and provide example code for using the API. They will hopefully help you build your own admin tools or automate processes that previously had to be performed manually. If you have any questions, just send us an email at <api@mercury.com>.",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says to email api@mercury.com with questions, matching the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        }
+      }
+    },
+    {
+      "kind": "Review team",
+      "name": "Mercury partnerships page",
+      "url": "https://mercury.com/partnerships",
+      "useFor": "The integration partner programme page for companies building on the Mercury API.",
+      "claim": {
+        "text": "Mercury's partnerships page invites companies to become an integration partner using the Mercury API.",
+        "sourceUrl": "https://mercury.com/partnerships",
+        "quote": "Become an integration partner and use the Mercury API to connect your product with a better business banking platform",
+        "endpointUrl": null,
+        "id": "c25",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:56:25.505Z",
+          "excerpt": "...tnerships-for-referrals-3x2.jpg?auto=format&fit=crop] Incorporator & affiliate partners Redeem rewards or earn commission by referring companies to Mercury. Powerful banking, powerful integrations Become an integration partner and use the Mercury API to connect your product with a better business banking platform Explore API features Team up with Mercury Banking Business Checking & Savings Treasury Business Credit Cards Working Capital Loans Venture Debt Personal Banking Platform Pricing Switch to Mercury C...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states the invitation to become an integration partner using the Mercury API.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:56:25.648Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "How long does Mercury's approval of an OAuth access request take?",
+      "whoToAsk": "api@mercury.com",
+      "whereToLook": "The Integrations with OAuth2 page on docs.mercury.com, or the reply to your form submission"
+    },
+    {
+      "question": "Is there a cap on users or customers before or after approval?",
+      "whoToAsk": "api@mercury.com",
+      "whereToLook": "The Integrations with OAuth2 page on docs.mercury.com"
+    },
+    {
+      "question": "Does a customer's admin need to approve the app before its users can connect?",
+      "whoToAsk": "api@mercury.com",
+      "whereToLook": "Mercury's help center articles on connecting third-party software"
+    },
+    {
+      "question": "Is a partner agreement or a paid plan required to serve real customers?",
+      "whoToAsk": "api@mercury.com",
+      "whereToLook": "The Mercury partnerships page and the reply to your form submission"
+    },
+    {
+      "question": "What is the form's own web address, and which sandbox addresses does the test client use?",
+      "whoToAsk": "api@mercury.com",
+      "whereToLook": "The form link on the Integrations with OAuth2 page and the Using the Mercury Sandbox for Testing page"
+    }
+  ],
+  "logo": {
+    "file": "mercury.png",
+    "sourceUrl": "https://mercury.com/apple-icon.png?apple-icon.24duaeqfro1-o.png?dpl=2a2391cf6f44-48898045272-1"
+  },
+  "composio": {
+    "managedOAuth": "no",
+    "toolkitUrl": null,
+    "answer": "Composio's list of OAuth apps has no Mercury, so you cannot connect Mercury through Composio yet.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps does not include Mercury.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-12T19:52:42.508Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-12T19:52:42.508Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": null,
+    "relatedToolkits": [
+      {
+        "name": "Mercury MCP",
+        "url": "https://docs.composio.dev/toolkits/mercury_mcp",
+        "sharedApp": false
+      }
+    ]
+  },
+  "difficulty": {
+    "rating": "Gated",
+    "confirmedTier": "Gated",
+    "couldBeUpTo": null,
+    "headline": "Gated: you need a partner agreement, a paid audit or a sales contact before real customers can connect.",
+    "unknownCount": 0,
+    "needsCustomerAdmin": null,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": true,
+        "explanation": "You cannot create the app without contacting the provider. Confirmed by a quote, so it raises the tier to Gated."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": true,
+        "explanation": "Even your own account cannot connect until the provider acts. Confirmed by a quote, so it raises the tier to Review required."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Capped until review."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": true,
+        "explanation": "No outside user can connect before the provider reviews the app. Confirmed by a quote, so it raises the tier to Review required."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "A privacy policy URL is needed, which rarely blocks anyone. Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Gated."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 66,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 48,
+      "endpoint_checked": 3,
+      "source_cited": 1,
+      "unverified": 14
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "sonnet",
+      "sampled": 48,
+      "supported": 40,
+      "partlySupported": 6,
+      "notSupported": 2,
+      "contradicted": 0,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [
+    "c23",
+    "c33"
+  ],
+  "removedClaims": [],
+  "endpointChecks": [
+    {
+      "url": "https://mcp.mercury.com/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bodyExcerpt": "{\"issuer\":\"https://mcp.mercury.com/\",\"authorization_endpoint\":\"https://mcp.mercury.com/authorize\",\"token_endpoint\":\"https://mcp.mercury.com/token\",\"registration_endpoint\":\"https://mcp.mercury.com/register\",\"scopes_supported\":[\"read\",\"offline_access\",\"transactions:request\",\"transfers:request\",\"categories:create\",\"categories:edit\",\"transactions:update\",\"budgets:manage\",\"receipts:manage\",\"reimbursements:manage\",\"cards:manage\",\"recipients:request\",\"approval_requests:cancel\",\"ledgers:create\",\"ledgers:update\",\"ledgers:delete\",\"journal_entries:create\",\"journal_entries:update\",\"journal_entries:delete\"",
+      "error": null,
+      "checkedAt": "2026-12-12T19:52:59.448Z"
+    },
+    {
+      "url": "https://mcp.mercury.com/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bodyExcerpt": "{\"issuer\":\"https://mcp.mercury.com/\",\"authorization_endpoint\":\"https://mcp.mercury.com/authorize\",\"token_endpoint\":\"https://mcp.mercury.com/token\",\"registration_endpoint\":\"https://mcp.mercury.com/register\",\"scopes_supported\":[\"read\",\"offline_access\",\"transactions:request\",\"transfers:request\",\"categories:create\",\"categories:edit\",\"transactions:update\",\"budgets:manage\",\"receipts:manage\",\"reimbursements:manage\",\"cards:manage\",\"recipients:request\",\"approval_requests:cancel\",\"ledgers:create\",\"ledgers:update\",\"ledgers:delete\",\"journal_entries:create\",\"journal_entries:update\",\"journal_entries:delete\"",
+      "error": null,
+      "checkedAt": "2026-12-12T19:53:02.959Z"
+    },
+    {
+      "url": "https://oauth2.mercury.com/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bodyExcerpt": "{\"issuer\":\"https://oauth2.mercury.com/\",\"authorization_endpoint\":\"https://oauth2.mercury.com/oauth2/auth\",\"device_authorization_endpoint\":\"https://oauth2.mercury.com/oauth2/device/auth\",\"token_endpoint\":\"https://oauth2.mercury.com/oauth2/token\",\"jwks_uri\":\"https://oauth2.mercury.com/.well-known/jwks.json\",\"subject_types_supported\":[\"public\",\"pairwise\"],\"response_types_supported\":[\"code\",\"code id_token\",\"id_token\",\"token id_token\",\"token\",\"token id_token code\"],\"claims_supported\":[\"sub\",\"email\",\"username\"],\"grant_types_supported\":[\"authorization_code\",\"implicit\",\"client_credentials\",\"refresh_to",
+      "error": null,
+      "checkedAt": "2026-12-12T19:54:13.636Z"
+    }
+  ],
+  "registration": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mercury.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://docs.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://docs.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://oauth2.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://oauth2.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://www.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://auth.mercury.com/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      }
+    ],
+    "checkedAt": "2026-12-12T02:14:47.678Z",
+    "metadataUrl": "https://mercury.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.mercury.com/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null,
+    "method": "Mercury MCP server",
+    "composioToolkit": {
+      "name": "Mercury MCP",
+      "url": "https://docs.composio.dev/toolkits/mercury_mcp"
+    }
+  },
+  "consoleLook": {
+    "result": "not_checked",
+    "why": "The guide has no developer console address.",
+    "pageText": null,
+    "url": null,
+    "finalUrl": null,
+    "status": null,
+    "title": null,
+    "screenshot": null,
+    "checkedAt": "2026-12-12T19:56:25.647Z"
+  },
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://mercury.com/auth.md",
+      "finalUrl": "https://mercury.com/auth.md",
+      "status": 200,
+      "chars": 1113,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/docs/connecting-mercury-mcp",
+      "finalUrl": "https://docs.mercury.com/docs/connecting-mercury-mcp",
+      "status": 200,
+      "chars": 12252,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "finalUrl": "https://docs.mercury.com/docs/integrations-with-oauth2",
+      "status": 200,
+      "chars": 2887,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://composio.dev/toolkits/mercury_mcp.md",
+      "finalUrl": "https://composio.dev/toolkits/mercury_mcp.md",
+      "status": 200,
+      "chars": 21106,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://nango.dev/docs/api-integrations/mercury/how-to-register-your-own-mercury-oauth-app",
+      "finalUrl": "https://nango.dev/docs/api-integrations/mercury/how-to-register-your-own-mercury-oauth-app",
+      "status": 200,
+      "chars": 29429,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://nango.dev/docs/api-integrations/mercury/how-to-register-your-own-mercury-oauth-app",
+      "finalUrl": "https://nango.dev/docs/api-integrations/mercury/how-to-register-your-own-mercury-oauth-app",
+      "status": 200,
+      "chars": 29429,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://mercury.com/api",
+      "finalUrl": "https://mercury.com/api",
+      "status": 200,
+      "chars": 7911,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/llms.txt",
+      "finalUrl": "https://docs.mercury.com/llms.txt",
+      "status": 200,
+      "chars": 41239,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/mercury_mcp",
+      "finalUrl": "https://docs.composio.dev/toolkits/mercury_mcp",
+      "status": 200,
+      "chars": 25420,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/docs/getting-started",
+      "finalUrl": "https://docs.mercury.com/docs/getting-started",
+      "status": 200,
+      "chars": 5069,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/reference/start-oauth2-flow",
+      "finalUrl": "https://docs.mercury.com/docs/start-oauth2-flow",
+      "status": 200,
+      "chars": 2336,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/docs/welcome",
+      "finalUrl": "https://docs.mercury.com/docs/welcome",
+      "status": 200,
+      "chars": 1399,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.scalekit.com/blog/mercury-mcp-vs-api",
+      "finalUrl": "https://www.scalekit.com/blog/mercury-mcp-vs-api",
+      "status": 200,
+      "chars": 25271,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://mercury.com/pricing",
+      "finalUrl": "https://mercury.com/pricing",
+      "status": 200,
+      "chars": 18118,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/docs/welcome.md",
+      "finalUrl": "https://docs.mercury.com/docs/welcome.md",
+      "status": 200,
+      "chars": 659,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/docs/connecting-mercury-mcp.md",
+      "finalUrl": "https://docs.mercury.com/docs/connecting-mercury-mcp.md",
+      "status": 200,
+      "chars": 15468,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/docs/start-oauth2-web-flow.md",
+      "finalUrl": "https://docs.mercury.com/docs/start-oauth2-web-flow.md",
+      "status": 404,
+      "chars": 228,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://mercury.com/partnerships",
+      "finalUrl": "https://mercury.com/partnerships",
+      "status": 200,
+      "chars": 5244,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.mercury.com/docs/getting-started.md",
+      "finalUrl": "https://docs.mercury.com/docs/getting-started.md",
+      "status": 200,
+      "chars": 4592,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://mcp.mercury.com/.well-known/oauth-authorization-server",
+      "finalUrl": "https://mcp.mercury.com/.well-known/oauth-authorization-server",
+      "status": 200,
+      "chars": 1453,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://support.mercury.com/hc/en-us/articles/31501481890708-Contacting-our-Support-Team",
+      "finalUrl": "https://support.mercury.com/hc/en-us/articles/31501481890708-Contacting-our-Support-Team",
+      "status": 200,
+      "chars": 1998,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 1.9237,
+    "durationMs": 316496,
+    "turns": 87,
+    "stopReason": "success"
+  },
+  "walkthrough": {
+    "slug": "mercury",
+    "provider": "Mercury",
+    "startedAt": "2026-12-12T19:57:58.505Z",
+    "model": "sonnet",
+    "calls": [],
+    "durationMs": 57937,
+    "costUsd": 0.08185869999999999,
+    "failure": null,
+    "summary": "The OAuth docs page opened, and the access request form needs Mercury's approval. The Allow access page with a made-up client returned invalid_client. The sign-up page at app.mercury.com/signup hit a bot check, so main stopped. The MCP server's DCR registration worked and returned a client ID. The API token and CLI methods need an account, so they were not tried.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Submit the OAuth access request form",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Read the OAuth2 docs page and opened it in the browser.",
+        "whatHappened": "The page says 'OAuth access to Mercury's API requires prior approval' and tells you to submit a form. The page also lists the info requested.",
+        "difference": null,
+        "proof": [
+          "s2",
+          "s4"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Wait for Mercury's decision",
+        "reached": "provider_side",
+        "guide": "matches",
+        "whatWasTried": "Read the docs.",
+        "whatHappened": "Docs say the team will get back and that timelines vary.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Send Mercury your technical setup information",
+        "reached": "provider_side",
+        "guide": "matches",
+        "whatWasTried": "Read the docs.",
+        "whatHappened": "Docs list the redirect URIs, terms, privacy and logo links, and the GPG key as post-approval items.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Receive your client credentials",
+        "reached": "provider_side",
+        "guide": "matches",
+        "whatWasTried": "Read the docs.",
+        "whatHappened": "Docs say Mercury will securely share the client ID and secret and a sandbox test client.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Build the OAuth flow in your own code",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Fetched the authorize URL with a fake client.",
+        "whatHappened": "The authorize endpoint exists and rejects the unknown client with invalid_client.",
+        "difference": null,
+        "proof": [
+          "s3"
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Connect with the sandbox test client",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, since it needs credentials.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 7,
+        "title": "Switch to the production client",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, since it needs credentials.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      }
+    ],
+    "tries": [
+      {
+        "kind": "create_by_code",
+        "target": "https://mcp.mercury.com/register",
+        "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+        "difference": "An app can be created by code, with no account, for the MCP server only.",
+        "proof": [
+          "s6"
+        ],
+        "reached": "opened",
+        "guide": "adds",
+        "whatHappened": "The provider created an app and returned a client ID. It is for the provider's MCP server only, not its normal API."
+      },
+      {
+        "kind": "allow_page",
+        "target": "https://oauth2.mercury.com/oauth2/auth",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Fetched the authorize URL with client_id made-up-client-id-for-a-test and the Composio redirect.",
+        "whatHappened": "HTTP 500 error page: invalid_client, 'The requested OAuth 2.0 Client does not exist.' The address is real.",
+        "difference": null,
+        "proof": [
+          "s3"
+        ]
+      },
+      {
+        "kind": "sign_up_page",
+        "target": "https://mercury.com/signup",
+        "reached": "bot_check",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened the sign-up page.",
+        "whatHappened": "It redirected to app.mercury.com/signup and code reported a bot check.",
+        "difference": null,
+        "proof": [
+          "s7"
+        ]
+      },
+      {
+        "kind": "create_app_page",
+        "target": "none given by guide",
+        "reached": "not_offered",
+        "guide": "matches",
+        "whatWasTried": "Read the docs for a self-serve console.",
+        "whatHappened": "The docs only describe an approval request form. There is no console to create apps.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      }
+    ],
+    "signUp": {
+      "startUrl": "https://mercury.com",
+      "outcome": "needs_person",
+      "stop": null,
+      "wayStops": {
+        "Browser": {
+          "reason": "human_check",
+          "text": "a bot check is on the page"
+        }
+      },
+      "label": "Bot check at sign-up; OAuth is approval-",
+      "summary": "The OAuth docs page opened, and the access request form needs Mercury's approval. The Allow access page with a made-up client returned invalid_client. The sign-up page at app.mercury.com/signup hit a bot check, so main stopped. The MCP server's DCR registration worked and returned a client ID. The API token and CLI methods need an account, so they were not tried.",
+      "emailsReceived": 0,
+      "emailLinksOpened": 0,
+      "finalUrl": "https://app.mercury.com/signup",
+      "costUsd": 0.08185869999999999,
+      "failure": null,
+      "appCreatedAt": null,
+      "calls": [
+        {
+          "id": "s1",
+          "startedAt": "2026-12-12T19:58:16.947Z",
+          "at": "2026-12-12T19:58:19.144Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Method \"Browser\" starts now: code gives it about 2 minutes.\nScreenshot of https://mercury.com/",
+          "screenshot": "s1.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s2",
+          "startedAt": "2026-12-12T19:58:19.241Z",
+          "at": "2026-12-12T19:58:23.527Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://docs.mercury.com/docs/[hidden]",
+            "method": "steps"
+          },
+          "output": "Asked for: https://docs.mercury.com/docs/[hidden]\nEnded at: https://docs.mercury.com/docs/[hidden]\nHTTP status: 200\nTitle: Integrations with OAuth2\nFor AI agents: the docs index is at https://docs.mercury.com/llms.txt. Append .md to any documentation page URL to get its markdown version.\n\nJump to Content\nAPI Description Settings FAQ\nv1-pre v1 v2 Guides Recipes API Reference Changelog API Description Settings FAQ\n\nGuides\n\nv1\nGuides Recipes API Reference Changelog\n\nIntegrations with OAuth2\n\nMercury API\n\n- Welcome to Mercury's API docs\n\n- Getting Started\n\n- API Token Security Policies\n\n- Using the Mercury Sandbox for Testing\n\nProducts\n\n- Overview\n\n- Invoicing\n\n- Send Money\n\nOAuth2\n\n- Integrations with OAuth2\n\n- Start OAuth2 web flow\n\n- Obtain the tokens\n\n- Using the access token\n\nModel Context Protocol (MCP) - Beta\n\n- What is Mercury MCP?\n\n- Connecting Mercury MCP\n\n- Supported tools on Mercury's MCP\n\n- Security best practices\n\nCopy Page\n\nIntegrations with OAuth2\n\nNote: This OAuth2 flow is for companies building integrations for Mercury customers.\n\nIf you want to connect your own Mercury account, follow the Getting Started guide instead.\n\nTypical examples include accounting tools, financial dashboards, or payment processing platforms that integrate with Mercury on behalf of shared users.\n\nRequesting Access\n\nOAuth access to Mercury’s API requires prior approval. To start the integration process, please submit this form with the following information:\n\n- Your company name and website\n\n- Company address\n\n- A short description of your company\n\n- Details about the product you plan to integrate with Mercury\n\n- How you plan to use Mercury’s API\n\nAfter submission, someone from our team will get back to you with potential next steps. Approval timelines vary depending on integration complexity and approval is based on factors such as security, use case fit, and regulatory considerations . We may request additional information during review.\n\nIf your integration is approved, please be prepared to provide technical set up information:\n\n- The redirect URI for your production client\n\n- Redirect URIs for development or testing environments (if any)\n\n- Links to your app’s terms of service, privacy policy, and logo\n\n- Your GPG public key so we can securely send client credentials\n\nOnce your OAuth2 client is created, we will securely share your client ID and client secret as well as credentials for a test client that can be used in our sandbox .\n\nOAuth2 Authorization Flow\n\nMercury's OAuth2 implementation supports the Authorization Code Grant Type and Authorization Code Flow with Proof Key for Code Exchange (PKCE) .\n\nAuthorizing users through OAuth2 involves four high-level steps:\n\n- Your app redirects users to Mercury to verify their identity and authorize the request.\n\n- Mercury redirects users back to your app.\n\n- Your app exchanges the returned data for an access token.\n\n- Your app uses the access token to make API requests to Mercury.\n\nUpdated about 1 month ago\n\nWhat’s Next\n\n- Start OAuth2 web flow\nCode's verdict on this page: opened.",
+          "screenshot": "s2.jpg",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s3",
+          "startedAt": "2026-12-12T19:58:23.553Z",
+          "at": "2026-12-12T19:58:27.093Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://oauth2.mercury.com/oauth2/auth?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code&scope=read&state=abcdefgh1",
+            "method": "steps"
+          },
+          "output": "Asked for: https://oauth2.mercury.com/oauth2/auth?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code&scope=read&state=abcdefgh1\nEnded at: https://oauth2.mercury.com/oauth2/fallbacks/error?error=invalid_client&error_description=Client+authentication+failed+%28e.g.%2C+unknown+client%2C+no+client+authentication+included%2C+or+unsupported+authentication+method%29.+The+requested+OAuth+2.0+Client+does+not+exist.\nHTTP status: 500\nContent type: text/html; charset=utf-8\nStart of the answer:\n\n<html>\n<head>\n\t<title>An OAuth 2.0 Error Occurred</title>\n</head>\n<body>\n<h1>\n\tThe OAuth2 request resulted in an error.\n</h1>\n<ul>\n\t<li>Error: invalid_client</li>\n\t<li>Description: Client authentication failed (e.g., unknown client, no client authentication included, or unsupported authentication method). The requested OAuth 2.0 Client does not exist.</li>\n\t<li>Hint: </li>\n\t<li>Debug: </li>\n</ul>\n<p>\n\tYou are seeing this page because configuration key <code>urls.error</code> is not set.\n</p>\n<p>\n\tIf you are an administrator, please read <a href=\"https://www.ory.sh/docs\">the guide</a> to understand what you\n\tneed to do. If you are a user, please contact the administrator.\n</p>\n<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js/[hidden]\" integrity=\"[hidden]/BikHawapSCaiD2XCmp+Bw==\" data-cf-beacon='{\"version\":\"2024.11.0\",\"token\":\"[hidden]\",\"spa\":2}' crossorigin=\"anonymous\"></script>\n</body>\n</html>\n\nCode's verdict on this page: opened.",
+          "screenshot": "s3.jpg",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s4",
+          "startedAt": "2026-12-12T19:58:29.118Z",
+          "at": "2026-12-12T19:58:37.821Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://docs.mercury.com/docs/[hidden]",
+            "step": 1,
+            "method": "steps"
+          },
+          "output": "Navigated to https://docs.mercury.com/docs/[hidden]\nCode's verdict on this page: opened.",
+          "screenshot": "s4.jpg",
+          "verdict": "opened",
+          "step": 1,
+          "method": "Browser"
+        },
+        {
+          "id": "s5",
+          "startedAt": "2026-12-12T19:58:37.872Z",
+          "at": "2026-12-12T19:58:38.987Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.mercury.com/.well-known/oauth-authorization-server",
+            "method": "Mercury MCP server"
+          },
+          "output": "Method \"Mercury MCP server\" starts now: code gives it about 3 minutes.\nAsked for: https://mcp.mercury.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.mercury.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://mcp.mercury.com/\",\"authorization_endpoint\":\"https://mcp.mercury.com/authorize\",\"token_endpoint\":\"https://mcp.mercury.com/token\",\"registration_endpoint\":\"https://mcp.mercury.com/register\",\"scopes_supported\":[\"read\",\"offline_access\",\"transactions:request\",\"transfers:request\",\"categories:create\",\"categories:edit\",\"transactions:update\",\"budgets:manage\",\"receipts:manage\",\"reimbursements:manage\",\"cards:manage\",\"recipients:request\",\"approval_requests:cancel\",\"ledgers:create\",\"ledgers:update\",\"ledgers:delete\",\"journal_entries:create\",\"journal_entries:update\",\"journal_entries:delete\",\"books_transactions:categorize\",\"books_categorization_rules:create\",\"books_categorization_rules:delete\",\"accrual_sources:create\",\"accrual_sources:update\",\"payment_applications:create\",\"payment_applications:delete\",\"books_closes:create\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"none\",\"private_key_jwt\"],\"revocation_endpoint\":\"https://mcp.mercury.com/revoke\",\"revocation_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"none\",\"private_key_jwt\"],\"code_challenge_methods_supported\":[\"S256\"],\"protected_resources\":[\"https://mercury.com\"],\"client_id_metadata_document_supported\":true,\"token_endpoint_auth_signing_alg_values_supported\":[\"RS256\",\"ES256\"],\"revocation_endpoint_auth_signing_alg_values_supported\":[\"RS256\",\"ES256\"]}\nCode's verdict on this page: opened.",
+          "verdict": "opened",
+          "method": "Mercury MCP server"
+        },
+        {
+          "id": "s6",
+          "startedAt": "2026-12-12T19:58:40.976Z",
+          "at": "2026-12-12T19:58:40.993Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://mcp.mercury.com/register",
+            "method": "Mercury MCP server"
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+          "method": "Mercury MCP server"
+        },
+        {
+          "id": "s7",
+          "startedAt": "2026-12-12T19:58:41.713Z",
+          "at": "2026-12-12T19:58:43.685Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://mercury.com/signup",
+            "method": "steps"
+          },
+          "output": "Navigated to https://app.mercury.com/signup\nCode's verdict on this page: bot check.\nSTOPPED BY RULE: a bot check is on the page. The way \"Browser\" is closed. Go on with another way from your list, or write your report when none is left.",
+          "screenshot": "s7.jpg",
+          "verdict": "bot_check",
+          "key": "A person is needed here",
+          "method": "Browser"
+        }
+      ],
+      "stoppedAtStep": null
+    },
+    "methodResults": [
+      {
+        "name": "main",
+        "reason": "The OAuth docs say access needs prior approval via a form. The sign-up page showed a bot check.",
+        "status": "blocked",
+        "extras": [
+          {
+            "label": "Approval needed",
+            "type": "yes_no",
+            "value": "yes"
+          }
+        ],
+        "proof": [
+          "s2",
+          "s7"
+        ]
+      },
+      {
+        "name": "Mercury MCP server",
+        "reason": "The settings file lists a registration_endpoint, and register_app got HTTP 201 with a client ID for the MCP server only.",
+        "status": "worked",
+        "extras": [
+          {
+            "label": "Registration address",
+            "type": "link",
+            "value": "https://mcp.mercury.com/register"
+          },
+          {
+            "label": "Authorize and token endpoints",
+            "type": "list",
+            "value": "https://mcp.mercury.com/authorize\nhttps://mcp.mercury.com/token"
+          },
+          {
+            "label": "PKCE",
+            "type": "text",
+            "value": "S256 only"
+          }
+        ],
+        "proof": [
+          "s5",
+          "s6"
+        ]
+      },
+      {
+        "name": "Own-account API token",
+        "reason": "It needs a Mercury account, and sign-up was stopped by a bot check.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s7"
+        ]
+      },
+      {
+        "name": "Mercury CLI",
+        "reason": "It needs an account and a terminal, neither available here.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": []
+      }
+    ],
+    "stoppedAtStep": 6,
+    "problems": [],
+    "videos": [
+      {
+        "method": "Browser",
+        "file": "video-browser.mp4",
+        "durationMs": 19250,
+        "bytes": 170401,
+        "moments": [
+          {
+            "callId": "s7",
+            "key": "A person is needed here",
+            "atMs": 17250,
+            "step": null
+          }
+        ]
+      }
+    ],
+    "stepShots": [
+      {
+        "step": 1,
+        "callId": "s4",
+        "screenshot": "s4.jpg",
+        "method": "Browser",
+        "atMs": 11750
+      }
+    ]
+  }
+}

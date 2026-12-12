@@ -1,0 +1,3193 @@
+{
+  "schemaVersion": 1,
+  "slug": "salesforce",
+  "input": "Salesforce",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "Salesforce is a real provider with public developer docs and a free Developer Edition signup."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-12T20:09:00.124Z",
+  "runId": "salesforce-mxkudk88",
+  "provider": {
+    "name": "Salesforce",
+    "website": "https://www.salesforce.com",
+    "developerDocsUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+    "developerConsoleUrl": "https://developer.salesforce.com/signup"
+  },
+  "summary": "Salesforce lets you create your own External Client App in Setup with no Salesforce review, but each customer org's admin must install it before users can connect.",
+  "overview": {
+    "howItWorks": "You create an External Client App yourself in Setup of your own Salesforce org, and Salesforce's security review applies only to distributing on AgentExchange.[[1]][[16]][[17]]",
+    "surprises": "Each customer org's admin must install the app, because uninstalled connected apps are blocked for most users, and new connected apps are restricted since Spring '26.[[2]][[3]][[18]]",
+    "decideFirst": "Decide which scopes your agent needs before you start, because refresh_token, web and api are enough for most apps.[[4]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 authorization code flow with refresh tokens. The openid-configuration metadata at login.salesforce.com lists a registration endpoint. PKCE is optional in the Composio setup.",
+    "claim": {
+      "text": "Salesforce publishes OpenID configuration metadata that lists an OAuth registration endpoint.",
+      "sourceUrl": "https://login.salesforce.com/.well-known/openid-configuration",
+      "quote": "\"jwks_uri\": \"https://login.salesforce.com/id/keys\", \"registration_endpoint\": \"https://login.salesforce.com/services/oauth2/register\"",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...lesforce.com/services/oauth2/token\", \"revocation_endpoint\": \"https://login.salesforce.com/services/oauth2/revoke\", \"userinfo_endpoint\": \"https://login.salesforce.com/services/oauth2/userinfo\", \"jwks_uri\": \"https://login.salesforce.com/id/keys\", \"registration_endpoint\": \"https://login.salesforce.com/services/oauth2/register\", \"introspection_endpoint\": \"https://login.salesforce.com/services/oauth2/introspect\", \"scopes_supported\": [ \"cdp_ingest_api\", \"custom_permissions\", \"cdp_segment_api\", \"content\",...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote shows a registration_endpoint in the metadata published at the openid-configuration URL.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    "endpointClaims": []
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "A developer with a free Developer Edition org can create the app in Setup without contacting Salesforce. New connected apps need Salesforce Support, so use an External Client App.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/connected-apps.html",
+        "quote": "Connected apps creation is restricted as of Spring ‘26. You can continue to use existing connected apps during and after Spring ‘26. However, we recommend using external client apps instead. If you must continue creating connected apps, contact Salesforce Support.",
+        "endpointUrl": null,
+        "id": "c2",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-12T20:07:31.624Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "Its quote supports only part of this statement, and no part could be kept on its own."
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote proves new connected apps need Support and ECAs are recommended, but not that a Developer Edition user can create the app without contacting Salesforce.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "originalText": "A developer with a free Developer Edition org can create the app in Setup without contacting Salesforce. New connected apps need Salesforce Support, so use an External Client App.",
+        "correctionReason": "Quote proves new connected apps need Support and ECAs are recommended, but not that a Developer Edition user can create the app without contacting Salesforce.",
+        "correctionKind": "unverified"
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "yes",
+      "claim": {
+        "text": "Salesforce can take about 10 minutes to provision a new Connected App.",
+        "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+        "quote": "Salesforce can take about 10 minutes to provision a new Connected App.",
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...d`. Add others such as `api` or `id, profile, email` if your tools need them. 5. Keep the web server flow and refresh token flow enabled with **Require Secret for Web Server Flow** checked, and save. Salesforce can take about 10 minutes to provision a new Connected App. 6. In **App Manager**, open the app's row menu → **View** → **Manage Consumer Details**, verify your identity if asked, and copy the **Consumer Key** and **Consumer Secret**. [Image: Salesforce Ligh...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "The 10-minute provisioning time is stated; that it is an automatic delay and not a review is not stated.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "originalText": "Salesforce can take about 10 minutes to provision a new Connected App. This is an automatic delay, not a review.",
+        "correctionReason": "The 10-minute provisioning time is stated; that it is an automatic delay and not a review is not stated.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c3s1",
+            "text": "The provisioning delay is automatic.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:07:31.625Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c3s2",
+            "text": "The provisioning delay is not a review.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:07:31.625Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No numeric user or install cap was found on Salesforce pages.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "no",
+      "claim": {
+        "text": "Passing security review is needed to distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+        "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "Quote says distribution on AgentExchange requires review, but never says review is needed only there or not for connecting users.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "originalText": "Security review is needed only to distribute on AgentExchange, not to connect users to an app in an org.",
+        "correctionReason": "Quote says distribution on AgentExchange requires review, but never says review is needed only there or not for connecting users.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c5s1",
+            "text": "Security review is needed only to distribute on AgentExchange.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:07:31.625Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c5s2",
+            "text": "Security review is not needed to connect users to an app in an org.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:07:31.625Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "optionalListingReview": {
+      "answer": "yes",
+      "claim": {
+        "text": "Distributing on AgentExchange (AppExchange) is an optional listing that requires passing security review.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+        "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-12T20:07:31.625Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "Its quote supports only part of this statement, and no part could be kept on its own."
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Review is required to distribute on AgentExchange, but the quote does not say the listing is optional.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "originalText": "Distributing on AgentExchange (AppExchange) is an optional listing that requires passing security review.",
+        "correctionReason": "Review is required to distribute on AgentExchange, but the quote does not say the listing is optional.",
+        "correctionKind": "unverified"
+      }
+    },
+    "securityAssessment": {
+      "answer": "yes",
+      "claim": {
+        "text": "For the AgentExchange listing only: managed packages and API solutions must pass Salesforce security review.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+        "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states managed packages and API solutions must pass security review to be distributed on AgentExchange.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        }
+      }
+    },
+    "paidAudit": {
+      "answer": "no",
+      "claim": {
+        "text": "Not among the requirements Salesforce lists before a security review (listing only): enrolment, Lightning Ready, partner console connection, provider profile. No third-party paid audit is listed.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+        "quote": "Enroll your solution in the AgentExchange ISV Track. - Certify that your solution is Lightning Ready . All new solutions submitted for security review must be Lightning Ready. - In the AgentExchange Partner Console, connect your packaging org to the AgentExchange Partner Console. - In the AgentExchange Partner Console, create a provider profile.",
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...ready for a security review is as important as how it works. You’re ready to submit a solution for security review after you: - Secure your solution according to industry best security standards. - Enroll your solution in the AgentExchange ISV Track. - Certify that your solution is Lightning Ready . All new solutions submitted for security review must be Lightning Ready. - In the AgentExchange Partner Console, connect your packaging org to the AgentExchange Partner Console. - In the AgentExchange Partner Console, create a provider profile. Run automated scanning tools and manually test your solution throughout the solution development lifecycle. Security scanning tools provide only first-pass, though useful, insights into solution vul...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+          "quote": "Secure your solution according to industry best security standards."
+        }
+      }
+    },
+    "businessVerification": {
+      "answer": "no",
+      "claim": {
+        "text": "Business verification is not among the requirements Salesforce lists before a security review (listing only).",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+        "quote": "Enroll your solution in the AgentExchange ISV Track. - Certify that your solution is Lightning Ready . All new solutions submitted for security review must be Lightning Ready. - In the AgentExchange Partner Console, connect your packaging org to the AgentExchange Partner Console. - In the AgentExchange Partner Console, create a provider profile.",
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...ready for a security review is as important as how it works. You’re ready to submit a solution for security review after you: - Secure your solution according to industry best security standards. - Enroll your solution in the AgentExchange ISV Track. - Certify that your solution is Lightning Ready . All new solutions submitted for security review must be Lightning Ready. - In the AgentExchange Partner Console, connect your packaging org to the AgentExchange Partner Console. - In the AgentExchange Partner Console, create a provider profile. Run automated scanning tools and manually test your solution throughout the solution development lifecycle. Security scanning tools provide only first-pass, though useful, insights into solution vul...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+          "quote": "Secure your solution according to industry best security standards."
+        }
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No Salesforce page read states a privacy policy URL requirement for an app in your own org.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A demo video is not among the requirements Salesforce lists before a security review (listing only).",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+        "quote": "Enroll your solution in the AgentExchange ISV Track. - Certify that your solution is Lightning Ready . All new solutions submitted for security review must be Lightning Ready. - In the AgentExchange Partner Console, connect your packaging org to the AgentExchange Partner Console. - In the AgentExchange Partner Console, create a provider profile.",
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...ready for a security review is as important as how it works. You’re ready to submit a solution for security review after you: - Secure your solution according to industry best security standards. - Enroll your solution in the AgentExchange ISV Track. - Certify that your solution is Lightning Ready . All new solutions submitted for security review must be Lightning Ready. - In the AgentExchange Partner Console, connect your packaging org to the AgentExchange Partner Console. - In the AgentExchange Partner Console, create a provider profile. Run automated scanning tools and manually test your solution throughout the solution development lifecycle. Security scanning tools provide only first-pass, though useful, insights into solution vul...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+          "quote": "Secure your solution according to industry best security standards."
+        }
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "yes",
+      "claim": {
+        "text": "Salesforce says uninstalled connected apps are blocked for most users, so the app must be installed in each customer org.",
+        "sourceUrl": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+        "quote": "August 25, 2025 ... uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked.",
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...gm66yqg.cloudfront.net/images/20250822083926/BlogFeatured-Templates-Character-A_708x428px-1.png] Get Ready: Changes to Connected App Usage Restrictions Coming This September By Mike Gerholdt &vert; August 25, 2025 One of our most important responsibilities as admins is making sure users can access the tools they need, while also protecting the security of the org. Starting in early September 2025, Salesforce is making a change that shifts how connected apps work , and it’s worth preparing for now. What’s changing in September 2025 The change is simple on the surface: uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked. There are some exceptions: users who already authorized an app may continue to use it, but only if the app doesn’t rely on the OAuth 2.0 device flow. And for those of us with higher-level permissions...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says uninstalled connected apps are blocked for most users, so the app must be installed in the org.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        }
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "Enrolment in the AgentExchange ISV Track is a requirement before submitting a solution for security review.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+        "quote": "Enroll your solution in the AgentExchange ISV Track. - Certify that your solution is Lightning Ready . All new solutions submitted for security review must be Lightning Ready. - In the AgentExchange Partner Console, connect your packaging org to the AgentExchange Partner Console. - In the AgentExchange Partner Console, create a provider profile.",
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...ready for a security review is as important as how it works. You’re ready to submit a solution for security review after you: - Secure your solution according to industry best security standards. - Enroll your solution in the AgentExchange ISV Track. - Certify that your solution is Lightning Ready . All new solutions submitted for security review must be Lightning Ready. - In the AgentExchange Partner Console, connect your packaging org to the AgentExchange Partner Console. - In the AgentExchange Partner Console, create a provider profile. Run automated scanning tools and manually test your solution throughout the solution development lifecycle. Security scanning tools provide only first-pass, though useful, insights into solution vul...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote shows enrolment is a pre-review step, but does not state it is not needed for connecting users.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "originalText": "Enrolment in the AgentExchange ISV Track is listed only as a requirement for security review of a listing, not for connecting users.",
+        "correctionReason": "Quote shows enrolment is a pre-review step, but does not state it is not needed for connecting users.",
+        "correctionKind": "split",
+        "extraQuote": {
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+          "quote": "You’re ready to submit a solution for security review after you: - Secure your solution according to industry best security standards. - Enroll your solution in the AgentExchange ISV Track."
+        },
+        "splitOff": [
+          {
+            "id": "c13s1",
+            "text": "Enrolment in the AgentExchange ISV Track is listed only as a requirement for security review.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:07:31.626Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c13s2",
+            "text": "Enrolment is not required for connecting users.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:07:31.626Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A free Salesforce Developer Edition org is available for testing; no paid plan was found for connecting customers.",
+        "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+        "quote": "If you don't have an org to test in, sign up for a free [Salesforce Developer Edition]",
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-12T20:07:07.271Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Free Developer Edition for testing is stated; the claim that no paid plan was found is not supported by the quote.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        },
+        "originalText": "A free Salesforce Developer Edition org is available for testing; no paid plan was found for connecting customers.",
+        "correctionReason": "Free Developer Edition for testing is stated; the claim that no paid plan was found is not supported by the quote.",
+        "correctionKind": "unverified"
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "Users of your own Salesforce org.",
+      "entryRequirements": [
+        "A Salesforce org, for example a free Developer Edition"
+      ],
+      "claims": [
+        {
+          "text": "Composio says to sign up for a free Salesforce Developer Edition if you have no org to test in.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+          "quote": "If you don't have an org to test in, sign up for a free [Salesforce Developer Edition]",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...ur app name on the consent screen, your own scopes, or control over the org's app policies. New orgs use External Client Apps; older orgs can still use Connected Apps. ### Create the Salesforce app If you don't have an org to test in, sign up for a free [Salesforce Developer Edition](https://developer.salesforce.com/signup). **Option A: External Client App** 1. In Salesforce, click the gear icon → **Setup**. Search **App Manager** in **Quick Find** and open it. 2. Click **New E...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says to sign up for a free Developer Edition if there is no org to test in, on the Composio docs.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "Users in a few customer orgs whose admins install or approve your app.",
+      "entryRequirements": [
+        "A Salesforce admin in the customer org who installs or approves the app"
+      ],
+      "claims": [
+        {
+          "text": "A Salesforce org admin must approve or install the app.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+          "quote": "Ask a Salesforce org admin to approve or install the connected app.",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...not been installed or approved for the org. The user may see `OAUTH_APPROVAL_ERROR_GENERIC`, or the callback URL may include `error=invalid_client&error_description=app+must+be+installed+into+org`. Ask a Salesforce org admin to approve or install the connected app. In Salesforce Setup, search for **External Client App Settings** or **OAuth Connected App Usage**, find the app, and use the install/approval action shown by Salesforce. After the admin approves the...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote directly says to ask an org admin to approve or install the connected app.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Any customer org whose admin installs or approves the app.",
+      "entryRequirements": [
+        "Admin install or approval in each customer org"
+      ],
+      "claims": [
+        {
+          "text": "Uninstalled connected apps are blocked for most users.",
+          "sourceUrl": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+          "quote": "August 25, 2025 ... uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked.",
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...gm66yqg.cloudfront.net/images/20250822083926/BlogFeatured-Templates-Character-A_708x428px-1.png] Get Ready: Changes to Connected App Usage Restrictions Coming This September By Mike Gerholdt &vert; August 25, 2025 One of our most important responsibilities as admins is making sure users can access the tools they need, while also protecting the security of the org. Starting in early September 2025, Salesforce is making a change that shifts how connected apps work , and it’s worth preparing for now. What’s changing in September 2025 The change is simple on the surface: uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked. There are some exceptions: users who already authorized an app may continue to use it, but only if the app doesn’t rely on the OAuth 2.0 device flow. And for those of us with higher-level permissions...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says uninstalled connected apps are no longer accessible to most users and are blocked.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 45,
+          "max": 90,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: sign up or sign in, create the app, create the auth config and connect once."
+      },
+      "waitParts": [
+        {
+          "kind": "activation_delay",
+          "gates": "own_account",
+          "range": {
+            "min": 10,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Composio notes Salesforce can take about 10 minutes to provision a new Connected App.",
+            "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+            "quote": "Salesforce can take about 10 minutes to provision a new Connected App.",
+            "endpointUrl": null,
+            "id": "c18",
+            "evidence": {
+              "checkedAt": "2026-12-12T20:06:12.558Z",
+              "excerpt": "...d`. Add others such as `api` or `id, profile, email` if your tools need them. 5. Keep the web server flow and refresh token flow enabled with **Require Secret for Web Server Flow** checked, and save. Salesforce can take about 10 minutes to provision a new Connected App. 6. In **App Manager**, open the app's row menu → **View** → **Manage Consumer Details**, verify your identity if asked, and copy the **Consumer Key** and **Consumer Secret**. [Image: Salesforce Ligh...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "supported",
+              "reason": "Quote states exactly that Salesforce can take about 10 minutes to provision a new Connected App, on Composio docs.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T20:06:18.910Z"
+            }
+          }
+        }
+      ]
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 1,
+          "max": 3,
+          "unit": "hours"
+        },
+        "basis": "Estimate: own-account setup plus a customer admin install."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": null,
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Nothing about this was found in the sources read.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c19",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T20:07:07.271Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No source was found for this."
+            },
+            "check": {
+              "verdict": "not_supported",
+              "reason": "The quote says these distributions need review, but never says review is the only gate, and it says nothing about gating customer connections.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T20:06:18.910Z"
+            },
+            "originalText": "Security review is required only to distribute on AgentExchange, so no Salesforce review gates connecting customers.",
+            "correctionReason": "The quote says these distributions need review, but never says review is the only gate, and it says nothing about gating customer connections.",
+            "correctionKind": "unknown"
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Sign in to your Salesforce org",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [developer.salesforce.com/signup](https://developer.salesforce.com/signup) to get a free Developer Edition org, or sign in to your existing org as an admin.",
+          "paste": null
+        },
+        {
+          "text": "Complete the signup form and verify your email.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "you are signed in to your org's Setup.",
+      "role": "account",
+      "url": "https://developer.salesforce.com/signup",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Get or sign in to an org where you are an admin, because you need Setup access to create the app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Create the External Client App",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Click the gear icon, then **Setup**.",
+          "paste": null
+        },
+        {
+          "text": "In **Quick Find**, search **App Manager** and open it.",
+          "paste": null
+        },
+        {
+          "text": "Click **New External Client App**.",
+          "paste": null
+        },
+        {
+          "text": "Enter an **App Name** and a **Contact Email**, and keep **Distribution State** as **Local**.",
+          "paste": null
+        },
+        {
+          "text": "Expand **OAuth Settings** and check **Enable OAuth**.",
+          "paste": null
+        },
+        {
+          "text": "In **Callback URL**, paste the Composio redirect URI. Check it matches the redirect URI shown in your Composio auth config.",
+          "paste": null
+        },
+        {
+          "text": "Paste this callback URL:",
+          "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+        },
+        {
+          "text": "Add scopes, for example `api`, `refresh_token` and `openid`; Composio's default auth config also requests `full`.",
+          "paste": null
+        },
+        {
+          "text": "Under the security options, keep **Require Secret for Web Server Flow** and **Require Secret for Refresh Token Flow** checked, and uncheck **Require PKCE** unless you plan to use PKCE.",
+          "paste": null
+        },
+        {
+          "text": "Click **Create** or **Save**.",
+          "paste": null
+        },
+        {
+          "text": "Open the app's **Settings** tab, then **OAuth Settings**, then **Consumer Key and Secret**, and copy the **Consumer Key** and **Consumer Secret** to paste into the Composio auth config.",
+          "paste": null
+        }
+      ],
+      "why": "Salesforce recommends external client apps because new connected app creation is restricted since Spring '26.",
+      "finishedWhen": "you have copied the **Consumer Key** and **Consumer Secret**.",
+      "role": "create_app",
+      "url": "https://developer.salesforce.com/signup",
+      "commonMistake": "The callback URL must match the Composio redirect URI exactly.",
+      "actions": [
+        {
+          "text": "Create an External Client App in Setup with OAuth enabled."
+        },
+        {
+          "text": "Add Composio's callback URL and decide the scopes your agent needs."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "15 to 30 minutes",
+      "time": {
+        "min": 15,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "images": [
+        {
+          "url": "https://docs.composio.dev/images/toolkits/salesforce/external-client-app-manager.webp",
+          "caption": "The External Client App Manager with the New External Client App button.",
+          "pageUrl": "https://docs.composio.dev/toolkits/salesforce"
+        },
+        {
+          "url": "https://docs.composio.dev/images/toolkits/salesforce/new-external-client-app.webp",
+          "caption": "The new External Client App form with app name, API name, contact email and Distribution State.",
+          "pageUrl": "https://docs.composio.dev/toolkits/salesforce"
+        }
+      ],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Connected app creation is restricted as of Spring '26 and Salesforce recommends external client apps.",
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/connected-apps.html",
+          "quote": "Connected apps creation is restricted as of Spring ‘26. You can continue to use existing connected apps during and after Spring ‘26. However, we recommend using external client apps instead. If you must continue creating connected apps, contact Salesforce Support.",
+          "endpointUrl": null,
+          "id": "c29",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...cit control over who can use the corresponding apps. External client apps are the new generation, designed to improve security and solve packaging and distribution issues that affect connected apps. Connected apps creation is restricted as of Spring ‘26. You can continue to use existing connected apps during and after Spring ‘26. However, we recommend using external client apps instead. If you must continue creating connected apps, contact Salesforce Support. See New connected apps can no longer be created in Spring ‘26 for more details. Here’s a general list of information that you provide when you create an external client app or connected app. - Name...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states the Spring '26 restriction and recommends external client apps.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "text": "Composio's callback URL is its backend auth-apps add endpoint.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+          "quote": "Set **Callback URL** to `https://backend.composio.dev/api/v1/auth-apps/add`.",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...name, API name, contact email and Distribution State | https://docs.composio.dev/images/toolkits/salesforce/new-external-client-app.webp] 3. Expand **OAuth Settings** and check **Enable OAuth**. 4. Set **Callback URL** to `https://backend.composio.dev/api/v1/auth-apps/add`. It must exactly match the auth config's `oauth_redirect_uri` field. 5. Add OAuth scopes. The default auth config requests `full`, `refresh_token`, and `openid`, so select **Full access (full)**, **Pe...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote gives the Composio callback URL as the backend auth-apps add endpoint.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the Composio auth config",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the Composio dashboard, go to **Auth Configs**, click **Create** and select **Salesforce**.",
+          "paste": null
+        },
+        {
+          "text": "Choose **OAuth 2.0** and **Your Own Credentials**.",
+          "paste": null
+        },
+        {
+          "text": "Paste the Consumer Key in the client ID field and the Consumer Secret in the client secret field.",
+          "paste": null
+        },
+        {
+          "text": "Keep the redirect URI as the value you registered in Salesforce, then click **Create Auth Config**.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the auth config is listed with an ID that starts with `ac_`. Copy that ID; you need it in step 5.",
+      "role": "auth_config",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Create a Salesforce auth config with your own credentials in Composio."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [
+        {
+          "url": "https://docs.composio.dev/images/toolkits/salesforce/own-credentials.webp",
+          "caption": "The auth config form with Your Own Credentials, Client ID, Client Secret and the redirect URI.",
+          "pageUrl": "https://docs.composio.dev/toolkits/salesforce"
+        }
+      ],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Connect your own account",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Click **Connect Account** on the auth config.",
+          "paste": null
+        },
+        {
+          "text": "In **Subdomain**, keep the default `login`, or enter your My Domain part such as `acme.my`; for a sandbox enter `test`.",
+          "paste": null
+        },
+        {
+          "text": "Keep the default **Instance endpoint** unless your org needs another API version.",
+          "paste": null
+        },
+        {
+          "text": "Sign in to Salesforce, review the permissions and click **Allow**.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the account shows **Active** on the auth config's **Connected Accounts** tab.",
+      "role": "connect_account",
+      "url": null,
+      "commonMistake": "If you get an approval error, the app is not installed or approved in that org; see Blockers.",
+      "actions": [
+        {
+          "text": "Connect your own Salesforce account through Composio."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Use your auth config in your code",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "url": "https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app",
+      "commonMistake": "Accounts connected before this change keep using the old config. Reconnect them.",
+      "actions": [
+        {
+          "text": "Pass the auth config ID when your code creates a Composio session."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [],
+      "clicks": [
+        {
+          "text": "Pass the ID when you create a session. Replace `ac_your_salesforce_config` with your ID from step 3.",
+          "paste": null
+        }
+      ],
+      "why": "Creating the auth config does nothing on its own. Composio uses it only when your code passes its ID. Without this step, your users still connect through Composio's shared Salesforce app.",
+      "finishedWhen": "a new user who connects Salesforce sees your app's name on the consent screen, not Composio's.",
+      "role": null,
+      "sessionCode": {
+        "toolkit": "salesforce"
+      }
+    },
+    {
+      "title": "Have each customer's admin install or approve the app",
+      "stage": "beta",
+      "owner": "customer_admin",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Ask the customer's Salesforce org admin to open **Setup** and search **External Client App Settings** or **OAuth Connected App Usage**.",
+          "paste": null
+        },
+        {
+          "text": "Have the admin find your app and use the install or approval action Salesforce shows.",
+          "paste": null
+        },
+        {
+          "text": "Have the user retry the connection in your app.",
+          "paste": null
+        }
+      ],
+      "why": "Uninstalled apps are blocked for most users in a customer org.",
+      "finishedWhen": "the customer's user clicks **Allow** and the account shows **Active** in Composio.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "The customer's admin installs or approves your app in their org so their users can connect."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 15 minutes per org",
+      "time": {
+        "min": 5,
+        "max": 15,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Ask a Salesforce org admin to approve or install the connected app.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+          "quote": "Ask a Salesforce org admin to approve or install the connected app.",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...not been installed or approved for the org. The user may see `OAUTH_APPROVAL_ERROR_GENERIC`, or the callback URL may include `error=invalid_client&error_description=app+must+be+installed+into+org`. Ask a Salesforce org admin to approve or install the connected app. In Salesforce Setup, search for **External Client App Settings** or **OAuth Connected App Usage**, find the app, and use the install/approval action shown by Salesforce. After the admin approves the...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote is the exact sentence on Composio's Salesforce page.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "text": "Uninstalled connected apps will no longer be accessible to most users.",
+          "sourceUrl": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+          "quote": "August 25, 2025 ... uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked.",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...gm66yqg.cloudfront.net/images/20250822083926/BlogFeatured-Templates-Character-A_708x428px-1.png] Get Ready: Changes to Connected App Usage Restrictions Coming This September By Mike Gerholdt &vert; August 25, 2025 One of our most important responsibilities as admins is making sure users can access the tools they need, while also protecting the security of the org. Starting in early September 2025, Salesforce is making a change that shifts how connected apps work , and it’s worth preparing for now. What’s changing in September 2025 The change is simple on the surface: uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked. There are some exceptions: users who already authorized an app may continue to use it, but only if the app doesn’t rely on the OAuth 2.0 device flow. And for those of us with higher-level permissions...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states uninstalled connected apps will no longer be accessible to most users.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        }
+      ]
+    }
+  ],
+  "beforeYouStart": [
+    "A Salesforce org you can sign in to as admin, for example a free Developer Edition[[15]][[25]]",
+    "A contact email for the app"
+  ],
+  "timeNotes": "Salesforce publishes no review time for an app used in orgs, because security review applies only to distribution on AgentExchange.[[7]][[21]]\n\n- Composio notes Salesforce can take about ==10 minutes== to provision a new Connected App.[[8]]\n- For an optional AgentExchange listing, Salesforce says verifying a submission takes ==1–2 weeks== and the first test takes ==3–4 weeks==.[[9]][[22]] This does not hold up launch.[[23]]\n\nWhat developers report\n\n- A Salesforce developer blog post says AppExchange security review has a queue time of ==six to nine weeks==.[[10]] No dated first-hand developer report was found.",
+  "costNotes": "- A free Salesforce Developer Edition org is available for testing.[[11]]\n- Only for an optional AgentExchange listing: the security review fee is paid at submission, and free solutions pay no fee.[[12]][[24]] The fee is waived if the solution is linked to exactly one listing that is free and Business Approved.[[13]] No dollar amount was confirmed on a Salesforce page.\n- API access is not normally supported in Group and Professional Edition customer orgs.[[14]]",
+  "otherWays": null,
+  "alternateMethods": [
+    {
+      "id": "hosted-mcp-server",
+      "name": "Hosted MCP server",
+      "description": "Salesforce hosts MCP servers; you register your agent and Salesforce sets up the External Client App for you.[[1]][[5]] You cannot create an ECA manually for a new connection to a Salesforce-hosted MCP server.[[2]] Tested clients include Claude, ChatGPT and Cursor, and other clients with OAuth 2.0 Authorization Code with PKCE should work.[[3]][[6]] In a production org you can register an agent only if usage-based billing is enabled.[[4]] Composio support for this route was not confirmed.",
+      "where": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/setup-overview.html",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Registering your agent sets up the External Client App for you.",
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/setup-overview.html",
+          "quote": "Registering your agent sets up the External Client App for you in the background and applies agent security settings. You don’t create or edit the External Client App yourself.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...This setup process is a one-time configuration that enables any MCP-compatible client to connect securely using OAuth 2.0. To connect an MCP client, register your agent in the Headless Toolkit App. Registering your agent sets up the External Client App for you in the background and applies agent security settings. You don’t create or edit the External Client App yourself. | Your Situation | How to Set Up Authentication | You’re setting up MCP for the first time | Register your agent in the Headless Toolkit App. You can’t create a new External Client App with the MCP...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states registering your agent sets up the External Client App in the background.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "text": "You can't create an ECA manually for a new connection to a Salesforce-hosted MCP server.",
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/client-connection-overview.html",
+          "quote": "You can’t create an ECA manually and use it for a new connection to a Salesforce-hosted MCP server.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...nal Client App (ECA) for you with authentication information that you can use to connect to Salesforce-hosted MCP servers. The Salesforce MCP Server and Metadata Grounding require a registered agent. You can’t create an ECA manually and use it for a new connection to a Salesforce-hosted MCP server. See Set Up Your Org . Previously, you could connect to Salesforce-hosted MCP servers through a manually created ECA with the mcp_api scope. This authentication path is deprecated but keeps working f...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says this in nearly the same words.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "text": "Tested MCP clients; other PKCE clients should also work.",
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/client-connection-overview.html",
+          "quote": "Salesforce has tested these MCP clients. Other clients that support OAuth 2.0 Authorization Code with PKCE should also work.",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...nses before adding an AI model. Postman supports OAuth 2.0 with PKCE natively and doesn’t require any additional software. It’s the recommended first step for developers evaluating the integration. Salesforce has tested these MCP clients. Other clients that support OAuth 2.0 Authorization Code with PKCE should also work. | Client | Notes | Claude | Native MCP connector support; no additional software required | ChatGPT | Connect through Set Up Salesforce in ChatGPT; not supported through the Headless Toolkit App yet...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says Salesforce tested the listed MCP clients and other PKCE clients should also work.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "text": "Production org agent registration needs usage-based billing.",
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/setup-overview.html",
+          "quote": "In a production org, you can register an agent only if usage-based billing is enabled. To try hosted MCP servers without usage-based billing, use a sandbox or other non-production org.",
+          "endpointUrl": null,
+          "id": "c36",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...working until December 8, 2027. See About External Client Apps . To use the Salesforce MCP Server or the Metadata Grounding MCP Server, register your agent. These servers require a registered agent. In a production org, you can register an agent only if usage-based billing is enabled. To try hosted MCP servers without usage-based billing, use a sandbox or other non-production org. After December 8, 2027, Salesforce blocks connections from External Client Apps with the MCP scope, and only registered agents can connect to hosted MCP servers. Register your agents before that dat...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states production org registration only works with usage-based billing enabled.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "text": "You can't create an ECA manually for a new connection to a Salesforce-hosted MCP server.",
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/client-connection-overview.html",
+          "quote": "You can’t create an ECA manually and use it for a new connection to a Salesforce-hosted MCP server.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...nal Client App (ECA) for you with authentication information that you can use to connect to Salesforce-hosted MCP servers. The Salesforce MCP Server and Metadata Grounding require a registered agent. You can’t create an ECA manually and use it for a new connection to a Salesforce-hosted MCP server. See Set Up Your Org . Previously, you could connect to Salesforce-hosted MCP servers through a manually created ECA with the mcp_api scope. This authentication path is deprecated but keeps working f...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says this in nearly the same words.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "id": "u3",
+          "text": "Tested clients include Claude, ChatGPT and Cursor.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:08:27.400Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "salesforce-cli-default-app",
+      "name": "Salesforce CLI default app",
+      "description": "Salesforce provides a default connected app when you authorize an org with the org login web command.[[1]] Composio support for this route was not confirmed.",
+      "where": "sf org login web",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Salesforce provides a default connected app when you authorize an org with the org login web command.",
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-auth-eca.html",
+          "quote": "We provide a default connected app when you authorize an org with the org login web command.",
+          "endpointUrl": null,
+          "id": "c37",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...g that you’re authorizing. An external client app is a packageable framework that enables a third-party application (Salesforce CLI) to integrate with Salesforce by using APIs and security protocols. We provide a default connected app when you authorize an org with the org login web command. For extra security, you can create your own external client app in your org by using Setup and configure it with the settings of your choice. You’re required to create an external client app when aut...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly this about the default connected app.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "test": "Free",
+    "launch": "Free",
+    "items": [
+      {
+        "label": "Salesforce Developer Edition org",
+        "moment": "test",
+        "min": 0,
+        "max": 0,
+        "currency": "USD",
+        "period": "once",
+        "tiers": null,
+        "tierUnit": null,
+        "sourceUrl": null,
+        "condition": null
+      }
+    ],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 1,
+        "max": 2,
+        "unit": "hours"
+      },
+      "wait": {
+        "min": 10,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "text": "1 to 2 hours, no Salesforce review",
+      "short": "1 to 2 hours",
+      "cases": []
+    },
+    "launch": {
+      "work": {
+        "min": 1,
+        "max": 3,
+        "unit": "hours"
+      },
+      "wait": {
+        "min": 10,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "text": "A few hours, no Salesforce review",
+      "short": "1 to 3 hours",
+      "cases": []
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "medium",
+    "reason": "Salesforce does not review your app for use in your own or customers' orgs, but each customer's admin must install it before their users can connect.[[5]][[6]][[19]][[20]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "easy",
+      "reason": "You create an External Client App yourself in your own org and no one at Salesforce approves it."
+    },
+    {
+      "goal": "To test with others",
+      "level": "medium",
+      "reason": "Each customer org's admin must install or approve the app before its users can connect."
+    },
+    {
+      "goal": "To launch",
+      "level": "medium",
+      "reason": "There is no Salesforce review for connecting customers, but every new customer org needs an admin install or approval."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get it working with your own Salesforce org",
+      "time": "45 to 90 minutes"
+    },
+    {
+      "stage": "beta",
+      "heading": "Let customer orgs connect after their admin approves",
+      "time": "5 to 15 minutes per org"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "Security review is required to distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+      "endpointUrl": null,
+      "id": "c38",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "not_supported",
+        "reason": "The quote names what must pass review on AgentExchange but does not say review is required only for those, so the 'only' is unproven.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      },
+      "originalText": "Security review is required only to distribute managed packages or API solutions on AgentExchange.",
+      "correctionReason": "The quote names what must pass review on AgentExchange but does not say review is required only for those, so the 'only' is unproven.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c38s1",
+          "text": "Security review is required only to distribute managed packages or API solutions on AgentExchange.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:07:31.626Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        },
+        {
+          "id": "c38s2",
+          "text": "The requirement covers no other uses of managed packages or API solutions.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:07:31.626Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "Uninstalled connected apps are no longer accessible to most users and are blocked if not installed in the org.",
+      "sourceUrl": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+      "quote": "August 25, 2025 ... uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked.",
+      "endpointUrl": null,
+      "id": "c39",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...gm66yqg.cloudfront.net/images/20250822083926/BlogFeatured-Templates-Character-A_708x428px-1.png] Get Ready: Changes to Connected App Usage Restrictions Coming This September By Mike Gerholdt &vert; August 25, 2025 One of our most important responsibilities as admins is making sure users can access the tools they need, while also protecting the security of the org. Starting in early September 2025, Salesforce is making a change that shifts how connected apps work , and it’s worth preparing for now. What’s changing in September 2025 The change is simple on the surface: uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked. There are some exceptions: users who already authorized an app may continue to use it, but only if the app doesn’t rely on the OAuth 2.0 device flow. And for those of us with higher-level permissions...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states both parts: not accessible to most users, and blocked if not installed.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "Connected app creation is restricted as of Spring '26 and Salesforce recommends external client apps.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/connected-apps.html",
+      "quote": "Connected apps creation is restricted as of Spring ‘26. You can continue to use existing connected apps during and after Spring ‘26. However, we recommend using external client apps instead. If you must continue creating connected apps, contact Salesforce Support.",
+      "endpointUrl": null,
+      "id": "c40",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...cit control over who can use the corresponding apps. External client apps are the new generation, designed to improve security and solve packaging and distribution issues that affect connected apps. Connected apps creation is restricted as of Spring ‘26. You can continue to use existing connected apps during and after Spring ‘26. However, we recommend using external client apps instead. If you must continue creating connected apps, contact Salesforce Support. See New connected apps can no longer be created in Spring ‘26 for more details. Here’s a general list of information that you provide when you create an external client app or connected app. - Name...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states the Spring '26 restriction and recommends external client apps.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "For most apps, refresh_token, web and api scopes are sufficient.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+      "quote": "For most apps, refresh_token , web , and api are sufficient.",
+      "endpointUrl": null,
+      "id": "c41",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ine which levels of access client apps, such as Mobile SDK apps, can request. At a minimum, configure your external client app or connected app OAuth settings to match what is specified in your code. For most apps, refresh_token , web , and api are sufficient. - Client side - Specify scope requests in your Mobile SDK app. Client scope requests must be a subset of the external client app or connected app’s scope permissions. Starting in Mobile SDK 13.2, ap...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the same thing; the passage shows it is about scopes configured in the app's OAuth settings.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "Security review is required to distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+      "endpointUrl": null,
+      "id": "c42",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "not_supported",
+        "reason": "The quote says these solutions must pass review to distribute on AgentExchange, but does not say it is required only there.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      },
+      "originalText": "Security review is required only to distribute on AgentExchange.",
+      "correctionReason": "The quote says these solutions must pass review to distribute on AgentExchange, but does not say it is required only there.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c42s1",
+          "text": "Security review is required only to distribute on AgentExchange.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:07:31.627Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        },
+        {
+          "id": "c42s2",
+          "text": "The requirement covers no other distribution or use.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:07:31.627Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "Uninstalled connected apps are blocked for most users.",
+      "sourceUrl": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+      "quote": "August 25, 2025 ... uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked.",
+      "endpointUrl": null,
+      "id": "c43",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...gm66yqg.cloudfront.net/images/20250822083926/BlogFeatured-Templates-Character-A_708x428px-1.png] Get Ready: Changes to Connected App Usage Restrictions Coming This September By Mike Gerholdt &vert; August 25, 2025 One of our most important responsibilities as admins is making sure users can access the tools they need, while also protecting the security of the org. Starting in early September 2025, Salesforce is making a change that shifts how connected apps work , and it’s worth preparing for now. What’s changing in September 2025 The change is simple on the surface: uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked. There are some exceptions: users who already authorized an app may continue to use it, but only if the app doesn’t rely on the OAuth 2.0 device flow. And for those of us with higher-level permissions...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says uninstalled connected apps are no longer accessible to most users and are blocked.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "Security review is required to distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+      "endpointUrl": null,
+      "id": "c44",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "not_supported",
+        "reason": "The quote says these solutions must pass review to distribute on AgentExchange, but does not say it is required only there.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      },
+      "originalText": "Security review is required only to distribute on AgentExchange.",
+      "correctionReason": "The quote says these solutions must pass review to distribute on AgentExchange, but does not say it is required only there.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c44s1",
+          "text": "Security review is required only to distribute on AgentExchange.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:07:31.627Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        },
+        {
+          "id": "c44s2",
+          "text": "The requirement covers no other distribution or use.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:07:31.627Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "Salesforce can take about 10 minutes to provision a new Connected App.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+      "quote": "Salesforce can take about 10 minutes to provision a new Connected App.",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...d`. Add others such as `api` or `id, profile, email` if your tools need them. 5. Keep the web server flow and refresh token flow enabled with **Require Secret for Web Server Flow** checked, and save. Salesforce can take about 10 minutes to provision a new Connected App. 6. In **App Manager**, open the app's row menu → **View** → **Manage Consumer Details**, verify your identity if asked, and copy the **Consumer Key** and **Consumer Secret**. [Image: Salesforce Ligh...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states the claim word for word.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "Security review turnaround: 1–2 weeks to verify a submission and 3–4 weeks for the first test.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "Security Review Operations verifies that your submission is ready to review. A submission is ready to review if it includes everything required to test the security of your solution. | 1–2 weeks | Product Security tests your solution for the first time. | 3–4 weeks",
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...estimates. Several factors affect the actual duration of your review, such as the completeness of your submission, and the total volume of submissions. | Security Review Stage | Typical Time Frame | Security Review Operations verifies that your submission is ready to review. A submission is ready to review if it includes everything required to test the security of your solution. | 1–2 weeks | Product Security tests your solution for the first time. | 3–4 weeks | Product Security tests a resubmission of a solution that wasn’t approved previously and that shows progress in fixing security vulnerabilities. | 2–3 weeks Your security review fee is waived if yo...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote's table rows give 1–2 weeks for verification and 3–4 weeks for first testing.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "Salesforce developer blog says AppExchange security review has a queue time of six to nine weeks.",
+      "sourceUrl": "https://developer.salesforce.com/blogs/2023/04/prepare-your-app-to-pass-the-appexchange-security-review",
+      "quote": "Due to the labor-intensive process of performing the Security Review, there is a queue time of six to nine weeks.",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...any major submission mistakes, like the wrong version of the package submitted, and gives rapid feedback that the package needs to be resubmitted. Once past this stage, it goes on the main SR queue. Due to the labor-intensive process of performing the Security Review, there is a queue time of six to nine weeks. See the documentation for the latest info on queue lengths. We launch tomorrow/next week and we need it reviewed now! The Security Review process takes time, and you need to factor this into your d...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the queue time of six to nine weeks, and the source is the Salesforce developer blog.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "Composio says to sign up for a free Salesforce Developer Edition.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+      "quote": "If you don't have an org to test in, sign up for a free [Salesforce Developer Edition]",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ur app name on the consent screen, your own scopes, or control over the org's app policies. New orgs use External Client Apps; older orgs can still use Connected Apps. ### Create the Salesforce app If you don't have an org to test in, sign up for a free [Salesforce Developer Edition](https://developer.salesforce.com/signup). **Option A: External Client App** 1. In Salesforce, click the gear icon → **Setup**. Search **App Manager** in **Quick Find** and open it. 2. Click **New E...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says Composio's page advises signing up for a free Developer Edition when you have no org.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "The security review fee is paid on submission; free solutions pay no fee.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "Use the security review submission interface to share your solution and required materials and to pay the security review fee. If you plan to distribute your solution for free, you don’t pay the fee.",
+      "endpointUrl": null,
+      "id": "c49",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...pointment with the Product Security team. After you complete testing and gather the materials required for your submission, you’re ready to submit your solution for an AgentExchange security review. Use the security review submission interface to share your solution and required materials and to pay the security review fee. If you plan to distribute your solution for free, you don’t pay the fee. Starting on October 30, 2026, after you pay, click View Receipt to open and download the receipt. After you submit everything, expect these turnaround times. The time frames are estimates. Several...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says the fee is paid in the submission interface and that free solutions pay no fee. Paying at submission follows from it.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "The fee is waived for exactly one listing that is free and Business Approved.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "Your security review fee is waived if your package or solution is linked to exactly one AgentExchange listing, and that listing is both free to customers and Business Approved.",
+      "endpointUrl": null,
+      "id": "c50",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...solution for the first time. | 3–4 weeks | Product Security tests a resubmission of a solution that wasn’t approved previously and that shows progress in fixing security vulnerabilities. | 2–3 weeks Your security review fee is waived if your package or solution is linked to exactly one AgentExchange listing, and that listing is both free to customers and Business Approved. For packages, Salesforce checks every listing linked to the package ID across all versions. If the package has a single Free and Business Approved listing, every version qualifies for a free review....",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the waiver applies to exactly one listing that is both free and Business Approved.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "API access is not normally supported in Group and Professional Edition orgs.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/dev-packages-api-access.html",
+      "quote": "API access isn’t normally supported in Group and Professional Edition orgs. However, after your app passes the security review, you’re eligible to use some APIs for building composite applications.",
+      "endpointUrl": null,
+      "id": "c51",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "API Access in Group and Professional Editions API access isn’t normally supported in Group and Professional Edition orgs. However, after your app passes the security review, you’re eligible to use some APIs for building composite applications. - Currently, the standard Data SOAP and REST APIs are supported for Group and Professional Edition apps. Metadata API is supported in Professional Edition apps. To request API access, follow the ins...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states API access isn't normally supported in Group and Professional Edition orgs.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "Composio says to sign up for a free Salesforce Developer Edition if you have no org.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+      "quote": "If you don't have an org to test in, sign up for a free [Salesforce Developer Edition]",
+      "endpointUrl": null,
+      "id": "c52",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ur app name on the consent screen, your own scopes, or control over the org's app policies. New orgs use External Client Apps; older orgs can still use Connected Apps. ### Create the Salesforce app If you don't have an org to test in, sign up for a free [Salesforce Developer Edition](https://developer.salesforce.com/signup). **Option A: External Client App** 1. In Salesforce, click the gear icon → **Setup**. Search **App Manager** in **Quick Find** and open it. 2. Click **New E...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says Composio's page advises signing up for a free Developer Edition when you have no org.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "For the AgentExchange listing only: managed packages and API solutions must pass Salesforce security review.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states managed packages and API solutions must pass security review to be distributed on AgentExchange.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "id": "u1",
+      "text": "You create an External Client App yourself in Setup of your own Salesforce org.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T20:08:27.400Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "A Salesforce org admin must approve or install the app.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+      "quote": "Ask a Salesforce org admin to approve or install the connected app.",
+      "endpointUrl": null,
+      "id": "c16",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...not been installed or approved for the org. The user may see `OAUTH_APPROVAL_ERROR_GENERIC`, or the callback URL may include `error=invalid_client&error_description=app+must+be+installed+into+org`. Ask a Salesforce org admin to approve or install the connected app. In Salesforce Setup, search for **External Client App Settings** or **OAuth Connected App Usage**, find the app, and use the install/approval action shown by Salesforce. After the admin approves the...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote directly says to ask an org admin to approve or install the connected app.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "For the AgentExchange listing only: managed packages and API solutions must pass Salesforce security review.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states managed packages and API solutions must pass security review to be distributed on AgentExchange.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "A Salesforce org admin must approve or install the app.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+      "quote": "Ask a Salesforce org admin to approve or install the connected app.",
+      "endpointUrl": null,
+      "id": "c16",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...not been installed or approved for the org. The user may see `OAUTH_APPROVAL_ERROR_GENERIC`, or the callback URL may include `error=invalid_client&error_description=app+must+be+installed+into+org`. Ask a Salesforce org admin to approve or install the connected app. In Salesforce Setup, search for **External Client App Settings** or **OAuth Connected App Usage**, find the app, and use the install/approval action shown by Salesforce. After the admin approves the...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote directly says to ask an org admin to approve or install the connected app.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "For the AgentExchange listing only: managed packages and API solutions must pass Salesforce security review.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states managed packages and API solutions must pass security review to be distributed on AgentExchange.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "text": "For the AgentExchange listing only: managed packages and API solutions must pass Salesforce security review.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states managed packages and API solutions must pass security review to be distributed on AgentExchange.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "id": "u2",
+      "text": "The verification of a submission does not hold up launch of an optional AgentExchange listing.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T20:08:27.400Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "For the AgentExchange listing only: managed packages and API solutions must pass Salesforce security review.",
+      "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "quote": "To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review.",
+      "endpointUrl": null,
+      "id": "c7",
+      "evidence": {
+        "checkedAt": "2026-12-12T20:06:12.558Z",
+        "excerpt": "...ts to identify security vulnerabilities in your solution. Throughout the process, you can get guidance tailored to your solution. Connect with security review team members during their office hours. To distribute managed packages, Salesforce Platform API solutions, or Marketing Cloud Engagement API solutions on AgentExchange, they must pass our security review. You can submit a patch version of your solution for review, but we don’t recommend it. With patches, security review inheritance is limited. To maximize inheritance, submit only major and minor vers...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states managed packages and API solutions must pass security review to be distributed on AgentExchange.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T20:06:18.910Z"
+      }
+    },
+    {
+      "id": "u4",
+      "text": "You need a Salesforce org that you can sign in to as admin.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T20:08:27.400Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "OAUTH_APPROVAL_ERROR_GENERIC, or a callback with error=invalid_client and app must be installed into org.",
+      "why": "Salesforce blocks uninstalled apps for most users in that org.[[1]]",
+      "fix": "Ask a Salesforce org admin to approve or install the app, then retry the connection.[[2]][[3]]",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "Uninstalled connected apps are blocked for most users.",
+          "sourceUrl": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+          "quote": "August 25, 2025 ... uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked.",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...gm66yqg.cloudfront.net/images/20250822083926/BlogFeatured-Templates-Character-A_708x428px-1.png] Get Ready: Changes to Connected App Usage Restrictions Coming This September By Mike Gerholdt &vert; August 25, 2025 One of our most important responsibilities as admins is making sure users can access the tools they need, while also protecting the security of the org. Starting in early September 2025, Salesforce is making a change that shifts how connected apps work , and it’s worth preparing for now. What’s changing in September 2025 The change is simple on the surface: uninstalled connected apps will no longer be accessible to most users. If an app isn’t installed in your org, it’s blocked. There are some exceptions: users who already authorized an app may continue to use it, but only if the app doesn’t rely on the OAuth 2.0 device flow. And for those of us with higher-level permissions...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says uninstalled connected apps are no longer accessible to most users and are blocked.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "text": "Ask a Salesforce org admin to approve or install the connected app.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+          "quote": "Ask a Salesforce org admin to approve or install the connected app.",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...not been installed or approved for the org. The user may see `OAUTH_APPROVAL_ERROR_GENERIC`, or the callback URL may include `error=invalid_client&error_description=app+must+be+installed+into+org`. Ask a Salesforce org admin to approve or install the connected app. In Salesforce Setup, search for **External Client App Settings** or **OAuth Connected App Usage**, find the app, and use the install/approval action shown by Salesforce. After the admin approves the...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote is the exact sentence on Composio's Salesforce page.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        },
+        {
+          "id": "u5",
+          "text": "Retry the connection after a Salesforce org admin approves or installs the app.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T20:08:27.401Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "You cannot find New Connected App in Setup.",
+      "why": "Connected app creation is restricted as of Spring '26.[[1]]",
+      "fix": "Create an External Client App instead.",
+      "workaround": "Contact Salesforce Support if you must create connected apps.",
+      "claims": [
+        {
+          "text": "Connected apps creation is restricted as of Spring '26; contact Salesforce Support to continue creating them.",
+          "sourceUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/connected-apps.html",
+          "quote": "Connected apps creation is restricted as of Spring ‘26. You can continue to use existing connected apps during and after Spring ‘26. However, we recommend using external client apps instead. If you must continue creating connected apps, contact Salesforce Support.",
+          "endpointUrl": null,
+          "id": "c22",
+          "evidence": {
+            "checkedAt": "2026-12-12T20:06:12.558Z",
+            "excerpt": "...cit control over who can use the corresponding apps. External client apps are the new generation, designed to improve security and solve packaging and distribution issues that affect connected apps. Connected apps creation is restricted as of Spring ‘26. You can continue to use existing connected apps during and after Spring ‘26. However, we recommend using external client apps instead. If you must continue creating connected apps, contact Salesforce Support. See New connected apps can no longer be created in Spring ‘26 for more details. Here’s a general list of information that you provide when you create an external client app or connected app. - Name...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states the restriction as of Spring '26 and the Support contact.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T20:06:18.910Z"
+          }
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "api",
+      "purpose": "Call Salesforce APIs on the user's behalf.",
+      "sensitivity": "normal",
+      "effectOnReview": "No Salesforce review for scopes was found.",
+      "claim": {
+        "text": "For most apps, refresh_token, web and api are sufficient.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+        "quote": "For most apps, refresh_token , web , and api are sufficient.",
+        "endpointUrl": null,
+        "id": "c23",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...ine which levels of access client apps, such as Mobile SDK apps, can request. At a minimum, configure your external client app or connected app OAuth settings to match what is specified in your code. For most apps, refresh_token , web , and api are sufficient. - Client side - Specify scope requests in your Mobile SDK app. Client scope requests must be a subset of the external client app or connected app’s scope permissions. Starting in Mobile SDK 13.2, ap...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states exactly this, though it is Mobile SDK context; the claim matches the quote's wording.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        }
+      }
+    },
+    {
+      "name": "refresh_token",
+      "purpose": "Get a refresh token so the connection lasts (offline access).",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "For most apps, refresh_token, web and api are sufficient.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+        "quote": "For most apps, refresh_token , web , and api are sufficient.",
+        "endpointUrl": null,
+        "id": "c24",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...ine which levels of access client apps, such as Mobile SDK apps, can request. At a minimum, configure your external client app or connected app OAuth settings to match what is specified in your code. For most apps, refresh_token , web , and api are sufficient. - Client side - Specify scope requests in your Mobile SDK app. Client scope requests must be a subset of the external client app or connected app’s scope permissions. Starting in Mobile SDK 13.2, ap...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states exactly this, though it is Mobile SDK context; the claim matches the quote's wording.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        }
+      }
+    },
+    {
+      "name": "full",
+      "purpose": "Full access; part of Composio's default auth config.",
+      "sensitivity": "unknown",
+      "effectOnReview": null,
+      "claim": {
+        "text": "Composio's default auth config requests full, refresh_token and openid.",
+        "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+        "quote": "The default auth config requests `full`, `refresh_token`, and `openid`",
+        "endpointUrl": null,
+        "id": "c25",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...** and check **Enable OAuth**. 4. Set **Callback URL** to `https://backend.composio.dev/api/v1/auth-apps/add`. It must exactly match the auth config's `oauth_redirect_uri` field. 5. Add OAuth scopes. The default auth config requests `full`, `refresh_token`, and `openid`, so select **Full access (full)**, **Perform requests at any time (refresh_token, offline_access)**, and **Access unique user identifiers (openid)**. 6. Under security, keep **Require Secret for Web...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states the default auth config scopes exactly.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        }
+      }
+    },
+    {
+      "name": "openid",
+      "purpose": "Access unique user identifiers; part of Composio's default auth config.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "Composio's default auth config requests full, refresh_token and openid.",
+        "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+        "quote": "The default auth config requests `full`, `refresh_token`, and `openid`",
+        "endpointUrl": null,
+        "id": "c26",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...** and check **Enable OAuth**. 4. Set **Callback URL** to `https://backend.composio.dev/api/v1/auth-apps/add`. It must exactly match the auth config's `oauth_redirect_uri` field. 5. Add OAuth scopes. The default auth config requests `full`, `refresh_token`, and `openid`, so select **Full access (full)**, **Perform requests at any time (refresh_token, offline_access)**, and **Access unique user identifiers (openid)**. 6. Under security, keep **Require Secret for Web...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states the default auth config scopes exactly.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "Community chat",
+      "name": "Trailblazer Community in Slack",
+      "url": "https://developer.salesforce.com/",
+      "useFor": "Technical questions about your Salesforce app setup.",
+      "claim": {
+        "text": "The Trailblazer Community is live in Slack, with technical support, free with no Slack license needed.",
+        "sourceUrl": "https://developer.salesforce.com/",
+        "quote": "The Trailblazer Community is live in Slack. Get technical support, connect with peers and local groups, and find trusted answers with Slackbot, Slack's built-in assistant. It's free with no Slack license needed.",
+        "endpointUrl": null,
+        "id": "c27",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...oduction. Register now to save $500 Get the latest developer news. [Image: no description | https://wp.sfdcdigital.com/developer/en-us/wp-content/uploads/sites/63/2026/11/1794243635651.jpg?w=800] The Trailblazer Community is live in Slack. Get technical support, connect with peers and local groups, and find trusted answers with Slackbot, Slack's built-in assistant. It's free with no Slack license needed. Join us in Slack [Image: AIforce in Action | https://wp.sfdcdigital.com/developer/en-us/wp-content/uploads/sites/63/2026/10/CoverPlaylist-YT_1920x1080-1.png?w=1820] Introducing AIforce in Action....",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote matches the claim: live in Slack, technical support, free, no license needed.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        }
+      }
+    },
+    {
+      "kind": "Review team",
+      "name": "Partner Security Portal office hours",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "useFor": "Help with an AgentExchange security review.",
+      "claim": {
+        "text": "Schedule an office hours appointment in the Partner Security Portal, or with Security Review Operations or Product Security.",
+        "sourceUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+        "quote": "visit the Partner Security Portal and schedule an office hours appointment. For help with submitting your solution for review, schedule an appointment with the Security Review Operations team. To troubleshoot issues in your solution that were identified during a review, make an appointment with the Product Security team.",
+        "endpointUrl": null,
+        "id": "c28",
+        "evidence": {
+          "checkedAt": "2026-12-12T20:06:12.558Z",
+          "excerpt": "...solution type. You’re likely to have questions as you prepare for a security review and at other points during or after a security review. To discuss your concerns and get answers to your questions, visit the Partner Security Portal and schedule an office hours appointment. For help with submitting your solution for review, schedule an appointment with the Security Review Operations team. To troubleshoot issues in your solution that were identified during a review, make an appointment with the Product Security team. After you complete testing and gather the materials required for your submission, you’re ready to submit your solution for an AgentExchange security review. Use the security review submission interf...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote names all three routes for office hours or appointments as claimed.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T20:06:18.910Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "Does a Local External Client App work in other customer orgs, and is there a user cap?",
+      "whoToAsk": "Salesforce Support or the Trailblazer Community",
+      "whereToLook": "The External Client App distribution docs on developer.salesforce.com"
+    },
+    {
+      "question": "What is the current security review fee for an AgentExchange listing?",
+      "whoToAsk": "Security Review Operations team",
+      "whereToLook": "The security review fees page in the ISVforce guide"
+    },
+    {
+      "question": "How long does a Developer Edition org last without use?",
+      "whoToAsk": "Salesforce Support",
+      "whereToLook": "Developer Edition terms at developer.salesforce.com/signup"
+    },
+    {
+      "question": "Is a privacy policy URL required for an app in your own org?",
+      "whoToAsk": "Salesforce Support",
+      "whereToLook": "External Client App docs in Salesforce Help"
+    },
+    {
+      "question": "Does Composio support Salesforce hosted MCP servers?",
+      "whoToAsk": "Composio support",
+      "whereToLook": "Composio toolkit docs"
+    }
+  ],
+  "logo": {
+    "file": "salesforce.ico",
+    "sourceUrl": "https://www.salesforce.com/c2/public/app/favicon.ico"
+  },
+  "composio": {
+    "managedOAuth": "yes",
+    "toolkitUrl": "https://docs.composio.dev/toolkits/salesforce",
+    "answer": "Composio has a shared Salesforce app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Salesforce rate limits are shared with other Composio customers. Use this guide when you want your own Salesforce app.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps has Salesforce under \"Composio-managed OAuth available\".",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-12T20:02:55.109Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-12T20:02:55.109Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": "https://backend.composio.dev/api/v1/auth-apps/add",
+    "relatedToolkits": [
+      {
+        "name": "Salesforce Data 360",
+        "url": "https://docs.composio.dev/toolkits/salesforce_data_360",
+        "sharedApp": false
+      },
+      {
+        "name": "Salesforce Service Cloud",
+        "url": "https://docs.composio.dev/toolkits/salesforce_service_cloud",
+        "sharedApp": false
+      }
+    ]
+  },
+  "difficulty": {
+    "rating": "Self-serve",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": "Capped until review",
+    "headline": "Self-serve: you can create the app and outside users can connect without a provider review. Could be up to Capped until review: some facts are not confirmed. Each customer's admin must also approve the app.",
+    "unknownCount": 1,
+    "needsCustomerAdmin": true,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Capped until review."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "yes",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Only an optional marketplace or directory listing is reviewed. Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "This applies only to an optional listing, not to outside users connecting. Does not change the tier."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Each customer's admin must approve, which slows every new customer but is not a provider gate. Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 58,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 46,
+      "endpoint_checked": 1,
+      "source_cited": 0,
+      "unverified": 11
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "sonnet",
+      "sampled": 50,
+      "supported": 40,
+      "partlySupported": 5,
+      "notSupported": 5,
+      "contradicted": 0,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "removedClaims": [],
+  "endpointChecks": [
+    {
+      "url": "https://login.salesforce.com/.well-known/openid-configuration",
+      "status": 200,
+      "contentType": "application/json;charset=UTF-8",
+      "bodyExcerpt": "{\n  \"issuer\": \"https://login.salesforce.com\",\n  \"authorization_endpoint\": \"https://login.salesforce.com/services/oauth2/authorize\",\n  \"token_endpoint\": \"https://login.salesforce.com/services/oauth2/token\",\n  \"revocation_endpoint\": \"https://login.salesforce.com/services/oauth2/revoke\",\n  \"userinfo_endpoint\": \"https://login.salesforce.com/services/oauth2/userinfo\",\n  \"jwks_uri\": \"https://login.salesforce.com/id/keys\",\n  \"registration_endpoint\": \"https://login.salesforce.com/services/oauth2/register\",\n  \"introspection_endpoint\": \"https://login.salesforce.com/services/oauth2/introspect\",\n  \"scopes",
+      "error": null,
+      "checkedAt": "2026-12-12T20:03:07.933Z"
+    }
+  ],
+  "registration": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://www.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://www.salesforce.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://developer.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://developer.salesforce.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://login.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://login.salesforce.com/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://salesforce.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://api.salesforce.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://auth.salesforce.com/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.salesforce.com/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      }
+    ],
+    "checkedAt": "2026-12-12T02:29:19.455Z",
+    "metadataUrl": "https://login.salesforce.com/.well-known/openid-configuration",
+    "endpoint": "https://login.salesforce.com/services/oauth2/register",
+    "redirectUri": "https://backend.composio.dev/api/v1/auth-apps/add",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "refused",
+    "status": 401,
+    "message": "invalid client credentials",
+    "method": "Dynamic client registration"
+  },
+  "consoleLook": {
+    "url": "https://developer.salesforce.com/signup",
+    "checkedAt": "2026-12-12T20:06:18.909Z",
+    "screenshot": "salesforce.jpg",
+    "result": "opened",
+    "why": "The page opened and does not ask for sign-in.",
+    "pageText": "Build for the Agentic Enterprise. Sign up for your Developer Edition.",
+    "finalUrl": "https://developer.salesforce.com/signup",
+    "status": 200,
+    "title": "Developer Edition with Agentforce and Data 360 | Salesforce | Developer"
+  },
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/salesforce",
+      "finalUrl": "https://docs.composio.dev/toolkits/salesforce",
+      "status": 200,
+      "chars": 545342,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/client-connection-overview.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/client-connection-overview.html",
+      "status": 200,
+      "chars": 3144,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-create-connected-app.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-create-connected-app.html",
+      "status": 200,
+      "chars": 1884,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/connected-apps.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/connected-apps.html",
+      "status": 200,
+      "chars": 1673,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+      "status": 200,
+      "chars": 8645,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/blogs/2026/04/new-developer-edition-agentforce-vibes-claude-mcp",
+      "finalUrl": "https://developer.salesforce.com/blogs/2026/04/new-developer-edition-agentforce-vibes-claude-mcp",
+      "status": 200,
+      "chars": 6822,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packageGuide/security_review_how_it_works.htm",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "status": 200,
+      "chars": 10222,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the page's HTML (0 characters of text); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-connected-app-policies.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-connected-app-policies.html",
+      "status": 200,
+      "chars": 1209,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://tekunda.com/blog/How-ISVs-Pass-the-Salesforce-AppExchange-Security-Review",
+      "finalUrl": "https://tekunda.com/blog/How-ISVs-Pass-the-Salesforce-AppExchange-Security-Review",
+      "status": 200,
+      "chars": 10607,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_fees.htm",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-fees.html",
+      "status": 404,
+      "chars": 96,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://developer.salesforce.com/blogs/2023/04/prepare-your-app-to-pass-the-appexchange-security-review",
+      "finalUrl": "https://developer.salesforce.com/blogs/2023/04/prepare-your-app-to-pass-the-appexchange-security-review",
+      "status": 200,
+      "chars": 29636,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/setup-overview.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/setup-overview.html",
+      "status": 200,
+      "chars": 2166,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://dev.to/dipojjal/external-client-apps-in-salesforce-spring-26-a-practical-migration-guide-37o0",
+      "finalUrl": "https://dev.to/dipojjal/external-client-apps-in-salesforce-spring-26-a-practical-migration-guide-37o0",
+      "status": 200,
+      "chars": 13366,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000pNxl60AC",
+      "finalUrl": "https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000pNxl60AC",
+      "status": 200,
+      "chars": 4206,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/developer-forums-migration-faq",
+      "finalUrl": "https://developer.salesforce.com/",
+      "status": 200,
+      "chars": 8141,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "status": 200,
+      "chars": 3623,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+      "finalUrl": "https://admin.salesforce.com/blog/2025/get-ready-for-changes-to-connected-app-usage-restrictions",
+      "status": 200,
+      "chars": 7582,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/dev-packages-api-access.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/isvforce/guide/dev-packages-api-access.html",
+      "status": 200,
+      "chars": 2602,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.salesforce.com/signup",
+      "finalUrl": "https://developer.salesforce.com/signup",
+      "status": 200,
+      "chars": 1492,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the page's HTML (51 characters of text); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-auth-eca.html",
+      "finalUrl": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-auth-eca.html",
+      "status": 200,
+      "chars": 5185,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.scalekit.com/blog/salesforce-mcp-server",
+      "finalUrl": "https://www.scalekit.com/blog/salesforce-mcp-server",
+      "status": 200,
+      "chars": 25888,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://login.salesforce.com/.well-known/openid-configuration",
+      "finalUrl": "https://login.salesforce.com/.well-known/openid-configuration",
+      "status": 200,
+      "chars": 2849,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 1.849,
+    "durationMs": 368171,
+    "turns": 77,
+    "stopReason": "success"
+  },
+  "walkthrough": {
+    "slug": "salesforce",
+    "provider": "Salesforce",
+    "startedAt": "2026-12-12T20:09:00.130Z",
+    "model": "sonnet",
+    "calls": [],
+    "durationMs": 72358,
+    "costUsd": 0.13792100000000002,
+    "failure": null,
+    "summary": "The Salesforce Developer Edition signup page showed \"Oops, something went wrong. Please try again later.\" on every load, with no form. Without an org I could not do the main method or the other methods that need an account. The made-up client ID gave invalid_client_id at the login.salesforce.com authorize address. The openid-configuration lists a registration endpoint, but a registration try there was refused with 401. The docs say new MCP setups should register an agent, not create an External Client App.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Sign in to your Salesforce org",
+        "reached": "broken",
+        "guide": "differs",
+        "whatWasTried": "Opened https://developer.salesforce.com/signup.",
+        "whatHappened": "Error page 'Oops, something went wrong', no signup form.",
+        "difference": "The signup page showed an error instead of a form.",
+        "proof": [
+          "s1",
+          "s5",
+          "s10"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Create the External Client App",
+        "reached": "needs_account",
+        "guide": "adds",
+        "whatWasTried": "Needs a signed-in org. Read the Salesforce docs page on External Client Apps.",
+        "whatHappened": "Docs say: 'For new MCP setups, register your agent in the Headless Toolkit App instead.' Existing ECAs with the MCP scope work until December 8, 2027.",
+        "difference": "Add that for hosted MCP, new setups register an agent instead of creating an ECA.",
+        "proof": [
+          "s8"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Create the Composio auth config",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, needs Composio account and credentials.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 4,
+        "title": "Connect your own account",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, needs an auth config.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 5,
+        "title": "Use your auth config in your code",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, needs an auth config ID.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 6,
+        "title": "Have each customer's admin install or approve the app",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, needs an org and app.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      }
+    ],
+    "tries": [
+      {
+        "kind": "create_by_code",
+        "target": "https://login.salesforce.com/services/oauth2/register",
+        "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+        "difference": null,
+        "proof": [
+          "s9"
+        ],
+        "reached": "refused",
+        "guide": "cannot_tell",
+        "whatHappened": "The provider publishes a registration address, but refused our request (HTTP 401): \"invalid client credentials\"."
+      },
+      {
+        "kind": "create_app_page",
+        "target": "https://developer.salesforce.com/signup",
+        "reached": "broken",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened the signup address, the guide's console address.",
+        "whatHappened": "Showed 'Oops, something went wrong. Please try again later.' with no form.",
+        "difference": null,
+        "proof": [
+          "s1",
+          "s5"
+        ]
+      },
+      {
+        "kind": "allow_page",
+        "target": "https://login.salesforce.com/services/oauth2/authorize",
+        "reached": "refused",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened the authorize address with client_id made-up-client-id-for-a-test and the Composio redirect.",
+        "whatHappened": "Plain text: error=invalid_client_id&error_description=client identifier invalid. The address is real.",
+        "difference": null,
+        "proof": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "kind": "sign_up_page",
+        "target": "https://developer.salesforce.com/signup",
+        "reached": "broken",
+        "guide": "differs",
+        "whatWasTried": "Opened the signup page three times.",
+        "whatHappened": "Error page each time, no form.",
+        "difference": "The guide says to complete the signup form here, but the page showed an error and no form.",
+        "proof": [
+          "s1",
+          "s5",
+          "s10",
+          "s11"
+        ]
+      },
+      {
+        "kind": "guide_link",
+        "target": "https://login.salesforce.com/.well-known/openid-configuration",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Fetched the settings file.",
+        "whatHappened": "HTTP 200, lists registration_endpoint https://login.salesforce.com/services/oauth2/register, S256 PKCE, authorization_code and refresh_token.",
+        "difference": null,
+        "proof": [
+          "s7"
+        ]
+      }
+    ],
+    "signUp": {
+      "startUrl": "https://developer.salesforce.com/signup",
+      "outcome": "stuck",
+      "stop": null,
+      "label": "Signup page error, no form shown",
+      "summary": "The Salesforce Developer Edition signup page showed \"Oops, something went wrong. Please try again later.\" on every load, with no form. Without an org I could not do the main method or the other methods that need an account. The made-up client ID gave invalid_client_id at the login.salesforce.com authorize address. The openid-configuration lists a registration endpoint, but a registration try there was refused with 401. The docs say new MCP setups should register an agent, not create an External Client App.",
+      "emailsReceived": 0,
+      "emailLinksOpened": 0,
+      "finalUrl": "https://developer.salesforce.com/signup",
+      "costUsd": 0.13792100000000002,
+      "failure": null,
+      "appCreatedAt": null,
+      "calls": [
+        {
+          "id": "s1",
+          "startedAt": "2026-12-12T20:09:13.762Z",
+          "at": "2026-12-12T20:09:14.142Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Method \"Browser\" starts now: code gives it about 3 minutes.\nScreenshot of https://developer.salesforce.com/signup",
+          "screenshot": "s1.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s2",
+          "startedAt": "2026-12-12T20:09:16.125Z",
+          "at": "2026-12-12T20:09:19.837Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://developer.salesforce.com/signup",
+            "stage": "signup",
+            "step": 1,
+            "method": "steps"
+          },
+          "output": "Navigated to https://developer.salesforce.com/signup\nCode's verdict on this page: unclear.",
+          "screenshot": "s2.jpg",
+          "verdict": "unclear",
+          "method": "Browser"
+        },
+        {
+          "id": "s3",
+          "startedAt": "2026-12-12T20:09:19.854Z",
+          "at": "2026-12-12T20:09:21.018Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://login.salesforce.com/services/oauth2/authorize?response_type=code&client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v1/auth-apps/add",
+            "stage": "allow page",
+            "method": "steps"
+          },
+          "output": "Navigated to https://login.salesforce.com/services/oauth2/authorize\nCode's verdict on this page: unclear.",
+          "screenshot": "s3.jpg",
+          "verdict": "unclear",
+          "stage": "allow page",
+          "method": "Browser"
+        },
+        {
+          "id": "s4",
+          "startedAt": "2026-12-12T20:09:22.078Z",
+          "at": "2026-12-12T20:09:22.224Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://login.salesforce.com/services/oauth2/authorize",
+          "screenshot": "s4.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s5",
+          "startedAt": "2026-12-12T20:09:22.614Z",
+          "at": "2026-12-12T20:09:26.071Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://developer.salesforce.com/signup",
+            "stage": "signup",
+            "step": 1,
+            "method": "steps"
+          },
+          "output": "Navigated to https://developer.salesforce.com/signup\nCode's verdict on this page: unclear.",
+          "screenshot": "s5.jpg",
+          "verdict": "unclear",
+          "step": 1,
+          "stage": "signup",
+          "method": "Browser"
+        },
+        {
+          "id": "s6",
+          "startedAt": "2026-12-12T20:09:27.154Z",
+          "at": "2026-12-12T20:09:27.332Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://developer.salesforce.com/signup",
+          "screenshot": "s6.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s7",
+          "startedAt": "2026-12-12T20:09:29.073Z",
+          "at": "2026-12-12T20:09:29.656Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://login.salesforce.com/.well-known/openid-configuration",
+            "method": "Hosted MCP server"
+          },
+          "output": "Method \"Hosted MCP server\" starts now: code gives it about 3 minutes.\nAsked for: https://login.salesforce.com/.well-known/openid-configuration\nEnded at: https://login.salesforce.com/.well-known/openid-configuration\nHTTP status: 200\nContent type: application/json;charset=UTF-8\nStart of the answer:\n{\n  \"issuer\": \"https://login.salesforce.com\",\n  \"authorization_endpoint\": \"https://login.salesforce.com/services/oauth2/authorize\",\n  \"token_endpoint\": \"https://login.salesforce.com/services/oauth2/token\",\n  \"revocation_endpoint\": \"https://login.salesforce.com/services/oauth2/revoke\",\n  \"userinfo_endpoint\": \"https://login.salesforce.com/services/oauth2/userinfo\",\n  \"jwks_uri\": \"https://login.salesforce.com/id/keys\",\n  \"registration_endpoint\": \"https://login.salesforce.com/services/oauth2/register\",\n  \"introspection_endpoint\": \"https://login.salesforce.com/services/oauth2/introspect\",\n  \"scopes_supported\": [\n    \"cdp_ingest_api\",\n    \"custom_permissions\",\n    \"cdp_segment_api\",\n    \"content\",\n    \"cdp_api\",\n    \"chatbot_api\",\n    \"cdp_identityresolution_api\",\n    \"interaction_api\",\n    \"wave_api\",\n    \"web\",\n    \"cdp_calculated_insight_api\",\n    \"einstein_gpt_api\",\n    \"offline_access\",\n    \"id\",\n    \"api\",\n    \"data_cloud_user_claims\",\n    \"eclair_api\",\n    \"email\",\n    \"pardot_api\",\n    \"lightning\",\n    \"visualforce\",\n    \"cdp_query_api\",\n    \"sfap_api\",\n    \"address\",\n    \"openid\",\n    \"semantic_layer_api\",\n    \"profile\",\n    \"cmdb_discovery_api\",\n    \"scrt_api\",\n    \"cdp_profile_api\",\n    \"refresh_token\",\n    \"phone\",\n    \"user_registration_api\",\n    \"pwdless_login_api\",\n    \"chatter_api\",\n    \"mcp_api\",\n    \"a2a_api\",\n    \"full\",\n    \"forgot_password\"\n  ],\n  \"response_types_supported\": [\n    \"code\",\n    \"token\",\n    \"token id_token\"\n  ],\n  \"subject_types_supported\": [\n    \"public\"\n  ],\n  \"id_token_signing_alg_values_supported\": [\n    \"RS256\"\n  ],\n  \"dpop_signing_alg_values_supported\": [\n    \"RS256\",\n    \"RS384\",\n    \"RS512\",\n    \"ES256\",\n    \"ES384\",\n    \"ES512\"\n  ],\n  \"display_values_supported\": [\n    \"page\",\n    \"popup\",\n    \"touch\"\n  ],\n  \"token_endpoint_auth_methods_supported\": [\n    \"client_secret_post\",\n    \"client_secret_basic\",\n    \"private_key_jwt\",\n    \"tls_client_auth\"\n  ],\n  \"tls_client_certificate_bound_access_tokens\": true,\n  \"mtls_endpoint_aliases\": {\n    \"token_endpoint\": \"https://login.salesforce.com:8443/services/oauth2/token\",\n    \"revocation_endpoint\": \"https://login.salesforce.com:8443/services/oauth2/revoke\",\n    \"introspection_endpoint\": \"https://login.salesforce.com:8443/services/oauth2/introspect\"\n  },\n  \"claims_supported\": [\n    \"active\",\n    \"address\",\n    \"email\",\n    \"email_verified\",\n    \"family_name\",\n    \"given_name\",\n    \"is_app_installed\",\n    \"language\",\n    \"locale\",\n    \"name\",\n    \"nickname\",\n    \"organization_id\",\n    \"phone_number\",\n    \"phone_number_verified\",\n    \"photos\",\n    \"picture\",\n    \"preferred_username\",\n    \"profile\",\n    \"sub\",\n    \"updated_at\",\n    \"urls\",\n    \"user_id\",\n    \"user_type\",\n    \"zoneinfo\"\n  ],\n  \"code_challenge_methods_supported\": [\n    \"S256\"\n  ],\n  \"grant_types_supported\": [\n    \"authorization_code\",\n    \"refresh_token\"\n  ]\n}\nCode's verdict on this page: unclear.",
+          "verdict": "unclear",
+          "method": "Hosted MCP server"
+        },
+        {
+          "id": "s8",
+          "startedAt": "2026-12-12T20:09:29.691Z",
+          "at": "2026-12-12T20:09:35.048Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+            "find": "External Client App",
+            "method": "steps"
+          },
+          "output": "Asked for: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html\nEnded at: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html\nHTTP status: 200\nTitle: About External Client Apps | Set Up Your Org | Hosted MCP Servers | Salesforce Developers\nAbout External Client Apps\n\nTo integrate third-party applications with your Salesforce org via APIs and security controls, you must use an External Client App for registration and enablement.\n\nImportant: For new MCP setups, register your agent in the Headless Toolkit App instead. Registering your agent sets up the External Client App for you in the background. Use this topic only to review or maintain a\n---\nAbout External Client Apps\n\nTo integrate third-party applications with your Salesforce org via APIs and security controls, you must use an External Client App for registration and enablement.\n\nImportant: For new MCP setups, register your agent in the Headless Toolkit App instead. Registering your agent sets up the External Client App for you in the background. Use this topic only to review or maintain an External Client App that you already configured for MCP. The Salesforce MCP Server and the Metadata Grounding MCP Server require a \n---\nAbout External Client Apps\n\nTo integrate third-party applications with your Salesforce org via APIs and security controls, you must use an External Client App for registration and enablement.\n\nImportant: For new MCP setups, register your agent in the Headless Toolkit App instead. Registering your agent sets up the External Client App for you in the background. Use this topic only to review or maintain an External Client App that you already configured for MCP. The Salesforce MCP Server and the Metadata Grounding MCP Server require a registered agent.\n\nExisting External Client Apps with the MCP scope keep working until December 8, 2027. After that date, only registered agents can connect to hosted MCP server\n---\nternal Client Apps\n\nTo integrate third-party applications with your Salesforce org via APIs and security controls, you must use an External Client App for registration and enablement.\n\nImportant: For new MCP setups, register your agent in the Headless Toolkit App instead. Registering your agent sets up the External Client App for you in the background. Use this topic only to review or maintain an External Client App that you already configured for MCP. The Salesforce MCP Server and the Metadata Grounding MCP Server require a registered agent.\n\nExisting External Client Apps with the MCP scope keep working until December 8, 2027. After that date, only registered agents can connect to hosted MCP servers.\n\nBefore deploying your MCP integration to production, consider implementing these additio\n---\nstration and enablement.\n\nImportant: For new MCP setups, register your agent in the Headless Toolkit App instead. Registering your agent sets up the External Client App for you in the background. Use this topic only to review or maintain an External Client App that you already configured for MCP. The Salesforce MCP Server and the Metadata Grounding MCP Server require a registered agent.\n\nExisting External Client Apps with the MCP scope keep working until December 8, 2027. After that date, only registered agents can connect to hosted MCP servers.\n\nBefore deploying your MCP integration to production, consider implementing these additional security measures. Each enhancement is independent and can be applied based on your organization’s security requirements.\n\nFor web-based MCP clients, requi\nCode's verdict on this page: opened.",
+          "screenshot": "s8.jpg",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s9",
+          "startedAt": "2026-12-12T20:09:36.612Z",
+          "at": "2026-12-12T20:09:36.652Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://login.salesforce.com/services/oauth2/register",
+            "method": "Dynamic client registration"
+          },
+          "output": "Method \"Dynamic client registration\" starts now: code gives it about 3 minutes.\nResult: refused. HTTP status 401. The provider said: \"invalid client credentials\".",
+          "method": "Dynamic client registration"
+        },
+        {
+          "id": "s10",
+          "startedAt": "2026-12-12T20:09:38.283Z",
+          "at": "2026-12-12T20:09:41.848Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://developer.salesforce.com/signup",
+            "stage": "signup",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Method \"Sign up\" starts now: code gives it about 11 minutes.\nNavigated to https://developer.salesforce.com/signup\nCode's verdict on this page: unclear.",
+          "screenshot": "s10.jpg",
+          "verdict": "unclear",
+          "step": 1,
+          "stage": "signup"
+        },
+        {
+          "id": "s11",
+          "startedAt": "2026-12-12T20:09:42.771Z",
+          "at": "2026-12-12T20:09:42.796Z",
+          "tool": "read_page",
+          "input": {},
+          "output": "ref_1 a \"\"\nref_2 a \"All rights reserved\"\nref_3 a \"Legal\"\nref_4 a \"Terms of Service\"\nref_5 a \"API Terms of Service\"\nref_6 a \"Privacy Information\"\nref_7 a \"Responsible Disclosure\"\nref_8 a \"Trust\"\nref_9 a \"Contact\"\nref_10 a \"Use of Cookies\"\nref_11 a \"Cookie Preferences\"\nref_12 a \"Your Privacy Choices\""
+        }
+      ],
+      "stoppedAtStep": null
+    },
+    "methodResults": [
+      {
+        "name": "main",
+        "reason": "The signup page showed 'Oops, something went wrong. Please try again later.' with no form, so no org or app could be made.",
+        "status": "blocked",
+        "extras": [],
+        "proof": [
+          "s1",
+          "s5",
+          "s10",
+          "s11"
+        ]
+      },
+      {
+        "name": "Hosted MCP server",
+        "reason": "It needs an org to register an agent, and no org could be made. The docs say new MCP setups register an agent in the Headless Toolkit App, which sets up the External Client App for you.",
+        "status": "not_tried",
+        "extras": [
+          {
+            "label": "Docs note",
+            "type": "text",
+            "value": "Existing ECAs with the MCP scope keep working until December 8, 2027. After that only registered agents can connect."
+          }
+        ],
+        "proof": [
+          "s8"
+        ]
+      },
+      {
+        "name": "Salesforce CLI default app",
+        "reason": "It needs running the sf command and a Salesforce org, neither possible here.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": []
+      },
+      {
+        "name": "Dynamic client registration",
+        "reason": "Code's registration try at https://login.salesforce.com/services/oauth2/register was refused with HTTP 401 'invalid client credentials'.",
+        "status": "blocked",
+        "extras": [
+          {
+            "label": "Registration endpoint",
+            "type": "link",
+            "value": "https://login.salesforce.com/services/oauth2/register"
+          }
+        ],
+        "proof": [
+          "s7",
+          "s9"
+        ]
+      }
+    ],
+    "stoppedAtStep": 2,
+    "problems": [],
+    "videos": [
+      {
+        "method": "Sign up",
+        "file": "video-signup.mp4",
+        "durationMs": 3000,
+        "bytes": 11202,
+        "moments": []
+      },
+      {
+        "method": "Browser",
+        "file": "video-browser.mp4",
+        "durationMs": 20250,
+        "bytes": 108445,
+        "moments": []
+      }
+    ],
+    "stepShots": [
+      {
+        "step": 1,
+        "callId": "s10",
+        "screenshot": "s10.jpg",
+        "method": "Sign up",
+        "atMs": 0
+      }
+    ],
+    "stages": [
+      {
+        "name": "signup",
+        "step": 1,
+        "callIds": [
+          "s10"
+        ],
+        "screenshot": "s10.jpg",
+        "method": "Sign up",
+        "atMs": 0
+      },
+      {
+        "name": "allow page",
+        "step": null,
+        "callIds": [
+          "s3"
+        ],
+        "screenshot": "s3.jpg",
+        "method": "Browser",
+        "atMs": 6750
+      },
+      {
+        "name": "signup",
+        "step": 1,
+        "callIds": [
+          "s5"
+        ],
+        "screenshot": "s5.jpg",
+        "method": "Browser",
+        "atMs": 11750
+      }
+    ]
+  }
+}

@@ -1,0 +1,3064 @@
+{
+  "schemaVersion": 1,
+  "slug": "discord",
+  "input": "Discord",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "Discord has public developer docs and a Developer Portal where anyone can register an app."
+  },
+  "answerDowngrades": {
+    "customerAdminApproval": "The claims cover review and server caps but never say whether each customer's admin must approve or install the app, and the bot-install mention in claim 18 cuts against a flat no."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-12T19:33:49.788Z",
+  "runId": "discord-mxkt286l",
+  "provider": {
+    "name": "Discord",
+    "website": "https://discord.com",
+    "developerDocsUrl": "https://docs.discord.com/developers/topics/oauth2",
+    "developerConsoleUrl": "https://discord.com/developers/applications"
+  },
+  "summary": "Discord lets anyone create an OAuth app in the Developer Portal in minutes; growth past 100 servers needs App Verification with an identity check, and no review time is published.",
+  "overview": {
+    "howItWorks": "You create the app yourself in the Discord Developer Portal by naming it and pressing Create, and it works at once on your own account.[[1]][[12]]",
+    "surprises": "App Verification is required to scale past 100 servers and includes an identity check of the team owner through Stripe, which may be repeated.[[2]][[3]]",
+    "decideFirst": "Decide whether your users only authorize you as themselves (scopes like identify) or whether you also add a bot to their servers, because the 100-server limit and verification apply to server growth.[[2]][[13]][[14]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 authorization code grant with refresh tokens; also implicit and client credentials grants. Access tokens carry an expires_in value in seconds.",
+    "claim": {
+      "text": "The redirect_uri is whatever URL you registered when creating your application.",
+      "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+      "quote": "redirect_uri is whatever URL you registered when creating your application, url-encoded.",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...bn&redirect_uri=https%3A%2F%2Fnicememe.website&prompt=consent&integration_type=0 client_id is your application’s client_id . scope is a list of OAuth2 scopes separated by url encoded spaces ( %20 ). redirect_uri is whatever URL you registered when creating your application, url-encoded. state is the unique string mentioned in State and Security . When someone navigates to this URL, they will be prompted to authorize your application for the requested scopes. On acceptance, they will...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states redirect_uri is whatever URL you registered when creating your application.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    "endpointClaims": []
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "Creating an app in the developer portal is done by entering a name for your app and pressing Create.",
+        "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+        "quote": "Enter a name for your app, then press Create .",
+        "endpointUrl": null,
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...e code editor of your choice, and we’ll move ahead to setting up your Discord app. Step 1: Creating an app First, you’ll need to create an app in the developer portal if you don’t have one already: Enter a name for your app, then press Create . After you create your app, you’ll land on the General Information page of the app’s settings where you can update basic information about your app like its description and icon. You’ll also see an Ap...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "The quote says to enter a name and press Create, but the 'Anyone can' part is not stated (the passage only says 'if you don't have one already').",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        },
+        "originalText": "Anyone can create an app in the developer portal by entering a name and pressing Create.",
+        "correctionReason": "The quote says to enter a name and press Create, but the 'Anyone can' part is not stated (the passage only says 'if you don't have one already').",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c2s1",
+            "text": "Anyone can create an app in the developer portal.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:32:15.593Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "yes",
+      "claim": {
+        "text": "New apps should be built and tested on your own user account (for user-installable apps) and in a server that isn't actively used by others (for server-installable apps).",
+        "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+        "quote": "When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps).",
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...t-install.png?fit=max&auto=format&n=sE9HKfrfcohZiTYN&q=85&s=805050986569b688a100247b0e67b789] See a list of all OAuth2 scopes , or read more on permissions in the documentation. Installing your app When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps). If you don’t have your own server already, you can create one for free . Once you add scopes, copy the URL from the Install Link section from before. Since our app is supporting both installation co...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote recommends building and testing on own account and an unused server, but does not say no Discord action is needed.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        },
+        "originalText": "New apps are built and tested on your own account and a test server with no Discord action needed.",
+        "correctionReason": "Quote recommends building and testing on own account and an unused server, but does not say no Discord action is needed.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c3s1",
+            "text": "No Discord action is needed.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:32:15.593Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "yes",
+      "claim": {
+        "text": "Verification is required to scale an app past 100 servers, so there is a server cap until verification.",
+        "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+        "quote": "Verification is required for your app to scale past 100 servers.",
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states verification is required to scale past 100 servers, which implies the cap until verified.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "no",
+      "claim": {
+        "text": "Outside users can connect without review up to the 100-server limit; this is inferred from the rule that verification is needed only to scale past 100 servers.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "optionalListingReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No page read confirms whether the App Directory listing needs its own review.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "securityAssessment": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No full list of App Verification requirements was found, so a security assessment is not confirmed or ruled out.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "paidAudit": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No paid audit is named on the pages read, but the full requirement list was not found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "businessVerification": {
+      "answer": "unknown",
+      "claim": {
+        "text": "Verification requires the owner of the development team which owns the app to verify their identity through Stripe, Discord's identity verification provider.",
+        "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+        "quote": "The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe.",
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...” button, and that is that! [Image: Screenshot 2024-08-30 at 3.53.42 PM.png | https://support-dev.discord.com/hc/article_attachments/26036176576919] Once all of these are green you are good to go! The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe. If you have additional questions, don’t be afraid to reach out to our developer support team here .",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote proves the team owner Stripe identity check, but nothing in it covers whether a business entity must be verified, and absence is not proven by a page saying nothing.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        },
+        "originalText": "Verification requires an identity check of the team owner through Stripe; whether a business entity must be verified is not stated.",
+        "correctionReason": "Quote proves the team owner Stripe identity check, but nothing in it covers whether a business entity must be verified, and absence is not proven by a page saying nothing.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c9s1",
+            "text": "Whether a business entity must be verified is not stated.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:32:15.594Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No page read states whether a privacy policy URL is required.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "Evidence in the form of screenshots or video is mentioned for resubmitting a privileged intent request, to demonstrate that the access is required.",
+        "sourceUrl": "https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review.md",
+        "quote": "include evidence (screenshots, video) of the feature in action demonstrating that the access is required.",
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...for details. **Fix:** Re-evaluate whether you truly need the intent and the use case is consistent with our requirements. If you do, submit a request with more specific and complete information and include evidence (screenshots, video) of the feature in action demonstrating that the access is required. If the feature can be rebuilt using slash commands, components, or modals, or other alternatives, do that instead and drop the intent request. We've put together a guide to help you understand each i...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "Quote shows screenshots/video only for resubmitting a privileged intent request, but does not show that a demo video is unconfirmed for App Verification.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        },
+        "originalText": "A demo video is not confirmed for App Verification; screenshots or video are mentioned only for resubmitting a denied privileged intent request.",
+        "correctionReason": "Quote shows screenshots/video only for resubmitting a privileged intent request, but does not show that a demo video is unconfirmed for App Verification.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c11s1",
+            "text": "A demo video is not confirmed for App Verification.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:32:15.600Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c11s2",
+            "text": "Screenshots or video are mentioned only for resubmitting, with no other use.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:32:15.600Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c11s3",
+            "text": "The resubmission follows a denied privileged intent request.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:32:15.600Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "unknown",
+      "claim": {
+        "text": "User-only scopes act on the individual user's own authorization; adding a bot to a server is a separate case.",
+        "sourceUrl": "https://docs.discord.com/developers/platform/oauth2-and-permissions.md",
+        "quote": "Let your app read or write data on behalf of the user as authorized by requested scopes",
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...OAuth2 User Token When you need to act on behalf of a user, you use OAuth2 to get a user access token. The user logs in with Discord and authorizes your app for specific scopes. **User tokens:** * Let your app read or write data on behalf of the user as authorized by requested scopes * Are scoped, so you only get access to what the user grants * Are short-lived and must be refreshed * Should be treated like passwords and never exposed publicly ## Scopes Scopes define what your...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://docs.discord.com/developers/platform/oauth2-and-permissions.md",
+          "quote": "Authenticate as the bot user, not on behalf of any person"
+        }
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "Some scopes are only available to approved partners, for example voice.",
+        "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+        "quote": "voice | allows your app to connect to voice on user’s behalf and see all the voice members - only available to approved partners",
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...isten for voice events - only available to approved partners | rpc.voice.write | for local rpc server access, this allows you to update a user’s voice settings - only available to approved partners | voice | allows your app to connect to voice on user’s behalf and see all the voice members - only available to approved partners | webhook.incoming | this generates a webhook that is returned in the oauth token response for authorization code grants In order to add a user to a guild, your bot has to already belong to that gui...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states the voice scope is only available to approved partners.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No fee for creating an app or for verification was found, but no page states that it is free.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "You, on your own Discord account and a test server.",
+      "entryRequirements": [
+        "A Discord account"
+      ],
+      "claims": [
+        {
+          "text": "You build and test on your own user account and in a server not actively used by others.",
+          "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+          "quote": "When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps).",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...t-install.png?fit=max&auto=format&n=sE9HKfrfcohZiTYN&q=85&s=805050986569b688a100247b0e67b789] See a list of all OAuth2 scopes , or read more on permissions in the documentation. Installing your app When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps). If you don’t have your own server already, you can create one for free . Once you add scopes, copy the URL from the Install Link section from before. Since our app is supporting both installation co...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states building and testing on your user account and in a server not actively used by others, matching the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "Outside users, up to 100 servers before verification.",
+      "entryRequirements": [
+        "No approval needed"
+      ],
+      "claims": [
+        {
+          "text": "Verification is required to scale past 100 servers.",
+          "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+          "quote": "Verification is required for your app to scale past 100 servers.",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly this.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Anyone, once the app passes App Verification.",
+      "entryRequirements": [
+        "App Verification",
+        "Stripe identity check of the team owner"
+      ],
+      "claims": [
+        {
+          "text": "The team owner must verify identity through Stripe.",
+          "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+          "quote": "The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe.",
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...” button, and that is that! [Image: Screenshot 2024-08-30 at 3.53.42 PM.png | https://support-dev.discord.com/hc/article_attachments/26036176576919] Once all of these are green you are good to go! The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe. If you have additional questions, don’t be afraid to reach out to our developer support team here .",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the team owner must verify identity through Stripe.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 20,
+          "max": 40,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: create the app, add the redirect, create the Composio auth config and connect."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "own_account",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "New apps should be built and tested on your own user account (for user-installable apps) and in a server that isn't actively used by others (for server-installable apps).",
+            "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+            "quote": "When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps).",
+            "endpointUrl": null,
+            "id": "c18",
+            "evidence": {
+              "checkedAt": "2026-12-12T19:30:19.514Z",
+              "excerpt": "...t-install.png?fit=max&auto=format&n=sE9HKfrfcohZiTYN&q=85&s=805050986569b688a100247b0e67b789] See a list of all OAuth2 scopes , or read more on permissions in the documentation. Installing your app When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps). If you don’t have your own server already, you can create one for free . Once you add scopes, copy the URL from the Install Link section from before. Since our app is supporting both installation co...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "Quote recommends testing on own account and an unused server, but does not say no approval step is needed.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T19:30:20.297Z"
+            },
+            "originalText": "New apps can be built and tested on your own account and a test server with no Discord approval step.",
+            "correctionReason": "Quote recommends testing on own account and an unused server, but does not say no approval step is needed.",
+            "correctionKind": "split",
+            "splitOff": [
+              {
+                "id": "c18s1",
+                "text": "New apps need no Discord approval step.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null,
+                "evidence": {
+                  "label": "unverified",
+                  "reason": "no_source",
+                  "checkedAt": "2026-12-12T19:32:15.600Z",
+                  "excerpt": null,
+                  "endpoint": null,
+                  "note": "No quote was found for this detail."
+                },
+                "check": null,
+                "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 1,
+          "max": 2,
+          "unit": "hours"
+        },
+        "basis": "Estimate: the portal checklist and the Stripe identity check."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": null,
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Verification is required for your app to scale past 100 servers.",
+            "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+            "quote": "Verification is required for your app to scale past 100 servers.",
+            "endpointUrl": null,
+            "id": "c19",
+            "evidence": {
+              "checkedAt": "2026-12-12T19:30:19.514Z",
+              "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "Quote proves the 100-server requirement, but says nothing about review duration being unpublished.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T19:30:20.297Z"
+            },
+            "originalText": "Verification is required to scale past 100 servers; no review duration is published.",
+            "correctionReason": "Quote proves the 100-server requirement, but says nothing about review duration being unpublished.",
+            "correctionKind": "split",
+            "splitOff": [
+              {
+                "id": "c19s1",
+                "text": "No review duration is published.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null,
+                "evidence": {
+                  "label": "unverified",
+                  "reason": "no_source",
+                  "checkedAt": "2026-12-12T19:32:15.600Z",
+                  "excerpt": null,
+                  "endpoint": null,
+                  "note": "No quote was found for this detail."
+                },
+                "check": null,
+                "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Sign in to the Discord Developer Portal",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [discord.com/developers/applications](https://discord.com/developers/applications).",
+          "paste": null
+        },
+        {
+          "text": "Sign in with the Discord account that will own the app.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the **Applications** page opens.",
+      "role": "account",
+      "url": "https://discord.com/developers/applications",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Sign in to the Developer Portal with the account that will own the app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "2 minutes",
+      "time": {
+        "min": 2,
+        "max": 2,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Create the app",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Click **New Application**.",
+          "paste": null
+        },
+        {
+          "text": "Enter the app name your users will see.",
+          "paste": null
+        },
+        {
+          "text": "Click **Create**.",
+          "paste": null
+        }
+      ],
+      "why": "Anyone can create an app this way.[[1]][[2]]",
+      "finishedWhen": "the **General Information** page of the app opens.",
+      "role": "create_app",
+      "url": "https://discord.com/developers/applications",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Decide the app name your users will see and create the app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "3 minutes",
+      "time": {
+        "min": 3,
+        "max": 3,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "You create the app by entering a name and pressing Create.",
+          "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+          "quote": "Enter a name for your app, then press Create .",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...e code editor of your choice, and we’ll move ahead to setting up your Discord app. Step 1: Creating an app First, you’ll need to create an app in the developer portal if you don’t have one already: Enter a name for your app, then press Create . After you create your app, you’ll land on the General Information page of the app’s settings where you can update basic information about your app like its description and icon. You’ll also see an Ap...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote gives the steps of entering a name and pressing Create.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        },
+        {
+          "id": "u9",
+          "text": "Anyone can create an app by entering a name and pressing Create.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:33:16.770Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Add the redirect URI and copy the credentials",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the app's left menu, click **OAuth2**.",
+          "paste": null
+        },
+        {
+          "text": "Under **Redirects**, add the redirect URI shown in your Composio auth config and check that it matches character for character.",
+          "paste": null
+        },
+        {
+          "text": "Click **Save Changes**.",
+          "paste": null
+        },
+        {
+          "text": "Copy the **Client ID** and the **Client Secret** and keep them for the next step.",
+          "paste": null
+        }
+      ],
+      "why": "The redirect URI must be one you registered for the app.[[1]]",
+      "finishedWhen": "the redirect URI is saved and you have the client ID and client secret.",
+      "role": null,
+      "url": "https://discord.com/developers/applications",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Register Composio's redirect URI and copy the client ID and secret."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "redirect_uri is whatever URL you registered when creating your application.",
+          "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+          "quote": "redirect_uri is whatever URL you registered when creating your application, url-encoded.",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...bn&redirect_uri=https%3A%2F%2Fnicememe.website&prompt=consent&integration_type=0 client_id is your application’s client_id . scope is a list of OAuth2 scopes separated by url encoded spaces ( %20 ). redirect_uri is whatever URL you registered when creating your application, url-encoded. state is the unique string mentioned in State and Security . When someone navigates to this URL, they will be prompted to authorize your application for the requested scopes. On acceptance, they will...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states this about redirect_uri in the same words.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the Composio auth config",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In Composio, create an auth config for Discord with your own credentials.",
+          "paste": null
+        },
+        {
+          "text": "Paste the client ID in **Client ID** and the client secret in **Client Secret**.",
+          "paste": null
+        },
+        {
+          "text": "Choose the scopes your app needs, for example `identify` and `guilds`.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the auth config is listed with an ID that starts with `ac_`. Copy that ID; you need it in step 6.",
+      "role": "auth_config",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Create the auth config with your Discord credentials."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Connect your own account",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In Composio, click **Connect** for your auth config.",
+          "paste": null
+        },
+        {
+          "text": "Sign in to Discord and click **Authorize**.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the connection shows as active in Composio.",
+      "role": "connect_account",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Connect your own Discord account through Composio."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Use your auth config in your code",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "url": "https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app",
+      "commonMistake": "Accounts connected before this change keep using the old config. Reconnect them.",
+      "actions": [
+        {
+          "text": "Pass the auth config ID when your code creates a Composio session."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [],
+      "clicks": [
+        {
+          "text": "Pass the ID when you create a session. Replace `ac_your_discord_config` with your ID from step 4.",
+          "paste": null
+        }
+      ],
+      "why": "Creating the auth config does nothing on its own. Composio uses it only when your code passes its ID. Without this step, your users still connect through Composio's shared Discord app.",
+      "finishedWhen": "a new user who connects Discord sees your app's name on the consent screen, not Composio's.",
+      "role": null,
+      "sessionCode": {
+        "toolkit": "discord"
+      }
+    },
+    {
+      "title": "Let outside users connect",
+      "stage": "beta",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Send your Composio connect link to users.",
+          "paste": null
+        },
+        {
+          "text": "Keep the app within 100 servers if you add a bot.",
+          "paste": null
+        }
+      ],
+      "why": "Verification is only required to scale past 100 servers.[[1]][[2]]",
+      "finishedWhen": "an outside user's connection shows as active in Composio.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Invite users to connect while the app is under the server limit."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "10 to 20 minutes",
+      "time": {
+        "min": 10,
+        "max": 20,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Verification is required to scale past 100 servers.",
+          "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+          "quote": "Verification is required for your app to scale past 100 servers.",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly this.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        },
+        {
+          "id": "u10",
+          "text": "Verification is only required to scale past 100 servers.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:33:16.771Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Complete App Verification",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the Developer Portal, open your app and click the **App Verification** tab.",
+          "paste": null
+        },
+        {
+          "text": "Work through the checklist.",
+          "paste": null
+        },
+        {
+          "text": "Have the team owner verify identity through Stripe.",
+          "paste": null
+        },
+        {
+          "text": "Submit the verification request.",
+          "paste": null
+        }
+      ],
+      "why": "The team owner's identity check is the most noteworthy requirement.[[1]]",
+      "finishedWhen": "the checklist shows every item complete and the request is submitted.",
+      "role": null,
+      "url": "https://discord.com/developers/applications",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Finish the checklist and submit for verification."
+        }
+      ],
+      "condition": "Only if you need more than 100 servers",
+      "costText": null,
+      "timeText": "1 to 2 hours",
+      "time": {
+        "min": 1,
+        "max": 2,
+        "unit": "hours"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The team owner must verify identity through Stripe, and may be asked to reverify.",
+          "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+          "quote": "The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...” button, and that is that! [Image: Screenshot 2024-08-30 at 3.53.42 PM.png | https://support-dev.discord.com/hc/article_attachments/26036176576919] Once all of these are green you are good to go! The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe. If you have additional questions, don’t be afraid to reach out to our developer support team here .",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states both the Stripe identity verification by the team owner and possible periodic reverification.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Wait for Discord's verification",
+      "stage": "launch",
+      "owner": "provider",
+      "details": "",
+      "clicks": [],
+      "why": null,
+      "finishedWhen": "Discord confirms the app is verified.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Discord reviews the app."
+        }
+      ],
+      "condition": "Only if you need more than 100 servers",
+      "costText": null,
+      "timeText": "No published time",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Discord states no review duration on its privileged intent pages.",
+          "sourceUrl": "https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review.md",
+          "quote": "While in review for privileged intent access, your app will continue to function with the intents you are requesting access to. Your app may also continue to grow and join new servers during this time.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_quote",
+            "checkedAt": "2026-12-12T19:32:15.600Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "Its quote supports only part of this statement, and no part could be kept on its own."
+          },
+          "check": {
+            "verdict": "not_supported",
+            "reason": "The quote says the app keeps working during review. It says nothing about whether Discord states a review duration, and an absence claim needs a full list to prove it.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          },
+          "originalText": "Discord states no review duration on its privileged intent pages.",
+          "correctionReason": "The quote says the app keeps working during review. It says nothing about whether Discord states a review duration, and an absence claim needs a full list to prove it.",
+          "correctionKind": "unverified"
+        }
+      ]
+    },
+    {
+      "title": "Apply for privileged intents",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the Developer Portal, apply for Privileged Intent access for presences, members or message content.",
+          "paste": null
+        }
+      ],
+      "why": "Apps with 10,000 users or more must apply.[[1]]",
+      "finishedWhen": "Discord confirms the intent access.",
+      "role": null,
+      "url": "https://discord.com/developers/applications",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Apply for the intents your app needs."
+        }
+      ],
+      "condition": "Only if your app reaches 10,000 users and uses privileged intents",
+      "costText": null,
+      "timeText": "No published time",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Once the app reaches 10,000 users, you need to apply for Privileged Intent access.",
+          "sourceUrl": "https://support-dev.discord.com/hc/articles/40281523410967",
+          "quote": "If your app has fewer than 10,000 users, you can continue accessing Privileged Intents by toggling them on in the Developer Portal. Once your app reaches 10,000 users, you'll need to apply for Privileged Intent access.",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...n in the Developer Portal, and apps in 100+ servers needed to apply for access. Starting today, the threshold is based on the number of users your app can access across all the servers it belongs to. If your app has fewer than 10,000 users, you can continue accessing Privileged Intents by toggling them on in the Developer Portal. Once your app reaches 10,000 users, you'll need to apply for Privileged Intent access. How we count users for your app: We count the number of unique users who have access to your app across all the servers it's installed in. When your app reaches the 10,000-user threshold, the app or...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says once the app reaches 10,000 users you must apply for Privileged Intent access.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        }
+      ]
+    }
+  ],
+  "beforeYouStart": [
+    "A Discord account",
+    "A test server you control[[19]][[20]][[21]]",
+    "A team owner who can pass a Stripe identity check (only for App Verification)"
+  ],
+  "timeNotes": "Discord publishes no review time for App Verification. The [App Verification help article](https://support-dev.discord.com/hc/articles/23926564536471) says verification is required to scale past 100 servers and states no duration.[[6]]\n\nPrivileged intent review is separate and starts at 10,000 users. While it is pending, the app keeps working and can keep joining servers.[[7]][[15]][[16]]\n\nWhat developers report\n\n- An undated third-party guide, [GB Times](https://gbtimes.com/how-to-verify-a-discord-bot/), says bot verification can take several weeks or even months. It is not a first-hand report.[[8]][[17]]",
+  "costNotes": "No price was found for creating an app or for App Verification. The [help article](https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified) states no fee.[[9]][[18]] That is not proof that it is free. No third-party assessor was found.",
+  "otherWays": null,
+  "alternateMethods": [
+    {
+      "id": "bot-token",
+      "name": "Bot token",
+      "description": "Every app comes with a bot user that authenticates with a bot token from the app settings instead of user bearer tokens.[[1]] It still needs an app registered in the Developer Portal. Composio has a separate Discord Bot toolkit with a shared app.[[2]]",
+      "where": "Bot section of your app's settings in the Developer Portal",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Bot users are added to all apps and use the bot token from app settings.",
+          "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+          "quote": "Bot users are automatically added to all apps, and are authenticated using the bot token found in your app’s settings .",
+          "endpointUrl": null,
+          "id": "c36",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...CvHBFG\" , \"token_type\" : \"Bearer\" , \"expires_in\" : 604800 , \"scope\" : \"identify connections\" } Bot Users Discord’s API provides bot users, which are a separate type of user dedicated to automation. Bot users are automatically added to all apps, and are authenticated using the bot token found in your app’s settings . Unlike the normal OAuth2 flow, bot users have full access to most API routes without using bearer tokens, and can connect to the Real Time Gateway . Bot vs User Accounts Developers must abide by the...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says bot users are automatically added to all apps and authenticated with the bot token in app settings.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        },
+        {
+          "text": "Composio lists a Discord Bot toolkit that has a shared app.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c37",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null,
+            "label": "unverified",
+            "reason": "no_source"
+          },
+          "check": null
+        }
+      ]
+    },
+    {
+      "id": "client-credentials-grant",
+      "name": "Client credentials grant",
+      "description": "Gives bot developers their own bearer token for testing.[[1]] It does not connect other users.[[2]]",
+      "where": "POST to the Discord OAuth2 token URL with grant_type client_credentials",
+      "extras": [],
+      "claims": [
+        {
+          "text": "The client credentials flow gets the developer's own bearer tokens for testing.",
+          "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+          "quote": "The client credential flow is a quick and easy way for bot developers to get their own bearer tokens for testing purposes.",
+          "endpointUrl": null,
+          "id": "c38",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...gment, which makes it possibly exposed to unauthorized parties. You also are not returned a refresh token, so the user must explicitly re-authorize once their token expires. Client Credentials Grant The client credential flow is a quick and easy way for bot developers to get their own bearer tokens for testing purposes. By making a POST request to the token URL with a grant type of client_credentials , using Basic authentication with your client id as the username and your client secret as the password, you will be...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says the client credentials flow lets bot developers get their own bearer tokens for testing.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        },
+        {
+          "id": "u6",
+          "text": "The client credentials flow does not connect other users.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:33:16.770Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "webhook-flow",
+      "name": "Webhook flow",
+      "description": "An OAuth flow with the scope webhook.incoming that creates an incoming webhook.[[1]][[2]]",
+      "where": "Authorization URL with scope webhook.incoming",
+      "extras": [],
+      "claims": [
+        {
+          "text": "The webhook flow sets the scope parameter to webhook.incoming.",
+          "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+          "quote": "In this case, the scope querystring parameter needs to be set to webhook.incoming",
+          "endpointUrl": null,
+          "id": "c39",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...factor authentication on the owner’s account when added to guilds that have server-wide 2FA enabled. Webhooks Discord’s webhook flow is a specialized version of an authorization code implementation. In this case, the scope querystring parameter needs to be set to webhook.incoming : URL Example https://discord.com/oauth2/authorize?response_type=code&client_id=157730590492196864&scope=webhook.incoming&state=15773059ghq9183habn&redirect_uri=https%3A%2F%2Fnicememe.website When...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that for the webhook flow the scope parameter must be set to webhook.incoming.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        },
+        {
+          "id": "u7",
+          "text": "The webhook flow creates an incoming webhook.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:33:16.770Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "test": "No fee found",
+    "launch": "No fee found",
+    "items": [],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 30,
+        "max": 45,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "Under an hour, no approval",
+      "short": "30 to 45 min",
+      "cases": []
+    },
+    "launch": {
+      "work": {
+        "min": 1,
+        "max": 2,
+        "unit": "hours"
+      },
+      "wait": {
+        "min": null,
+        "max": null,
+        "unit": "days"
+      },
+      "text": "An hour or two, then a review of unknown length",
+      "short": "Unknown",
+      "cases": [
+        {
+          "when": "if you grow past 100 servers (verification time is unpublished)",
+          "time": "Unknown"
+        },
+        {
+          "when": "if you add the unpublished Discord verification wait to your own work",
+          "time": "1 to 2 hours or more"
+        }
+      ]
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "hard",
+    "reason": "Discord must verify the app, including a Stripe identity check of the team owner, before it can scale past 100 servers.[[4]][[5]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "easy",
+      "reason": "You create the app yourself and it works with your own account straight away."
+    },
+    {
+      "goal": "To test with others",
+      "level": "easy",
+      "reason": "No approval is needed until the app grows past 100 servers."
+    },
+    {
+      "goal": "To launch",
+      "level": "hard",
+      "reason": "Discord reviews the app and the team owner must pass an identity check."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get it working with your own Discord account",
+      "time": "20 to 40 minutes"
+    },
+    {
+      "stage": "beta",
+      "heading": "Let people in up to 100 servers connect",
+      "time": "10 to 20 minutes"
+    },
+    {
+      "stage": "launch",
+      "heading": "Get Discord's verification so the app can grow past 100 servers",
+      "time": "1 to 2 hours, then unknown"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "You create the app in the developer portal by entering a name and pressing Create.",
+      "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+      "quote": "Enter a name for your app, then press Create .",
+      "endpointUrl": null,
+      "id": "c40",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...e code editor of your choice, and we’ll move ahead to setting up your Discord app. Step 1: Creating an app First, you’ll need to create an app in the developer portal if you don’t have one already: Enter a name for your app, then press Create . After you create your app, you’ll land on the General Information page of the app’s settings where you can update basic information about your app like its description and icon. You’ll also see an Ap...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote gives the steps of entering a name and pressing Create, and the passage places them in the developer portal.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "Verification is required for an app to scale past 100 servers.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "quote": "Verification is required for your app to scale past 100 servers.",
+      "endpointUrl": null,
+      "id": "c41",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states exactly that verification is required to scale past 100 servers.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "The team owner must verify their identity through Stripe and may be asked to reverify periodically.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "quote": "The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe.",
+      "endpointUrl": null,
+      "id": "c42",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...” button, and that is that! [Image: Screenshot 2024-08-30 at 3.53.42 PM.png | https://support-dev.discord.com/hc/article_attachments/26036176576919] Once all of these are green you are good to go! The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe. If you have additional questions, don’t be afraid to reach out to our developer support team here .",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote covers the owner's Stripe verification and the periodic reverification.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "Verification is required for an app to scale past 100 servers.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "quote": "Verification is required for your app to scale past 100 servers.",
+      "endpointUrl": null,
+      "id": "c43",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states exactly that verification is required to scale past 100 servers.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "The team owner must verify their identity through Stripe.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "quote": "The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe.",
+      "endpointUrl": null,
+      "id": "c44",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...” button, and that is that! [Image: Screenshot 2024-08-30 at 3.53.42 PM.png | https://support-dev.discord.com/hc/article_attachments/26036176576919] Once all of these are green you are good to go! The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe. If you have additional questions, don’t be afraid to reach out to our developer support team here .",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the team owner will need to verify identity through Stripe.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "Verification is required to scale past 100 servers.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "quote": "Verification is required for your app to scale past 100 servers.",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states exactly this.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "During privileged intent review the app keeps working and can keep joining servers.",
+      "sourceUrl": "https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review.md",
+      "quote": "While in review for privileged intent access, your app will continue to function with the intents you are requesting access to. Your app may also continue to grow and join new servers during this time.",
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...his process allows you to update and keep your use case documentation current to demonstrate your continued need for access. ### 3. Apps can continue to use intents and join servers while in review While in review for privileged intent access, your app will continue to function with the intents you are requesting access to. Your app may also continue to grow and join new servers during this time. *** ## Step 1: Figure out where your app stands We count the number of unique users who have access to your app across all the servers it's installed in. ### Under 10,000 users You can turn priv...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says the app keeps functioning and may keep joining new servers during review.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "A third-party guide says verification can take several weeks or even months.",
+      "sourceUrl": "https://gbtimes.com/how-to-verify-a-discord-bot/",
+      "quote": "The verification process can take several weeks or even months . Discord’s team manually reviews each application",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...widespread public use. Unverified bots can still function, but they may be subject to stricter rate limits and may be perceived as less trustworthy. 3. How long does the verification process take? The verification process can take several weeks or even months . Discord’s team manually reviews each application, and the timeline can vary depending on the complexity of your bot and the volume of applications they’re processing. 4. What are the most common reasons for bot verification rejection? Common reas...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states the page's claim that verification can take several weeks or even months, and the source is a third-party site.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "The verification article states the 100-server requirement: verification is required for your app to scale past 100 servers.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "quote": "Verification is required for your app to scale past 100 servers.",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote proves the 100-server requirement but says nothing about there being no fee; absence of a fee is not proven.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      },
+      "originalText": "The verification article states the 100-server requirement and no fee.",
+      "correctionReason": "Quote proves the 100-server requirement but says nothing about there being no fee; absence of a fee is not proven.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c48s1",
+          "text": "The verification article states no fee.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:32:15.600Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "You build and test on your user account and in a server that is not actively used by others.",
+      "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+      "quote": "When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps).",
+      "endpointUrl": null,
+      "id": "c49",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...t-install.png?fit=max&auto=format&n=sE9HKfrfcohZiTYN&q=85&s=805050986569b688a100247b0e67b789] See a list of all OAuth2 scopes , or read more on permissions in the documentation. Installing your app When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps). If you don’t have your own server already, you can create one for free . Once you add scopes, copy the URL from the Install Link section from before. Since our app is supporting both installation co...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says exactly this: build and test on your user account and in a server not actively used by others.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "text": "The team owner must verify identity through Stripe.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "quote": "The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe.",
+      "endpointUrl": null,
+      "id": "c50",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...” button, and that is that! [Image: Screenshot 2024-08-30 at 3.53.42 PM.png | https://support-dev.discord.com/hc/article_attachments/26036176576919] Once all of these are green you are good to go! The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe. If you have additional questions, don’t be afraid to reach out to our developer support team here .",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the team owner must verify identity through Stripe.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "id": "u1",
+      "text": "The app works at once on your own account.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:33:16.770Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "User-only scopes act on the individual user's own authorization; adding a bot to a server is a separate case.",
+      "sourceUrl": "https://docs.discord.com/developers/platform/oauth2-and-permissions.md",
+      "quote": "Let your app read or write data on behalf of the user as authorized by requested scopes",
+      "endpointUrl": null,
+      "id": "c12",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...OAuth2 User Token When you need to act on behalf of a user, you use OAuth2 to get a user access token. The user logs in with Discord and authorizes your app for specific scopes. **User tokens:** * Let your app read or write data on behalf of the user as authorized by requested scopes * Are scoped, so you only get access to what the user grants * Are short-lived and must be refreshed * Should be treated like passwords and never exposed publicly ## Scopes Scopes define what your...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://docs.discord.com/developers/platform/oauth2-and-permissions.md",
+        "quote": "Authenticate as the bot user, not on behalf of any person"
+      }
+    },
+    {
+      "id": "u2",
+      "text": "Scopes like identify authorize you as themselves.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:33:16.770Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "Once the app reaches 10,000 users, you need to apply for Privileged Intent access.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "quote": "If your app has fewer than 10,000 users, you can continue accessing Privileged Intents by toggling them on in the Developer Portal. Once your app reaches 10,000 users, you'll need to apply for Privileged Intent access.",
+      "endpointUrl": null,
+      "id": "c35",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...n in the Developer Portal, and apps in 100+ servers needed to apply for access. Starting today, the threshold is based on the number of users your app can access across all the servers it belongs to. If your app has fewer than 10,000 users, you can continue accessing Privileged Intents by toggling them on in the Developer Portal. Once your app reaches 10,000 users, you'll need to apply for Privileged Intent access. How we count users for your app: We count the number of unique users who have access to your app across all the servers it's installed in. When your app reaches the 10,000-user threshold, the app or...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says once the app reaches 10,000 users you must apply for Privileged Intent access.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "id": "u3",
+      "text": "Privileged intent review is separate from App Verification.",
+      "sourceUrl": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "quote": "With this change, we have separated App Verification and the Privileged Intent review process.",
+      "endpointUrl": null,
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says App Verification and the Privileged Intent review process have been separated, which is the claim in other words.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:33:40.328Z"
+      },
+      "evidence": {
+        "label": "quote_confirmed",
+        "reason": "quote_found",
+        "checkedAt": "2026-12-12T19:33:48.470Z",
+        "excerpt": "...le your submission is under review. Note: If your app does not need access to Privileged Intents, you do not need to take any action. 3. Apps can keep growing during Privileged Intent review. Previously, when an app hit 100 servers and was required to apply for continued access to its Privileged Intents, it was blocked from joining new servers until the review was complete. That's no longer the case. Under the new user-based threshold, apps can continue joining servers and reaching new users while their submission is under review. 4. App Verification and Privileged Intent review are now separate. Previously, App Verification and Privileged Intent review were part of the same review process. With this change, we have separated App Verification and the Privileged Intent review process. What This Means for You If your app is under 10,000 users: These changes do not apply to your app. You can continue toggling Privileged Intents on in the Developer Portal. If your app later grows beyond 10,000 users, you'll be notified to apply. If your app currently has access to Privileged Intents granted from a prior review: Your access remains active. You will have to reapply annually for continued access. No action is needed until you receive a notification via email and/or system direct messages when your reapplication date approaches. If your app is accessing Privileged Intents via the self-serve toggle in the Developer Portal and is accessible to 10,000+ users: Under the new thresho...",
+        "endpoint": null,
+        "note": null
+      }
+    },
+    {
+      "id": "u4",
+      "text": "The third-party guide is GB Times, at https://gbtimes.com/how-to-verify-a-discord-bot/, and it is undated. It is not a first-hand report.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:33:16.770Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "id": "u5",
+      "text": "The help article (https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified) states no fee.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:33:16.770Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "New apps should be built and tested on your own user account (for user-installable apps) and in a server that isn't actively used by others (for server-installable apps).",
+      "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+      "quote": "When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps).",
+      "endpointUrl": null,
+      "id": "c3",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...t-install.png?fit=max&auto=format&n=sE9HKfrfcohZiTYN&q=85&s=805050986569b688a100247b0e67b789] See a list of all OAuth2 scopes , or read more on permissions in the documentation. Installing your app When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps). If you don’t have your own server already, you can create one for free . Once you add scopes, copy the URL from the Install Link section from before. Since our app is supporting both installation co...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote recommends building and testing on own account and an unused server, but does not say no Discord action is needed.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      },
+      "originalText": "New apps are built and tested on your own account and a test server with no Discord action needed.",
+      "correctionReason": "Quote recommends building and testing on own account and an unused server, but does not say no Discord action is needed.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c3s1",
+          "text": "No Discord action is needed.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:32:15.593Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "You build and test on your own user account and in a server not actively used by others.",
+      "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+      "quote": "When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps).",
+      "endpointUrl": null,
+      "id": "c15",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:30:19.514Z",
+        "excerpt": "...t-install.png?fit=max&auto=format&n=sE9HKfrfcohZiTYN&q=85&s=805050986569b688a100247b0e67b789] See a list of all OAuth2 scopes , or read more on permissions in the documentation. Installing your app When developing apps, you should build and test on your user account (for user-installable apps) and in a server that isn’t actively used by others (for server-installable apps). If you don’t have your own server already, you can create one for free . Once you add scopes, copy the URL from the Install Link section from before. Since our app is supporting both installation co...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states building and testing on your user account and in a server not actively used by others, matching the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:30:20.297Z"
+      }
+    },
+    {
+      "id": "u8",
+      "text": "You need a test server that you control.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:33:16.770Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "The app cannot join more servers after 100.",
+      "why": "Verification is required to scale past 100 servers.[[1]]",
+      "fix": "Complete the App Verification checklist in the Developer Portal, including the owner's Stripe identity check.[[2]][[3]]",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "Verification is required for the app to scale past 100 servers.",
+          "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+          "quote": "Verification is required for your app to scale past 100 servers.",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...tep in the development of your app! Verifying your app means you feel it is ready to scale to a public audience, and we have some requirements that you must meet to help demonstrate that preparation. Verification is required for your app to scale past 100 servers. [Image: Screenshot 2024-05-30 at 9.38.21 AM.png | https://support-dev.discord.com/hc/article_attachments/24040991841943] In the developer portal , under the Application that you wish to verify, you...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly this.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        },
+        {
+          "text": "The team owner must verify their identity through Stripe.",
+          "sourceUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+          "quote": "The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe.",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...” button, and that is that! [Image: Screenshot 2024-08-30 at 3.53.42 PM.png | https://support-dev.discord.com/hc/article_attachments/26036176576919] Once all of these are green you are good to go! The most noteworthy requirement is that the owner of the development team which owns the app will need to verify their identity through Stripe, our identity verification provider. If you have questions about this, please see our Stripe FAQ . You may be asked to periodically reverify your id with stripe. If you have additional questions, don’t be afraid to reach out to our developer support team here .",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the team owner will need to verify identity through Stripe.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        },
+        {
+          "id": "u11",
+          "text": "Complete the App Verification checklist in the Developer Portal.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:33:16.771Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "Errors when using scopes such as voice or dm_channels.read.",
+      "why": "These scopes are only available to approved partners.[[1]]",
+      "fix": "Remove them or apply to Discord for partner access.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "The voice scope is only available to approved partners.",
+          "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+          "quote": "voice | allows your app to connect to voice on user’s behalf and see all the voice members - only available to approved partners",
+          "endpointUrl": null,
+          "id": "c22",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:30:19.514Z",
+            "excerpt": "...isten for voice events - only available to approved partners | rpc.voice.write | for local rpc server access, this allows you to update a user’s voice settings - only available to approved partners | voice | allows your app to connect to voice on user’s behalf and see all the voice members - only available to approved partners | webhook.incoming | this generates a webhook that is returned in the oauth token response for authorization code grants In order to add a user to a guild, your bot has to already belong to that gui...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says the voice scope is only available to approved partners.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:30:20.297Z"
+          }
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "identify",
+      "purpose": "Allows /users/@me without email.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "identify allows /users/@me without email.",
+        "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+        "quote": "identify | allows /users/@me without email",
+        "endpointUrl": null,
+        "id": "c23",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...lows /guilds/{guild.id}/members/{user.id} to be used for joining users to a guild | guilds.members.read | allows /users/@me/guilds/{guild.id}/member to return a user’s member information in a guild | identify | allows /users/@me without email | identify.premium | allows your app to read a user’s Nitro subscription type as defined by premium_type on the User object - only available to approved partners | messages.read | for local rpc serve...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states identify allows /users/@me without email.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    },
+    {
+      "name": "email",
+      "purpose": "Makes /users/@me return the user's email.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "email enables /users/@me to return an email.",
+        "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+        "quote": "email | enables /users/@me to return an email",
+        "endpointUrl": null,
+        "id": "c24",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...allows /users/@me/connections to return linked third-party accounts | dm_channels.read | allows your app to see information about the user’s DMs and group DMs - only available to approved partners | email | enables /users/@me to return an email | gdm.join | allows your app to join users to a group dm | guilds | allows /users/@me/guilds to return basic information about all of a user’s guilds | guilds.join | allows /guilds/{guild.id}/members...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote states the email scope enables /users/@me to return an email, matching the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    },
+    {
+      "name": "guilds",
+      "purpose": "Returns basic information about all of a user's guilds.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "guilds allows /users/@me/guilds to return basic information about a user's guilds.",
+        "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+        "quote": "guilds | allows /users/@me/guilds to return basic information about all of a user’s guilds",
+        "endpointUrl": null,
+        "id": "c25",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...to see information about the user’s DMs and group DMs - only available to approved partners | email | enables /users/@me to return an email | gdm.join | allows your app to join users to a group dm | guilds | allows /users/@me/guilds to return basic information about all of a user’s guilds | guilds.join | allows /guilds/{guild.id}/members/{user.id} to be used for joining users to a guild | guilds.members.read | allows /users/@me/guilds/{guild.id}/member to return a user’s member inform...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote says guilds lets /users/@me/guilds return basic info about all of a user's guilds, which matches the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    },
+    {
+      "name": "voice",
+      "purpose": "Connect to voice on the user's behalf.",
+      "sensitivity": "restricted",
+      "effectOnReview": "Only approved partners can use it.",
+      "claim": {
+        "text": "voice is only available to approved partners.",
+        "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+        "quote": "voice | allows your app to connect to voice on user’s behalf and see all the voice members - only available to approved partners",
+        "endpointUrl": null,
+        "id": "c26",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...isten for voice events - only available to approved partners | rpc.voice.write | for local rpc server access, this allows you to update a user’s voice settings - only available to approved partners | voice | allows your app to connect to voice on user’s behalf and see all the voice members - only available to approved partners | webhook.incoming | this generates a webhook that is returned in the oauth token response for authorization code grants In order to add a user to a guild, your bot has to already belong to that gui...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says the voice scope is only available to approved partners.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "Community chat",
+      "name": "Discord Developers server",
+      "url": "https://discord.com/invite/discord-developers",
+      "useFor": "Questions about your app and the API.",
+      "claim": {
+        "text": "The Developer Discord server offers support and API announcements.",
+        "sourceUrl": "https://docs.discord.com/developers/intro.md",
+        "quote": "Get support, API announcements, and participate in developer events.",
+        "endpointUrl": null,
+        "id": "c27",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...rt/getting-started.md) > > Follow a step-by-step guide to build and run your first Discord bot. ## Resources > [card] [Join the Developer Discord](https://discord.com/invite/discord-developers) > > Get support, API announcements, and participate in developer events. > [card] [Report Issues on GitHub](https://github.com/discord/discord-api-docs) > > Report issues with the Discord API and SDKs. > [card] [Visit the Developer Help Center](https://support-dev.disco...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote says the Developer Discord gives support and API announcements, as claimed.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    },
+    {
+      "kind": "Bug report",
+      "name": "discord-api-docs on GitHub",
+      "url": "https://github.com/discord/discord-api-docs",
+      "useFor": "Report issues with the Discord API and SDKs.",
+      "claim": {
+        "text": "GitHub issues are for reporting API and SDK issues.",
+        "sourceUrl": "https://docs.discord.com/developers/intro.md",
+        "quote": "Report issues with the Discord API and SDKs.",
+        "endpointUrl": null,
+        "id": "c28",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...://discord.com/invite/discord-developers) > > Get support, API announcements, and participate in developer events. > [card] [Report Issues on GitHub](https://github.com/discord/discord-api-docs) > > Report issues with the Discord API and SDKs. > [card] [Visit the Developer Help Center](https://support-dev.discord.com/) > > Find articles, FAQs, and reach out to Discord's developer support team. ## Featured Videos A few of our favourite v...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote says the GitHub issues link is for reporting issues with the Discord API and SDKs.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    },
+    {
+      "kind": "Support form or email",
+      "name": "Developer Help Center",
+      "url": "https://support-dev.discord.com/hc/en-us",
+      "useFor": "App Verification and review questions.",
+      "claim": {
+        "text": "The Developer Help Center reaches the developer support team.",
+        "sourceUrl": "https://docs.discord.com/developers/intro.md",
+        "quote": "Find articles, FAQs, and reach out to Discord's developer support team.",
+        "endpointUrl": null,
+        "id": "c29",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:30:19.514Z",
+          "excerpt": "...eport Issues on GitHub](https://github.com/discord/discord-api-docs) > > Report issues with the Discord API and SDKs. > [card] [Visit the Developer Help Center](https://support-dev.discord.com/) > > Find articles, FAQs, and reach out to Discord's developer support team. ## Featured Videos A few of our favourite videos for you to get started on your journey with the Discord Developer Platform.",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote says the Help Center lets you reach Discord's developer support team.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:30:20.297Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "How long does App Verification take?",
+      "whoToAsk": "Discord developer support",
+      "whereToLook": "Developer Help Center support request at support-dev.discord.com"
+    },
+    {
+      "question": "Does verification need a privacy policy, demo video or security assessment?",
+      "whoToAsk": "Discord developer support",
+      "whereToLook": "The App Verification tab checklist in the Developer Portal"
+    },
+    {
+      "question": "Is there any fee for verification?",
+      "whoToAsk": "Discord developer support",
+      "whereToLook": "The App Verification tab in the Developer Portal"
+    },
+    {
+      "question": "Which server permission does a user need to add your bot?",
+      "whoToAsk": "Discord developer support",
+      "whereToLook": "The OAuth2 page of the Discord docs and the Developer Portal install settings"
+    },
+    {
+      "question": "Does the App Directory listing need its own review?",
+      "whoToAsk": "Discord developer support",
+      "whereToLook": "https://docs.discord.com/developers/discovery/enabling-discovery"
+    }
+  ],
+  "logo": {
+    "file": "discord.ico",
+    "sourceUrl": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico"
+  },
+  "composio": {
+    "managedOAuth": "yes",
+    "toolkitUrl": "https://docs.composio.dev/toolkits/discord",
+    "answer": "Composio has a shared Discord app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Discord rate limits are shared with other Composio customers. Use this guide when you want your own Discord app.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps has Discord under \"Composio-managed OAuth available\".",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-12T19:26:04.347Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-12T19:26:04.347Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": null,
+    "relatedToolkits": [
+      {
+        "name": "Discord Bot",
+        "url": "https://docs.composio.dev/toolkits/discordbot",
+        "sharedApp": true
+      }
+    ]
+  },
+  "difficulty": {
+    "rating": "Not enough evidence to rate",
+    "confirmedTier": "Capped until review",
+    "couldBeUpTo": "Gated",
+    "headline": "5 key facts are unknown, so this guide does not rate the difficulty.",
+    "unknownCount": 5,
+    "needsCustomerAdmin": null,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Capped until review",
+        "counted": true,
+        "explanation": "Outside users are capped until review. Confirmed by a quote, so it raises the tier to Capped until review."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Review required."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Gated."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Review required."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Review required."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Gated."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 62,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 43,
+      "endpoint_checked": 1,
+      "source_cited": 0,
+      "unverified": 18
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "sonnet",
+      "sampled": 43,
+      "supported": 35,
+      "partlySupported": 6,
+      "notSupported": 2,
+      "contradicted": 0,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "removedClaims": [],
+  "endpointChecks": [
+    {
+      "url": "https://discord.com/.well-known/openid-configuration",
+      "status": 200,
+      "contentType": "application/json",
+      "bodyExcerpt": "{\n    \"issuer\": \"https://discord.com\",\n    \"authorization_endpoint\": \"https://discord.com/api/oauth2/authorize\",\n    \"token_endpoint\": \"https://discord.com/api/oauth2/token\",\n    \"token_endpoint_auth_methods_supported\": [\n        \"client_secret_basic\",\n        \"client_secret_post\",\n        \"none\"\n    ],\n    \"userinfo_endpoint\": \"https://discord.com/api/oauth2/userinfo\",\n    \"jwks_uri\": \"https://discord.com/api/oauth2/keys\",\n    \"response_types_supported\": [\n        \"code\",\n        \"token\"\n    ],\n    \"subject_types_supported\": [\n        \"public\"\n    ],\n    \"id_token_signing_alg_values_supported",
+      "error": null,
+      "checkedAt": "2026-12-12T19:26:08.229Z"
+    }
+  ],
+  "registration": {
+    "result": "not_offered",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://discord.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-12T19:34:40.916Z",
+    "metadataUrl": null,
+    "endpoint": null,
+    "status": null,
+    "message": null,
+    "redirectUri": null,
+    "mcpOnly": false,
+    "deleted": false
+  },
+  "consoleLook": {
+    "url": "https://discord.com/developers/applications",
+    "checkedAt": "2026-12-12T19:30:20.297Z",
+    "screenshot": "discord.jpg",
+    "result": "sign_in",
+    "why": "A pop-up on the page asks for sign-in.",
+    "pageText": "Welcome to the Developer Portal Nurture communities, level up games, and bring players together with a suite of tools built by Discord and powered by developers. Create Account Log In",
+    "finalUrl": "https://discord.com/developers/applications",
+    "status": 200,
+    "title": "My Applications | Discord Developer Portal"
+  },
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/discord",
+      "finalUrl": "https://docs.composio.dev/toolkits/discord",
+      "status": 200,
+      "chars": 27192,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://discord.com/developers/docs/topics/oauth2",
+      "finalUrl": "https://docs.discord.com/developers/topics/oauth2",
+      "status": 200,
+      "chars": 28471,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/discordbot",
+      "finalUrl": "https://docs.composio.dev/toolkits/discordbot",
+      "status": 200,
+      "chars": 177683,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "finalUrl": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "status": 200,
+      "chars": 8880,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review",
+      "finalUrl": "https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review",
+      "status": 200,
+      "chars": 15048,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://support.discord.com/hc/nl/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT",
+      "finalUrl": "https://support.discord.com/hc/nl",
+      "status": 404,
+      "chars": 2282,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the site's plain-data form (none); the page's HTML (HTTP 403, likely blocks automated readers); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "finalUrl": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "status": 200,
+      "chars": 1421,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6275923204375",
+      "finalUrl": "https://support-dev.discord.com/hc/en-us/articles/6275923204375",
+      "status": 200,
+      "chars": 8949,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://docs.composio.dev/docs/custom-auth-configs",
+      "finalUrl": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "status": 200,
+      "chars": 7376,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "finalUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+      "status": 200,
+      "chars": 29040,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6205754771351",
+      "finalUrl": "https://support-dev.discord.com/hc/en-us/articles/6205754771351",
+      "status": 200,
+      "chars": 2260,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://support.discord.com/hc/ko/community/posts/360061569571-Discord-Bot-Verification",
+      "finalUrl": "https://support.discord.com/hc/ko",
+      "status": 404,
+      "chars": 1455,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the site's plain-data form (none); the page's HTML (HTTP 403, likely blocks automated readers); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://gist.github.com/jakobbouchard/647404a48c7df34aeb21dce2c511b4a0",
+      "finalUrl": "https://gist.github.com/jakobbouchard/647404a48c7df34aeb21dce2c511b4a0",
+      "status": 404,
+      "chars": 679,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "finalUrl": "https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "status": 200,
+      "chars": 1421,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://support-dev.discord.com/hc/en-us",
+      "finalUrl": "https://support-dev.discord.com/hc/en-us",
+      "status": 200,
+      "chars": 1908,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the page's HTML (HTTP 403, likely blocks automated readers); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://support.discord.com/hc/en-us/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT",
+      "finalUrl": "https://support.discord.com/hc/en-us",
+      "status": 404,
+      "chars": 2156,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the site's plain-data form (none); the page's HTML (HTTP 403, likely blocks automated readers); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://discord.com/.well-known/openid-configuration",
+      "finalUrl": "https://discord.com/.well-known/openid-configuration",
+      "status": 200,
+      "chars": 753,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.discord.com/developers/discovery/enabling-discovery.md",
+      "finalUrl": "https://docs.discord.com/developers/discovery/enabling-discovery.md",
+      "status": 200,
+      "chars": 3906,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.mava.app/blog/verify-discord-bot",
+      "finalUrl": "https://www.mava.app/blog/how-to-make-a-verify-channel-in-discord",
+      "status": 200,
+      "chars": 23617,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://gist.github.com/advaith1/e69bcc1cdd6d0087322734451f15aa2f",
+      "finalUrl": "https://gist.github.com/advaith1/e69bcc1cdd6d0087322734451f15aa2f",
+      "status": 200,
+      "chars": 15096,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.discord.com/developers/intro.md",
+      "finalUrl": "https://docs.discord.com/developers/intro.md",
+      "status": 200,
+      "chars": 2409,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions.md",
+      "finalUrl": "https://docs.discord.com/developers/platform/oauth2-and-permissions.md",
+      "status": 200,
+      "chars": 3600,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.composio.dev/kb/guide/toolkits-discord.md",
+      "finalUrl": "https://docs.composio.dev/toolkits/discord.md",
+      "status": 200,
+      "chars": 27194,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://gbtimes.com/how-to-verify-a-discord-bot/",
+      "finalUrl": "https://gbtimes.com/how-to-verify-a-discord-bot/",
+      "status": 200,
+      "chars": 10886,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6226051178775-Stripe-Identity-Verification-FAQ",
+      "finalUrl": "https://support-dev.discord.com/hc/en-us/articles/6226051178775-Stripe-Identity-Verification-FAQ",
+      "status": 200,
+      "chars": 3183,
+      "checkable": true,
+      "note": "Read through the help centre's open API (Zendesk /api/v2). The article dates come from that data.",
+      "readBy": "agent",
+      "method": "forum_data"
+    },
+    {
+      "url": "https://docs.discord.com/developers/topics/oauth2.md",
+      "finalUrl": "https://docs.discord.com/developers/topics/oauth2.md",
+      "status": 200,
+      "chars": 33573,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review.md",
+      "finalUrl": "https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review.md",
+      "status": 200,
+      "chars": 14422,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 1.8248,
+    "durationMs": 466271,
+    "turns": 92,
+    "stopReason": "success"
+  },
+  "walkthrough": {
+    "slug": "discord",
+    "provider": "Discord",
+    "startedAt": "2026-12-12T19:33:49.815Z",
+    "model": "sonnet",
+    "calls": [],
+    "durationMs": 51118,
+    "costUsd": 0.0714537,
+    "failure": null,
+    "summary": "I checked the Allow page and the openid settings file without an account. Both opened. I then opened the Developer Portal, which shows a Welcome dialog with Create Account and Log In. Clicking Create Account was stopped by a rule because the page asks for \"Email or Phone Number\". No account was made, so no app was registered. The other methods all need an app, so I did not try them.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Sign in to the Developer Portal",
+        "reached": "sign_in",
+        "guide": "matches",
+        "whatWasTried": "Opened https://discord.com/developers/applications with no account.",
+        "whatHappened": "The page shows a Welcome dialog with Create Account and Log In, so sign-in is required.",
+        "difference": null,
+        "proof": [
+          "s1"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Create the app",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs a signed-in account.",
+        "whatHappened": "The New Application button is visible but sits behind the sign-in dialog.",
+        "difference": null,
+        "proof": [
+          "s1"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Add the redirect URI and copy the credentials",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs an app.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 4,
+        "title": "Create the Composio auth config",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs the client ID and secret.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 5,
+        "title": "Connect your own account",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 6,
+        "title": "Use your auth config in your code",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 7,
+        "title": "Let outside users connect",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 8,
+        "title": "Complete App Verification",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs an app.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 9,
+        "title": "Wait for Discord's verification",
+        "reached": "provider_side",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. Discord does the review.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 10,
+        "title": "Apply for privileged intents",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs an app.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      }
+    ],
+    "tries": [
+      {
+        "kind": "create_app_page",
+        "target": "https://discord.com/developers/applications",
+        "reached": "sign_in",
+        "guide": "matches",
+        "whatWasTried": "Opened the Developer Portal applications page with no account.",
+        "whatHappened": "The Applications page shows a Welcome to the Developer Portal dialog with Create Account and Log In. There is no way to create an app without signing in.",
+        "difference": null,
+        "proof": [
+          "s1"
+        ]
+      },
+      {
+        "kind": "allow_page",
+        "target": "https://discord.com/oauth2/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code&scope=identify",
+        "reached": "opened",
+        "guide": "cannot_tell",
+        "whatWasTried": "Fetched the authorize address with the made-up client ID.",
+        "whatHappened": "HTTP 200 returned the Discord web app HTML. The error message is drawn by script, so none could be read.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "kind": "sign_up_page",
+        "target": "https://discord.com/developers/applications",
+        "reached": "no_answer",
+        "guide": "adds",
+        "whatWasTried": "Clicked Create Account in the Developer Portal dialog.",
+        "whatHappened": "The sign-up page asks for \"Email or Phone Number\", and a rule stopped the run there.",
+        "difference": "The guide should say a Discord account is needed first, and sign-up may ask for a phone number.",
+        "proof": [
+          "s4"
+        ]
+      }
+    ],
+    "signUp": {
+      "startUrl": "https://discord.com/developers/applications",
+      "outcome": "needs_person",
+      "stop": {
+        "reason": "phone",
+        "text": "the page asks for a phone number (\"Email or Phone Number*\")"
+      },
+      "wayStops": {
+        "Sign up": {
+          "reason": "phone",
+          "text": "the page asks for a phone number (\"Email or Phone Number*\")"
+        }
+      },
+      "label": "Stopped at sign-up phone number field",
+      "summary": "I checked the Allow page and the openid settings file without an account. Both opened. I then opened the Developer Portal, which shows a Welcome dialog with Create Account and Log In. Clicking Create Account was stopped by a rule because the page asks for \"Email or Phone Number\". No account was made, so no app was registered. The other methods all need an app, so I did not try them.",
+      "emailsReceived": 0,
+      "emailLinksOpened": 0,
+      "finalUrl": "https://discord.com/login?redirect_to=%2Foauth2%2Fauthorize%3Fclient_id%[hidden]%26redirect_uri%3Dhttps%3A%2F%2Fbackend.composio.dev%2Fapi%2Fv3%2Ftoolkits%2Fauth%2Fcallback%26response_type%3Dcode%26scope%3Didentify",
+      "costUsd": 0.0714537,
+      "failure": null,
+      "appCreatedAt": null,
+      "calls": [
+        {
+          "id": "s1",
+          "startedAt": "2026-12-12T19:34:08.607Z",
+          "at": "2026-12-12T19:34:09.115Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Method \"Browser\" starts now: code gives it about 2 minutes.\nScreenshot of https://discord.com/developers/applications",
+          "screenshot": "s1.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s2",
+          "startedAt": "2026-12-12T19:34:09.384Z",
+          "at": "2026-12-12T19:34:18.700Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://discord.com/oauth2/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code&scope=identify",
+            "method": "steps"
+          },
+          "output": "Asked for: https://discord.com/oauth2/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code&scope=identify\nEnded at: https://discord.com/oauth2/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code&scope=identify\nHTTP status: 200\nContent type: text/html\nStart of the answer:\n<!DOCTYPE html>\n<html>\n<head>\n    <meta charset=\"utf-8\">\n    <meta content=\"width=device-width, initial-scale=1.0, maximum-scale=3.0\" name=\"viewport\">\n\n    <link rel=\"preconnect\" href=\"https://cdn.discordapp.com\">\n    <link rel=\"preconnect\" href=\"https://images-ext-1.discordapp.net\">\n\n    <!-- section:seometa -->\n    <meta property=\"og:type\" content=\"website\">\n    <meta property=\"og:site_name\" content=\"Discord\">\n    <meta property=\"og:title\" content=\"Discord - Group Chat That’s All Fun &amp; Games\">\n    <meta property=\"og:description\" content=\"Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.\">\n    <meta property=\"og:image\" content=\"https://cdn.discordapp.com/assets/og_img_discord_home.png\">\n    <meta name=\"twitter:card\" content=\"summary_large_image\">\n    <meta name=\"twitter:site\" content=\"@discord\">\n    <meta name=\"twitter:creator\" content=\"@discord\">\n    <!-- endsection -->\n\n    <!-- plugin:globalConstants -->\n    <!-- plugin:meticulous -->\n    <!-- plugin:fastConnect -->\n\n    <!-- section:title -->\n    <title>Discord</title>\n    <!-- endsection -->\n  <script nonce=\"[hidden]==\">window.GLOBAL_ENV = {\"NODE_ENV\":\"production\",\"BUILT_AT\":\"1797020152979\",\"HTML_TIMESTAMP\":Date.now(),\"BUILD_NUMBER\":\"693686\",\"PROJECT_ENV\":\"production\",\"RELEASE_CHANNEL\":\"stable\",\"VERSION_HASH\":\"[hidden]\",\"PRIMARY_DOMAIN\":\"discord.com\",\"SENTRY_TAGS\":{\"buildId\":\"[hidden]\",\"buildType\":\"normal\"},\"SENTRY_RELEASE\":\"[hidden]\",\"PUBLIC_PATH\":\"/assets/\",\"LOCATION\":\"history\",\"API_VERSION\":9,\"API_PROTOCOL\":\"https:\",\"API_ENDPOINT\":\"//discord.com/api\",\"GATEWAY_ENDPOINT\":\"wss://gateway.discord.gg\",\"STATIC_ENDPOINT\":\"\",\"ASSET_ENDPOINT\":\"//discord.com\",\"MEDIA_PROXY_ENDPOINT\":\"//media.discordapp.net\",\"IMAGE_PROXY_ENDPOINTS\":\"//images-ext-1.discordapp.net,//images-ext-2.discordapp.net\",\"CDN_HOST\":\"cdn.discordapp.com\",\"DEVELOPERS_ENDPOINT\":\"//discord.com\",\"MARKETING_ENDPOINT\":\"//discord.com\",\"WEBAPP_ENDPOINT\":\"//discord.com\",\"WIDGET_ENDPOINT\":\"//discord.com/widget\",\"SEO_ENDPOINT\":\"undefined\",\"ADS_MANAGER_ENDPOINT\":\"//ads.discord.com\",\"NETWORKING_ENDPOINT\":\"//router.discordapp.net\",\"REMOTE_AUTH_ENDPOINT\":\"wss://remote-auth-gateway.discord.gg\",\"RTC_LATENCY_ENDPOINT\":\"//latency.discord.media/rtc\",\"INVITE_HOST\":\"discord.gg\",\"GUILD_TEMPLATE_HOST\":\"discord.new\",\"GIFT_CODE_HOST\":\"discord.gift\",\"ACTIVITY_APPLICATION_HOST\":\"discordsays.com\",\"MIGRATION_SOURCE_ORIGIN\":\"https://discordapp.com\",\"MIGRATION_DESTINATION_ORIGIN\":\"https://discord.com\",\"STRIPE_KEY\":\"[hidden]\",\"STRIPE_KEYS_BY_MERCHANT_ACCOUNT_ID\":{\"1527736866172829696\":\"[hidden]\",\"1527736866177024000\":\"[hidden]\"},\"ADYEN_KEY\":\"[hidden]\nCode's verdict on this page: unclear.",
+          "screenshot": "s2.jpg",
+          "verdict": "unclear",
+          "method": "Browser"
+        },
+        {
+          "id": "s3",
+          "startedAt": "2026-12-12T19:34:18.846Z",
+          "at": "2026-12-12T19:34:21.476Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://discord.com/.well-known/openid-configuration",
+            "method": "steps"
+          },
+          "output": "Asked for: https://discord.com/.well-known/openid-configuration\nEnded at: https://discord.com/.well-known/openid-configuration\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\n    \"issuer\": \"https://discord.com\",\n    \"authorization_endpoint\": \"https://discord.com/api/oauth2/authorize\",\n    \"token_endpoint\": \"https://discord.com/api/oauth2/token\",\n    \"token_endpoint_auth_methods_supported\": [\n        \"client_secret_basic\",\n        \"client_secret_post\",\n        \"none\"\n    ],\n    \"userinfo_endpoint\": \"https://discord.com/api/oauth2/userinfo\",\n    \"jwks_uri\": \"https://discord.com/api/oauth2/keys\",\n    \"response_types_supported\": [\n        \"code\",\n        \"token\"\n    ],\n    \"subject_types_supported\": [\n        \"public\"\n    ],\n    \"id_token_signing_alg_values_supported\": [\n        \"RS256\"\n    ],\n    \"code_challenge_methods_supported\": [\n        \"S256\"\n    ],\n    \"authorization_response_iss_parameter_supported\": true\n}\n\nCode's verdict on this page: unclear.",
+          "verdict": "unclear",
+          "method": "Browser"
+        },
+        {
+          "id": "s4",
+          "startedAt": "2026-12-12T19:34:24.099Z",
+          "at": "2026-12-12T19:34:25.053Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                534,
+                594
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Method \"Sign up\" starts now: code gives it about 7 minutes.\nClicked.\nSTOPPED BY RULE: the page asks for a phone number (\"Email or Phone Number*\"). The way \"Sign up\" is closed. Go on with another way from your list, or write your report when none is left.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 534,
+            "y": 594
+          },
+          "key": "A person is needed here"
+        }
+      ],
+      "stoppedAtStep": 1
+    },
+    "methodResults": [
+      {
+        "name": "main",
+        "reason": "Create Account page asks for a phone number field, so the rule closed the method before any account or app existed.",
+        "status": "blocked",
+        "extras": [],
+        "proof": [
+          "s4"
+        ]
+      },
+      {
+        "name": "Bot token",
+        "reason": "Needs an app in the Developer Portal, and no account could be made.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s4"
+        ]
+      },
+      {
+        "name": "Client credentials grant",
+        "reason": "Needs an app's client ID and secret, which need an account.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s4"
+        ]
+      },
+      {
+        "name": "Webhook flow",
+        "reason": "Needs a registered app client ID, which needs an account.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s4"
+        ]
+      }
+    ],
+    "stoppedAtStep": 1,
+    "problems": [],
+    "videos": [
+      {
+        "method": "Sign up",
+        "file": "video-signup.mp4",
+        "durationMs": 2000,
+        "bytes": 31134,
+        "moments": [
+          {
+            "callId": "s4",
+            "key": "A person is needed here",
+            "atMs": 0,
+            "step": null
+          }
+        ]
+      },
+      {
+        "method": "Browser",
+        "file": "video-browser.mp4",
+        "durationMs": 13500,
+        "bytes": 41653,
+        "moments": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "composio-oauth-guides",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsx --test lib/guide/guide.test.ts lib/guide/agent-prompt.test.ts lib/guide/safe-url.test.ts lib/guide/support.test.ts lib/guide/labels-answers.test.ts lib/guide/steps.test.ts lib/guide/references.test.ts lib/agent/web.test.ts lib/agent/search.test.ts lib/agent/step-hook.test.ts lib/agent/draft-stream.test.ts lib/run-view/model.test.ts lib/run-view/live-guide.test.ts lib/guide/no-result.test.ts components/Markdown.test.tsx lib/guide/seed.test.ts scripts/ship-logic.test.mjs lib/spend/spend.test.ts lib/spend/usage-view.test.ts lib/spend/traffic.test.ts lib/agent/run-order.test.ts lib/agent/activity.test.ts lib/agent/execute-budget.test.ts lib/search/suggest.test.ts lib/agent/registration.test.ts lib/agent/console-look.test.ts lib/guide/walkthrough.test.ts lib/agent/signup-rules.test.ts lib/agent/private-blur.test.ts lib/agent/live-cast.test.ts lib/agent/account-store.test.ts lib/guide/routes.test.ts lib/guide/alternate-methods.test.ts lib/run-view/walkthrough.test.ts lib/guide/agent-friendly.test.ts lib/guide/evidence-methods.test.ts lib/guide/agent-view.test.ts lib/guide/agent-menu.test.ts lib/guide/contacts.test.ts components/HelpContacts.test.tsx",
+    "reader-bench": "tsx scripts/reader-benchmark.ts",
+    "guide": "tsx scripts/generate-guide.ts",
+    "recheck": "tsx scripts/recheck-guides.ts",
+    "recheck-answers": "tsx scripts/recheck-answers.ts",
+    "convert-waits": "tsx scripts/convert-waits.ts",
+    "logos": "tsx scripts/fetch-logos.ts",
+    "known-apps": "tsx scripts/fetch-known-apps.ts",
+    "ship": "node scripts/ship.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.337",
+    "next": "^16.5.1",
+    "playwright-core": "^1.65.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

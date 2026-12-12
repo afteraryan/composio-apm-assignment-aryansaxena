@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+.claude/
+*.db
+research/
+next-env.d.ts
+data/runs/
+data/spend/
+data/test-accounts/
+data/browser-profiles/
+data/regen*/
+*.tmp
+AGENTS.md
+tsconfig.tsbuildinfo

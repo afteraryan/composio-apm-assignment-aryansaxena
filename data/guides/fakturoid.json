@@ -1,0 +1,3807 @@
+{
+  "schemaVersion": 1,
+  "slug": "fakturoid",
+  "input": "Fakturoid",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "Fakturoid is a real Czech invoicing service with public API v3 docs that describe OAuth 2 integrations."
+  },
+  "answerWeak": {
+    "ownAccountWorksImmediately": "Claims say credentials arrive right after creation and no provider action is described, but that absence is marked unverified and a separate test-account provider step exists.",
+    "customerAdminApproval": "Claims say a logged-in user confirms access on a confirmation page, but the absence of customer admin approval is only stated as unverified.",
+    "partnerOrSalesRequired": "No partner agreement or sales contact is described, but that is an unverified absence; the partner list is optional and not a requirement."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-12T19:40:52.614Z",
+  "runId": "fakturoid-mxktfiwj",
+  "provider": {
+    "name": "Fakturoid",
+    "website": "https://www.fakturoid.cz",
+    "developerDocsUrl": "https://www.fakturoid.cz/api/v3/authorization",
+    "developerConsoleUrl": null
+  },
+  "summary": "Fakturoid lets you create an OAuth 2 integration yourself in your account settings and get a Client ID and Client Secret at once, with no review step documented.",
+  "overview": {
+    "howItWorks": "You create the integration yourself in your own Fakturoid account settings and get a Client ID and Client Secret at once, and your own code runs the OAuth flow.[[1]][[2]]",
+    "surprises": "Localhost is not accepted as the redirect URL, so local development needs a custom domain pointed at your machine.[[3]][[15]]",
+    "decideFirst": "Decide on your own callback URL before you start, and use the multi-user Authorization Code Flow rather than client credentials if many customers will connect.[[4]][[16]][[17]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 Authorization Code Flow (no scope parameter, no PKCE documented) and Client Credentials Flow. Access tokens last 2 hours (7200 seconds). Refresh tokens have no expiry date.",
+    "claim": {
+      "text": "Fakturoid authorization is provided via OAuth 2.0 with Authorization Code Flow and Client Credentials Flow.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "Authorization is provided via OAuth 2.0. Fakturoid supports Authorization Code Flow and Client Credentials Flow .",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...Payments - Invoice Messages - Expenses - Expense Payments - Inbox Files - Inventory Items - Inventory Moves - Generators - Recurring Generators - Events - Todos - Webhooks Authorization Authorization is provided via OAuth 2.0. Fakturoid supports Authorization Code Flow and Client Credentials Flow . Authorization Code Flow should be used for multi-tenant applications (e.g. Shopify) where you need to provide access for multiple users to their accounts. Client Credentials Flow can be used for th...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states exactly that OAuth 2.0 with both flows is supported.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    "endpointClaims": [
+      {
+        "text": "The OAuth metadata for the MCP server exists under the MCP path and lists a registration endpoint.",
+        "sourceUrl": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+        "quote": "\"registration_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/register\"",
+        "endpointUrl": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": null,
+          "endpoint": {
+            "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+            "status": 200,
+            "contentType": "application/json; charset=utf-8",
+            "bodyExcerpt": "{\"issuer\":\"https://app.fakturoid.cz/mcp/v1\",\"authorization_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth\",\"token_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/token\",\"registration_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/register\",\"revocation_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/revoke\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"response_modes_supported\":[\"query\"],\"code_challenge_methods_supported\":[\"S256\"],\"scopes_supported\":[\"mcp\"],\"authorization_response_iss_pa",
+            "error": null,
+            "checkedAt": "2026-12-12T19:36:46.162Z"
+          },
+          "note": "GET returned HTTP 200.",
+          "label": "endpoint_checked",
+          "reason": "endpoint_response"
+        },
+        "check": null
+      }
+    ]
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "A developer creates a new integration themselves in their account settings.",
+        "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+        "quote": "Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration.",
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": "...s. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for t...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says to go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration, in your account.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:39:17.658Z"
+        }
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "yes",
+      "claim": {
+        "text": "Client ID and Client Secret are received after creating the integration.",
+        "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+        "quote": "After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API.",
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": "...n integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote says credentials are received after creating the integration. The 'no provider action' part is not stated by the quote (absence claim without a complete list).",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:39:17.658Z"
+        },
+        "originalText": "Client ID and Client Secret are received after creating the integration; no provider action is described.",
+        "correctionReason": "Quote says credentials are received after creating the integration. The 'no provider action' part is not stated by the quote (absence claim without a complete list).",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c4s1",
+            "text": "No provider action is described.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:40:01.664Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No cap on users or installs was found in the documentation.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "no",
+      "claim": {
+        "text": "Inference: the docs describe no review before outside users connect; the credentials come at once and each user allows access on a confirmation page.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "optionalListingReview": {
+      "answer": "yes",
+      "claim": {
+        "text": "The optional app catalog lists only integrations Fakturoid knows about and has positive references for.",
+        "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem",
+        "quote": "Do katalogu aplikací zařazujeme integrace, o kterých víme a získali jsme kladné reference na jejich funkčnost.",
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": "...druhý na vytvoření faktury ke kontaktu a třetí na odeslání faktury). Časté otázky Nemohu ve vašem katalogu najít propojení s aplikací/e-shopem, které používám, znamená to, že propojení neexistuje? Do katalogu aplikací zařazujeme integrace, o kterých víme a získali jsme kladné reference na jejich funkčnost. Mohou samozřejmě existovat i další propojení. Pokud objevíte propojení, o kterém si myslíte, že bychom o něm měli vědět i my, napište nám, prosím, na podpora@fakturoid.cz . Používáme specifický syst...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states the catalog includes integrations they know about and have positive references for. 'Only' is a fair reading of the criterion, and the 'optional' framing fits the passage.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:39:17.658Z"
+        }
+      }
+    },
+    "securityAssessment": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No list of review requirements was found, so a security assessment is not confirmed either way.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "paidAudit": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No paid audit was found in the documentation; no requirements list was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "businessVerification": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No business verification was found in the documentation; no requirements list was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "The integration setup docs do not mention a privacy policy URL.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "The integration setup docs do not mention a demo video.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "no",
+      "claim": {
+        "text": "A logged-in user sees a confirmation page and allows access themselves.",
+        "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+        "quote": "If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account.",
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": "...we want an authorization code Value must be set to \"code\" | code | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form with an option to create an account if he doesn't have one. After the user allows the access Fakturoid will redirect the user to the Redirect URL...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote says a confirmation page is shown where the user can allow access. No admin approval is mentioned, but the quote is not a complete list of steps.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:39:17.658Z"
+        },
+        "originalText": "A logged-in user sees a confirmation page and allows access themselves; no customer admin approval is described.",
+        "correctionReason": "Quote says a confirmation page is shown where the user can allow access. No admin approval is mentioned, but the quote is not a complete list of steps.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c13s1",
+            "text": "No customer admin approval is described.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:40:01.664Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "The integration is created in settings, under Settings -> Connect other apps -> OAuth 2 for app developers.",
+        "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+        "quote": "Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration.",
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": "...s. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for t...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote shows creation in settings, but says nothing on whether a partner agreement or sales contact is needed; absence is not proven.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:39:17.658Z"
+        },
+        "originalText": "Inference: the integration is created in settings with no partner agreement or sales contact described.",
+        "correctionReason": "Quote shows creation in settings, but says nothing on whether a partner agreement or sales contact is needed; absence is not proven.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c14s1",
+            "text": "No partner agreement or sales contact is described.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:40:01.664Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "The free plan (Zdarma) includes 1 500 API requests per month, so API access does not need a paid plan.",
+        "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+        "quote": "tarif Zdarma a Na lehko - 1 500 API požadavků / měsíc ... tarif Na každý den - 3 000 API požadavků / měsíc ... tarif Na maximum - 20 000 API požadavků / měsíc",
+        "endpointUrl": null,
+        "id": "c15",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": "...více) nebo stažení údajů o konkrétní faktuře. Kolik API požadavků máte v jednotlivých tarifech? API je dostupné pro každý účet v každém tarifu . Rozdíl spočívá v počtu dostupných API požadavků: - tarif Zdarma a Na lehko - 1 500 API požadavků / měsíc - tarif Na každý den - 3 000 API požadavků / měsíc - tarif Na maximum - 20 000 API požadavků / měsíc Co se stane, když překročíte limit API požadavků? Limity API požadavků platí vždy pro kalendářní měsíc. Při překročení v rámci měsíce API nevypínáme , necháváme jej běžet dál. Po skončení měsíce se...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:39:17.658Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+          "quote": "API je dostupné pro každý účet v každém tarifu"
+        }
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "Your own Fakturoid account.",
+      "entryRequirements": [
+        "A Fakturoid account"
+      ],
+      "claims": [
+        {
+          "text": "If you do not have a Fakturoid account, you create a new one before creating an integration.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "If you don't already have an account, create a new one .",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...permit the direct use of localhost as the \"URL for redirect\" for security reasons. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which yo...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to create an account if you lack one, in the context of needing an integration first; the passage's preceding sentence gives the order.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "Other Fakturoid users who allow the integration on the confirmation page. No cap is documented.",
+      "entryRequirements": [
+        "A working redirect URL on your own domain"
+      ],
+      "claims": [
+        {
+          "text": "A logged-in user sees a confirmation page and allows access.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account.",
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...we want an authorization code Value must be set to \"code\" | code | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form with an option to create an account if he doesn't have one. After the user allows the access Fakturoid will redirect the user to the Redirect URL...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states a logged-in user sees a confirmation page where they can allow access.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Anyone with a Fakturoid account, with no review documented.",
+      "entryRequirements": [
+        "A production integration with your production redirect URL"
+      ],
+      "claims": [
+        {
+          "text": "At least two integrations, one for testing and one for production, are recommended.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "We recommend you to create at least two integrations once for testing and second for production.",
+          "endpointUrl": null,
+          "id": "c18",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...pps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete description of Authorization Code Flow in RFC 6749 . Obtaining an authorization code Redirect t...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote directly recommends at least two integrations, one for testing and one for production.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 2,
+          "max": 4,
+          "unit": "hours"
+        },
+        "basis": "Estimate: create the integration and write the authorize, token and refresh calls in your own code."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "own_account",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Credentials are received after creating the integration.",
+            "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+            "quote": "After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API.",
+            "endpointUrl": null,
+            "id": "c19",
+            "evidence": {
+              "checkedAt": "2026-12-12T19:39:17.325Z",
+              "excerpt": "...n integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "Quote says credentials are received after creating the integration. No review step is mentioned, but that absence is not proven by the quote.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T19:39:17.658Z"
+            },
+            "originalText": "Credentials are received right after creating the integration; no review step is documented.",
+            "correctionReason": "Quote says credentials are received after creating the integration. No review step is mentioned, but that absence is not proven by the quote.",
+            "correctionKind": "split",
+            "splitOff": [
+              {
+                "id": "c19s1",
+                "text": "No review step is documented.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null,
+                "evidence": {
+                  "label": "unverified",
+                  "reason": "no_source",
+                  "checkedAt": "2026-12-12T19:40:01.664Z",
+                  "excerpt": null,
+                  "endpoint": null,
+                  "note": "No quote was found for this detail."
+                },
+                "check": null,
+                "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 3,
+          "max": 6,
+          "unit": "hours"
+        },
+        "basis": "Estimate: the test work plus a production integration and a second account check."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Credentials are received after creating the integration.",
+            "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+            "quote": "After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API.",
+            "endpointUrl": null,
+            "id": "c20",
+            "evidence": {
+              "checkedAt": "2026-12-12T19:39:17.325Z",
+              "excerpt": "...n integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete...",
+              "endpoint": null,
+              "note": null,
+              "label": "quote_confirmed",
+              "reason": "quote_found"
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "Quote says credentials are received after creating the integration. No review step is mentioned, but that absence is not proven by the quote.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T19:39:17.658Z"
+            },
+            "originalText": "Credentials are received right after creating the integration; no review step is documented.",
+            "correctionReason": "Quote says credentials are received after creating the integration. No review step is mentioned, but that absence is not proven by the quote.",
+            "correctionKind": "split",
+            "splitOff": [
+              {
+                "id": "c20s1",
+                "text": "No review step is documented.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null,
+                "evidence": {
+                  "label": "unverified",
+                  "reason": "no_source",
+                  "checkedAt": "2026-12-12T19:40:01.664Z",
+                  "excerpt": null,
+                  "endpoint": null,
+                  "note": "No quote was found for this detail."
+                },
+                "check": null,
+                "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Sign in to Fakturoid",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [fakturoid.cz](https://www.fakturoid.cz).",
+          "paste": null
+        },
+        {
+          "text": "Sign in, or create a new account if you do not have one.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "you are signed in to your Fakturoid account.",
+      "role": "account",
+      "url": "https://www.fakturoid.cz",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Sign in with the account that will own the integration, or create one."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "If you do not have an account, you create a new one.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "If you don't already have an account, create a new one .",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...permit the direct use of localhost as the \"URL for redirect\" for security reasons. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which yo...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to create a new account if you don't have one.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Request a developer test account",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Email support to ask for a developer test account.",
+          "paste": "podpora@fakturoid.cz"
+        },
+        {
+          "text": "After you create the account, tell support so they can set testing rights.",
+          "paste": null
+        }
+      ],
+      "why": "A test account keeps test data away from a real account.",
+      "finishedWhen": "support confirms that testing rights are set.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Ask support for a free developer test account if you do not want to test on a real account."
+        }
+      ],
+      "condition": "Only if you want a separate developer test account",
+      "costText": null,
+      "timeText": "10 minutes, then up to 1 working day",
+      "time": {
+        "min": 10,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "A developer test account is requested by email to support.",
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+          "quote": "Pro založení testovacího účtu pro vývojáře nám napište na podpora@fakturoid.cz",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...tovacích účtů? Testovací účty jsou zdarma s limitem API do 10 000 požadavků měsíčně. Při překročení API limitu je doplatek stejný jako u normálních účtů, a to 199 Kč bez DPH za 10 000 API požadavků. Pro založení testovacího účtu pro vývojáře nám napište na podpora@fakturoid.cz . V odpovědi vám pošleme instrukce k založení účtu. Až si účet založíte, dejte nám vědět a my vám do dalšího pracovního dne nastavíme práva pro testování. Další podrobnosti najdete v informacích pro...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to write to the support email to set up a developer test account.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "After you create the account, Fakturoid sets testing rights by the next working day.",
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+          "quote": "Až si účet založíte, dejte nám vědět a my vám do dalšího pracovního dne nastavíme práva pro testování.",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...jako u normálních účtů, a to 199 Kč bez DPH za 10 000 API požadavků. Pro založení testovacího účtu pro vývojáře nám napište na podpora@fakturoid.cz . V odpovědi vám pošleme instrukce k založení účtu. Až si účet založíte, dejte nám vědět a my vám do dalšího pracovního dne nastavíme práva pro testování. Další podrobnosti najdete v informacích pro vývojáře . Jak zjistím, kolik požadavků bylo vyčerpáno? Počet požadavků, které jste provedli za aktuální měsíc, zjistíte v Nastavení -> Napojení na jiné...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says once you create the account and tell them, they set testing rights by the next working day; the claim omits the notify step but is close.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "Test accounts are free.",
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+          "quote": "Testovací účty jsou zdarma s limitem API do 10 000 požadavků měsíčně.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...enu za každých započatých 10 000 požadavků. Jak se počítají požadavky při více účtech? Uživatelům s více účty se API požadavky počítají pro každý účet zvlášť . Jak funguje API u testovacích účtů? Testovací účty jsou zdarma s limitem API do 10 000 požadavků měsíčně. Při překročení API limitu je doplatek stejný jako u normálních účtů, a to 199 Kč bez DPH za 10 000 API požadavků. Pro založení testovacího účtu pro vývojáře nám napište na podpora@fakturoid.cz . V od...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says test accounts are free with an API limit of 10,000 requests monthly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the integration",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In your account, open **Settings** and click **Connect other apps** (in the Czech interface **Nastavení**, **Napojení na jiné aplikace**).",
+          "paste": null
+        },
+        {
+          "text": "Click **OAuth 2 for app developers** and create a new integration.",
+          "paste": null
+        },
+        {
+          "text": "In **URL for redirect**, enter your own app's callback URL on a domain you control, not localhost, for example `https://app.example.org/oauth/fakturoid/callback`.",
+          "paste": null
+        },
+        {
+          "text": "Save the integration and copy the **Client ID** and **Client Secret**.",
+          "paste": null
+        },
+        {
+          "text": "Store the Client ID and Client Secret in your own app's configuration, where your code reads them in the authorize and token calls.",
+          "paste": null
+        }
+      ],
+      "why": "The redirect URL must match your integration settings exactly in every request.",
+      "finishedWhen": "the integration shows a Client ID and Client Secret.",
+      "role": "create_app",
+      "url": null,
+      "commonMistake": "Using localhost as the redirect URL; use a custom domain pointed at localhost.[[1]][[4]]",
+      "actions": [
+        {
+          "text": "Decide your callback URL, create the integration and save its credentials."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "10 minutes",
+      "time": {
+        "min": 10,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [
+        {
+          "url": "https://cdnweb.fakturoid.cz/images/support/automatizace/api-4.png",
+          "caption": "Fakturoid's settings screen for a multi-tenant integration.",
+          "pageUrl": "https://www.fakturoid.cz/podpora/automatizace/api"
+        }
+      ],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Localhost is not permitted as the URL for redirect.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...ile to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to S...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states localhost is not permitted directly as the redirect URL.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "Create a new integration under Settings -> Connect other apps -> OAuth 2 for app developers.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration.",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...s. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for t...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the exact menu path and creating a new integration.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "You receive Client ID and Client Secret.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API.",
+          "endpointUrl": null,
+          "id": "c36",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...n integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says that after creating the integration you receive Client ID and Client Secret.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "The docs recommend configuring the hosts file to point a custom domain to localhost.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "we recommend configuring your hosts file to point any custom domain to your localhost",
+          "endpointUrl": null,
+          "id": "c25",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the recommendation directly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Send the user to Fakturoid to allow access",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In your code, redirect the user to the authorize URL with the query parameters `client_id`, `redirect_uri`, `response_type` and `state`.[[1]][[4]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this authorize URL:",
+          "paste": "https://app.fakturoid.cz/api/v3/oauth"
+        },
+        {
+          "text": "Set `response_type` to `code`, `redirect_uri` to your integration's **URL for redirect**, and `state` to a random value you check on return.[[2]][[5]]",
+          "paste": null
+        },
+        {
+          "text": "Do not send a scope parameter; none is documented.",
+          "paste": null
+        },
+        {
+          "text": "Sign in with your own account and allow access on the confirmation page.[[3]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "Fakturoid redirects to your callback URL with a code and your state.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Run the authorization request from your own code and connect your own account."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "30 to 60 minutes",
+      "time": {
+        "min": 30,
+        "max": 60,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The user is redirected to the authorize URL with query parameters.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Redirect the user from your application to the following URL with query parameters:",
+          "endpointUrl": null,
+          "id": "c37",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...roduction. This way you can test your integration without affecting your production data. You can find complete description of Authorization Code Flow in RFC 6749 . Obtaining an authorization code Redirect the user from your application to the following URL with query parameters: URL https://app.fakturoid.cz/api/v3 /oauth Copy Query Parameters | | Name | Type | Description | Example | | client_id | String(40) | Integration Client ID Copy from integration settings | 9a...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to redirect the user to the URL with query parameters; the passage shows it is the oauth authorize URL.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "The redirect_uri must match the one in the integration settings, and state is for CSRF prevention.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Custom value to maintain between request and callback (for user identification and CSRF prevention)",
+          "endpointUrl": null,
+          "id": "c38",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...m Fakturoid integration settings) | https://www.example.org/redirect | | response_type | String | Tell server we want an authorization code Value must be set to \"code\" | code | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote and the text beside it on the page state the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+            "quote": "Integration \"URL for redirect\" (must match the one from Fakturoid integration settings)"
+          }
+        },
+        {
+          "text": "A logged-in user sees a confirmation page and allows access.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account.",
+          "endpointUrl": null,
+          "id": "c39",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...we want an authorization code Value must be set to \"code\" | code | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form with an option to create an account if he doesn't have one. After the user allows the access Fakturoid will redirect the user to the Redirect URL...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states a logged-in user sees a confirmation page where they can allow access.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "id": "u8",
+          "text": "In your code, redirect the user to the authorize URL with the query parameters `client_id`, `redirect_uri`, `response_type` and `state`.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:40:34.354Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        },
+        {
+          "id": "u9",
+          "text": "Set `response_type` to `code`, and `state` is a random value you check on return.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:40:34.354Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Exchange the code for tokens",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Within 5 minutes, send a POST request with HTTP Basic authentication (Client ID and Client Secret) to the token URL.[[1]][[3]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this token URL:",
+          "paste": "https://app.fakturoid.cz/api/v3/oauth/token"
+        },
+        {
+          "text": "Set the header `User-Agent` to `YourApplicationName (your.email@example.org)`.[[2]]",
+          "paste": null
+        },
+        {
+          "text": "Send this JSON body, with your code and redirect URL filled in:",
+          "paste": "{\n  \"grant_type\": \"authorization_code\",\n  \"code\": \"<code from the callback>\",\n  \"redirect_uri\": \"<your URL for redirect>\"\n}"
+        },
+        {
+          "text": "Store the returned `access_token` and `refresh_token` for the user.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the response returns an access token and a refresh token.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Exchange the authorization code for an access token and a refresh token."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "30 to 60 minutes",
+      "time": {
+        "min": 30,
+        "max": 60,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The token endpoint must be called within 5 minutes of getting the code.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Make sure to call this endpoint within 5 minutes after obtaining the authorization code.",
+          "endpointUrl": null,
+          "id": "c40",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...minutes | 1d4e…981d (truncated) | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 Obtain Access and Refresh Token Make sure to call this endpoint within 5 minutes after obtaining the authorization code. Failure to do so will require the user to allow integration access again. POST /oauth/token Request POST https://app.fakturoid.cz/api/v3 /oauth/token Copy Headers | Name | Value | User-Agent...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says the token endpoint must be called within 5 minutes of obtaining the code.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "A User-Agent in the given format is required.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Please set your user agent in the format of YourApplicationName (your.email@example.org)",
+          "endpointUrl": null,
+          "id": "c41",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...ailure to do so will require the user to allow integration access again. POST /oauth/token Request POST https://app.fakturoid.cz/api/v3 /oauth/token Copy Headers | Name | Value | User-Agent | Please set your user agent in the format of YourApplicationName (your.email@example.org) | Content-Type | application/json or application/x-www-form-urlencoded | Accept | application/json | Authorization | HTTP Basic authentication Example: Basic Y2xpZW50X2lkOmNsaWVudF9zZWNyZXQ= wher...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to set the User-Agent in that format; 'Please set' is a requirement-level instruction in the Headers table, and the format matches.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "id": "u10",
+          "text": "Send a POST request with HTTP Basic authentication (Client ID and Client Secret) to the token URL.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:40:34.354Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Refresh the access token",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "When the access token expires, send a POST request with HTTP Basic authentication to the token URL.[[1]][[3]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this token URL:",
+          "paste": "https://app.fakturoid.cz/api/v3/oauth/token"
+        },
+        {
+          "text": "Send this JSON body with the stored refresh token:",
+          "paste": "{\n  \"grant_type\": \"refresh_token\",\n  \"refresh_token\": \"<stored refresh token>\"\n}"
+        },
+        {
+          "text": "Call the API with the header `Authorization: Bearer <access_token>`.",
+          "paste": null
+        }
+      ],
+      "why": "Refreshing does not make the user allow access again.[[2]]",
+      "finishedWhen": "the API accepts a request made with a refreshed access token.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Refresh tokens in your code before they expire."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "30 to 60 minutes",
+      "time": {
+        "min": 30,
+        "max": 60,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The access token expires after 2 hours and must be refreshed.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Access token expires after 2 hours and will need to be refreshed.",
+          "endpointUrl": null,
+          "id": "c42",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "..._token\": \"55cfe5cc5e38e8da9646395958d4d681dd9385597f1c346aa6495ebd5b922024cd180b9b61077861\" } Refresh token doesn't have an expiry date but can be deleted via revoke endpoint. Refresh Access Token Access token expires after 2 hours and will need to be refreshed. Refreshing doesn't require the user to allow integration access again. POST /oauth/token Request POST https://app.fakturoid.cz/api/v3 /oauth/token Copy Headers | Name | Value | User-Agent | P...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states 2 hours expiry and need to refresh.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "Refreshing does not require the user to allow access again.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Refreshing doesn't require the user to allow integration access again.",
+          "endpointUrl": null,
+          "id": "c43",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...5b922024cd180b9b61077861\" } Refresh token doesn't have an expiry date but can be deleted via revoke endpoint. Refresh Access Token Access token expires after 2 hours and will need to be refreshed. Refreshing doesn't require the user to allow integration access again. POST /oauth/token Request POST https://app.fakturoid.cz/api/v3 /oauth/token Copy Headers | Name | Value | User-Agent | Please set your user agent in the format of YourApplicationName (your.em...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states directly that refreshing does not require the user to allow access again.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "id": "u11",
+          "text": "When the access token expires, send a POST request with HTTP Basic authentication to the token URL.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:40:34.354Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Connect a second Fakturoid user",
+      "stage": "beta",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Ask a person with a different Fakturoid account to use your app's connect button.",
+          "paste": null
+        },
+        {
+          "text": "Have them allow access on the Fakturoid confirmation page.",
+          "paste": null
+        },
+        {
+          "text": "Check that your app stores their tokens separately from yours.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "your app can call the API for the second user's account.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Confirm that outside users can connect without any approval from Fakturoid."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "30 minutes",
+      "time": {
+        "min": 30,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "A logged-in user sees a confirmation page and allows access themselves.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account.",
+          "endpointUrl": null,
+          "id": "c44",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...we want an authorization code Value must be set to \"code\" | code | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form with an option to create an account if he doesn't have one. After the user allows the access Fakturoid will redirect the user to the Redirect URL...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says a logged-in user sees a confirmation page where he can allow the integration access.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "A logged-out user gets a login form with an option to create an account.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Logged-out user will be presented with a log-in form with an option to create an account if he doesn't have one.",
+          "endpointUrl": null,
+          "id": "c45",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...allback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form with an option to create an account if he doesn't have one. After the user allows the access Fakturoid will redirect the user to the Redirect URL specified in the integration settings with authorization code passed via query parameters (see below). Query Pa...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states logged-out users get a login form with an option to create an account.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the production integration",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In **Settings**, **Connect other apps**, **OAuth 2 for app developers**, create a second integration.",
+          "paste": null
+        },
+        {
+          "text": "In **URL for redirect**, enter your production callback URL.",
+          "paste": null
+        },
+        {
+          "text": "Put the new Client ID and Client Secret in your production configuration.",
+          "paste": null
+        }
+      ],
+      "why": "Separate integrations keep test and production data apart.[[1]][[2]]",
+      "finishedWhen": "your production app connects a user with the production Client ID.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Create a production integration so testing does not touch production data."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "30 to 60 minutes",
+      "time": {
+        "min": 30,
+        "max": 60,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Create at least two integrations, one for testing and one for production.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "We recommend you to create at least two integrations once for testing and second for production.",
+          "endpointUrl": null,
+          "id": "c46",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...pps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete description of Authorization Code Flow in RFC 6749 . Obtaining an authorization code Redirect t...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the recommendation to create two integrations, one for testing and one for production.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "id": "u12",
+          "text": "Separate integrations keep test and production data apart.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:40:34.354Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ask to be listed in the app catalog",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Email support to arrange the next steps and the reference check.",
+          "paste": "podpora@fakturoid.cz"
+        }
+      ],
+      "why": null,
+      "finishedWhen": "Fakturoid replies about the listing.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Ask Fakturoid to list your integration in its optional app catalog."
+        }
+      ],
+      "condition": "Only if you want a catalog listing",
+      "costText": null,
+      "timeText": "No published time",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "For the catalog, the maker emails support and references are verified.",
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem",
+          "quote": "Napište nám na podpora@fakturoid.cz , společně domluvíme další postup a ověření referencí.",
+          "endpointUrl": null,
+          "id": "c47",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...a pokud se s nimi nepodaří situaci vyřešit, napište nám na podpora@fakturoid.cz , rádi se na to podíváme. Jsem tvůrce napojení/integrace, které chci mít v katalogu integrací, co pro to můžu udělat? Napište nám na podpora@fakturoid.cz , společně domluvíme další postup a ověření referencí. Mohlo by vás zajímat - Propojení Fakturoidu s umělou inteligencí - Přechod k Fakturoidu - Automatizace ve Fakturoidu - Podpora -> - Automatizace -> - Jak propojit Fakturoid s webem, e-shopem n...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to email podpora@fakturoid.cz and together agree next steps and verification of references, for integration makers wanting the catalog (the question heading is in the passage).",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "The catalog lists integrations Fakturoid knows about and has positive references for.",
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem",
+          "quote": "Do katalogu aplikací zařazujeme integrace, o kterých víme a získali jsme kladné reference na jejich funkčnost.",
+          "endpointUrl": null,
+          "id": "c48",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...druhý na vytvoření faktury ke kontaktu a třetí na odeslání faktury). Časté otázky Nemohu ve vašem katalogu najít propojení s aplikací/e-shopem, které používám, znamená to, že propojení neexistuje? Do katalogu aplikací zařazujeme integrace, o kterých víme a získali jsme kladné reference na jejich funkčnost. Mohou samozřejmě existovat i další propojení. Pokud objevíte propojení, o kterém si myslíte, že bychom o něm měli vědět i my, napište nám, prosím, na podpora@fakturoid.cz . Používáme specifický syst...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says the catalog includes integrations they know of and have positive references on for functionality.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    }
+  ],
+  "beforeYouStart": [
+    "A Fakturoid account",
+    "A callback URL on a domain you control, not localhost[[22]]"
+  ],
+  "timeNotes": "No review time is published, because no review step is documented for OAuth integrations.\n\n- Credentials are issued when you create the integration, see [Authorization docs](https://www.fakturoid.cz/api/v3/authorization).[[6]]\n- A developer test account is requested by email; after you create it, Fakturoid sets testing rights by ==the next working day==, see [API guide](https://www.fakturoid.cz/podpora/automatizace/api).[[7]][[18]]\n- The optional app catalog listing is arranged by email and references are checked; no time is published, see [Propojení s webem](https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem).[[8]]\n\nWhat developers report: no dated developer reports of an approval wait were found.",
+  "costNotes": "No fee for creating an integration or for review was found; no third-party assessor is required.[[19]]\n\n- Test accounts are free with a limit of ==10 000== API requests per month, see [API guide](https://www.fakturoid.cz/podpora/automatizace/api).[[9]]\n- The free plans include ==1 500== API requests per month; higher plans include more, up to ==20 000== on Na maximum.[[10]][[20]]\n- On the account's plan, every started ==10 000== extra requests above the plan cost ==199 Kč== excl. VAT.[[11]]\n- Paid plan prices are on the [pricing page](https://www.fakturoid.cz/cenik); they were not captured here.[[12]][[21]]",
+  "otherWays": null,
+  "alternateMethods": [
+    {
+      "id": "official-mcp-server",
+      "name": "Official MCP server",
+      "description": "Fakturoid runs its own MCP server at https://app.fakturoid.cz/mcp/v1/ that a user enters into an AI tool and then confirms access.[[1]][[4]][[5]] Connecting AI is free, and MCP calls are currently unlimited.[[2]] Its OAuth metadata lists a registration endpoint.[[3]] Composio does not support Fakturoid. Choose it when your users only need AI-tool access. See the [MCP guide](https://www.fakturoid.cz/podpora/automatizace/mcp-server).[[6]]",
+      "where": "https://app.fakturoid.cz/mcp/v1/",
+      "extras": [
+        {
+          "label": "Cost",
+          "type": "text",
+          "value": "Free"
+        },
+        {
+          "label": "Scope",
+          "type": "text",
+          "value": "mcp"
+        }
+      ],
+      "claims": [
+        {
+          "text": "The MCP server address is https://app.fakturoid.cz/mcp/v1/ and is entered into an AI tool.",
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+          "quote": "Adresa MCP serveru Fakturoidu je https://app.fakturoid.cz/mcp/v1/ . Zadáte ji do Claude, OpenAI Codex, Cursoru nebo jiného AI nástroje, který umí připojit vlastní MCP server.",
+          "endpointUrl": null,
+          "id": "c49",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...ůžete kdykoliv zneplatnit. Pokud se potřebujete k propojení Fakturoidu s AI přes MCP na cokoliv doptat, ozvěte se nám na podpora@fakturoid.cz . Časté otázky Jakou adresu má MCP server Fakturoidu? Adresa MCP serveru Fakturoidu je https://app.fakturoid.cz/mcp/v1/ . Zadáte ji do Claude, OpenAI Codex, Cursoru nebo jiného AI nástroje, který umí připojit vlastní MCP server. Do ChatGPT Fakturoid připojíte přes aplikaci v katalogu , adresu tam nezadáváte. Nemůžu najít Fakturoid v katalogu aplikací v ChatGPT – co mám dělat? Fakturoid najdete v katalogu ChatGPT pod názvem...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote gives the address and says to enter it into Claude, Codex, Cursor or another AI tool.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "Connecting AI to Fakturoid is free and MCP calls are currently unlimited.",
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+          "quote": "Samotné napojení AI na Fakturoid je zdarma a i MCP volání je aktuálně bez omezení",
+          "endpointUrl": null,
+          "id": "c50",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...//cdnweb.fakturoid.cz/images/support/automatizace/mcp-35.png] [Image: Možnost vypnutí tools | https://cdnweb.fakturoid.cz/images/support/automatizace/mcp-36.png] Kolik za propojení s AI zaplatíte? Samotné napojení AI na Fakturoid je zdarma a i MCP volání je aktuálně bez omezení – můžete ho využívat neomezeně, bez ohledu na počet API požadavků. Do budoucna se MCP volání začnou počítat do limitu API požadavků vašeho tarifu , stejně jako u napojení na e-shop nebo jiné aplikace...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says connecting AI to Fakturoid is free and MCP calls are currently unlimited.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "The MCP OAuth metadata lists a registration endpoint.",
+          "sourceUrl": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+          "quote": "\"registration_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/register\"",
+          "endpointUrl": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+          "id": "c51",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": null,
+            "endpoint": {
+              "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+              "status": 200,
+              "contentType": "application/json; charset=utf-8",
+              "bodyExcerpt": "{\"issuer\":\"https://app.fakturoid.cz/mcp/v1\",\"authorization_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth\",\"token_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/token\",\"registration_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/register\",\"revocation_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/revoke\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"response_modes_supported\":[\"query\"],\"code_challenge_methods_supported\":[\"S256\"],\"scopes_supported\":[\"mcp\"],\"authorization_response_iss_pa",
+              "error": null,
+              "checkedAt": "2026-12-12T19:36:46.162Z"
+            },
+            "note": "GET returned HTTP 200.",
+            "label": "endpoint_checked",
+            "reason": "endpoint_response"
+          },
+          "check": null
+        },
+        {
+          "text": "A logged-in user sees a confirmation page and allows access themselves.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account.",
+          "endpointUrl": null,
+          "id": "c13",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...we want an authorization code Value must be set to \"code\" | code | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form with an option to create an account if he doesn't have one. After the user allows the access Fakturoid will redirect the user to the Redirect URL...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "Quote says a confirmation page is shown where the user can allow access. No admin approval is mentioned, but the quote is not a complete list of steps.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          },
+          "originalText": "A logged-in user sees a confirmation page and allows access themselves; no customer admin approval is described.",
+          "correctionReason": "Quote says a confirmation page is shown where the user can allow access. No admin approval is mentioned, but the quote is not a complete list of steps.",
+          "correctionKind": "split",
+          "splitOff": [
+            {
+              "id": "c13s1",
+              "text": "No customer admin approval is described.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-12T19:40:01.664Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            }
+          ]
+        },
+        {
+          "text": "A logged-in user sees a confirmation page and allows access.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account.",
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...we want an authorization code Value must be set to \"code\" | code | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form with an option to create an account if he doesn't have one. After the user allows the access Fakturoid will redirect the user to the Redirect URL...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states a logged-in user sees a confirmation page where they can allow access.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "id": "u4",
+          "text": "Composio does not support Fakturoid.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:40:34.354Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "client-credentials-flow",
+      "name": "Client Credentials Flow",
+      "description": "Credentials from your own user settings, for scripts or your own service on your own account.[[1]][[3]] It is not recommended for multi-tenant apps and can lead to removal of access.[[2]] No approval is described. Composio does not support Fakturoid.[[4]]",
+      "where": "Settings -> User account",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Client Credentials Flow is for scripts or your own service on your own account.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account.",
+          "endpointUrl": null,
+          "id": "c52",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...on Code Flow and Client Credentials Flow . Authorization Code Flow should be used for multi-tenant applications (e.g. Shopify) where you need to provide access for multiple users to their accounts. Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts fil...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says Client Credentials Flow suits scripts without a server component or your own service accessing just your own account.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "Using it for multi-tenant applications is not recommended and can lead to removal of access.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration.",
+          "endpointUrl": null,
+          "id": "c53",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...users to their accounts. Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves a...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states this nearly word for word.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "id": "u5",
+          "text": "The Client Credentials Flow credentials come from your own user settings.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:40:34.354Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        },
+        {
+          "id": "u6",
+          "text": "Composio does not support Fakturoid.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:40:34.354Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "integration-partners",
+      "name": "Integration partners",
+      "description": "Fakturoid lists partners you can ask to build an integration for you.[[1]] See [Fakturoid for developers](https://www.fakturoid.cz/api).",
+      "where": "https://www.fakturoid.cz/api",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Fakturoid lists partners who can build an integration.",
+          "sourceUrl": "https://fakturoid.cz/api",
+          "quote": "Pokud hledáte někoho, kdo by vám integraci vytvořil, můžete zkusit oslovit některého z našich níže uvedených partnerů.",
+          "endpointUrl": null,
+          "id": "c54",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...egraci ani programování, můžete využít také MCP server . Propojíte ho s ChatGPT, Claudem nebo Codexem a faktury, náklady i kontakty pak vyřešíte přímo z chatu, bez API klíčů a složitého nastavování. Pokud hledáte někoho, kdo by vám integraci vytvořil, můžete zkusit oslovit některého z našich níže uvedených partnerů. Napojujete vlastní web/eshop ? Mrkněte, jak propojení s Fakturoidem funguje . Zvládnu vaši zátěž? O výkon nemusíte mít strach, zvládnu odbavit milióny API požadavků měsíčně. [Image: Martin Michál...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says if you look for someone to build the integration, try the partners listed below, and the page has a partner table.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "test": "Free",
+    "launch": "Free",
+    "items": [],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 2,
+        "max": 4,
+        "unit": "hours"
+      },
+      "wait": null,
+      "text": "A few hours of work, no approval",
+      "short": "2 to 4 hours",
+      "cases": [
+        {
+          "when": "if you test with your normal Fakturoid account",
+          "time": "2 to 4 hours"
+        },
+        {
+          "when": "if you also ask support for a developer test account",
+          "time": "2 to 4 hours, plus 1 day"
+        }
+      ]
+    },
+    "launch": {
+      "work": {
+        "min": 3,
+        "max": 6,
+        "unit": "hours"
+      },
+      "wait": null,
+      "text": "A few hours of work, no approval",
+      "short": "3 to 6 hours",
+      "cases": [
+        {
+          "when": "if you launch without an app catalog listing",
+          "time": "3 to 6 hours"
+        },
+        {
+          "when": "if you also ask to be listed in the app catalog",
+          "time": "3 to 6 hours or more"
+        }
+      ]
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "easy",
+    "reason": "You create the integration yourself and get credentials at once, with no review documented, but your own code must run the whole OAuth flow.[[5]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "easy",
+      "reason": "You create the integration yourself in your account settings and the credentials arrive at once."
+    },
+    {
+      "goal": "To test with others",
+      "level": "easy",
+      "reason": "Other users allow access on a confirmation page; no cap or approval is documented."
+    },
+    {
+      "goal": "To launch",
+      "level": "easy",
+      "reason": "No review is documented; you only need a production integration with your production redirect URL."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get Fakturoid working with your own account",
+      "time": "2 to 4 hours"
+    },
+    {
+      "stage": "beta",
+      "heading": "Let other Fakturoid users connect",
+      "time": "About 30 minutes"
+    },
+    {
+      "stage": "launch",
+      "heading": "Go live with a production integration",
+      "time": "About 1 hour"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "The developer creates the integration in account settings.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration.",
+      "endpointUrl": null,
+      "id": "c55",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...s. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for t...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote gives the settings path to create a new integration; the passage shows it is in your account.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "After creating the integration you receive a Client ID and Client Secret.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API.",
+      "endpointUrl": null,
+      "id": "c56",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...n integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states that after creating the integration you receive Client ID and Client Secret.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Localhost cannot be used directly as the redirect URL.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons",
+      "endpointUrl": null,
+      "id": "c57",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...ile to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to S...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states localhost is not permitted directly as redirect URL.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Authorization Code Flow is meant for multi-tenant applications where several users give access to their accounts.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "Authorization Code Flow should be used for multi-tenant applications (e.g. Shopify) where you need to provide access for multiple users to their accounts.",
+      "endpointUrl": null,
+      "id": "c58",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...- Generators - Recurring Generators - Events - Todos - Webhooks Authorization Authorization is provided via OAuth 2.0. Fakturoid supports Authorization Code Flow and Client Credentials Flow . Authorization Code Flow should be used for multi-tenant applications (e.g. Shopify) where you need to provide access for multiple users to their accounts. Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account. Using Client Credential F...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says Authorization Code Flow should be used for multi-tenant apps where multiple users give access to their accounts.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "After creating the integration you receive a Client ID and Client Secret.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API.",
+      "endpointUrl": null,
+      "id": "c59",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...n integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states that after creating the integration you receive Client ID and Client Secret.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Client ID and Client Secret are received after creating the integration.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API.",
+      "endpointUrl": null,
+      "id": "c60",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...n integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data. You can find complete...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote directly states Client ID and Client Secret are received after creating the integration.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "After the developer creates a test account and lets Fakturoid know, Fakturoid sets testing rights by the next working day.",
+      "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "quote": "Až si účet založíte, dejte nám vědět a my vám do dalšího pracovního dne nastavíme práva pro testování.",
+      "endpointUrl": null,
+      "id": "c61",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...jako u normálních účtů, a to 199 Kč bez DPH za 10 000 API požadavků. Pro založení testovacího účtu pro vývojáře nám napište na podpora@fakturoid.cz . V odpovědi vám pošleme instrukce k založení účtu. Až si účet založíte, dejte nám vědět a my vám do dalšího pracovního dne nastavíme práva pro testování. Další podrobnosti najdete v informacích pro vývojáře . Jak zjistím, kolik požadavků bylo vyčerpáno? Počet požadavků, které jste provedli za aktuální měsíc, zjistíte v Nastavení -> Napojení na jiné...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote says that once you create the account and tell Fakturoid, they set testing rights by the next working day. This matches the claim, which leaves out that you must notify them first.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      },
+      "originalText": "After the developer creates a test account, Fakturoid sets testing rights by the next working day.",
+      "correctionReason": "Quote says that once you create the account and tell Fakturoid, they set testing rights by the next working day. This matches the claim, which leaves out that you must notify them first.",
+      "correctionKind": "split",
+      "splitOff": []
+    },
+    {
+      "text": "For the catalog, the maker emails support and references are verified.",
+      "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem",
+      "quote": "Napište nám na podpora@fakturoid.cz , společně domluvíme další postup a ověření referencí.",
+      "endpointUrl": null,
+      "id": "c62",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...a pokud se s nimi nepodaří situaci vyřešit, napište nám na podpora@fakturoid.cz , rádi se na to podíváme. Jsem tvůrce napojení/integrace, které chci mít v katalogu integrací, co pro to můžu udělat? Napište nám na podpora@fakturoid.cz , společně domluvíme další postup a ověření referencí. Mohlo by vás zajímat - Propojení Fakturoidu s umělou inteligencí - Přechod k Fakturoidu - Automatizace ve Fakturoidu - Podpora -> - Automatizace -> - Jak propojit Fakturoid s webem, e-shopem n...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says to email podpora@fakturoid.cz and together agree next steps and verification of references, for integration makers wanting the catalog (the question heading is in the passage).",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Test accounts are free with an API limit of 10 000 requests per month.",
+      "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "quote": "Testovací účty jsou zdarma s limitem API do 10 000 požadavků měsíčně.",
+      "endpointUrl": null,
+      "id": "c63",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...enu za každých započatých 10 000 požadavků. Jak se počítají požadavky při více účtech? Uživatelům s více účty se API požadavky počítají pro každý účet zvlášť . Jak funguje API u testovacích účtů? Testovací účty jsou zdarma s limitem API do 10 000 požadavků měsíčně. Při překročení API limitu je doplatek stejný jako u normálních účtů, a to 199 Kč bez DPH za 10 000 API požadavků. Pro založení testovacího účtu pro vývojáře nám napište na podpora@fakturoid.cz . V od...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states test accounts are free with a 10 000 monthly API request limit.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Plan limits: Zdarma and Na lehko 1 500, Na každý den 3 000, Na maximum 20 000 API requests per month.",
+      "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "quote": "tarif Zdarma a Na lehko - 1 500 API požadavků / měsíc ... tarif Na každý den - 3 000 API požadavků / měsíc ... tarif Na maximum - 20 000 API požadavků / měsíc",
+      "endpointUrl": null,
+      "id": "c64",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...více) nebo stažení údajů o konkrétní faktuře. Kolik API požadavků máte v jednotlivých tarifech? API je dostupné pro každý účet v každém tarifu . Rozdíl spočívá v počtu dostupných API požadavků: - tarif Zdarma a Na lehko - 1 500 API požadavků / měsíc - tarif Na každý den - 3 000 API požadavků / měsíc - tarif Na maximum - 20 000 API požadavků / měsíc Co se stane, když překročíte limit API požadavků? Limity API požadavků platí vždy pro kalendářní měsíc. Při překročení v rámci měsíce API nevypínáme , necháváme jej běžet dál. Po skončení měsíce se...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote lists all four plans with the matching limits.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Every started 10 000 API requests above the plan cost 199 Kč excl. VAT.",
+      "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "quote": "Každých započatých 10 000 API požadavků nad rámec tarifu dokoupíte za 199 Kč bez DPH.",
+      "endpointUrl": null,
+      "id": "c65",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...ít na tarif Na každý den (do 3 000 API požadavků / měsíc) nebo Na maximum (nad 3 000 API požadavků / měsíc). Pokud už máte tarif Na maximum, automaticky se vystaví faktura za nadlimitní využití API. Každých započatých 10 000 API požadavků nad rámec tarifu dokoupíte za 199 Kč bez DPH. Pokud vám již nadlimitní požadavky dofakturováváme pravidelně, upozorníme vás e-mailem, když vyčerpáte 100, 200, 500 a 1000 % limitu. V e-mailu najdete i cenu za každých započatých 10 000 požadavků....",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states every started 10 000 requests above the plan cost 199 Kč excl. VAT.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Paid plans can be tried 30 days free.",
+      "sourceUrl": "https://fakturoid.cz/cenik",
+      "quote": "Vyzkoušejte ho 30 dní zdarma.",
+      "endpointUrl": null,
+      "id": "c66",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...a nastavení Souhlasu s cookies Přejít na obsah Přejít na úvodní stranu - Úvod - Manifest - Ceník - Podpora - Almanach - Blog - Přihlásit - Registrace zdarma Vyberte si tarif přesně pro vás Vyzkoušejte ho 30 dní zdarma. Srovnání tarifů Ušetřím roční platbou Měsíc zdarma Začínám podnikat 50% sleva při roční platbě Fakturoid podporuje začínající hrdiny Pokud máte IČO méně než 12 měsíců, automaticky máte nárok na...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://fakturoid.cz/cenik",
+        "quote": "Vyberte si tarif přesně pro vás Vyzkoušejte ho 30 dní zdarma."
+      }
+    },
+    {
+      "text": "If you do not have a Fakturoid account, you create a new one.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "If you don't already have an account, create a new one .",
+      "endpointUrl": null,
+      "id": "c67",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...permit the direct use of localhost as the \"URL for redirect\" for security reasons. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which yo...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says to create a new account if you don't already have one.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Localhost cannot be used directly as the redirect URL.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons",
+      "endpointUrl": null,
+      "id": "c68",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...ile to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to S...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states localhost is not permitted directly as redirect URL.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "The docs recommend configuring the hosts file to point a custom domain to localhost.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "we recommend configuring your hosts file to point any custom domain to your localhost",
+      "endpointUrl": null,
+      "id": "c25",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the recommendation directly.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "Using Client Credential Flow for multi-tenant applications can lead to removal of access.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration.",
+      "endpointUrl": null,
+      "id": "c21",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...users to their accounts. Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves a...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states this exactly.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "text": "The redirect_uri must match the one in the integration settings, and state is for CSRF prevention.",
+      "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "quote": "Custom value to maintain between request and callback (for user identification and CSRF prevention)",
+      "endpointUrl": null,
+      "id": "c38",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...m Fakturoid integration settings) | https://www.example.org/redirect | | response_type | String | Tell server we want an authorization code Value must be set to \"code\" | code | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 If user is already logged into Fakturoid a confirmation page will be shown where he can allow the integration access the his account. Logged-out user will be presented with a log-in form...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+        "quote": "Integration \"URL for redirect\" (must match the one from Fakturoid integration settings)"
+      }
+    },
+    {
+      "text": "A developer test account is requested by email to support.",
+      "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "quote": "Pro založení testovacího účtu pro vývojáře nám napište na podpora@fakturoid.cz",
+      "endpointUrl": null,
+      "id": "c31",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:39:17.325Z",
+        "excerpt": "...tovacích účtů? Testovací účty jsou zdarma s limitem API do 10 000 požadavků měsíčně. Při překročení API limitu je doplatek stejný jako u normálních účtů, a to 199 Kč bez DPH za 10 000 API požadavků. Pro založení testovacího účtu pro vývojáře nám napište na podpora@fakturoid.cz . V odpovědi vám pošleme instrukce k založení účtu. Až si účet založíte, dejte nám vědět a my vám do dalšího pracovního dne nastavíme práva pro testování. Další podrobnosti najdete v informacích pro...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says to write to the support email to set up a developer test account.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:39:17.658Z"
+      }
+    },
+    {
+      "id": "u1",
+      "text": "No third-party assessor is required.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:40:34.354Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "id": "u2",
+      "text": "Na lehko is one of the free plans.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:40:34.354Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "id": "u3",
+      "text": "Paid plan prices are on the pricing page at https://www.fakturoid.cz/cenik.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:40:34.354Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "id": "u7",
+      "text": "The callback URL must be on a domain you control.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:40:34.354Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "Access is removed from an integration that uses Client Credentials Flow for many customers.[[1]]",
+      "why": "Client Credentials Flow is meant for your own account, not multi-tenant apps.[[2]]",
+      "fix": "Use Authorization Code Flow with an integration created under OAuth 2 for app developers.[[3]]",
+      "workaround": "See Alternate methods.",
+      "claims": [
+        {
+          "text": "Using Client Credential Flow for multi-tenant applications can lead to removal of access.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration.",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...users to their accounts. Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves a...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states this exactly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "Client Credentials Flow is for scripts or your own account.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account.",
+          "endpointUrl": null,
+          "id": "c22",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...on Code Flow and Client Credentials Flow . Authorization Code Flow should be used for multi-tenant applications (e.g. Shopify) where you need to provide access for multiple users to their accounts. Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts fil...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says Client Credentials Flow suits scripts without server component or your own service accessing just your account.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "Integrations are created under OAuth 2 for app developers, in Settings -> Connect other apps.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration.",
+          "endpointUrl": null,
+          "id": "c23",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...s. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for t...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "Quote gives the OAuth 2 for app developers location, but the multi-tenant link comes from the passage's Authorization Code Flow statement for multi-tenant apps.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          },
+          "originalText": "Multi-tenant integrations are created under OAuth 2 for app developers.",
+          "correctionReason": "Quote gives the OAuth 2 for app developers location, but the multi-tenant link comes from the passage's Authorization Code Flow statement for multi-tenant apps.",
+          "correctionKind": "split",
+          "splitOff": [
+            {
+              "id": "c23s1",
+              "text": "The integrations are multi-tenant integrations.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-12T19:40:01.664Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "whatYouSee": "The redirect URL is not accepted when you use localhost.[[1]]",
+      "why": "Fakturoid does not permit localhost as the redirect URL for security reasons.[[1]]",
+      "fix": "Point a custom domain to localhost in your hosts file and use that domain as the redirect URL.[[2]][[3]]",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "Localhost is not permitted as the URL for redirect.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons",
+          "endpointUrl": null,
+          "id": "c24",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...ile to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to S...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states localhost is not permitted directly as the redirect URL.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "The docs recommend configuring the hosts file to point a custom domain to localhost.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "we recommend configuring your hosts file to point any custom domain to your localhost",
+          "endpointUrl": null,
+          "id": "c25",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the recommendation directly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "id": "u13",
+          "text": "Use that custom domain as the redirect URL.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "You can then use this custom domain at your \"URL for redirect\".",
+          "endpointUrl": null,
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says the custom domain can be used as the \"URL for redirect\", which matches the claim's use of that domain.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:40:45.475Z"
+          },
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-12T19:40:51.501Z",
+            "excerpt": "...zation Authorization is provided via OAuth 2.0. Fakturoid supports Authorization Code Flow and Client Credentials Flow . Authorization Code Flow should be used for multi-tenant applications (e.g. Shopify) where you need to provide access for multiple users to their accounts. Client Credentials Flow can be used for the cases of creating either scripts without server component or if you want your own service to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration. For development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons. Authorization Code Flow Before you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration. After creating the integration you will receive Client ID and Client Secret which you will need to use in the communication with API. We recommend you to create at least two integrations once for testing and second for production....",
+            "endpoint": null,
+            "note": null
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "The token request fails after a delay.[[1]]",
+      "why": "The authorization code expires after 5 minutes.[[1]]",
+      "fix": "Send the user through the authorize URL again and exchange the new code at once.[[2]]",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "The authorization code expires after 5 minutes.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Authorization code, expires after 5 minutes",
+          "endpointUrl": null,
+          "id": "c26",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...edirect URL specified in the integration settings with authorization code passed via query parameters (see below). Query Parameters | | Name | Type | Description | Example | | code | String(80) | Authorization code, expires after 5 minutes | 1d4e…981d (truncated) | | state | String | Custom value to maintain between request and callback (for user identification and CSRF prevention) | abcd1234 Obtain Access and Refresh Token Make sur...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the authorization code expires after 5 minutes.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        },
+        {
+          "text": "Failing to call the token endpoint in time requires the user to allow access again.",
+          "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+          "quote": "Failure to do so will require the user to allow integration access again.",
+          "endpointUrl": null,
+          "id": "c27",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:39:17.325Z",
+            "excerpt": "...equest and callback (for user identification and CSRF prevention) | abcd1234 Obtain Access and Refresh Token Make sure to call this endpoint within 5 minutes after obtaining the authorization code. Failure to do so will require the user to allow integration access again. POST /oauth/token Request POST https://app.fakturoid.cz/api/v3 /oauth/token Copy Headers | Name | Value | User-Agent | Please set your user agent in the format of YourApplicationName (your.em...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states that failing to do so requires the user to allow access again. 'So' refers to calling the endpoint within 5 minutes, per the passage.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:39:17.658Z"
+          }
+        }
+      ]
+    }
+  ],
+  "scopes": [],
+  "contacts": [
+    {
+      "kind": "Support form or email",
+      "name": "podpora@fakturoid.cz",
+      "url": "mailto:podpora@fakturoid.cz",
+      "useFor": "API questions the docs do not answer, test accounts and catalog listing.",
+      "claim": {
+        "text": "Technical questions not answered in the API documentation go to support by email.",
+        "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem",
+        "quote": "Pokud jste nenašli odpověď v naší API dokumentaci , napište nám",
+        "endpointUrl": null,
+        "id": "c28",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": "...atalogu aplikací nebo s pomocí integračního partnera . Vlastní řešení si také můžete naprogramovat přes naše otevřené API. Mám konkrétní technický dotaz ohledně fungování API, kdo mi na něj odpoví? Pokud jste nenašli odpověď v naší API dokumentaci , napište nám na podpora@fakturoid.cz , rádi poradíme. Propojení s Fakturoidem přestalo být funkční a faktury se vystavují s chybou, co mám dělat? Robot vystavuje doklady přesně podle toho, jaká data mu přijdou...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:39:17.658Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem",
+          "quote": "napište nám na podpora@fakturoid.cz , rádi poradíme"
+        }
+      }
+    },
+    {
+      "kind": "Other",
+      "name": "Fakturoid for developers",
+      "url": "https://www.fakturoid.cz/api",
+      "useFor": "Register as a developer to hear about changes first.",
+      "claim": {
+        "text": "Developers can register to learn about news and important changes first.",
+        "sourceUrl": "https://fakturoid.cz/api",
+        "quote": "Zaregistrujte se jako vývojáři . Dozvíte se tak o novinkách a důležitých změnách jako první .",
+        "endpointUrl": null,
+        "id": "c29",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:39:17.325Z",
+          "excerpt": "...ce naleznete v dokumentaci API v3 , součástí je i kompletní přehled změn . Nabízíme také oficiální knihovny pro PHP a Ruby . Komunita vytvořila knihovnu pro Python . Chystáte integraci? Ozvěte se. Zaregistrujte se jako vývojáři . Dozvíte se tak o novinkách a důležitých změnách jako první . Pokud máte dotazy nebo potřebujete testovací účet , dejte nám prosím vědět na podpora@fakturoid.cz , doporučíme další postup. Pomůžeme také s oficiální Ruby a PHP knihovnou. Nejste vývojář a chcete...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote says to register as developers to learn about news and important changes first.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:39:17.658Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "Is there a cap on users or installs for an integration before Fakturoid approves it?",
+      "whoToAsk": "Fakturoid support, podpora@fakturoid.cz",
+      "whereToLook": "https://www.fakturoid.cz/api/v3/authorization"
+    },
+    {
+      "question": "Does a privacy policy, demo video or business check apply to the optional catalog listing?",
+      "whoToAsk": "Fakturoid support, podpora@fakturoid.cz",
+      "whereToLook": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem"
+    },
+    {
+      "question": "What are the prices of the paid plans?",
+      "whoToAsk": "Fakturoid support, podpora@fakturoid.cz",
+      "whereToLook": "https://www.fakturoid.cz/cenik"
+    }
+  ],
+  "logo": {
+    "file": "fakturoid.png",
+    "sourceUrl": "https://cdnweb.fakturoid.cz/images/favicons/180x180.png"
+  },
+  "composio": {
+    "managedOAuth": "no",
+    "toolkitUrl": null,
+    "answer": "Composio's list of OAuth apps has no Fakturoid, so you cannot connect Fakturoid through Composio yet.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps does not include Fakturoid.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-12T19:36:24.411Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-12T19:36:24.411Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": null,
+    "relatedToolkits": []
+  },
+  "difficulty": {
+    "rating": "Self-serve",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": "Capped until review",
+    "headline": "Self-serve: you can create the app and outside users can connect without a provider review. Could be up to Capped until review: some facts are not confirmed.",
+    "unknownCount": 1,
+    "needsCustomerAdmin": false,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "yes",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Capped until review."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Only an optional marketplace or directory listing is reviewed. Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 82,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 60,
+      "endpoint_checked": 3,
+      "source_cited": 0,
+      "unverified": 19
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "sonnet",
+      "sampled": 59,
+      "supported": 52,
+      "partlySupported": 7,
+      "notSupported": 0,
+      "contradicted": 0,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "removedClaims": [],
+  "endpointChecks": [
+    {
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "status": 404,
+      "contentType": "text/html; charset=UTF-8",
+      "bodyExcerpt": "<!DOCTYPE html>\n<html lang=\"cs\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Stránka neexistuje (404)</title>\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n    <style>\n      * {\n        box-sizing: border-box;\n        margin: 0;\n      }\n      html {\n        block-size: 100%;\n        font-size: 87.5%; /* 14px */\n        font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Sy",
+      "error": null,
+      "checkedAt": "2026-12-12T19:36:45.422Z"
+    },
+    {
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bodyExcerpt": "{\"issuer\":\"https://app.fakturoid.cz/mcp/v1\",\"authorization_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth\",\"token_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/token\",\"registration_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/register\",\"revocation_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/revoke\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"response_modes_supported\":[\"query\"],\"code_challenge_methods_supported\":[\"S256\"],\"scopes_supported\":[\"mcp\"],\"authorization_response_iss_pa",
+      "error": null,
+      "checkedAt": "2026-12-12T19:36:46.162Z"
+    }
+  ],
+  "registration": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-12T19:41:52.516Z",
+    "metadataUrl": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+    "endpoint": "https://app.fakturoid.cz/mcp/v1/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null,
+    "method": "Official MCP server"
+  },
+  "consoleLook": {
+    "result": "not_checked",
+    "why": "The guide has no developer console address.",
+    "pageText": null,
+    "url": null,
+    "finalUrl": null,
+    "status": null,
+    "title": null,
+    "screenshot": null,
+    "checkedAt": "2026-12-12T19:39:17.657Z"
+  },
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "finalUrl": "https://www.fakturoid.cz/api/v3/authorization",
+      "status": 200,
+      "chars": 10910,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://composio.dev/toolkits/fakturoid",
+      "finalUrl": "https://composio.dev/toolkits/fakturoid",
+      "status": 404,
+      "chars": 0,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://fakturoid.cz/api",
+      "finalUrl": "https://www.fakturoid.cz/api",
+      "status": 200,
+      "chars": 4967,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "finalUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "status": 200,
+      "chars": 8180,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "finalUrl": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "status": 200,
+      "chars": 8180,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "finalUrl": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "status": 200,
+      "chars": 19513,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://fakturoid.cz/cenik",
+      "finalUrl": "https://www.fakturoid.cz/cenik",
+      "status": 200,
+      "chars": 10725,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://fakturoid.cz/katalog-aplikaci",
+      "finalUrl": "https://www.fakturoid.cz/katalog-aplikaci",
+      "status": 200,
+      "chars": 8980,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem",
+      "finalUrl": "https://www.fakturoid.cz/podpora/automatizace/propojeni-s-webem",
+      "status": 200,
+      "chars": 9048,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+      "finalUrl": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+      "status": 200,
+      "chars": 624,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 1.5826,
+    "durationMs": 268683,
+    "turns": 58,
+    "stopReason": "success"
+  },
+  "walkthrough": {
+    "slug": "fakturoid",
+    "provider": "Fakturoid",
+    "startedAt": "2026-12-12T19:40:52.621Z",
+    "model": "sonnet",
+    "calls": [],
+    "durationMs": 90773,
+    "costUsd": 0.18069310000000002,
+    "failure": null,
+    "summary": "I checked the guide without an account: the docs page, the Allow access address and the MCP settings file all opened. Sign-up at Fakturoid reached the last form, but the account was refused with \"Robot narazil na problém\" (account could not be created), so no OAuth app was made. The official MCP server's registration endpoint accepted a registration (HTTP 201). Client Credentials needs an account, so it was not tried. The partners list exists on the API page.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Sign in to Fakturoid",
+        "reached": "opened",
+        "guide": "adds",
+        "whatWasTried": "Opened fakturoid.cz and the sign-up form.",
+        "whatHappened": "The home page and login page opened. Sign-up works but ended with an account-creation failure after the robot check.",
+        "difference": "Add that sign-up can be refused by a robot check, which needs a person.",
+        "proof": [
+          "s1",
+          "s9",
+          "s26"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Request a developer test account",
+        "reached": "provider_side",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried; it needs email to support.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 3,
+        "title": "Create the integration",
+        "reached": "needs_account",
+        "guide": "matches",
+        "whatWasTried": "Read the docs path only.",
+        "whatHappened": "The docs page names the same menu path as the guide.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Send the user to Fakturoid to allow access",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Opened the authorize URL with a made-up client ID.",
+        "whatHappened": "The address is real; 400 'Integrace nenalezena'.",
+        "difference": null,
+        "proof": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Exchange the code for tokens",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried.",
+        "whatHappened": "Needs a real integration.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 6,
+        "title": "Refresh the access token",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried.",
+        "whatHappened": "Needs tokens.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 7,
+        "title": "Connect a second Fakturoid user",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried.",
+        "whatHappened": "Needs an app and a second person.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 8,
+        "title": "Create the production integration",
+        "reached": "needs_account",
+        "guide": "matches",
+        "whatWasTried": "Read the docs only.",
+        "whatHappened": "Docs recommend a second integration for production.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "number": 9,
+        "title": "Ask to be listed in the app catalog",
+        "reached": "provider_side",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried; support does it.",
+        "whatHappened": "The API page mentions an app catalog.",
+        "difference": null,
+        "proof": [
+          "s29"
+        ]
+      }
+    ],
+    "tries": [
+      {
+        "kind": "create_by_code",
+        "target": "https://app.fakturoid.cz/mcp/v1/oauth/register",
+        "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+        "difference": "An app can be created by code, with no account, for the MCP server only.",
+        "proof": [
+          "s27"
+        ],
+        "reached": "opened",
+        "guide": "adds",
+        "whatHappened": "The provider created an app and returned a client ID. It is for the provider's MCP server only, not its normal API."
+      },
+      {
+        "kind": "allow_page",
+        "target": "https://app.fakturoid.cz/api/v3/oauth?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Fetched the authorize URL with the made-up client ID.",
+        "whatHappened": "HTTP 400 with the Czech text 'Integrace nenalezena', meaning integration not found. The address is real.",
+        "difference": null,
+        "proof": [
+          "s3"
+        ]
+      },
+      {
+        "kind": "sign_up_page",
+        "target": "https://app.fakturoid.cz/pub/accounts/new",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Opened the sign-up form through the home page link and filled it in.",
+        "whatHappened": "Anyone can join with an email, a password and an address. Submitting failed with a robot-problem message.",
+        "difference": null,
+        "proof": [
+          "s9",
+          "s15",
+          "s26"
+        ]
+      },
+      {
+        "kind": "guide_link",
+        "target": "https://www.fakturoid.cz/api/v3/authorization",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Read the developer docs page.",
+        "whatHappened": "It says to go to Settings -> Connect other apps -> OAuth 2 for app developers, and recommends two integrations. It also says localhost is not allowed as the redirect URL.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      }
+    ],
+    "signUp": {
+      "startUrl": "https://www.fakturoid.cz",
+      "outcome": "needs_person",
+      "stop": null,
+      "label": "Sign-up refused by robot check",
+      "summary": "I checked the guide without an account: the docs page, the Allow access address and the MCP settings file all opened. Sign-up at Fakturoid reached the last form, but the account was refused with \"Robot narazil na problém\" (account could not be created), so no OAuth app was made. The official MCP server's registration endpoint accepted a registration (HTTP 201). Client Credentials needs an account, so it was not tried. The partners list exists on the API page.",
+      "emailsReceived": 0,
+      "emailLinksOpened": 0,
+      "finalUrl": "https://www.fakturoid.cz/api",
+      "costUsd": 0.18069310000000002,
+      "failure": null,
+      "appCreatedAt": null,
+      "calls": [
+        {
+          "id": "s1",
+          "startedAt": "2026-12-12T19:41:06.108Z",
+          "at": "2026-12-12T19:41:06.886Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Method \"Browser\" starts now: code gives it about 2 minutes.\nScreenshot of https://www.fakturoid.cz/",
+          "screenshot": "s1.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s2",
+          "startedAt": "2026-12-12T19:41:08.774Z",
+          "at": "2026-12-12T19:41:12.365Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.fakturoid.cz/api/v3/authorization",
+            "find": "redirect",
+            "method": "steps"
+          },
+          "output": "Asked for: https://www.fakturoid.cz/api/v3/authorization\nEnded at: https://www.fakturoid.cz/api/v3/authorization\nHTTP status: 200\nTitle: Authorization | Fakturoid API\nts without server component or if you want your own service to access just your Fakturoid account. Using Client Credential Flow for multi-tenant applications is not recommended and can lead to removal of access to your integration.\n\nFor development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons.\n\nAuthorization Code Flow\n\nBefore you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Co\n---\n is not recommended and can lead to removal of access to your integration.\n\nFor development purposes, we recommend configuring your hosts file to point any custom domain to your localhost . You can then use this custom domain at your \"URL for redirect\". This method serves as one of the possible workarounds of usual development needs, as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons.\n\nAuthorization Code Flow\n\nBefore you can use Authorization Code Flow you need to create an integration in Fakturoid. If you don't already have an account, create a new one . In your account, go to Settings -> Connect other apps -> OAuth 2 for app developers and create a new integration.\n\nAfter creating the integration you will receive Client ID and Client Secret whi\n---\ntegration you will receive Client ID and Client Secret which you will need to use in the communication with API.\n\nWe recommend you to create at least two integrations once for testing and second for production. This way you can test your integration without affecting your production data.\n\nYou can find complete description of Authorization Code Flow in RFC 6749 .\n\nObtaining an authorization code\n\nRedirect the user from your application to the following URL with query parameters:\n\nURL\n\nhttps://app.fakturoid.cz/api/v3 /oauth\n\nCopy\n\nQuery Parameters\n\n|\n| Name\n| Type\n| Description\n| Example\n\n|\n\n| client_id\n| [hidden]\n| Integration Client ID\n\nCopy from integration settings\n| 9ae1…f3d8 (truncated)\n\n|\n\n| redirect_uri\n| String\n| Integration \"URL for redirect\" (must match the one from Fakturoid i\n---\nete description of Authorization Code Flow in RFC 6749 .\n\nObtaining an authorization code\n\nRedirect the user from your application to the following URL with query parameters:\n\nURL\n\nhttps://app.fakturoid.cz/api/v3 /oauth\n\nCopy\n\nQuery Parameters\n\n|\n| Name\n| Type\n| Description\n| Example\n\n|\n\n| client_id\n| [hidden]\n| Integration Client ID\n\nCopy from integration settings\n| 9ae1…f3d8 (truncated)\n\n|\n\n| redirect_uri\n| String\n| Integration \"URL for redirect\" (must match the one from Fakturoid integration settings)\n| https://www.example.org/redirect\n\n|\n\n| response_type\n| String\n| Tell server we want an authorization code\n\nValue must be set to \"code\"\n| code\n\n|\n| state\n| String\n| Custom value to maintain between request and callback (for user identification and CSRF prevention)\n| abcd1234\n\nIf user is\n---\n RFC 6749 .\n\nObtaining an authorization code\n\nRedirect the user from your application to the following URL with query parameters:\n\nURL\n\nhttps://app.fakturoid.cz/api/v3 /oauth\n\nCopy\n\nQuery Parameters\n\n|\n| Name\n| Type\n| Description\n| Example\n\n|\n\n| client_id\n| [hidden]\n| Integration Client ID\n\nCopy from integration settings\n| 9ae1…f3d8 (truncated)\n\n|\n\n| redirect_uri\n| String\n| Integration \"URL for redirect\" (must match the one from Fakturoid integration settings)\n| https://www.example.org/redirect\n\n|\n\n| response_type\n| String\n| Tell server we want an authorization code\n\nValue must be set to \"code\"\n| code\n\n|\n| sta",
+          "screenshot": "s2.jpg",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s3",
+          "startedAt": "2026-12-12T19:41:12.387Z",
+          "at": "2026-12-12T19:41:13.130Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://app.fakturoid.cz/api/v3/oauth?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code",
+            "method": "steps"
+          },
+          "output": "Asked for: https://app.fakturoid.cz/api/v3/oauth?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code\nEnded at: https://app.fakturoid.cz/api/v3/oauth?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&response_type=code\nHTTP status: 400\nContent type: text/plain; charset=utf-8\nStart of the answer:\nIntegrace nenalezena vytvořte novou na https://app.fakturoid.cz/?redirect_url=oauth_integrations\nCode's verdict on this page: opened.",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s4",
+          "startedAt": "2026-12-12T19:41:13.146Z",
+          "at": "2026-12-12T19:41:13.488Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+            "method": "steps"
+          },
+          "output": "Asked for: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/\nEnded at: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://app.fakturoid.cz/mcp/v1\",\"authorization_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth\",\"token_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/token\",\"registration_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/register\",\"revocation_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/revoke\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"response_modes_supported\":[\"query\"],\"code_challenge_methods_supported\":[\"S256\"],\"scopes_supported\":[\"mcp\"],\"authorization_response_iss_parameter_supported\":true}\nCode's verdict on this page: opened.",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s5",
+          "startedAt": "2026-12-12T19:41:14.941Z",
+          "at": "2026-12-12T19:41:18.494Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://app.fakturoid.cz/registrace",
+            "step": 1,
+            "method": "steps"
+          },
+          "output": "Navigated to https://app.fakturoid.cz/login\nCode's verdict on this page: sign in.",
+          "screenshot": "s5.jpg",
+          "verdict": "sign_in",
+          "step": 1,
+          "method": "Browser"
+        },
+        {
+          "id": "s6",
+          "startedAt": "2026-12-12T19:41:19.920Z",
+          "at": "2026-12-12T19:41:20.738Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                1128,
+                41
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Method \"Sign up\" starts now: code gives it about 9 minutes.\nClicked.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 1128,
+            "y": 41
+          }
+        },
+        {
+          "id": "s7",
+          "startedAt": "2026-12-12T19:41:21.714Z",
+          "at": "2026-12-12T19:41:21.851Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://app.fakturoid.cz/login",
+          "screenshot": "s7.jpg"
+        },
+        {
+          "id": "s8",
+          "startedAt": "2026-12-12T19:41:23.283Z",
+          "at": "2026-12-12T19:41:26.008Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                688,
+                198
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 688,
+            "y": 198
+          },
+          "step": 1
+        },
+        {
+          "id": "s9",
+          "startedAt": "2026-12-12T19:41:27.382Z",
+          "at": "2026-12-12T19:41:27.473Z",
+          "tool": "read_page",
+          "input": {},
+          "output": "ref_1 a \"Na hlavní obsah\"\nref_2 a \"\"\nref_3 a \"Switch to English\"\nref_4 a \"Přihlaste se\"\nref_5 input(email) \"Email pro přihlášení\"\nref_6 input(password) \"Heslo\"\nref_7 button(button) \"Zobrazit heslo\"\nref_8 button(button) \"Co když nemám?\"\nref_9 input(text) \"IČO\"\nref_10 select \"Země\"\nref_11 button(button) \"Pokračovat…\""
+        },
+        {
+          "id": "s10",
+          "startedAt": "2026-12-12T19:41:29.362Z",
+          "at": "2026-12-12T19:41:30.536Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_5"
+            },
+            "value": "[hidden]",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Set.",
+          "screenshot": "s10.jpg",
+          "after": "s10-after.jpg",
+          "point": {
+            "x": 757,
+            "y": 259
+          },
+          "step": 1
+        },
+        {
+          "id": "s11",
+          "startedAt": "2026-12-12T19:41:30.574Z",
+          "at": "2026-12-12T19:41:31.595Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_6"
+            },
+            "value": "{{PASSWORD}}",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Set.",
+          "screenshot": "s11.jpg",
+          "after": "s11-after.jpg",
+          "point": {
+            "x": 757,
+            "y": 320
+          },
+          "step": 1
+        },
+        {
+          "id": "s12",
+          "startedAt": "2026-12-12T19:41:31.631Z",
+          "at": "2026-12-12T19:41:32.698Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_8"
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s12.jpg",
+          "after": "s12-after.jpg",
+          "point": {
+            "x": 443,
+            "y": 431
+          },
+          "step": 1
+        },
+        {
+          "id": "s13",
+          "startedAt": "2026-12-12T19:41:34.115Z",
+          "at": "2026-12-12T19:41:34.400Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/new",
+          "screenshot": "s13.jpg"
+        },
+        {
+          "id": "s14",
+          "startedAt": "2026-12-12T19:41:35.960Z",
+          "at": "2026-12-12T19:41:36.923Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_11"
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s14.jpg",
+          "after": "s14-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 578
+          },
+          "step": 1
+        },
+        {
+          "id": "s15",
+          "startedAt": "2026-12-12T19:41:37.932Z",
+          "at": "2026-12-12T19:41:38.178Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/new",
+          "screenshot": "s15.jpg"
+        },
+        {
+          "id": "s16",
+          "startedAt": "2026-12-12T19:41:39.687Z",
+          "at": "2026-12-12T19:41:40.898Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                756,
+                188
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s16.jpg",
+          "after": "s16-after.jpg",
+          "point": {
+            "x": 756,
+            "y": 188
+          }
+        },
+        {
+          "id": "s17",
+          "startedAt": "2026-12-12T19:41:40.955Z",
+          "at": "2026-12-12T19:41:41.426Z",
+          "tool": "type",
+          "input": {
+            "text": "Test Dev",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s17.jpg",
+          "step": 1
+        },
+        {
+          "id": "s18",
+          "startedAt": "2026-12-12T19:41:41.459Z",
+          "at": "2026-12-12T19:41:42.712Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                756,
+                248
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s18.jpg",
+          "after": "s18-after.jpg",
+          "point": {
+            "x": 756,
+            "y": 248
+          }
+        },
+        {
+          "id": "s19",
+          "startedAt": "2026-12-12T19:41:42.769Z",
+          "at": "2026-12-12T19:41:43.540Z",
+          "tool": "type",
+          "input": {
+            "text": "Testovaci 1",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s19.jpg",
+          "step": 1
+        },
+        {
+          "id": "s20",
+          "startedAt": "2026-12-12T19:41:43.581Z",
+          "at": "2026-12-12T19:41:45.062Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                756,
+                306
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s20.jpg",
+          "after": "s20-after.jpg",
+          "point": {
+            "x": 756,
+            "y": 306
+          }
+        },
+        {
+          "id": "s21",
+          "startedAt": "2026-12-12T19:41:45.241Z",
+          "at": "2026-12-12T19:41:45.620Z",
+          "tool": "type",
+          "input": {
+            "text": "Praha",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s21.jpg",
+          "step": 1
+        },
+        {
+          "id": "s22",
+          "startedAt": "2026-12-12T19:41:45.655Z",
+          "at": "2026-12-12T19:41:46.737Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                631,
+                364
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s22.jpg",
+          "after": "s22-after.jpg",
+          "point": {
+            "x": 631,
+            "y": 364
+          }
+        },
+        {
+          "id": "s23",
+          "startedAt": "2026-12-12T19:41:46.781Z",
+          "at": "2026-12-12T19:41:47.182Z",
+          "tool": "type",
+          "input": {
+            "text": "11000",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s23.jpg",
+          "step": 1
+        },
+        {
+          "id": "s24",
+          "startedAt": "2026-12-12T19:41:47.220Z",
+          "at": "2026-12-12T19:41:48.098Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                374,
+                638
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s24.jpg",
+          "after": "s24-after.jpg",
+          "point": {
+            "x": 374,
+            "y": 638
+          },
+          "step": 1
+        },
+        {
+          "id": "s25",
+          "startedAt": "2026-12-12T19:41:48.137Z",
+          "at": "2026-12-12T19:41:49.167Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                639,
+                744
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s25.jpg",
+          "after": "s25-after.jpg",
+          "point": {
+            "x": 639,
+            "y": 744
+          },
+          "step": 1
+        },
+        {
+          "id": "s26",
+          "startedAt": "2026-12-12T19:41:50.183Z",
+          "at": "2026-12-12T19:41:50.730Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/failed",
+          "screenshot": "s26.jpg"
+        },
+        {
+          "id": "s27",
+          "startedAt": "2026-12-12T19:41:52.513Z",
+          "at": "2026-12-12T19:41:53.130Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://app.fakturoid.cz/mcp/v1/oauth/register",
+            "method": "Official MCP server"
+          },
+          "output": "Method \"Official MCP server\" starts now: code gives it about 6 minutes.\nResult: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+          "method": "Official MCP server"
+        },
+        {
+          "id": "s28",
+          "startedAt": "2026-12-12T19:41:53.144Z",
+          "at": "2026-12-12T19:42:02.394Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+            "find": "MCP",
+            "method": "Official MCP server"
+          },
+          "output": "Asked for: https://www.fakturoid.cz/podpora/automatizace/mcp-server\nEnded at: https://www.fakturoid.cz/podpora/automatizace/mcp-server\nHTTP status: 200\nTitle: Jak propojit Fakturoid s AI přes MCP server (návod) | Fakturoid\nPřejít na nastavení Souhlasu s cookies\nPřejít na obsah\n\nPřejít na úvodní stranu\n\n-\nÚvod\n\n-\nManifest\n\n-\nCeník\n\n-\nPodpora\n\n-\nAlmanach\n\n-\nBlog\n\n-\nPřihlásit\n\n- Registrace zdarma\n\n- Podpora\n->\n\n- Automatizace\n->\n\n- Jak propojit Fakturoid s AI přes MCP server\n\nJak propojit Fakturoid s AI přes MCP server\n\nFakturoid teď umí komunikovat přímo s ChatGPT, Claudem a dalšími AI nástroji. Vystavte fakturu nebo nahrajte doklad do Krabice – přímo z AI chatu, bez přepínání aplikací.\n\nObsah článku\n\n-\nJaká je adresa MCP serveru Fakturoidu?\n\n-\nCo je to MCP server?\n\n-\nK čemu se MCP server hodí?\n\n-\nJak propojím Fakturoid s AI?\n\n-\nJak propojím Fakturoid s Ch\n---\nPřejít na nastavení Souhlasu s cookies\nPřejít na obsah\n\nPřejít na úvodní stranu\n\n-\nÚvod\n\n-\nManifest\n\n-\nCeník\n\n-\nPodpora\n\n-\nAlmanach\n\n-\nBlog\n\n-\nPřihlásit\n\n- Registrace zdarma\n\n- Podpora\n->\n\n- Automatizace\n->\n\n- Jak propojit Fakturoid s AI přes MCP server\n\nJak propojit Fakturoid s AI přes MCP server\n\nFakturoid teď umí komunikovat přímo s ChatGPT, Claudem a dalšími AI nástroji. Vystavte fakturu nebo nahrajte doklad do Krabice – přímo z AI chatu, bez přepínání aplikací.\n\nObsah článku\n\n-\nJaká je adresa MCP serveru Fakturoidu?\n\n-\nCo je to MCP server?\n\n-\nK čemu se MCP server hodí?\n\n-\nJak propojím Fakturoid s AI?\n\n-\nJak propojím Fakturoid s ChatGPT?\n\n-\nJak propojím Fakturoid s Claude?\n\n-\n---\nCeník\n\n-\nPodpora\n\n-\nAlmanach\n\n-\nBlog\n\n-\nPřihlásit\n\n- Registrace zdarma\n\n- Podpora\n->\n\n- Automatizace\n->\n\n- Jak propojit Fakturoid s AI přes MCP server\n\nJak propojit Fakturoid s AI přes MCP server\n\nFakturoid teď umí komunikovat přímo s ChatGPT, Claudem a dalšími AI nástroji. Vystavte fakturu nebo nahrajte doklad do Krabice – přímo z AI chatu, bez přepínání aplikací.\n\nObsah článku\n\n-\nJaká je adresa MCP serveru Fakturoidu?\n\n-\nCo je to MCP server?\n\n-\nK čemu se MCP server hodí?\n\n-\nJak propojím Fakturoid s AI?\n\n-\nJak propojím Fakturoid s ChatGPT?\n\n-\nJak propojím Fakturoid s Claude?\n\n-\nJak propojím Fakturoid s OpenAI Codex?\n\n-\nJak propojím Fakturoid s Cursor (IDE)?\n\n-\nKolik za propojení s AI zaplatíte?\n\n-\nJak fungují limity API požadavků?\n\n-\nJak zruším propojení s AI ve Fakturoidu?\n\n-\nJak zruším \n---\n\n\n-\nPřihlásit\n\n- Registrace zdarma\n\n- Podpora\n->\n\n- Automatizace\n->\n\n- Jak propojit Fakturoid s AI přes MCP server\n\nJak propojit Fakturoid s AI přes MCP server\n\nFakturoid teď umí komunikovat přímo s ChatGPT, Claudem a dalšími AI nástroji. Vystavte fakturu nebo nahrajte doklad do Krabice – přímo z AI chatu, bez přepínání aplikací.\n\nObsah článku\n\n-\nJaká je adresa MCP serveru Fakturoidu?\n\n-\nCo je to MCP server?\n\n-\nK čemu se MCP server hodí?\n\n-\nJak propojím Fakturoid s AI?\n\n-\nJak propojím Fakturoid s ChatGPT?\n\n-\nJak propojím Fakturoid s Claude?\n\n-\nJak propojím Fakturoid s OpenAI Codex?\n\n-\nJak propojím Fakturoid s Cursor (IDE)?\n\n-\nKolik za propojení s AI zaplatíte?\n\n-\nJak fungují limity API požadavků?\n\n-\nJak zruším propojení s AI ve Fakturoidu?\n\n-\nJak zruším propojení v ChatGPT?\n\n-\nJak zruším p\n---\nce zdarma\n\n- Podpora\n->\n\n- Automatizace\n->\n\n- Jak propojit Fakturoid s AI přes MCP server\n\nJak propojit Fakturoid s AI přes MCP server\n\nFakturoid teď umí komunikovat přímo s ChatGPT, Claudem a dalšími AI nástroji. Vystavte fakturu nebo nahrajte doklad do Krabice – přímo z AI chatu, bez přepínání aplikací.\n\nObsah článku\n\n-\nJaká je adresa MCP serveru Fakturoidu?\n\n-\nCo je to MCP server?\n\n-\nK čemu se MCP server hodí?\n\n-\nJak propojím Fakturoid s AI?\n\n-\nJak propojím Fakturoid s ChatGPT?\n\n-\nJak propojím Fakturoid s Claude?\n\n-\nJak propojím Fakturoid s OpenAI Codex?\n\n-\nJak propojím Fakturoid s Cursor (IDE)?\n\n-\nKolik za propojení s AI zaplatíte?\n\n-\nJak fungují limity API požadavků?\n\n-\nJak zruším propojení s AI ve Fakturoidu?\n\n-\nJak zruším propojení v ChatGPT?\n\n-\nJak zruším propojení v Claude?\n\n-\nJak\nCode's verdict on this pa",
+          "screenshot": "s28.jpg",
+          "verdict": "opened",
+          "key": "Account created",
+          "method": "Official MCP server"
+        },
+        {
+          "id": "s29",
+          "startedAt": "2026-12-12T19:42:03.987Z",
+          "at": "2026-12-12T19:42:07.927Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.fakturoid.cz/api",
+            "find": "partner",
+            "method": "Integration partners"
+          },
+          "output": "Method \"Integration partners\" starts now: code gives it about 8 minutes.\nAsked for: https://www.fakturoid.cz/api\nEnded at: https://www.fakturoid.cz/api\nHTTP status: 200\nTitle: Fakturoid pro vývojáře - API | Fakturoid\nněte si katalog aplikací , které mají podporu Fakturoidu.\n\nPokud nechcete řešit vlastní integraci ani programování, můžete využít také MCP server . Propojíte ho s ChatGPT, Claudem nebo Codexem a faktury, náklady i kontakty pak vyřešíte přímo z chatu, bez API klíčů a složitého nastavování.\n\nPokud hledáte někoho, kdo by vám integraci vytvořil, můžete zkusit oslovit některého z našich níže uvedených partnerů.\n\nNapojujete vlastní web/eshop ? Mrkněte, jak propojení s Fakturoidem funguje .\n\nZvládnu vaši zátěž?\n\nO výkon nemusíte mít strach, zvládnu odbavit milióny API požadavků měsíčně.\n\n[Image: Martin Michálek | https://cdnweb.fakturoid.cz/images/api/martin-michalek.jpg]\n\nJak Fakturoid pomáhá Martinovi Michálkovi s prodejem ebooku.\n\nPropojení Fakturoidu s administrací hostingové firmy.\n\nPartneři\nCode's verdict on this page: opened.",
+          "screenshot": "s29.jpg",
+          "verdict": "opened",
+          "method": "Integration partners"
+        }
+      ],
+      "stoppedAtStep": 1
+    },
+    "methodResults": [
+      {
+        "name": "main",
+        "reason": "Account creation failed on submit with 'Robot narazil na problém ... účet nebylo možno vytvořit'; a reCAPTCHA badge was on the form. No account, so no app or client ID.",
+        "status": "blocked",
+        "extras": [
+          {
+            "label": "Sign-up needs",
+            "type": "list",
+            "value": "Email\n[hidden]\nCompany ID optional\nName, street, city, postcode\nTerms tick"
+          }
+        ],
+        "proof": [
+          "s15",
+          "s26"
+        ]
+      },
+      {
+        "name": "Official MCP server",
+        "reason": "The registration endpoint in the OAuth metadata accepted a registration and returned a client ID (HTTP 201), for the MCP server only.",
+        "status": "worked",
+        "extras": [
+          {
+            "label": "Registration endpoint",
+            "type": "link",
+            "value": "https://app.fakturoid.cz/mcp/v1/oauth/register"
+          },
+          {
+            "label": "Auth style",
+            "type": "text",
+            "value": "Public client (token auth method none), PKCE S256, scope mcp"
+          },
+          {
+            "label": "Composio support",
+            "type": "yes_no",
+            "value": "no"
+          }
+        ],
+        "proof": [
+          "s4",
+          "s27",
+          "s28"
+        ]
+      },
+      {
+        "name": "Client Credentials Flow",
+        "reason": "It needs a signed-in Fakturoid account, and sign-up was refused.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s26"
+        ]
+      },
+      {
+        "name": "Integration partners",
+        "reason": "The API page lists partners who can build an integration, but this is a person-to-person arrangement, not an app or key.",
+        "status": "blocked",
+        "extras": [],
+        "proof": [
+          "s29"
+        ]
+      }
+    ],
+    "stoppedAtStep": 3,
+    "problems": [],
+    "videos": [
+      {
+        "method": "Sign up",
+        "file": "video-signup.mp4",
+        "durationMs": 30750,
+        "bytes": 82279,
+        "moments": []
+      },
+      {
+        "method": "Official MCP server",
+        "file": "video-officialmcpserver.mp4",
+        "durationMs": 1500,
+        "bytes": 22503,
+        "moments": [
+          {
+            "callId": "s28",
+            "key": "Account created",
+            "atMs": 0,
+            "step": 1
+          }
+        ]
+      },
+      {
+        "method": "Integration partners",
+        "file": "video-integrationpartners.mp4",
+        "durationMs": 2000,
+        "bytes": 43128,
+        "moments": []
+      },
+      {
+        "method": "Browser",
+        "file": "video-browser.mp4",
+        "durationMs": 13000,
+        "bytes": 124173,
+        "moments": []
+      }
+    ],
+    "stepShots": [
+      {
+        "step": 1,
+        "callId": "s25",
+        "screenshot": "s25-after.jpg",
+        "method": "Sign up",
+        "atMs": 27500
+      }
+    ]
+  }
+}

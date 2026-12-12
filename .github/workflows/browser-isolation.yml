@@ -1,0 +1,32 @@
+# Builds the server image and checks that the browser runs as its own user, which cannot read the password store,
+# the data folder or the app's environment (scripts/browser-isolation-check.sh). Uses made-up values only; touches
+# nothing on Railway. Runs when the files it checks change, and by hand.
+name: Browser isolation check
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - Dockerfile
+      - docker-entrypoint.sh
+      - scripts/chromium-isolated.sh
+      - scripts/chromium-launch.sh
+      - scripts/prepare-data-dir.sh
+      - scripts/browser-isolation-check.*
+      - lib/agent/browser.ts
+      - lib/agent/browser-agent.ts
+      - .github/workflows/browser-isolation.yml
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the server image
+        run: docker build -t guides-app .
+      - name: Check the browser's isolation
+        run: docker run --rm --entrypoint sh guides-app scripts/browser-isolation-check.sh

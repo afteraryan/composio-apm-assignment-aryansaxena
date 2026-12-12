@@ -1,0 +1,269 @@
+/* The run page's two panes (Aryan, 12 December 2026): the run column beside the guide being built.
+   The run column keeps the run page's own styles (.rp); the guide pane keeps the guide page's. */
+html main.wrap:has(.rl) { display: block; max-width: none; margin-left: 0; margin-right: 0; padding: 16px 28px 48px; }
+/* The page runs from edge to edge, so the top bar does too: the brand at the left edge, the links at the right. */
+html:has(.rl) .site-header .wrap { max-width: none; margin-left: 0; margin-right: 0; padding-left: 28px; padding-right: 28px; }
+.rl {
+  --done: #7fc495; --warn: #dfb35f; --fail: #e8806f; --run: #e8955c; --tested: #7fc495;
+  --rp-surface: #151515; --rp-surface-2: #1c1c1c; --rp-line: rgba(255,255,255,.07); --rp-line-2: rgba(255,255,255,.12); --rp-line-3: rgba(255,255,255,.18);
+  --r-out: 8px; --r-in: 6px; --r-chip: 4px; --ease: cubic-bezier(.2, .7, .2, 1);
+  display: flex; align-items: flex-start;
+}
+
+/* ---------- Run column ---------- */
+/* The run panel: fixed to the window's left edge, full height below the site header, always (Aryan, 12 December 2026).
+   Open it is 380px wide; closed it narrows to a 56px rail; expanded it takes the width. The width animates, the run
+   content and the rail cross-fade, and the guide's margin follows in the same time. */
+.rl-side { position: fixed; left: 0; top: var(--rl-rail-top, 52px); bottom: 0; z-index: 20; width: 380px; display: flex; background: var(--surface); border-right: 1px solid var(--line-2); overflow: hidden; transition: width .3s var(--ease); }
+.rl-closed .rl-side { width: 56px; }
+.rl-full .rl-side { width: 100%; border-right: 0; }
+.rl-run { width: 380px; min-width: 380px; height: 100%; flex: none; display: flex; flex-direction: column; overflow: hidden; transition: opacity .2s var(--ease); }
+.rl-full .rl-run { width: 100%; min-width: 0; }
+.rl-closed .rl-run { opacity: 0; pointer-events: none; }
+.rl-guide { margin-left: 380px; transition: margin-left .3s var(--ease); }
+.rl-closed .rl-guide { margin-left: 56px; }
+.rl-run-head { padding: 12px 14px 10px; border-bottom: 1px solid var(--line); }
+.rl-run-title { display: flex; align-items: center; gap: 8px; }
+.rl-run-name { font-size: 15px; color: var(--t1); }
+.rl-run-btns { margin-left: auto; display: flex; gap: 4px; }
+.rl-btn { height: 30px; min-width: 30px; padding: 0 8px; display: inline-grid; place-items: center; border: 1px solid var(--line-2); border-radius: var(--r-in); background: transparent; color: var(--t2); font: inherit; font-size: 12.5px; cursor: pointer; transition: color .15s, border-color .15s; }
+.rl-btn:hover { color: var(--t1); border-color: var(--t3); }
+.rl-ic { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.rl-timer { font-size: 12.5px; padding: 2px 7px; }
+.rl-phase-line { margin-top: 8px; font-size: 13px; color: var(--warn); }
+.rl-run-body.rp { flex: 1; min-height: 0; overflow: auto; max-width: none; margin: 0; padding: 12px; font-size: 14px; }
+@media (min-width: 900px) { .rl:not(.rl-full) .rl-run-body .rp-phases { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; row-gap: 10px; } }
+.rl-handle { display: none; }
+/* Agent rows in the narrow column: the run page's phone layout (name, time and arrow, then the phrase below). */
+.rl:not(.rl-full) .rl-run-body .rp-dh { flex-wrap: wrap; height: auto; min-height: 40px; padding: 8px 12px !important; row-gap: 0; }
+.rl:not(.rl-full) .rl-run-body .rp-drawer.is-wait .rp-dh { height: auto; min-height: 32px; padding: 6px 12px !important; }
+.rl:not(.rl-full) .rl-run-body .rp-tag .who.has-short { display: none; }
+.rl:not(.rl-full) .rl-run-body .rp-tag .who-short { display: inline; }
+.rl:not(.rl-full) .rl-run-body .rp-tm { order: 2; margin-left: auto; }
+.rl:not(.rl-full) .rl-run-body .rp-chev { order: 3; }
+.rl:not(.rl-full) .rl-run-body .rp-phr { order: 4; flex-basis: 100%; margin-top: 5px; }
+.rl:not(.rl-full) .rl-run-body .rp-cnt { order: 5; flex-basis: 100%; }
+.rl:not(.rl-full) .rl-run-body .rp-rows { margin: 0 6px 10px; }
+.rp .rl-walk-open { display: inline-flex; align-items: center; gap: 7px; margin: 2px 0 10px; padding: 6px 10px; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); font-size: 13px; color: var(--t1); }
+.rp .rl-walk-open:hover { border-color: var(--rp-line-3); }
+
+/* Collapsed: a narrow bar with the robot. Expanded: the run takes the width and the guide waits. */
+/* The collapsed run: a rail fixed to the window's left edge, full height below the site header (Aryan, 12 December
+   2026). The sidebar icon to open it sits at the top, then the robot and RUN, centred on one axis. */
+.rl-rail { position: absolute; left: 0; top: 0; bottom: 0; z-index: 1; width: 56px; margin: 0; padding: 12px 0; display: flex; flex-direction: column; align-items: center; gap: 12px; border: 0; border-radius: 0; background: var(--surface); color: var(--t2); font-family: var(--mono); font-size: 10px; letter-spacing: .14em; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .2s var(--ease); }
+.rl-closed .rl-rail { opacity: 1; pointer-events: auto; transition-delay: .1s; }
+.rl-rail-open { display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--r-in); color: var(--t2); }
+.rl-rail:hover .rl-rail-open { background: rgba(255,255,255,.06); color: var(--t1); }
+/* The robot's drawing has its tool on the right, so its body sits left of the box's centre: shift it to centre the body. */
+.rl-rail .lv-bot { transform: translateX(5px); }
+.rl-rail-label { padding-left: .14em; }
+.rl-ic-side { width: 16px; height: 16px; }
+.rl-rail:hover { color: var(--t1); }
+.rl-full .rl-guide { display: none; }
+.rl-full .rl-run-body.rp { padding: 16px max(16px, calc(50% - 380px)); }
+
+/* ---------- Guide pane ---------- */
+.rl-guide { flex: 1; min-width: 0; }
+.rl-guide .guide-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); column-gap: 28px; align-items: start; margin-top: 16px; }
+html main.wrap:has(.rl) .rl-guide .guide-rail { position: sticky; top: 12px; width: auto; grid-column: auto; grid-row: auto; margin: 0; }
+html main.wrap:has(.rl) .rl-guide .guide-main { grid-column: auto; grid-row: auto; margin-top: 0; min-width: 0; }
+.rl-guide .guide-side { position: static; max-height: none; }
+@media (max-width: 1279px) {
+  .rl:not(.rl-closed) .rl-guide .guide-layout { display: block; }
+  .rl:not(.rl-closed) .rl-guide .guide-rail { position: static; margin-bottom: 20px; }
+}
+.lv-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.lv-head h1 { flex: 1; min-width: 220px; }
+.lv-logo { width: 48px; height: 48px; flex: none; border-radius: var(--r-out); overflow: hidden; background: rgba(255,255,255,.06); }
+.lv-logo.has { background: #dcdcdc; padding: 8px; animation: lv-in .3s var(--ease) both; }
+.lv-logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.lv-head-actions { display: flex; align-items: center; gap: 8px; }
+
+/* A section: a placeholder with its agent until written, then the guide's own text. */
+.lv-sec { position: relative; animation: lv-in .32s var(--ease) both; }
+.lv-sec.is-empty { margin: 28px 0 0; padding: 14px 16px 12px; border: 1px dashed var(--line-2); border-radius: var(--r-out); }
+.lv-sec.is-empty .lv-h2 { margin: 0 0 2px; padding: 0; border: 0; font-size: 19px; color: var(--t2); }
+.lv-sec.is-checked:not(.is-empty):not(.flashed) { animation: lv-glow 1.8s var(--ease); border-radius: var(--r-out); }
+.lv-sec.flashed { animation: none; }
+.lv-mark { flex: none; font-family: var(--mono); font-size: 10.5px; letter-spacing: .04em; padding: 2px 7px; border-radius: var(--r-chip); border: 1px solid rgba(223,179,95,.45); color: var(--warn); background: var(--bg); animation: lv-pop .3s var(--ease) both; }
+.lv-mark.flash { color: var(--done); border-color: rgba(127,196,149,.5); animation: lv-flash 2.4s var(--ease) forwards; }
+/* The header row's right side: the agent at work, then the mark. */
+.lv-head-r { position: absolute; right: 0; top: 20px; z-index: 2; display: flex; align-items: center; justify-content: flex-end; gap: 10px; max-width: 60%; }
+.lv-sec.has-r > .lv-head-r + h2 { padding-right: min(46%, 430px); }
+.lv-sec-h { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+/* Steps written so far, before the check: rows in the guide's look that do not open yet. */
+.lv-draft-step > summary { cursor: default; }
+.lv-draft-step > summary:hover { background: none; }
+.lv-draft-step > summary:hover .step-title { text-decoration: none; }
+.lv-draft-step > summary:hover .step-chev { background: var(--t3); }
+.lv-sec-h .lv-head-r { position: static; max-width: 64%; }
+.lv-line { display: inline-flex; align-items: center; gap: 7px; min-width: 0; font-family: var(--mono); font-size: 11.5px; color: var(--warn); animation: lv-pop .3s var(--ease) both; }
+.lv-line-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lv-line.idle { color: var(--t3); }
+.lv-skel i { display: block; height: 8px; margin-top: 10px; border-radius: 4px; background: linear-gradient(90deg, rgba(255,255,255,.05) 35%, rgba(255,255,255,.1) 50%, rgba(255,255,255,.05) 65%); background-size: 300% 100%; animation: rp-skel 1.6s ease-in-out infinite; }
+.lv-skel i:nth-child(2) { width: 86%; }
+.lv-skel i:nth-child(3) { width: 58%; }
+.lv-rail .lv-bar { display: block; height: 8px; width: 80%; margin-top: 8px; border-radius: 4px; background: linear-gradient(90deg, rgba(255,255,255,.05) 35%, rgba(255,255,255,.11) 50%, rgba(255,255,255,.05) 65%); background-size: 300% 100%; animation: rp-skel 1.6s ease-in-out infinite; }
+.lv-rail .lv-bar.short { width: 50%; }
+.lv-rail .side-label { margin-bottom: 2px; }
+.lv-rail-note { font-size: 12px; color: var(--t3); }
+
+/* The agent robot outside the drawers. */
+.lv-bot { display: inline-flex; flex: none; }
+.lv-bot .rp-bot { width: 32px; height: 20px; }
+.lv-bot.small .rp-bot { width: 24px; height: 15px; }
+.lv-bot.is-wait .rp-bot { fill: var(--t3); opacity: .7; }
+.lv-bot.is-live .rp-bot[data-tool="globe"] .t-globe,
+.lv-bot.is-live .rp-bot[data-tool="search"] .t-search,
+.lv-bot.is-live .rp-bot[data-tool="pencil"] .t-pencil,
+.lv-bot.is-live .rp-bot[data-tool="check"] .t-check,
+.lv-bot.is-done .rp-bot .t-done { display: inline; }
+
+/* ---------- Walkthrough view ---------- */
+/* A card over the page: the guide stays visible, dimmed, behind it. */
+.rl-walk { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 28px; background: rgba(0,0,0,.55); backdrop-filter: blur(2px); animation: lv-fade .2s var(--ease) both; }
+.rl-walk-card { width: min(1180px, 100%); height: min(86vh, 920px); display: flex; flex-direction: column; background: #121212; border: 1px solid var(--line-2); border-radius: 12px; box-shadow: 0 24px 64px rgba(0,0,0,.6); overflow: hidden; animation: lv-card .26s var(--ease) both; }
+.rl-walk-head { display: flex; align-items: center; gap: 10px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+.rl-walk-title { font-size: 15px; color: var(--t1); }
+.rl-close { margin-left: auto; }
+.rl-close .rl-ic { width: 16px; height: 16px; }
+.rl-walk-body { flex: 1; min-height: 0; display: grid; grid-template-columns: 280px minmax(0, 1fr); }
+.rl-walk-list { border-right: 1px solid var(--line); padding: 12px; display: flex; flex-direction: column; gap: 8px; overflow: auto; }
+.rl-walk-m { display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-in); background: transparent; color: var(--t1); font: inherit; font-size: 13.5px; cursor: pointer; }
+.rl-walk-m.on { border-color: var(--t3); background: var(--surface); }
+.rl-walk-mh { display: flex; align-items: center; gap: 8px; }
+.rl-walk-st { padding-left: 32px; font-size: 12px; color: var(--t3); }
+.rl-walk-st.is-worked { color: var(--done); }
+.rl-walk-st.is-blocked { color: var(--warn); }
+.rl-walk-st.is-failed { color: var(--fail); }
+.rl-walk-main.rp { max-width: none; margin: 0; padding: 16px 20px 40px; overflow: auto; }
+
+.rl-fixed.rp { max-width: none; margin: 0; }
+
+@keyframes lv-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes lv-card { from { opacity: 0; transform: translateY(10px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes lv-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes lv-pop { from { opacity: 0; transform: translateY(3px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes lv-flash { 0% { opacity: 0; transform: scale(.7); } 12% { opacity: 1; transform: scale(1.12); } 22% { transform: scale(1); } 72% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes lv-glow { 0% { box-shadow: 0 0 0 0 rgba(127,196,149,0); } 25% { box-shadow: 0 0 0 4px rgba(127,196,149,.28); } 100% { box-shadow: 0 0 0 0 rgba(127,196,149,0); } }
+
+/* ---------- Narrow screens: the guide fills the screen, the run is a drawer at the bottom ---------- */
+@media (max-width: 899px) {
+  html main.wrap:has(.rl) { padding-bottom: 110px; }
+  .rl { display: block; }
+  .rl-rail { display: none; }
+  .rl-side { position: static; width: auto; border: 0; background: none; overflow: visible; transition: none; }
+  .rl-guide { margin-left: 0; transition: none; }
+  .rl-run { min-width: 0; background: var(--surface); border: 1px solid var(--line-2); }
+  .rl-closed .rl-run { display: flex; opacity: 1; pointer-events: auto; }
+  .rl-full .rl-guide { display: block; }
+  .rl-run, .rl-full .rl-run { position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 40; width: auto; height: 84px; margin: 0; border-radius: 16px 16px 0 0; border-bottom: 0; box-shadow: 0 -10px 28px rgba(0,0,0,.55); transition: height .32s var(--ease); }
+  .rl-d1 .rl-run { height: 52vh; }
+  .rl-d2 .rl-run { height: 88vh; }
+  .rl-run-head { padding: 0; }
+  .rl-run-title, .rl-phase-line { display: none; }
+  .rl-handle { display: block; width: 100%; padding: 8px 14px 12px; border: 0; background: none; color: var(--t1); font: inherit; cursor: pointer; }
+  .rl-grip { display: block; width: 44px; height: 4px; margin: 0 auto 10px; border-radius: 2px; background: var(--t3); }
+  .rl-handle-row { display: flex; align-items: center; gap: 10px; font-size: 13.5px; }
+  .rl-phase { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
+  .rl-drawer-ic { width: 18px; height: 18px; color: var(--t2); }
+  .rl-d0 .rl-run-body { display: none; }
+  .rl-guide .guide-layout { display: block; }
+  html main.wrap:has(.rl) .rl-guide .guide-rail { position: static; margin-bottom: 20px; }
+  .lv-head-r { position: static; max-width: none; margin-top: 8px; justify-content: flex-start; flex-wrap: wrap; }
+  .lv-sec.has-r > .lv-head-r + h2 { padding-right: 0; }
+  .lv-sec-h { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .rl-walk { padding: 10px; }
+  .rl-walk-card { height: 92vh; }
+  .rl-walk-body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .rl-walk-list { flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+  .rl-walk-m { flex: none; }
+  .rl-walk-st { padding-left: 0; }
+}
+
+/* ---------- Development replay controls ---------- */
+.dev-replay { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 12px; padding: 8px 10px; border: 1px dashed #6b5a33; border-radius: 8px; font-size: 12px; }
+.dev-replay a { padding: 3px 8px; border: 1px solid var(--line-2); border-radius: 5px; color: var(--t2); text-decoration: none; }
+.dev-replay a.on { background: var(--t1); color: var(--bg); }
+.dev-replay-t { color: #dfb35f; margin-right: 6px; font-family: var(--mono); }
+.dev-replay-sp { margin-left: auto; display: flex; gap: 6px; }
+@media (prefers-reduced-motion: reduce) { .lv-sec, .lv-mark, .lv-line, .rl-walk, .rl-rail, .lv-logo.has, .rl .rp-toast-tick, .rl .rp-toast-tick path, .rl .rp-toast-text, .rl .rp-toast-agent { animation: none !important; } .lv-mark.flash { opacity: 0; } .rl-run, .rl-side, .rl-guide, .rl-rail { transition: none; } }
+.rl-walk-main .wk-body { max-width: 940px; margin: 0 auto; }
+.rl-walk-main video { max-height: 58vh; }
+
+/* The notes: the company logo as a square tile from the top padding to the bottom padding, then the title and, under
+   it, the walkthrough agent with one line. Only the X reacts to the pointer. */
+.rl .rp-toast { align-items: stretch; gap: 6px; padding: 10px 8px 10px 10px; max-width: 400px; }
+.rl .rp-toast-main { display: flex; align-items: center; gap: 12px; padding: 0 !important; min-height: 0; cursor: default; }
+.rl .rp-toast-main:hover { background: none; }
+.rp-toast-mark { position: relative; flex: none; width: 40px; height: 40px; }
+.has-note .rp-toast-mark { width: 58px; height: 58px; }
+.has-note .rp-toast-words { min-height: 58px; }
+.rl .rp-toast-logo { width: 100%; height: 100%; padding: 18%; border-radius: var(--r-in); object-fit: contain; }
+.rl .rp-toast-initial { display: grid; place-items: center; padding: 0; font-size: 18px; }
+.rl .rp-toast-tick { position: absolute; right: -5px; bottom: -5px; width: 16px; height: 16px; padding: 2px; border-radius: 50%; background: var(--tested); stroke: #0e0e0e; stroke-width: 2.4; }
+.rp-toast-words { display: flex; flex-direction: column; justify-content: center; gap: 5px; min-width: 0; }
+.rl .rp-toast-text { font-size: 14.5px; white-space: nowrap; }
+.rp-toast-agent { display: flex; align-items: center; gap: 8px; }
+.rp-toast-agent .lv-bot .rp-bot { width: 28px; height: 17px; }
+.rp-toast-note { font-size: 12.5px; color: var(--t2); line-height: 1.45; white-space: normal; }
+.rl .rp-toast-x { width: 30px; height: 30px; align-self: flex-start; }
+/* The note comes in, then the tick pops onto the logo and draws itself; the title fades in, then the agent line. */
+.rl .rp-toast-tick { animation: lv-tick-pop .32s var(--ease) .2s both; }
+.rl .rp-toast-tick path { animation-delay: .4s; }
+.rl .rp-toast-text { animation: lv-toast-fade .26s var(--ease) .06s both; }
+.rl .rp-toast-agent { animation: lv-toast-fade .3s var(--ease) .3s both; }
+@keyframes lv-tick-pop { 0% { opacity: 0; transform: scale(.3); } 65% { opacity: 1; transform: scale(1.15); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes lv-toast-fade { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+
+/* The walkthrough view's method list: one square per method, coloured by its state. */
+.rl-sq { flex: none; width: 9px; height: 9px; border-radius: 2px; background: var(--t3); }
+.rl-sq.is-working { background: var(--done); animation: wk-blink 1.4s ease-in-out infinite; }
+.rl-sq.is-waiting { background: transparent; border: 1.5px solid var(--t3); }
+.rl-sq.is-worked { background: var(--done); }
+.rl-sq.is-blocked { background: var(--warn); }
+.rl-sq.is-failed { background: var(--fail); }
+.rl-walk-st { padding-left: 17px; }
+/* Method headers in the narrow column: the name keeps its line, the status chip goes under it. */
+.rl:not(.rl-full) .rl-run-body .wk-mh { flex-wrap: wrap; row-gap: 6px; }
+.rl:not(.rl-full) .rl-run-body .wk-mh .status-chip { order: 5; flex-basis: 100%; margin-left: 0; }
+.rl:not(.rl-full) .rl-run-body .wk-mh .wk-expand { margin-left: auto; }
+
+/* Each method's expand icon opens it in the walkthrough view. */
+.rp .wk-expand { flex: none; width: 26px; height: 26px; margin-left: 8px; display: inline-grid; place-items: center; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); color: var(--t3); }
+.rp .wk-expand:hover { color: var(--t1); border-color: var(--rp-line-3); }
+.wk-expand svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.rl:not(.rl-full) .rl-run-body .wk-mh .wk-expand { margin-left: auto; }
+/* No coloured edge on the notes (Aryan, 12 December 2026): one plain border all round. */
+.rl .rp-toast { border: 1px solid var(--rp-line-3); border-left: 1px solid var(--rp-line-3); }
+/* The final note on its own: a larger tile and title, so it reads as the end of the run. */
+.rl .rp-toast-main:not(.has-note) .rp-toast-mark { width: 52px; height: 52px; }
+.rl .rp-toast-main:not(.has-note) .rp-toast-text { font-size: 16px; }
+.rl .rp-toast:has(.rp-toast-main:not(.has-note)) { padding: 14px 10px 14px 14px; min-width: 260px; }
+
+/* The run's Composio card in the guide pane, before the checked guide: lined up with the sections, with the same gap. */
+.rl-guide .rl-composio.rp { max-width: none; margin: 28px 0 0; }
+
+/* The run column's header: the time left beside the clock, or the reconnecting chip in its place. The row wraps rather
+   than squeezing the buttons when the column is narrow. */
+.rl-run-title { flex-wrap: wrap; row-gap: 6px; }
+.rl-left { font-size: 11px; }
+.rl-left:empty { display: none; }
+.rl-title-note { flex-basis: 100%; padding-left: 40px; }
+.rl-reconnect { display: inline-block; padding: 2px 7px; border: 1px solid rgba(223,179,95,.45); border-radius: var(--r-chip); }
+.rl-phase .rl-reconnect { max-width: 100%; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; }
+
+/* Leave and come back: one line, the page link to copy, and the opt-in notification. */
+.rl-away { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); }
+.rl-away p { margin: 0; font-size: 13px; line-height: 1.45; color: var(--t2); }
+.rl-away-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 8px; }
+.rl-text-btn { padding: 0; border: 0; background: none; color: var(--t2); font: inherit; font-size: 12.5px; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--t3); cursor: pointer; }
+.rl-text-btn:hover { color: var(--t1); }
+.rl-notify-on { font-size: 12.5px; color: var(--t3); }
+
+/* While the run waits for a free slot: a plain notice at the top of the guide. */
+.lv-queue { margin: 16px 0 0; padding: 10px 14px; border: 1px solid var(--line-2); border-radius: var(--r-out); font-size: 14px; color: var(--t2); }
+
+/* Nothing is at work (the run waits, or it stopped): placeholders stand still. */
+.lv-still .lv-skel i, .lv-still .lv-bar { animation: none; background: rgba(255,255,255,.06); }
+.lv-sec.is-stopped .lv-h2 { color: var(--t3); }

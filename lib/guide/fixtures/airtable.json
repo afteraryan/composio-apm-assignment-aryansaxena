@@ -1,0 +1,2030 @@
+{
+  "schemaVersion": 1,
+  "slug": "airtable",
+  "input": "Airtabel",
+  "status": "complete",
+  "incompleteReason": null,
+  "outcome": "guide",
+  "answerWeak": {
+    "paidPlanRequired": "Claim 32 says OAuth integrations are on all plan types, but no claim explicitly addresses developer fees or per-connection charges."
+  },
+  "generatedAt": "2026-12-07T15:24:13.658Z",
+  "runId": "airtable-mxdf5o36",
+  "provider": {
+    "name": "Airtable",
+    "website": "https://airtable.com",
+    "developerDocsUrl": "https://airtable.com/developers/web/guides/oauth-integrations",
+    "developerConsoleUrl": "https://airtable.com/create/oauth"
+  },
+  "summary": "Airtable is easy. You register an OAuth integration yourself at airtable.com/create/oauth and it works with your own account right away. Outside users can authorize it as soon as you add a privacy policy URL, terms of service URL and support email, with no Airtable review step. The main thing that can block a first real customer is an Enterprise account that has blocked third-party OAuth integrations until its admin allowlists your Client ID.",
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 authorization code flow with PKCE. PKCE is required: code_challenge_method must be S256. The client secret is optional, but you should generate one for server-side token requests and send it with HTTP Basic auth. Access tokens last 60 minutes. Refresh tokens last 60 days and rotate: each refresh invalidates the old access and refresh tokens. Reusing an old refresh token can get the grant revoked. Each user can authorize the same integration at most 20 times. Token requests cannot be made from the browser (no CORS). Airtable publishes OAuth server metadata that lists a dynamic client registration endpoint.",
+    "claim": {
+      "text": "Airtable OAuth integrations let users grant your app access to the Airtable API on their behalf through the OAuth grant flow.",
+      "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+      "quote": "OAuth integrations allow you to register with Airtable so that users may grant you the ability to access Airtable's API on their behalf via the OAuth grant flow.",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "label": "source_cited",
+        "reason": "quote_not_found",
+        "checkedAt": "2026-12-07T15:23:48.631Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The page was readable, but the quote was not found on it word for word."
+      },
+      "check": null
+    },
+    "endpointClaims": [
+      {
+        "text": "Airtable publishes OAuth server metadata at /.well-known/oauth-authorization-server (HTTP 200). It lists a registration_endpoint at https://airtable.com/oauth2/v1/register, code_challenge_methods_supported S256, and token endpoint auth methods client_secret_basic and none.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": "https://airtable.com/.well-known/oauth-authorization-server",
+        "id": "c2",
+        "evidence": {
+          "label": "endpoint_checked",
+          "reason": "endpoint_response",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": null,
+          "endpoint": {
+            "url": "https://airtable.com/.well-known/oauth-authorization-server",
+            "status": 200,
+            "contentType": "application/json; charset=utf-8",
+            "bodyExcerpt": "{\"issuer\":\"https://airtable.com/oauth2/v1\",\"registration_endpoint\":\"https://airtable.com/oauth2/v1/register\",\"authorization_endpoint\":\"https://airtable.com/oauth2/v1/authorize\",\"token_endpoint\":\"https://airtable.com/oauth2/v1/token\",\"jwks_uri\":\"https://airtable.com/oauth2/v1/jwks\",\"response_types_supported\":[\"code\"],\"scopes_supported\":[\"data.records:read\",\"data.records:write\",\"schema.bases:read\",\"schema.bases:write\",\"data.recordComments:read\",\"data.recordComments:write\",\"workspacesAndBases:read\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"none\"],\"code_challenge_methods_sup",
+            "error": null,
+            "checkedAt": "2026-12-07T15:22:45.833Z"
+          },
+          "note": "GET returned HTTP 200."
+        },
+        "check": null
+      }
+    ]
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "Developers register new integrations themselves in the OAuth integrations panel at /create/oauth.",
+        "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+        "quote": "From here you can\nregister new integrations, and see a summary of previously created integrations and their possible scopes.",
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...erence](https://airtable.com/developers/web/api/oauth-reference). ## Registering a new integration You can access the OAuth integrations panel at [/create/oauth](https://airtable.com/create/oauth). From here you can register new integrations, and see a summary of previously created integrations and their possible scopes. Click the ‘Register new OAuth integration’ button to create a new OAuth integration. Give your integration a unique name and register a valid redirect URL and click ‘Register integration’. You will...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage says the OAuth integrations panel at /create/oauth lets you register new integrations.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T15:23:48.710Z"
+        }
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "yes",
+      "claim": {
+        "text": "The Privacy policy URL and Terms of service URL must be provided before sharing the OAuth integration with other users.",
+        "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+        "quote": "the Privacy policy URL and Terms of service URL must be provided before sharing your\nOAuth integration with other users",
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...the various properties of your integration. When you are satisfied with your changes, you can click the “Save changes” button at the bottom of the page. Most properties are optional, but note that the Privacy policy URL and Terms of service URL must be provided before sharing your OAuth integration with other users - if you have not provided them, other users will not be able to authorize your integration. All of these fields will be visible to users when they authorize your integration. | Property...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "The passage says the privacy and terms URLs must be provided before sharing with other users, but it does not say the owner can authorize right away.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        },
+        "originalText": "Privacy policy and terms of service URLs are only needed before sharing with other users, so the developer's own account can authorize right away.",
+        "correctionReason": "The passage says the privacy and terms URLs must be provided before sharing with other users, but it does not say the owner can authorize right away.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "text": "The privacy and terms URLs are only needed before sharing with other users.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c4s1",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-07T18:21:17.836Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "text": "The developer's own account can authorize right away.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c4s2",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-07T18:21:17.836Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "no",
+      "claim": {
+        "text": "No install cap or review step is documented. Adding a support email, privacy policy and terms of service is the step that enables other users. The only documented per-user limit is 20 authorizations per user per integration, which is not tied to review.",
+        "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+        "quote": "add a support email, privacy policy, and terms of service to your\nintegration (via the management page at /create/oauth). This will enable\nother users to authorize your integration.",
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "label": "source_cited",
+          "reason": "quote_not_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The page was readable, but the quote was not found on it word for word."
+        },
+        "check": null
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "no",
+      "claim": {
+        "text": "Other users can authorize the integration once the support email, privacy policy and terms of service are added. The docs describe no Airtable review step.",
+        "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+        "quote": "After your integration has been built, the last step is to add a support email, privacy policy, and terms of service to your\nintegration",
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...r, do not rely > on tokens having a particular length or format. Changes to the token format (for newly created tokens) are not > considered to be breaking changes. ## Distributing your integration After your integration has been built, the last step is to add a support email, privacy policy, and terms of service to your integration (via the management page at [/create/oauth](https://airtable.com/create/oauth)). This will enable other users to authorize your integration.",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage says adding support email, privacy policy and terms enables other users to authorize, and describes no review step.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T15:23:48.710Z"
+        }
+      }
+    },
+    "optionalListingReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "Airtable's Developer Terms say Airtable may review an integration, including whether it suits the Airtable Marketplace. No separate Marketplace listing process for OAuth integrations was found.",
+        "sourceUrl": "https://www.airtable.com/developer-policy",
+        "quote": "whether it can be made available for Users to install, and, where applicable, is appropriate for the Airtable Marketplace",
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...er agreement, such as a Master Subscription Agreement, that governs your use of Airtable. Applicable Terms We may review any Integration to determine whether it complies with these Developer Terms, whether it can be made available for Users to install, and, where applicable, is appropriate for the Airtable Marketplace , and we may deny you or any User access to the Platform, or to any or all of our APIs, in our sole discretion. At a high level, in addition to the other standards and requirements outlined in these...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The Developer Terms say Airtable may review integrations, including whether they are appropriate for the Airtable Marketplace; the passage does not mention a separate Marketplace listing process, which is consistent with the claim.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T15:23:48.710Z"
+        }
+      }
+    },
+    "securityAssessment": {
+      "answer": "no",
+      "claim": {
+        "text": "The OAuth integration docs list no security assessment or questionnaire. Sharing only requires a privacy policy URL, terms of service URL and support email.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_source",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null
+        },
+        "check": null
+      }
+    },
+    "paidAudit": {
+      "answer": "no",
+      "claim": {
+        "text": "No paid third-party audit is mentioned in Airtable's OAuth integration docs.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_source",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null
+        },
+        "check": null
+      }
+    },
+    "businessVerification": {
+      "answer": "no",
+      "claim": {
+        "text": "Access to certain APIs may require review and approval, which Airtable may grant in its sole discretion. Developers may be required to provide additional information about their organization and integration.",
+        "sourceUrl": "https://www.airtable.com/developer-policy",
+        "quote": "Access to certain APIs may require review and approval, which we may grant in our sole discretion.",
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...take any action we deem necessary if we believe an Integration violates these Developer Terms or compromises the intent of these Developer Terms, including removing an Integration from the Platform. Access to certain APIs may require review and approval, which we may grant in our sole discretion. In order to be granted access, you may be required to provide additional information about your Organization and your Integration. Violations of these Developer Terms may result in an Integration’s r...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "The passage says certain APIs may require review and that organization info may be requested, but says nothing about business verification or standard scopes.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        },
+        "originalText": "No business verification is needed for standard OAuth scopes. The Developer Terms do say access to certain APIs may require review and that information about your organization may be requested.",
+        "correctionReason": "The passage says certain APIs may require review and that organization info may be requested, but says nothing about business verification or standard scopes.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "text": "No business verification is needed for standard OAuth scopes.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c10s1",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-07T18:21:17.836Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "text": "No business verification is needed for standard OAuth scopes. The Developer Terms do say access to certain APIs may require review and that information about your organization may be requested.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c10s2",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-07T18:21:17.836Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "yes",
+      "claim": {
+        "text": "A privacy policy URL is required before other users can authorize the integration.",
+        "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+        "quote": "if you have not provided them, other users will not be able to authorize your integration.",
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...utton at the bottom of the page. Most properties are optional, but note that the Privacy policy URL and Terms of service URL must be provided before sharing your OAuth integration with other users - if you have not provided them, other users will not be able to authorize your integration. All of these fields will be visible to users when they authorize your integration. | Property | Description...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage says the privacy policy and terms URLs must be provided before other users can authorize the integration.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T15:23:48.710Z"
+        }
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "No demo video is required. There is no review submission for OAuth integrations in the docs.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_source",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null
+        },
+        "check": null
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "no",
+      "claim": {
+        "text": "An enterprise account may prevent its users from authorizing all third-party (OAuth) integrations. An admin can allow specific integrations using the integration's Client ID.",
+        "sourceUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+        "quote": "An enterprise account may prevent its users from authorizing all third-party (OAuth) integrations",
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...y from the browser. ## Enterprise restrictions Enterprise's users may be affected by additional restrictions: - An enterprise account may prevent its bases and workspaces from being selected - An enterprise account may prevent its users from authorizing all third-party (OAuth) integrations An admin can allow specific integrations using the integration's Client ID",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "The passage says enterprises may stop users from authorizing third-party integrations and admins can allow specific Client IDs, but it never says ordinary users self-authorize or that an admin 'must' allowlist.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        },
+        "originalText": "Ordinary users authorize the integration themselves. Enterprise accounts may block all third-party OAuth integrations, and then an admin must allowlist the integration's Client ID.",
+        "correctionReason": "The passage says enterprises may stop users from authorizing third-party integrations and admins can allow specific Client IDs, but it never says ordinary users self-authorize or that an admin 'must' allowlist.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "text": "Ordinary users authorize the integration themselves.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c13s1",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-07T18:21:17.837Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "text": "An admin must allowlist the integration's Client ID (the quote says an admin can, not must).",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c13s2",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-07T18:21:17.837Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "Registration is self-serve at /create/oauth. No partner programme or sales contact is mentioned for OAuth integrations.",
+        "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+        "quote": "Click the ‘Register new OAuth integration’ button to create a new OAuth integration.",
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...integrations panel at [/create/oauth](https://airtable.com/create/oauth). From here you can register new integrations, and see a summary of previously created integrations and their possible scopes. Click the ‘Register new OAuth integration’ button to create a new OAuth integration. Give your integration a unique name and register a valid redirect URL and click ‘Register integration’. You will be able to change these later. For more details on how we validate the redirect URL,...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage describes self-serve registration via the /create/oauth panel and mentions no partner programme or sales contact.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T15:23:48.710Z"
+        }
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "The basic scopes, including data.records:read, data.records:write, and data.recordComments:read, are available to all users.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "The following scopes are available to all users:",
+        "endpointUrl": null,
+        "id": "c15",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...ser has Creator permissions (required to customize fields). For more information on how tokens work, refer to the [Authentication](/developers/web/api/authentication.md) reference. ## Basic scopes The following scopes are available to all users: ### `data.records:read` See the data in records - [List records](/developers/web/api/list-records.md) - [Get record](/developers/web/api/get-record.md) ### `data.records:write` Create, edit, and...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "The passage confirms basic data scopes are available to all users, but says nothing about third-party OAuth being available on all plan types.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        },
+        "originalText": "The basic data and schema scopes are available to all users. Third-party OAuth integrations are available on all plan types.",
+        "correctionReason": "The passage confirms basic data scopes are available to all users, but says nothing about third-party OAuth being available on all plan types.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "text": "The schema scopes are available to all users.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c15s1",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-07T18:21:17.837Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "text": "Third-party OAuth integrations are available on all plan types.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c15s2",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-07T18:21:17.837Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "You, the developer, with your own Airtable account.",
+      "entryRequirements": [
+        "An Airtable account",
+        "A registered integration with a name, redirect URL and at least one scope"
+      ],
+      "claims": [
+        {
+          "text": "To register, you give the integration a unique name and a valid redirect URL.",
+          "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+          "quote": "Give your integration a unique name and register a valid redirect URL and click ‘Register integration’.",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...u can register new integrations, and see a summary of previously created integrations and their possible scopes. Click the ‘Register new OAuth integration’ button to create a new OAuth integration. Give your integration a unique name and register a valid redirect URL and click ‘Register integration’. You will be able to change these later. For more details on how we validate the redirect URL, see its section in the [OAuth reference](https://airtable.com/developers/web/api/oauth-reference). ### O...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says to give the integration a unique name and register a valid redirect URL.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T18:20:40.344Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "There is no separate beta stage. Once the sharing fields are set, any Airtable user can connect.",
+      "entryRequirements": [
+        "Same as launch: privacy policy URL, terms of service URL, support email"
+      ],
+      "claims": [
+        {
+          "text": "Airtable documents no limited-user or beta tier for OAuth integrations. Sharing is enabled by filling in the required fields. This is an inference from the docs.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null
+          },
+          "check": null
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Any Airtable user. Enterprise users may be blocked until their admin allowlists your Client ID.",
+      "entryRequirements": [
+        "Terms of Service URL",
+        "Support Email",
+        "Privacy Policy URL"
+      ],
+      "claims": [
+        {
+          "text": "To use the integration outside development, you must set a Terms of Service URL, Support Email and Privacy Policy URL.",
+          "sourceUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+          "quote": "In order to use an integration outside of development your integration you will need to set a valid Terms of Service URL,\nSupport Email, and Privacy Policy URL",
+          "endpointUrl": null,
+          "id": "c18",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...manage the registered `redirect_uri` and `scopes` for your integration by clicking your integration's name in the integration management page at [/create/oauth](/../../create/oauth). **Important:** In order to use an integration outside of development your integration you will need to set a valid Terms of Service URL, Support Email, and Privacy Policy URL in the integration management page at [/create/oauth](/../../create/oauth). | Parameter | Value...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says an integration used outside of development needs a valid Terms of Service URL, Support Email, and Privacy Policy URL.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T15:23:48.710Z"
+          }
+        },
+        {
+          "text": "An enterprise admin can allow specific integrations by their Client ID.",
+          "sourceUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+          "quote": "An admin can allow specific integrations using the integration's Client ID",
+          "endpointUrl": null,
+          "id": "c19",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...estrictions: - An enterprise account may prevent its bases and workspaces from being selected - An enterprise account may prevent its users from authorizing all third-party (OAuth) integrations An admin can allow specific integrations using the integration's Client ID",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage states an admin can allow specific integrations using the integration's Client ID.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T18:20:40.344Z"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 15,
+          "max": 60,
+          "unit": "minutes"
+        },
+        "basis": "Filling in a short form, picking scopes and generating a client secret, plus wiring PKCE into your code."
+      },
+      "waitParts": [
+        {
+          "kind": "other",
+          "gates": "own_account",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "The Privacy policy URL and Terms of service URL must be provided before sharing the OAuth integration with other users.",
+            "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+            "quote": "Most properties are optional, but note that the Privacy policy URL and Terms of service URL must be provided before sharing your\nOAuth integration with other users",
+            "endpointUrl": null,
+            "id": "c20",
+            "evidence": {
+              "label": "quote_confirmed",
+              "reason": "quote_found",
+              "checkedAt": "2026-12-07T15:23:48.631Z",
+              "excerpt": "...integration’s management page, you can edit the various properties of your integration. When you are satisfied with your changes, you can click the “Save changes” button at the bottom of the page. Most properties are optional, but note that the Privacy policy URL and Terms of service URL must be provided before sharing your OAuth integration with other users - if you have not provided them, other users will not be able to authorize your integration. All of these fields will be visible to users when they authorize your integration. | Property...",
+              "endpoint": null,
+              "note": null
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "The passage says sharing fields are needed before sharing with other users, but does not state there is no approval step for the owner's own account.",
+              "model": "haiku",
+              "checkedAt": "2026-12-07T18:20:40.344Z"
+            },
+            "originalText": "There is no approval step for your own account. The sharing fields are only needed before other users connect.",
+            "correctionReason": "The passage says sharing fields are needed before sharing with other users, but does not state there is no approval step for the owner's own account.",
+            "correctionKind": "split",
+            "splitOff": [
+              {
+                "text": "There is no approval step for your own account.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null,
+                "id": "c20s1",
+                "evidence": {
+                  "label": "unverified",
+                  "reason": "no_source",
+                  "checkedAt": "2026-12-07T18:21:17.837Z",
+                  "excerpt": null,
+                  "endpoint": null,
+                  "note": "No quote was found for this detail."
+                },
+                "check": null,
+                "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+              },
+              {
+                "text": "The sharing fields are only needed before other users connect (the word 'only' is not stated).",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null,
+                "id": "c20s2",
+                "evidence": {
+                  "label": "unverified",
+                  "reason": "no_source",
+                  "checkedAt": "2026-12-07T18:21:17.837Z",
+                  "excerpt": null,
+                  "endpoint": null,
+                  "note": "No quote was found for this detail."
+                },
+                "check": null,
+                "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+              }
+            ]
+          }
+        }
+      ],
+      "providerStatedWait": {
+        "range": {
+          "min": 0,
+          "max": 0,
+          "unit": "minutes"
+        },
+        "claim": {
+          "text": "The Privacy policy URL and Terms of service URL must be provided before sharing the OAuth integration with other users.",
+          "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+          "quote": "Most properties are optional, but note that the Privacy policy URL and Terms of service URL must be provided before sharing your\nOAuth integration with other users",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...integration’s management page, you can edit the various properties of your integration. When you are satisfied with your changes, you can click the “Save changes” button at the bottom of the page. Most properties are optional, but note that the Privacy policy URL and Terms of service URL must be provided before sharing your OAuth integration with other users - if you have not provided them, other users will not be able to authorize your integration. All of these fields will be visible to users when they authorize your integration. | Property...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "The passage says sharing fields are needed before sharing with other users, but does not state there is no approval step for the owner's own account.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T18:20:40.344Z"
+          },
+          "originalText": "There is no approval step for your own account. The sharing fields are only needed before other users connect.",
+          "correctionReason": "The passage says sharing fields are needed before sharing with other users, but does not state there is no approval step for the owner's own account.",
+          "correctionKind": "split",
+          "splitOff": [
+            {
+              "text": "There is no approval step for your own account.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "id": "c20s1",
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-07T18:21:17.837Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            },
+            {
+              "text": "The sharing fields are only needed before other users connect (the word 'only' is not stated).",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null,
+              "id": "c20s2",
+              "evidence": {
+                "label": "unverified",
+                "reason": "no_source",
+                "checkedAt": "2026-12-07T18:21:17.837Z",
+                "excerpt": null,
+                "endpoint": null,
+                "note": "No quote was found for this detail."
+              },
+              "check": null,
+              "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+            }
+          ]
+        }
+      },
+      "developerReportedWait": {
+        "range": {
+          "min": null,
+          "max": null,
+          "unit": "days"
+        },
+        "claim": {
+          "text": "No developer reports of an approval wait for OAuth integrations were found.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null
+          },
+          "check": null
+        }
+      }
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 30,
+          "max": 120,
+          "unit": "minutes"
+        },
+        "basis": "Publishing a privacy policy and terms of service page and entering them with a support email."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Adding the support email, privacy policy and terms of service enables other users. No review is described.",
+            "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+            "quote": "This will enable\nother users to authorize your integration.",
+            "endpointUrl": null,
+            "id": "c22",
+            "evidence": {
+              "label": "quote_confirmed",
+              "reason": "quote_found",
+              "checkedAt": "2026-12-07T15:23:48.631Z",
+              "excerpt": "...tion has been built, the last step is to add a support email, privacy policy, and terms of service to your integration (via the management page at [/create/oauth](https://airtable.com/create/oauth)). This will enable other users to authorize your integration.",
+              "endpoint": null,
+              "note": null
+            },
+            "check": {
+              "verdict": "supported",
+              "reason": "The passage says adding support email, privacy policy and terms enables other users to authorize, and describes no review.",
+              "model": "haiku",
+              "checkedAt": "2026-12-07T15:23:48.710Z"
+            }
+          }
+        }
+      ],
+      "providerStatedWait": {
+        "range": {
+          "min": 0,
+          "max": 0,
+          "unit": "minutes"
+        },
+        "claim": {
+          "text": "Adding the support email, privacy policy and terms of service enables other users. No review is described.",
+          "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+          "quote": "This will enable\nother users to authorize your integration.",
+          "endpointUrl": null,
+          "id": "c22",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...tion has been built, the last step is to add a support email, privacy policy, and terms of service to your integration (via the management page at [/create/oauth](https://airtable.com/create/oauth)). This will enable other users to authorize your integration.",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says adding support email, privacy policy and terms enables other users to authorize, and describes no review.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T15:23:48.710Z"
+          }
+        }
+      },
+      "developerReportedWait": {
+        "range": {
+          "min": null,
+          "max": null,
+          "unit": "days"
+        },
+        "claim": {
+          "text": "No developer-reported approval wait was found. The forum threads read discuss refresh-token errors, not review delays.",
+          "sourceUrl": "https://community.airtable.com/development-apis-11/oauth-refresh-token-grant-fails-intermittently-4278",
+          "quote": "In some cases we have been seeing intermittent failures when trying to get a refresh token for the same user, without auth edits.",
+          "endpointUrl": null,
+          "id": "c23",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...n grant fails intermittently - 2 years ago Feb 16, 2024 11:17 PM UTC - 3 replies - 108 views - C +2 - camsoxon - New Participant - We have an integration with airtable that leverages oauth. In some cases we have been seeing intermittent failures when trying to get a refresh token for the same user, without auth edits. The refresh flow will work but then in some cases will return an ` invalid_grant` error with the description ` Invalid token `. What are the reasons this might be happening, and why would it work for...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage is a forum thread about intermittent invalid_grant refresh-token errors and contains no discussion of approval wait times.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T15:23:48.710Z"
+          }
+        }
+      }
+    }
+  },
+  "steps": [
+    {
+      "title": "Register the OAuth integration",
+      "stage": "build",
+      "owner": "you",
+      "details": "Sign in to Airtable and open https://airtable.com/create/oauth. Click 'Register new OAuth integration'. Enter a unique Name and your OAuth redirect URL (for Composio: https://backend.composio.dev/api/v1/auth-apps/add). Click 'Register integration'.",
+      "url": "https://airtable.com/create/oauth",
+      "agentNote": "An agent cannot sign in for you. It can give you the exact redirect URL to paste.",
+      "commonMistake": "Using http on a non-localhost redirect URL, or a URL with a fragment or wildcard. Airtable rejects these.",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Redirect URIs must use HTTPS, except localhost.",
+          "sourceUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+          "quote": "Redirect URIs must use the HTTPS scheme. Localhost URIs are an exception, and may use the HTTP scheme.",
+          "endpointUrl": null,
+          "id": "c24",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...--------------------------------------------------------------------------------------------------------------------------- | | [scheme](https://tools.ietf.org/html/rfc3986#section-3.1) | Redirect URIs must use the HTTPS scheme. Localhost URIs are an exception, and may use the HTTP scheme. | | [userinfo](https://to...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says redirect URIs must use HTTPS and that localhost URIs are the exception and may use HTTP.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T15:23:48.710Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Select permission scopes",
+      "stage": "build",
+      "owner": "you",
+      "details": "On the integration's management page, tick the scopes you need under Permission scopes, for example data.records:read, data.records:write, schema.bases:read and user.email:read. Click 'Save changes'. Your authorize request may only ask for scopes ticked here.",
+      "url": "https://airtable.com/create/oauth",
+      "agentNote": "An agent can work out the minimal scope list from the API calls your app makes.",
+      "commonMistake": "Requesting a scope in the authorize URL that is not ticked on the integration. This returns invalid_scope.",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "All requested scopes must be selected for the integration on the management page.",
+          "sourceUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+          "quote": "All scopes must be valid, Airtable defined scopes that have been selected for your integration in the integration management page.",
+          "endpointUrl": null,
+          "id": "c25",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...| | `scope` | A string that is a space delimited list of unique [scopes](/api/scopes). All scopes must be valid, Airtable defined scopes that have been selected for your integration in the integration management page. You must request at least one scope. | | `state` | A cryptographically generated, opaque string. Protects against CSRF attacks. See [this section](...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says requested scopes must be valid Airtable scopes that have been selected for the integration on the management page.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T15:23:48.710Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Generate and store the client secret",
+      "stage": "build",
+      "owner": "you",
+      "details": "Click 'Generate client secret', copy it immediately, then click Done. Copy the Client ID from the same page. Store both in your secret manager or paste them into your Composio auth config.",
+      "url": "https://airtable.com/create/oauth",
+      "agentNote": "An agent can write the config that reads these values from environment variables.",
+      "commonMistake": "Losing the secret. Airtable does not store it, so you must regenerate it, which breaks existing token requests.",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The client secret cannot be recovered after you leave the dialog.",
+          "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+          "quote": "Note that the client secret is **not recoverable**,\nas Airtable does not store a copy of your client secret.",
+          "endpointUrl": null,
+          "id": "c26",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...cret. We ask you to confirm your decision to verify that this is ok. If you click “Generate”, a client secret will be generated: You will be unable to click “done” until you copy the client secret. Note that the client secret is **not recoverable**, as Airtable does not store a copy of your client secret. If you forget or misplace it, you can click “Regenerate client secret” to create a new one. Once your client secret is generated, you may also delete or regenerate your client secret at any time. #...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says the client secret is not recoverable because Airtable does not store a copy, and you cannot click done until you copy it.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T16:21:24.538Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Implement the PKCE authorization code flow and token rotation",
+      "stage": "build",
+      "owner": "agent",
+      "details": "Send users to https://airtable.com/oauth2/v1/authorize with client_id, redirect_uri, response_type=code, scope, state, code_challenge and code_challenge_method=S256. Exchange the code at https://airtable.com/oauth2/v1/token within 10 minutes, using Basic auth with client_id:client_secret. Save the new refresh_token after every refresh and never refresh the same token twice concurrently.",
+      "url": "https://airtable.com/developers/web/api/oauth-reference",
+      "agentNote": "An agent can write all of this code. Composio handles it if you use Composio auth configs.",
+      "commonMistake": "Reusing an old refresh token after rotation, which makes Airtable revoke the grant.",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Refreshing invalidates the previous access and refresh tokens.",
+          "sourceUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+          "quote": "When a refresh token is exchanged for an access token, the previous access and refresh tokens are invalidated and new\ntokens are",
+          "endpointUrl": null,
+          "id": "c27",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...efreshing a token, explained below) to request a new access token after it is expired. This is done by making a new `POST` request to `/oauth2/v1/token` with the following headers and request body. When a refresh token is exchanged for an access token, the previous access and refresh tokens are invalidated and new tokens are returned. Refresh tokens are valid for 60 days. If the refresh token is not used in this time, the authorization is effectively revoked - the user will need to re-authorize your integration. There i...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage states that when a refresh token is exchanged, the previous access and refresh tokens are invalidated.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T18:20:40.344Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Add privacy policy, terms of service and support email",
+      "stage": "launch",
+      "owner": "agent_drafts",
+      "details": "On the management page, fill in Privacy policy URL, Terms of service URL and Support email. Optionally add Tagline, Homepage URL and Logo. Click 'Save changes'. Use the preview to check the authorization dialog.",
+      "url": "https://airtable.com/create/oauth",
+      "agentNote": "An agent can draft the tagline and the privacy policy text. A person must publish the pages and save the form.",
+      "commonMistake": "Skipping these fields. Outside users then get access_denied.",
+      "time": null,
+      "images": [],
+      "draft": {
+        "label": "Tagline",
+        "text": "Lets your AI assistant read and update the Airtable bases you choose, so it can answer questions and keep records current."
+      },
+      "claims": [
+        {
+          "text": "All of these fields are shown to users when they authorize the integration.",
+          "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+          "quote": "All of these fields will be visible to users when they authorize your integration.",
+          "endpointUrl": null,
+          "id": "c28",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...licy URL and Terms of service URL must be provided before sharing your OAuth integration with other users - if you have not provided them, other users will not be able to authorize your integration. All of these fields will be visible to users when they authorize your integration. | Property | Description...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says all of these fields will be visible to users when they authorize the integration.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T15:23:48.710Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Enterprise customers: ask the admin to allowlist your Client ID",
+      "stage": "launch",
+      "owner": "customer_admin",
+      "details": "If an Enterprise customer has blocked third-party OAuth integrations, send their admin your Client ID and ask them to allow it in the Admin Panel's API access settings for third-party integrations.",
+      "url": null,
+      "agentNote": "An agent can draft the email to the customer's admin.",
+      "commonMistake": null,
+      "time": null,
+      "images": [],
+      "draft": {
+        "label": "Email to enterprise admin",
+        "text": "Hi, our app connects to Airtable through an OAuth integration. Your enterprise blocks third-party integrations by default. Please allow our integration in the Airtable Admin Panel using Client ID: <CLIENT_ID>. Users will still choose which bases to share."
+      },
+      "claims": [
+        {
+          "text": "An enterprise admin can allow specific integrations using the integration's Client ID.",
+          "sourceUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+          "quote": "An admin can allow specific integrations using the integration's Client ID",
+          "endpointUrl": null,
+          "id": "c29",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...estrictions: - An enterprise account may prevent its bases and workspaces from being selected - An enterprise account may prevent its users from authorizing all third-party (OAuth) integrations An admin can allow specific integrations using the integration's Client ID",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage states an admin can allow specific integrations using the integration's Client ID.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T18:20:40.344Z"
+          }
+        }
+      ]
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "An Enterprise user is redirected back with error=access_denied, or cannot pick their enterprise's bases.",
+      "why": "Their Enterprise account blocks third-party OAuth integrations or stops its bases from being selected.",
+      "fix": "Ask the customer's Enterprise admin to allow your integration by its Client ID.",
+      "workaround": "The user can connect bases outside the enterprise, or a personal access token can be used for testing.",
+      "claims": [
+        {
+          "text": "access_denied can be caused by enterprise restrictions or by missing ToS, privacy policy or support email.",
+          "sourceUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+          "quote": "your OAuth integration had not set a Terms of Service URL or Privacy Policy URL or Support Email, the user's enterprise has restricted them from using your integration",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...once | | `access_denied` | Some possible causes: The user chose not to authorize your integration, your OAuth integration had not set a Terms of Service URL or Privacy Policy URL or Support Email, the user's enterprise has restricted them from using your integration | | `unsupported_response_type` | The `response_type` parameter you passed was not `code`....",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The access_denied row lists the user declining, missing ToS, privacy policy or support email, and enterprise restrictions as possible causes.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T18:20:40.344Z"
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "Outside users get access_denied while it works for you.",
+      "why": "The Privacy Policy URL, Terms of Service URL or Support Email is not set.",
+      "fix": "Fill in all three on the management page at /create/oauth and save.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "Without these URLs, other users cannot authorize the integration.",
+          "sourceUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+          "quote": "if you have not provided them, other users will not be able to authorize your integration.",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...utton at the bottom of the page. Most properties are optional, but note that the Privacy policy URL and Terms of service URL must be provided before sharing your OAuth integration with other users - if you have not provided them, other users will not be able to authorize your integration. All of these fields will be visible to users when they authorize your integration. | Property | Description...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says that without the Privacy policy and Terms of service URLs, other users will not be able to authorize the integration.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T15:23:48.710Z"
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "invalid_grant 'Invalid token' on refresh, and users must reconnect.",
+      "why": "Refresh tokens rotate and are single use. Reusing one, or refreshing twice in parallel, revokes the grant. Unused refresh tokens also expire after 60 days.",
+      "fix": "Save the new refresh token after every refresh, lock refreshes per connection, and refresh at least once every 60 days.",
+      "workaround": "Ask the user to re-authorize.",
+      "claims": [
+        {
+          "text": "Airtable revokes tokens reused after rotation.",
+          "sourceUrl": "https://support.airtable.com/articles/6811769763-third-party-integrations-via-oauth-overview",
+          "quote": "its OAuth safety rules will revoke a token if it's reused after rotation, retried after the duplicate-refresh grace period, or sent with incorrect client credentials.",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...inactivity. What automatically causes an OAuth refresh token to be revoked or invalidated? Beyond manual and admin revocation, Airtable invalidates a refresh token after 60 days of inactivity, and its OAuth safety rules will revoke a token if it's reused after rotation, retried after the duplicate-refresh grace period, or sent with incorrect client credentials. Once revoked, the user must re-authorize the integration. For details, see Troubleshooting disconnected OAuth integrations . Related Articles Options for integrating with Airtable Using Zapier to...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage states OAuth safety rules revoke a refresh token if it is reused after rotation.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T18:20:40.344Z"
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "\"You have reached the maximum access authorizations for this integration.\"",
+      "why": "A single user can authorize the same integration no more than 20 times.",
+      "fix": "Reuse existing grants instead of re-authorizing. The user can revoke old grants under Integrations > Third-party integrations.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "The OAuth limit is 20 authorizations per user per integration.",
+          "sourceUrl": "https://support.airtable.com/articles/6811769763-third-party-integrations-via-oauth-overview",
+          "quote": "The OAuth limit is 20 for a single user. In other words, a single user can authorize the same integration no more than 20 times.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-07T15:23:48.631Z",
+            "excerpt": "...However, each authorization counts toward the 20-per-user-per-integration limit. To stay within this limit, regularly audit your authorizations and revoke any that are no longer needed. Limitations The OAuth limit is 20 for a single user. In other words, a single user can authorize the same integration no more than 20 times. In these instances, you may see this warning message: You have reached the maximum access authorizations for this integration. You cannot authorize this integration again until you revoke at least on...",
+            "endpoint": null,
+            "note": null
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The passage says the OAuth limit is 20 for a single user, meaning one user can authorize the same integration no more than 20 times.",
+            "model": "haiku",
+            "checkedAt": "2026-12-07T15:23:48.710Z"
+          }
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "data.records:read",
+      "purpose": "Read records",
+      "sensitivity": "normal",
+      "effectOnReview": "None. Available to all users.",
+      "claim": {
+        "text": "data.records:read lets the app see the data in records.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "### `data.records:read`\n\nSee the data in records",
+        "endpointUrl": null,
+        "id": "c34",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...fields). For more information on how tokens work, refer to the [Authentication](/developers/web/api/authentication.md) reference. ## Basic scopes The following scopes are available to all users: ### `data.records:read` See the data in records - [List records](/developers/web/api/list-records.md) - [Get record](/developers/web/api/get-record.md) ### `data.records:write` Create, edit, and delete records - [Delete multiple records](/deve...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage defines data.records:read as 'See the data in records' and lists the List and Get record endpoints.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        }
+      }
+    },
+    {
+      "name": "data.records:write",
+      "purpose": "Create, edit and delete records",
+      "sensitivity": "normal",
+      "effectOnReview": "None.",
+      "claim": {
+        "text": "data.records:write allows creating, editing and deleting records.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "Create, edit, and delete records",
+        "endpointUrl": null,
+        "id": "c35",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...ble to all users: ### `data.records:read` See the data in records - [List records](/developers/web/api/list-records.md) - [Get record](/developers/web/api/get-record.md) ### `data.records:write` Create, edit, and delete records - [Delete multiple records](/developers/web/api/delete-multiple-records.md) - [Update multiple records](/developers/web/api/update-multiple-records.md) - [Create records](/developers/web/api/create-...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage defines data.records:write as 'Create, edit, and delete records'.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        }
+      }
+    },
+    {
+      "name": "schema.bases:read",
+      "purpose": "List bases and read table and field structure",
+      "sensitivity": "normal",
+      "effectOnReview": "None. Needed to list the bases a token can access.",
+      "claim": {
+        "text": "schema.bases:read lets the app see base structure such as table names and field types.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "See the structure of a base, like table names or field types",
+        "endpointUrl": null,
+        "id": "c36",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...- [Create comment](/developers/web/api/create-comment.md) - [Delete comment](/developers/web/api/delete-comment.md) - [Update comment](/developers/web/api/update-comment.md) ### `schema.bases:read` See the structure of a base, like table names or field types - [List bases](/developers/web/api/list-bases.md) - [Get base collaborators](/developers/web/api/get-base-collaborators.md) - [Get base schema](/developers/web/api/get-base-schema.md) ### `schema.b...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage defines schema.bases:read as 'See the structure of a base, like table names or field types'.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        }
+      }
+    },
+    {
+      "name": "schema.bases:write",
+      "purpose": "Create bases, tables and fields",
+      "sensitivity": "normal",
+      "effectOnReview": "None.",
+      "claim": {
+        "text": "schema.bases:write lets the app edit base structure.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "Edit the structure of a base, like adding new fields or tables",
+        "endpointUrl": null,
+        "id": "c37",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...es](/developers/web/api/list-bases.md) - [Get base collaborators](/developers/web/api/get-base-collaborators.md) - [Get base schema](/developers/web/api/get-base-schema.md) ### `schema.bases:write` Edit the structure of a base, like adding new fields or tables - [Create base](/developers/web/api/create-base.md) - [Create table](/developers/web/api/create-table.md) - [Update table](/developers/web/api/update-table.md) - [Create field](/developers/web/api/c...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage defines schema.bases:write as 'Edit the structure of a base, like adding new fields or tables'.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        }
+      }
+    },
+    {
+      "name": "data.recordComments:read / data.recordComments:write",
+      "purpose": "Read and write record comments",
+      "sensitivity": "normal",
+      "effectOnReview": "None.",
+      "claim": {
+        "text": "data.recordComments:write allows creating, editing and deleting record comments.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "Create, edit, and delete record comments",
+        "endpointUrl": null,
+        "id": "c38",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...pdate record](/developers/web/api/update-record.md) ### `data.recordComments:read` See comments in records - [List comments](/developers/web/api/list-comments.md) ### `data.recordComments:write` Create, edit, and delete record comments - [Create comment](/developers/web/api/create-comment.md) - [Delete comment](/developers/web/api/delete-comment.md) - [Update comment](/developers/web/api/update-comment.md) ### `schema.bases:read`...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage defines data.recordComments:write as 'Create, edit, and delete record comments'.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        }
+      }
+    },
+    {
+      "name": "user.email:read",
+      "purpose": "Read the user's email address",
+      "sensitivity": "normal",
+      "effectOnReview": "None.",
+      "claim": {
+        "text": "user.email:read lets the app see the user's email in the Get user info endpoint.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "See the user's email address in the Get user info endpoint",
+        "endpointUrl": null,
+        "id": "c39",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...ications.md) - [Refresh a webhook](/developers/web/api/refresh-a-webhook.md) ### `block:manage` Create new releases and submissions for custom extensions via the Blocks CLI. ### `user.email:read` See the user's email address in the Get user info endpoint ## Enterprise member scopes The following scopes are only available to users on an enterprise account: ### `enterprise.groups:read` View information about user groups under the enterprise, their...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage states user.email:read lets the app 'See the user's email address in the Get user info endpoint'.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        }
+      }
+    },
+    {
+      "name": "webhook:manage",
+      "purpose": "Create and manage webhooks for triggers",
+      "sensitivity": "normal",
+      "effectOnReview": "None.",
+      "claim": {
+        "text": "webhook:manage allows viewing, creating and deleting webhooks for a base.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "View, create, delete webhooks for a base, as well as fetch webhook payloads.",
+        "endpointUrl": null,
+        "id": "c40",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...opers/web/api/list-views.md) - [Get view metadata](/developers/web/api/get-view-metadata.md) - [Get workspace collaborators](/developers/web/api/get-workspace-collaborators.md) ### `webhook:manage` View, create, delete webhooks for a base, as well as fetch webhook payloads. - [List webhooks](/developers/web/api/list-webhooks.md) - [Create a webhook](/developers/web/api/create-a-webhook.md) - [Delete a webhook](/developers/web/api/delete-a-webhook.md) - [Enable/disable...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage says webhook:manage lets you 'View, create, delete webhooks for a base', also fetching payloads, which the claim does not contradict.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T18:20:40.344Z"
+        }
+      }
+    },
+    {
+      "name": "enterprise.* (for example enterprise.auditLogs:read)",
+      "purpose": "Enterprise admin functions",
+      "sensitivity": "restricted",
+      "effectOnReview": "No review is documented, but these scopes only work for enterprise admins, so only enterprise admins can grant them.",
+      "claim": {
+        "text": "Enterprise admin scopes are only available to enterprise admins.",
+        "sourceUrl": "https://airtable.com/developers/web/api/scopes.md",
+        "quote": "The following scopes are only available to enterprise admins:",
+        "endpointUrl": null,
+        "id": "c41",
+        "evidence": {
+          "label": "quote_confirmed",
+          "reason": "quote_found",
+          "checkedAt": "2026-12-07T15:23:48.631Z",
+          "excerpt": "...the base. - [List shares](/developers/web/api/list-shares.md) - [Delete share](/developers/web/api/delete-share.md) - [Manage share](/developers/web/api/manage-share.md) ## Enterprise admin scopes The following scopes are only available to enterprise admins: ### `enterprise.scim.usersAndGroups:manage` Manage the organization's users and groups via SCIM APIs, including provisioning and deprovisioning them. - [List groups](/developers/web/api/list-scim-...",
+          "endpoint": null,
+          "note": null
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The passage states the enterprise admin scopes are only available to enterprise admins.",
+          "model": "haiku",
+          "checkedAt": "2026-12-07T15:23:48.710Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "Is there a separate Marketplace listing and review process for OAuth integrations (as opposed to extensions)? If so, how long does it take?",
+      "whoToAsk": "Airtable developer support",
+      "whereToLook": "https://www.airtable.com/developer-policy and https://airtable.com/marketplace"
+    },
+    {
+      "question": "Which 'certain APIs' require separate review and approval under the Developer Terms?",
+      "whoToAsk": "Airtable developer support",
+      "whereToLook": "https://www.airtable.com/developer-policy"
+    },
+    {
+      "question": "Is the dynamic client registration endpoint (https://airtable.com/oauth2/v1/register) open for general third-party use, or only for MCP clients?",
+      "whoToAsk": "Airtable developer support",
+      "whereToLook": "Airtable MCP server documentation"
+    }
+  ],
+  "logo": {
+    "file": "airtable.png",
+    "sourceUrl": "https://www.airtable.com/favicon.ico"
+  },
+  "composio": {
+    "managedOAuth": "yes",
+    "toolkitUrl": "https://docs.composio.dev/toolkits/airtable",
+    "answer": "Not to start. Composio supplies a managed OAuth app for Airtable. You can prototype without registering your own app. For production you will probably still want your own app.",
+    "reasonsForOwnApp": [
+      "Your app's name and logo appear on the consent screen instead of a shared app's.",
+      "You get your own rate limits instead of sharing a quota with every other user of the shared app.",
+      "You choose the scopes, and the provider's review and approval are tied to your company."
+    ],
+    "claim": {
+      "text": "Composio supplies a managed OAuth app for Airtable, and Composio-managed OAuth is available.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/airtable",
+      "quote": "Composio-managed OAuth available?** Yes",
+      "endpointUrl": null,
+      "id": "composio",
+      "evidence": {
+        "label": "quote_confirmed",
+        "reason": "quote_found",
+        "checkedAt": "2026-12-07T15:22:26.590Z",
+        "excerpt": "...ing teams to organize projects, track tasks, and collaborate through customizable views, automation, and integrations for data management - **Category:** productivity - **Auth:** OAUTH2, API_KEY - **Composio-managed OAuth available?** Yes - **Tools:** 28 - **Triggers:** 6 - **Slug:** `AIRTABLE` - **Version:** 20261116_00 ## Frequently Asked Questions ### How do I set up custom OAuth credentials for Airtable? Use your own Airtable O...",
+        "endpoint": null,
+        "note": null
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "The passage says Composio-managed OAuth is available and that custom credentials are for branding and control, but it does not explicitly say you can prototype without your own app.",
+        "model": "haiku",
+        "checkedAt": "2026-12-07T18:20:40.344Z"
+      },
+      "originalText": "Composio supplies a managed OAuth app for Airtable. You can prototype without registering your own app.",
+      "correctionReason": "The passage says Composio-managed OAuth is available and that custom credentials are for branding and control, but it does not explicitly say you can prototype without your own app.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "text": "You can prototype without registering your own app.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "composios1",
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-07T18:21:17.836Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    }
+  },
+  "difficulty": {
+    "rating": "Self-serve",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": null,
+    "headline": "Self-serve: you can create the app and outside users can connect without a provider review.",
+    "unknownCount": 0,
+    "needsCustomerAdmin": false,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "no",
+        "label": "source_cited",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "A privacy policy URL is needed, which rarely blocks anyone. Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "no",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 53,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 34,
+      "endpoint_checked": 1,
+      "source_cited": 2,
+      "unverified": 16
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "haiku",
+      "sampled": 34,
+      "supported": 28,
+      "partlySupported": 6,
+      "notSupported": 0,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "endpointChecks": [
+    {
+      "url": "https://airtable.com/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bodyExcerpt": "{\"issuer\":\"https://airtable.com/oauth2/v1\",\"registration_endpoint\":\"https://airtable.com/oauth2/v1/register\",\"authorization_endpoint\":\"https://airtable.com/oauth2/v1/authorize\",\"token_endpoint\":\"https://airtable.com/oauth2/v1/token\",\"jwks_uri\":\"https://airtable.com/oauth2/v1/jwks\",\"response_types_supported\":[\"code\"],\"scopes_supported\":[\"data.records:read\",\"data.records:write\",\"schema.bases:read\",\"schema.bases:write\",\"data.recordComments:read\",\"data.recordComments:write\",\"workspacesAndBases:read\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"none\"],\"code_challenge_methods_sup",
+      "error": null,
+      "checkedAt": "2026-12-07T15:22:45.833Z"
+    }
+  ],
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/airtable",
+      "finalUrl": "https://docs.composio.dev/toolkits/airtable",
+      "status": 200,
+      "chars": 68316,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://airtable.com/developers/web/guides/oauth-integrations",
+      "finalUrl": "https://airtable.com/developers/web/guides/oauth-integrations",
+      "status": 200,
+      "chars": 146,
+      "checkable": false,
+      "note": "The page returned almost no readable text. It is probably rendered by JavaScript.",
+      "readBy": "agent"
+    },
+    {
+      "url": "https://airtable.com/developers/web/api/oauth-reference",
+      "finalUrl": "https://airtable.com/developers/web/api/oauth-reference",
+      "status": 200,
+      "chars": 146,
+      "checkable": false,
+      "note": "The page returned almost no readable text. It is probably rendered by JavaScript.",
+      "readBy": "agent"
+    },
+    {
+      "url": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+      "finalUrl": "https://airtable.com/developers/web/guides/oauth-integrations.md",
+      "status": 200,
+      "chars": 7620,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent"
+    },
+    {
+      "url": "https://airtable.com/developers/web/api/oauth-reference.md",
+      "finalUrl": "https://airtable.com/developers/web/api/oauth-reference.md",
+      "status": 200,
+      "chars": 29658,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent"
+    },
+    {
+      "url": "https://airtable.com/developers/web/api/scopes.md",
+      "finalUrl": "https://airtable.com/developers/web/api/scopes.md",
+      "status": 200,
+      "chars": 10759,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent"
+    },
+    {
+      "url": "https://community.airtable.com/t5/development-apis/are-airtable-integrations-still-being-reviewed/m-p/94299",
+      "finalUrl": "https://community.airtable.com/",
+      "status": 200,
+      "chars": 12700,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent"
+    },
+    {
+      "url": "https://www.airtable.com/developer-policy",
+      "finalUrl": "https://www.airtable.com/company/developer-terms",
+      "status": 200,
+      "chars": 17488,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent"
+    },
+    {
+      "url": "https://support.airtable.com/docs/third-party-integrations-via-oauth-overview",
+      "finalUrl": "https://support.airtable.com/articles/6811769763-third-party-integrations-via-oauth-overview",
+      "status": 200,
+      "chars": 8300,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent"
+    },
+    {
+      "url": "https://community.airtable.com/development-apis-11/oauth-refresh-token-grant-fails-intermittently-4278",
+      "finalUrl": "https://community.airtable.com/development-apis-11/oauth-refresh-token-grant-fails-intermittently-4278",
+      "status": 200,
+      "chars": 3361,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 0.304,
+    "durationMs": 107432,
+    "turns": 16,
+    "stopReason": "success"
+  },
+  "registration": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://airtable.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://airtable.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://airtable.com/oauth2/v1/register",
+    "status": 201,
+    "message": null,
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false,
+    "personTest": {
+      "date": "2026-12-10",
+      "text": "a person connected their own Airtable account to this app. It got an access token and read the list of bases from Airtable's normal API."
+    },
+    "composioToolkit": {
+      "name": "Airtable MCP",
+      "url": "https://docs.composio.dev/toolkits/airtable_mcp"
+    }
+  },
+  "consoleLook": {
+    "url": "https://airtable.com/create/oauth",
+    "checkedAt": "2026-12-10T18:51:31.180Z",
+    "screenshot": "airtable.jpg",
+    "result": "bot_check",
+    "why": "The page shows the words of a bot check and little else.",
+    "pageText": "Verify it's you Our systems have detected unusual traffic from your computer network.",
+    "finalUrl": "https://airtable.com/login",
+    "status": 403,
+    "title": "Verify it's you Airtable"
+  },
+  "walkthrough": {
+    "slug": "airtable",
+    "provider": "Airtable",
+    "startedAt": "2026-12-11T00:37:13.608Z",
+    "durationMs": 39499,
+    "model": "sonnet",
+    "costUsd": 0.07556170000000001,
+    "failure": null,
+    "summary": "The create page and the authorize page both sent a visitor to the Airtable sign-in page, so steps 1, 2, 3 and 5 could not be tried. The OAuth reference page and the metadata address open without an account. The metadata lists a registration endpoint and S256 only, as the guide says. Code's create-by-code try was allowed: Airtable created an app with no account, and a person then connected their own Airtable account to it and read the list of bases through the normal API. The Composio page says managed OAuth is available.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Register the OAuth integration",
+        "reached": "sign_in",
+        "guide": "matches",
+        "whatWasTried": "Opened https://airtable.com/create/oauth with no account.",
+        "whatHappened": "Sent to https://airtable.com/login, a 'Welcome to Airtable' sign-in page. This fits the guide's 'Sign in to Airtable'. The create-by-code try also made an app with no account.",
+        "difference": null,
+        "proof": [
+          "t2",
+          "t1"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Select permission scopes",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs the management page from step 1, which needs sign-in.",
+        "whatHappened": "Not seen. The public metadata lists scopes such as data.records:read, data.records:write and schema.bases:read. It does not list user.email:read, which the guide gives as an example.",
+        "difference": null,
+        "proof": [
+          "t2",
+          "t5"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Generate and store the client secret",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It needs the management page, which needs sign-in.",
+        "whatHappened": "Not seen. The metadata lists token auth methods client_secret_basic and none, so a secret is optional, as the guide says.",
+        "difference": null,
+        "proof": [
+          "t2",
+          "t5"
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Implement the PKCE flow and token rotation",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Opened the OAuth reference page. Also opened the metadata address.",
+        "whatHappened": "The reference page opened with no account. It gives GET https://airtable.com/oauth2/v1/authorize with client_id, redirect_uri, response_type=code, scope, state, code_challenge and code_challenge_method S256. The metadata lists the same authorize and token endpoints and S256 only.",
+        "difference": null,
+        "proof": [
+          "t4",
+          "t5"
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Add privacy policy, terms of service and support email",
+        "reached": "needs_account",
+        "guide": "matches",
+        "whatWasTried": "Not tried on the management page, which needs sign-in. Read the public reference page instead.",
+        "whatHappened": "The reference page says to use an integration outside development you must set a Terms of Service URL, Support Email and Privacy Policy URL on the management page at /create/oauth. This agrees with the guide.",
+        "difference": null,
+        "proof": [
+          "t4"
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Enterprise customers: allowlist your Client ID",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It is an admin action that needs an Enterprise account.",
+        "whatHappened": "The reference page has an 'Enterprise restrictions' section. Its text was not read.",
+        "difference": null,
+        "proof": [
+          "t4"
+        ]
+      }
+    ],
+    "tries": [
+      {
+        "kind": "create_by_code",
+        "target": "https://airtable.com/oauth2/v1/register",
+        "reached": "opened",
+        "guide": "adds",
+        "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+        "whatHappened": "The provider created an app and returned a client ID.",
+        "difference": "An app can be created by code, with no account.",
+        "proof": [
+          "t1"
+        ]
+      },
+      {
+        "kind": "allow_page",
+        "target": "https://airtable.com/oauth2/v1/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://example.com/callback&response_type=code&state=abc&code_challenge=abc&code_challenge_method=S256&scope=data.records:read",
+        "reached": "sign_in",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened the authorize address with the made-up client ID.",
+        "whatHappened": "Sent to the Airtable sign-in page. No error about the client ID was shown, so it is not clear whether the address checks the ID before sign-in.",
+        "difference": null,
+        "proof": [
+          "t3"
+        ]
+      },
+      {
+        "kind": "guide_link",
+        "target": "https://airtable.com/.well-known/oauth-authorization-server",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Fetched the metadata address.",
+        "whatHappened": "It returned 200 JSON with registration_endpoint https://airtable.com/oauth2/v1/register, S256 only, and token auth methods client_secret_basic and none. This agrees with the guide's notes.",
+        "difference": null,
+        "proof": [
+          "t5"
+        ]
+      },
+      {
+        "kind": "other_way",
+        "target": "https://docs.composio.dev/toolkits/airtable",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Opened the Composio Airtable toolkit page.",
+        "whatHappened": "It opened and says 'Composio-managed OAuth available', with OAuth2 and API Key listed. This agrees with the guide that Composio supplies a managed app.",
+        "difference": null,
+        "proof": [
+          "t6"
+        ]
+      }
+    ],
+    "stoppedAtStep": 1,
+    "problems": [],
+    "calls": [
+      {
+        "id": "t1",
+        "at": "2026-12-11T00:37:18.905Z",
+        "tool": "create_by_code_result",
+        "input": {},
+        "output": "{\n \"result\": \"allowed\",\n \"reason\": null,\n \"addresses\": [\n  \"https://airtable.com/.well-known/oauth-authorization-server: offers (200)\"\n ],\n \"checkedAt\": \"2026-12-10T12:00:00.000Z\",\n \"metadataUrl\": \"https://airtable.com/.well-known/oauth-authorization-server\",\n \"endpoint\": \"https://airtable.com/oauth2/v1/register\",\n \"status\": 201,\n \"message\": null,\n \"redirectUri\": \"https://backend.composio.dev/api/v3/toolkits/auth/callback\",\n \"mcpOnly\": false,\n \"deleted\": false,\n \"personTest\": {\n  \"date\": \"2026-12-10\",\n  \"text\": \"a person connected their own Airtable account to this app. It got an access token and read the list of bases from Airtable's normal API.\"\n }\n}"
+      },
+      {
+        "id": "t2",
+        "at": "2026-12-11T00:37:19.284Z",
+        "tool": "look_at_page",
+        "input": {
+          "url": "https://airtable.com/create/oauth",
+          "why": "create app page"
+        },
+        "output": "Asked for: https://airtable.com/create/oauth\nEnded at: https://airtable.com/login\nHTTP status: 200\nTitle: Sign in - Airtable\nCode's verdict: sign_in. The page shows a sign-in form. Page words: \"Sign in - Airtable\"\nHeadings: Welcome to Airtable | Cookie Preferences\nButtons and links in the main part: Continue | Continue with Single Sign On | Continue with Google | Continue with Apple ID | Continue with ChatGPT | Terms of Service | Privacy Policy | here | Close | Accept All | Reject All, Except Strictly Necessary | Manage Cookie Preferences\nPop-ups: Cookie Preferences This website uses cookies and other tracking technologies to collect, store, and monitor your information, which we may share with our third-party partners, as further described in \nPassword fields: 0. Email or user name fields: 1.\nVisible text (start): Welcome to Airtable Email * Continue or Continue with Single Sign On Continue with Google Continue with Apple ID Continue with ChatGPT By signing up, you agree to the Terms of Service and Privacy Policy . Manage your cookie preferences here Cookie Preferences This website uses cookies and other tracking technologies to collect, store, and monitor your information, which we may share with our third-party partners, as further described in our Cookie Policy. By clicking \"Accept All\", you agree to our use of these tracking technologies in accordance with our Privacy Policy, Cookie Policy, and Terms of Service. Accept All Reject All, Except Strictly Necessary Manage Cookie Preferences",
+        "verdict": "sign_in",
+        "screenshot": "t2.jpg"
+      },
+      {
+        "id": "t3",
+        "at": "2026-12-11T00:37:25.357Z",
+        "tool": "look_at_page",
+        "input": {
+          "url": "https://airtable.com/oauth2/v1/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://example.com/callback&response_type=code&state=abc&code_challenge=abc&code_challenge_method=S256&scope=data.records:read",
+          "why": "allow page"
+        },
+        "output": "Asked for: https://airtable.com/oauth2/v1/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://example.com/callback&response_type=code&state=abc&code_challenge=abc&code_challenge_method=S256&scope=data.records:read\nEnded at: https://airtable.com/login\nHTTP status: 200\nTitle: Sign in - Airtable\nCode's verdict: sign_in. The page shows a sign-in form. Page words: \"Sign in - Airtable\"\nHeadings: Welcome to Airtable | Cookie Preferences\nButtons and links in the main part: Continue | Continue with Single Sign On | Continue with Google | Continue with Apple ID | Continue with ChatGPT | Terms of Service | Privacy Policy | here | Close | Accept All | Reject All, Except Strictly Necessary | Manage Cookie Preferences\nPop-ups: Cookie Preferences This website uses cookies and other tracking technologies to collect, store, and monitor your information, which we may share with our third-party partners, as further described in \nPassword fields: 0. Email or user name fields: 1.\nVisible text (start): Welcome to Airtable Email * Continue or Continue with Single Sign On Continue with Google Continue with Apple ID Continue with ChatGPT By signing up, you agree to the Terms of Service and Privacy Policy . Manage your cookie preferences here Cookie Preferences This website uses cookies and other tracking technologies to collect, store, and monitor your information, which we may share with our third-party partners, as further described in our Cookie Policy. By clicking \"Accept All\", you agree to our use of these tracking technologies in accordance with our Privacy Policy, Cookie Policy, and Terms of Service. Accept All Reject All, Except Strictly Necessary Manage Cookie Preferences",
+        "verdict": "sign_in",
+        "screenshot": "t3.jpg"
+      },
+      {
+        "id": "t4",
+        "at": "2026-12-11T00:37:29.550Z",
+        "tool": "look_at_page",
+        "input": {
+          "url": "https://airtable.com/developers/web/api/oauth-reference",
+          "why": "step 4 link"
+        },
+        "output": "Asked for: https://airtable.com/developers/web/api/oauth-reference\nEnded at: https://airtable.com/developers/web/api/oauth-reference\nHTTP status: 200\nTitle: OAuth reference - Airtable Web API\nCode's verdict: opened. The page opened and does not ask for sign-in. Page words: \"OAuth reference\"\nHeadings: OAuth reference | Table of contents | Routes | Token expiry & refresh tokens | Token permissions | Redirect URI | Authorization parameter rules | Cross-Origin Resource Sharing (CORS) | Enterprise restrictions | Cookie Preferences\nButtons and links in the main part: Copy page | More copy options | this guide | here | § | Routes | Authorization request | Authorization request query | Successful response query parameters | Error response query parameters | Authorization error codes | Token creation request | Token creation request headers | Token creation request body | Successful response | Error response | Token creation error codes | Token expiry & refresh tokens | Token refresh request headers | Token refresh request body | Token permissions | Scopes | Resources | Redirect URI | Authorization parameter rules | Cross-Origin Resource Sharing (CORS) | Enterprise Restrictions | § | § | § | /create/oauth | /create/oauth | this section | scopes | this section | code_verifier | PKCE extension | this section | § | §\nPop-ups: Cookie Preferences This website uses cookies and other tracking technologies to collect, store, and monitor your information, which we may share with our third-party partners, as further described in \nPassword fields: 0. Email or user name fields: 0.\nVisible text (start): OAuth reference Copy page Reference for how to request OAuth access tokens for your integration. Refer to this guide for how to register an OAuth integration with Airtable. An example setup repo is available here . Table of contents Routes Authorization request Authorization request query Successful response query parameters Error response query parameters Authorization error codes Token creation request Token creation request headers Token creation request body Successful response Error response Token creation error codes Token expiry & refresh tokens Token refresh request headers Token refresh request body Token permissions Scopes Resources Redirect URI Authorization parameter rules Cross-Origin Resource Sharing (CORS) Enterprise Restrictions Routes Authorization request GET https://airtable.com/oauth2/v1/authorize Authorization request query You can find your client_id and manage the registered redirect_uri and scopes for your integration by clicking your integration's name in the integration management page at /create/oauth . Important: In order to use an integration outside of development your integration you will need to set a valid Terms of Service URL, Support Email, and Privacy Policy URL in the integration management page at /create/oauth . Parameter Value client_id An opaque string that identifies your integration with Airtable. redirect_uri The URI for the authorize response redirect. Must exactly match a redirect URI associated with your integration.. HTTPS is required for any URI beside localhost: see this section for more details and limitations. response_type The string \" code \". scope A string that is a space delimited list of unique scopes . All scopes must be valid, Airtable defined scopes that have been selected for your integration in the integration management page. You must request at least one scope. state A cryptographically generated, opaque string. Protects against CSRF attacks. See this section for our policy on generating this value. code_challenge The base64 url-encoding of the sha256 of the code_verifier you generated for the request. Protects against man-in-the-middle grant code injection attacks. Part of the PKCE extension of OAuth. code_challenge_method The string \" S256 \". Refer to this section for more details on generating authorization parameters ( state , code_challenge , code_verifier ). Successful response query parameters After authorization, the user’s browser is redirected back to the redirect URI passed in the a",
+        "verdict": "opened",
+        "screenshot": "t4.jpg"
+      },
+      {
+        "id": "t5",
+        "at": "2026-12-11T00:37:35.289Z",
+        "tool": "open_address",
+        "input": {
+          "url": "https://airtable.com/.well-known/oauth-authorization-server",
+          "why": "metadata"
+        },
+        "output": "Asked for: https://airtable.com/.well-known/oauth-authorization-server\nEnded at: https://airtable.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://airtable.com/oauth2/v1\",\"registration_endpoint\":\"https://airtable.com/oauth2/v1/register\",\"authorization_endpoint\":\"https://airtable.com/oauth2/v1/authorize\",\"token_endpoint\":\"https://airtable.com/oauth2/v1/token\",\"jwks_uri\":\"https://airtable.com/oauth2/v1/jwks\",\"response_types_supported\":[\"code\"],\"scopes_supported\":[\"data.records:read\",\"data.records:write\",\"schema.bases:read\",\"schema.bases:write\",\"data.recordComments:read\",\"data.recordComments:write\",\"workspacesAndBases:read\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"none\"],\"code_challenge_methods_supported\":[\"S256\"],\"resource_indicators_supported\":true,\"token_endpoint_auth_signing_alg_values_supported\":[\"RS256\",\"HS256\"],\"id_token_signing_alg_values_supported\":[\"RS256\"],\"subject_types_supported\":[\"public\"],\"claims_supported\":[\"iss\",\"sub\",\"aud\",\"iat\",\"exp\",\"email\",\"email_verified\",\"nonce\"],\"client_id_metadata_document_supported\":true}"
+      },
+      {
+        "id": "t6",
+        "at": "2026-12-11T00:37:35.930Z",
+        "tool": "look_at_page",
+        "input": {
+          "url": "https://docs.composio.dev/toolkits/airtable",
+          "why": "composio link"
+        },
+        "output": "Asked for: https://docs.composio.dev/toolkits/airtable\nEnded at: https://docs.composio.dev/toolkits/airtable\nHTTP status: 200\nTitle: Airtable - Composio Toolkit | Composio\nCode's verdict: opened. The page opened and does not ask for sign-in. Page words: \"Airtable\"\nHeadings: Airtable | Authentication Details COMPOSIO-MANAGED OAUTH AVAILABLE | Frequently Asked Questions\nButtons and links in the main part: All Toolkits | AIRTABLE | 20261116_00 | Copy page | COMPOSIO-MANAGED OAUTH AVAILABLE | OAuth2 | API Key | Tools (28) | Triggers (6) | Create base AIRTABLE_CREATE_BASE | AIRTABLE_CREATE_BASE | Create Comment AIRTABLE_CREATE_COMMENT | AIRTABLE_CREATE_COMMENT | Create Field AIRTABLE_CREATE_FIELD | AIRTABLE_CREATE_FIELD | Create multiple records (Deprecated) AIRTABLE_CREATE_MULTIPLE_RECORDS | AIRTABLE_CREATE_MULTIPLE_RECORDS | Create a record (Deprecated) AIRTABLE_CREATE_RECORD | AIRTABLE_CREATE_RECORD | Create records AIRTABLE_CREATE_RECORDS | AIRTABLE_CREATE_RECORDS | Create Record From Natural Language AIRTABLE_CREATE_RECORD_FROM_NATURAL_LANGUAGE | AIRTABLE_CREATE_RECORD_FROM_NATURAL_LANGUAGE | Create table AIRTABLE_CREATE_TABLE | AIRTABLE_CREATE_TABLE | Delete Comment AIRTABLE_DELETE_COMMENT | AIRTABLE_DELETE_COMMENT | Delete multiple records AIRTABLE_DELETE_MULTIPLE_RECORDS | AIRTABLE_DELETE_MULTIPLE_RECORDS | Delete Record AIRTABLE_DELETE_RECORD | AIRTABLE_DELETE_RECORD | Get Attachment Info AIRTABLE_GET_ATTACHMENT_INFO | AIRTABLE_GET_ATTACHMENT_INFO | Get Base Metadata AIRTABLE_GET_BASE_METADATA | AIRTABLE_GET_BASE_METADATA | Get Base Schema AIRTABLE_GET_BASE_SCHEMA | AIRTABLE_GET_BASE_SCHEMA | Get Record AIRTABLE_GET_RECORD | AIRTABLE_GET_RECORD | Get user information AIRTABLE_GET_USER_INFO\nPassword fields: 0. Email or user name fields: 0.\nVisible text (start): All Toolkits Airtable AIRTABLE Latest version 20261116_00 Airtable merges spreadsheet functionality with database power, enabling teams to organize projects, track tasks, and collaborate through customizable views, automation, and integrations for data management Copy page Authentication Details Composio-managed OAuth available OAuth2 API Key Frequently Asked Questions How do I set up custom OAuth credentials for Airtable? Tools ( 28 ) Triggers ( 6 ) Create base AIRTABLE_CREATE_BASE Create Comment AIRTABLE_CREATE_COMMENT Create Field AIRTABLE_CREATE_FIELD Create multiple records (Deprecated) AIRTABLE_CREATE_MULTIPLE_RECORDS Create a record (Deprecated) AIRTABLE_CREATE_RECORD Create records AIRTABLE_CREATE_RECORDS Create Record From Natural Language AIRTABLE_CREATE_RECORD_FROM_NATURAL_LANGUAGE Create table AIRTABLE_CREATE_TABLE Delete Comment AIRTABLE_DELETE_COMMENT Delete multiple records AIRTABLE_DELETE_MULTIPLE_RECORDS Delete Record AIRTABLE_DELETE_RECORD Get Attachment Info AIRTABLE_GET_ATTACHMENT_INFO Get Base Metadata AIRTABLE_GET_BASE_METADATA Get Base Schema AIRTABLE_GET_BASE_SCHEMA Get Record AIRTABLE_GET_RECORD Get user information AIRTABLE_GET_USER_INFO List bases AIRTABLE_LIST_BASES List Comments AIRTABLE_LIST_COMMENTS List records AIRTABLE_LIST_RECORDS Update Comment AIRTABLE_UPDATE_COMMENT Update Field AIRTABLE_UPDATE_FIELD Update multiple records AIRTABLE_UPDATE_MULTIPLE_RECORDS Update multiple records (PUT) AIRTABLE_UPDATE_MULTIPLE_RECORDS_PUT Update record AIRTABLE_UPDATE_RECORD Update record (PUT) AIRTABLE_UPDATE_RECORD_PUT Update Table AIRTABLE_UPDATE_TABLE Upload attachment AIRTABLE_UPLOAD_ATTACHMENT Who Am I AIRTABLE_WHO_AM_I Edit this page on GitHub Ask AI docs assistant Ask about the Composio docs. It answers from the docs and links the pages it used. It's not customer support and can't act on your Composio account. How do I create a session? How does authentication work? How do I use the sandbox files?",
+        "verdict": "opened",
+        "screenshot": "t6.jpg"
+      }
+    ]
+  }
+}

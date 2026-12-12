@@ -1,0 +1,862 @@
+{
+  "airtable.com": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://airtable.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://airtable.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://airtable.com/oauth2/v1/register",
+    "status": 201,
+    "message": null,
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false,
+    "personTest": {
+      "date": "2026-12-10",
+      "text": "a person connected their own Airtable account to this app. It got an access token and read the list of bases from Airtable's normal API."
+    }
+  },
+  "atlassian.com": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.atlassian.com/v1/register",
+    "status": 201,
+    "message": null,
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false
+  },
+  "attio.com": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://attio.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://attio.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://app.attio.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://app.attio.com/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.attio.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://www.attio.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.attio.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.attio.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.attio.com/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://auth.attio.com/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.attio.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.attio.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      }
+    ],
+    "checkedAt": "2026-12-11T00:16:21.252Z",
+    "metadataUrl": "https://app.attio.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://app.attio.com/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null
+  },
+  "calendly.com": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://calendly.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://calendly.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://calendly.com/oauth/register",
+    "status": 201,
+    "message": null,
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false
+  },
+  "dropbox.com": {
+    "result": "refused",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://www.dropbox.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://www.dropbox.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://www.dropbox.com/oauth2/register",
+    "status": 403,
+    "message": "Dynamic client registration is not supported. Only pre-registered MCP trusted partners are allowed.",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false
+  },
+  "fakturoid.cz": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-12T19:41:52.516Z",
+    "metadataUrl": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1/",
+    "endpoint": "https://app.fakturoid.cz/mcp/v1/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null
+  },
+  "figma.com": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://www.figma.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.figma.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://developers.figma.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://developers.figma.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://mcp.figma.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.figma.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://figma.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://figma.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://api.figma.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://api.figma.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.figma.com/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://auth.figma.com/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      }
+    ],
+    "checkedAt": "2026-12-11T00:16:32.111Z",
+    "metadataUrl": "https://www.figma.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://api.figma.com/v1/oauth/mcp/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "result": "refused",
+    "status": 403,
+    "message": null
+  },
+  "huggingface.co": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://huggingface.co/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://huggingface.co/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.huggingface.co/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.huggingface.co/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://api.huggingface.co/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://api.huggingface.co/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://auth.huggingface.co/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://auth.huggingface.co/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.huggingface.co/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.huggingface.co/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      }
+    ],
+    "checkedAt": "2026-12-11T00:16:18.752Z",
+    "metadataUrl": "https://huggingface.co/.well-known/oauth-authorization-server",
+    "endpoint": "https://huggingface.co/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null
+  },
+  "intercom.com": {
+    "result": "refused",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mcp.intercom.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T14:59:24.240Z",
+    "metadataUrl": "https://mcp.intercom.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.intercom.com/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "status": 400,
+    "message": "Redirect URI https://backend.composio.dev/api/v3/toolkits/auth/callback is not in the allowlist, reach out to Intercom Customer Support if you believe we should support it"
+  },
+  "linear.app": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mcp.linear.app/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://mcp.linear.app/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.linear.app/register",
+    "status": 201,
+    "message": null,
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false
+  },
+  "mercury.com": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mercury.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://docs.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://docs.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://oauth2.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://oauth2.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://www.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://auth.mercury.com/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.mercury.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.mercury.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      }
+    ],
+    "checkedAt": "2026-12-12T02:14:47.678Z",
+    "metadataUrl": "https://mercury.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.mercury.com/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null
+  },
+  "notion.com": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mcp.notion.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://mcp.notion.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.notion.com/register",
+    "status": 201,
+    "message": null,
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false
+  },
+  "pipedrive.com": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://oauth.pipedrive.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-12T20:11:24.817Z",
+    "metadataUrl": "https://oauth.pipedrive.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://oauth.pipedrive.com/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v1/auth-apps/add",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "refused",
+    "status": 400,
+    "message": "The redirect URI host is not whitelisted. Callback URLs must be whitelisted before a client can be registered. Contact marketplace.devs@pipedrive.com to request the client to be whitelisted."
+  },
+  "prisma.io": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://prisma.io/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://prisma.io/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.prisma.io/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://auth.prisma.io/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.prisma.io/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.prisma.io/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.prisma.io/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.prisma.io/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://mcp.prisma.io/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.prisma.io/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      }
+    ],
+    "checkedAt": "2026-12-11T00:16:25.848Z",
+    "metadataUrl": "https://prisma.io/.well-known/oauth-authorization-server",
+    "endpoint": "https://auth.prisma.io/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null
+  },
+  "salesforce.com": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://www.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://www.salesforce.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://developer.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://developer.salesforce.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://login.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://login.salesforce.com/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://salesforce.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://api.salesforce.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://auth.salesforce.com/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.salesforce.com/.well-known/oauth-authorization-server",
+        "answer": "no_site",
+        "status": null
+      },
+      {
+        "url": "https://mcp.salesforce.com/.well-known/openid-configuration",
+        "answer": "no_site",
+        "status": null
+      }
+    ],
+    "checkedAt": "2026-12-12T02:29:19.455Z",
+    "metadataUrl": "https://login.salesforce.com/.well-known/openid-configuration",
+    "endpoint": "https://login.salesforce.com/services/oauth2/register",
+    "redirectUri": "https://backend.composio.dev/api/v1/auth-apps/add",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "refused",
+    "status": 401,
+    "message": "invalid client credentials"
+  },
+  "stripe.com": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://stripe.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://stripe.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://docs.stripe.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://docs.stripe.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://dashboard.stripe.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://dashboard.stripe.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://connect.stripe.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://connect.stripe.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://www.stripe.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://www.stripe.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.stripe.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.stripe.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.stripe.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.stripe.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://mcp.stripe.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.stripe.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      }
+    ],
+    "checkedAt": "2026-12-11T00:49:04.950Z",
+    "metadataUrl": "https://mcp.stripe.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://access.stripe.com/mcp/oauth2/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null
+  },
+  "typeform.com": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://www.typeform.com/.well-known/oauth-authorization-server",
+        "answer": "no_answer",
+        "status": 403
+      },
+      {
+        "url": "https://www.typeform.com/.well-known/openid-configuration",
+        "answer": "no_answer",
+        "status": 403
+      },
+      {
+        "url": "https://api.typeform.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://api.typeform.com/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://typeform.com/.well-known/oauth-authorization-server",
+        "answer": "no_answer",
+        "status": 403
+      },
+      {
+        "url": "https://typeform.com/.well-known/openid-configuration",
+        "answer": "no_answer",
+        "status": 403
+      },
+      {
+        "url": "https://auth.typeform.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://auth.typeform.com/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.typeform.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.typeform.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-12T02:57:55.911Z",
+    "metadataUrl": "https://api.typeform.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://api.typeform.com/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "allowed",
+    "status": 201,
+    "message": null
+  },
+  "vercel.com": {
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://vercel.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://vercel.com/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.vercel.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://www.vercel.com/.well-known/openid-configuration",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://api.vercel.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://api.vercel.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.vercel.com/.well-known/oauth-authorization-server",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://auth.vercel.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 404
+      },
+      {
+        "url": "https://mcp.vercel.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      },
+      {
+        "url": "https://mcp.vercel.com/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 410
+      }
+    ],
+    "checkedAt": "2026-12-11T00:16:23.308Z",
+    "metadataUrl": "https://vercel.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://api.vercel.com/login/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": false,
+    "deleted": false,
+    "result": "refused",
+    "status": 400,
+    "message": "The provided redirect URIs are not approved for use by this authorization server."
+  },
+  "webflow.com": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mcp.webflow.com/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T14:53:00.168Z",
+    "metadataUrl": "https://mcp.webflow.com/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.webflow.com/oauth/register",
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "status": 201,
+    "message": null
+  }
+}

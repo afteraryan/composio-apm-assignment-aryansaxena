@@ -1,0 +1,4232 @@
+{
+  "source": "https://docs.composio.dev/toolkits/managed-auth",
+  "fetchedAt": "2026-12-10T18:38:22.142Z",
+  "note": "Composio's public list of toolkits that connect with OAuth. Used only for search suggestions. Refresh with npm run known-apps.",
+  "count": 704,
+  "apps": [
+    {
+      "name": "0xArchive MCP",
+      "slug": "0XARCHIVE_MCP",
+      "url": "https://docs.composio.dev/toolkits/0xarchive_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "21RISK MCP",
+      "slug": "_21RISK_MCP",
+      "url": "https://docs.composio.dev/toolkits/_21risk_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "21st MCP",
+      "slug": "21ST_MCP",
+      "url": "https://docs.composio.dev/toolkits/21st_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "2Chat MCP",
+      "slug": "_2CHAT_MCP",
+      "url": "https://docs.composio.dev/toolkits/_2chat_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ActivitySmith MCP",
+      "slug": "ACTIVITYSMITH_MCP",
+      "url": "https://docs.composio.dev/toolkits/activitysmith_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Acuity Scheduling",
+      "slug": "ACUITY_SCHEDULING",
+      "url": "https://docs.composio.dev/toolkits/acuity_scheduling",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AdMakeAI MCP",
+      "slug": "ADMAKEAI_MCP",
+      "url": "https://docs.composio.dev/toolkits/admakeai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Adobe Marketing Agent MCP",
+      "slug": "ADOBE_MARKETING_AGENT_MCP",
+      "url": "https://docs.composio.dev/toolkits/adobe_marketing_agent_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AdRoll",
+      "slug": "ADROLL",
+      "url": "https://docs.composio.dev/toolkits/adroll",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AeroLeads MCP",
+      "slug": "AEROLEADS_MCP",
+      "url": "https://docs.composio.dev/toolkits/aeroleads_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Affinda MCP",
+      "slug": "AFFINDA_MCP",
+      "url": "https://docs.composio.dev/toolkits/affinda_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Affinity",
+      "slug": "AFFINITY",
+      "url": "https://docs.composio.dev/toolkits/affinity",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Agency Handy MCP",
+      "slug": "AGENCYHANDY_MCP",
+      "url": "https://docs.composio.dev/toolkits/agencyhandy_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AgentMail MCP",
+      "slug": "AGENT_MAIL_MCP",
+      "url": "https://docs.composio.dev/toolkits/agent_mail_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Agenty MCP",
+      "slug": "AGENTY_MCP",
+      "url": "https://docs.composio.dev/toolkits/agenty_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Aha!",
+      "slug": "AHA",
+      "url": "https://docs.composio.dev/toolkits/aha",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ahrefs",
+      "slug": "AHREFS",
+      "url": "https://docs.composio.dev/toolkits/ahrefs",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ahrefs MCP",
+      "slug": "AHREFS_MCP",
+      "url": "https://docs.composio.dev/toolkits/ahrefs_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AI/ML API MCP",
+      "slug": "AI_ML_API_MCP",
+      "url": "https://docs.composio.dev/toolkits/ai_ml_api_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Aikido Security",
+      "slug": "AIKIDO",
+      "url": "https://docs.composio.dev/toolkits/aikido",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Airbridge MCP",
+      "slug": "AIRBRIDGE_MCP",
+      "url": "https://docs.composio.dev/toolkits/airbridge_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Aircall",
+      "slug": "AIRCALL",
+      "url": "https://docs.composio.dev/toolkits/aircall",
+      "composioSharedApp": true
+    },
+    {
+      "name": "AirOps MCP",
+      "slug": "AIROPS_MCP",
+      "url": "https://docs.composio.dev/toolkits/airops_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Airtable",
+      "slug": "AIRTABLE",
+      "url": "https://docs.composio.dev/toolkits/airtable",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Airtable MCP",
+      "slug": "AIRTABLE_MCP",
+      "url": "https://docs.composio.dev/toolkits/airtable_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Algomo MCP",
+      "slug": "ALGOMO_MCP",
+      "url": "https://docs.composio.dev/toolkits/algomo_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Alpaca",
+      "slug": "ALPACA",
+      "url": "https://docs.composio.dev/toolkits/alpaca",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Alpic MCP",
+      "slug": "ALPIC_MCP",
+      "url": "https://docs.composio.dev/toolkits/alpic_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AltText.ai MCP",
+      "slug": "ALTTEXT_AI_MCP",
+      "url": "https://docs.composio.dev/toolkits/alttext_ai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Amplitude MCP",
+      "slug": "AMPLITUDE_MCP",
+      "url": "https://docs.composio.dev/toolkits/amplitude_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Anam MCP",
+      "slug": "ANAM_MCP",
+      "url": "https://docs.composio.dev/toolkits/anam_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Anaplan",
+      "slug": "ANAPLAN",
+      "url": "https://docs.composio.dev/toolkits/anaplan",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Anchor Browser MCP",
+      "slug": "ANCHOR_BROWSER_MCP",
+      "url": "https://docs.composio.dev/toolkits/anchor_browser_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AnnounceKit MCP",
+      "slug": "ANNOUNCEKIT_MCP",
+      "url": "https://docs.composio.dev/toolkits/announcekit_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Apaleo",
+      "slug": "APALEO",
+      "url": "https://docs.composio.dev/toolkits/apaleo",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Apify MCP",
+      "slug": "APIFY_MCP",
+      "url": "https://docs.composio.dev/toolkits/apify_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "APIVerve MCP",
+      "slug": "APIVERVE_MCP",
+      "url": "https://docs.composio.dev/toolkits/apiverve_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Apollo",
+      "slug": "APOLLO",
+      "url": "https://docs.composio.dev/toolkits/apollo",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Apollo MCP",
+      "slug": "APOLLO_MCP",
+      "url": "https://docs.composio.dev/toolkits/apollo_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Appwrite MCP",
+      "slug": "APPWRITE_MCP",
+      "url": "https://docs.composio.dev/toolkits/appwrite_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Arcjet MCP",
+      "slug": "ARCJET_MCP",
+      "url": "https://docs.composio.dev/toolkits/arcjet_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Asana",
+      "slug": "ASANA",
+      "url": "https://docs.composio.dev/toolkits/asana",
+      "composioSharedApp": true
+    },
+    {
+      "name": "AssemblyAI MCP",
+      "slug": "ASSEMBLYAI_MCP",
+      "url": "https://docs.composio.dev/toolkits/assemblyai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Atlassian MCP",
+      "slug": "ATLASSIAN_MCP",
+      "url": "https://docs.composio.dev/toolkits/atlassian_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Attio",
+      "slug": "ATTIO",
+      "url": "https://docs.composio.dev/toolkits/attio",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Attio MCP",
+      "slug": "ATTIO_MCP",
+      "url": "https://docs.composio.dev/toolkits/attio_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AudD MCP",
+      "slug": "AUDD_MCP",
+      "url": "https://docs.composio.dev/toolkits/audd_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Audioscrape MCP",
+      "slug": "AUDIOSCRAPE_MCP",
+      "url": "https://docs.composio.dev/toolkits/audioscrape_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Auth0",
+      "slug": "AUTH0",
+      "url": "https://docs.composio.dev/toolkits/auth0",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AWeber",
+      "slug": "AWEBER",
+      "url": "https://docs.composio.dev/toolkits/aweber",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Axiom MCP",
+      "slug": "AXIOM_MCP",
+      "url": "https://docs.composio.dev/toolkits/axiom_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "AyHire MCP",
+      "slug": "AYHIRE_MCP",
+      "url": "https://docs.composio.dev/toolkits/ayhire_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Azure Blob Storage",
+      "slug": "AZURE_BLOB_STORAGE",
+      "url": "https://docs.composio.dev/toolkits/azure_blob_storage",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Azure DevOps",
+      "slug": "AZURE_DEVOPS",
+      "url": "https://docs.composio.dev/toolkits/azure_devops",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Azure Monitor Activity Log",
+      "slug": "AZURE_MONITOR_ACTIVITY_LOG",
+      "url": "https://docs.composio.dev/toolkits/azure_monitor_activity_log",
+      "composioSharedApp": false
+    },
+    {
+      "name": "BambooHR",
+      "slug": "BAMBOOHR",
+      "url": "https://docs.composio.dev/toolkits/bamboohr",
+      "composioSharedApp": false
+    },
+    {
+      "name": "BankConv MCP",
+      "slug": "BANKCONV_MCP",
+      "url": "https://docs.composio.dev/toolkits/bankconv_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Basecamp",
+      "slug": "BASECAMP",
+      "url": "https://docs.composio.dev/toolkits/basecamp",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Baserow MCP",
+      "slug": "BASEROW_MCP",
+      "url": "https://docs.composio.dev/toolkits/baserow_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Beatview MCP",
+      "slug": "BEATVIEW_MCP",
+      "url": "https://docs.composio.dev/toolkits/beatview_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "beehiiv MCP",
+      "slug": "BEEHIIV_MCP",
+      "url": "https://docs.composio.dev/toolkits/beehiiv_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Beeminder",
+      "slug": "BEEMINDER",
+      "url": "https://docs.composio.dev/toolkits/beeminder",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Better Stack MCP",
+      "slug": "BETTER_STACK_MCP",
+      "url": "https://docs.composio.dev/toolkits/better_stack_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "bexio",
+      "slug": "BEXIO",
+      "url": "https://docs.composio.dev/toolkits/bexio",
+      "composioSharedApp": false
+    },
+    {
+      "name": "BigCommerce",
+      "slug": "BIGCOMMERCE",
+      "url": "https://docs.composio.dev/toolkits/bigcommerce",
+      "composioSharedApp": false
+    },
+    {
+      "name": "BillingMart MCP",
+      "slug": "BILLINGMART_MCP",
+      "url": "https://docs.composio.dev/toolkits/billingmart_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Bird MCP",
+      "slug": "BIRD_MCP",
+      "url": "https://docs.composio.dev/toolkits/bird_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Bitbucket",
+      "slug": "BITBUCKET",
+      "url": "https://docs.composio.dev/toolkits/bitbucket",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Bitly",
+      "slug": "BITLY",
+      "url": "https://docs.composio.dev/toolkits/bitly",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Bitquery MCP",
+      "slug": "BITQUERY_MCP",
+      "url": "https://docs.composio.dev/toolkits/bitquery_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Bitwarden",
+      "slug": "BITWARDEN",
+      "url": "https://docs.composio.dev/toolkits/bitwarden",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Blackbaud",
+      "slug": "BLACKBAUD",
+      "url": "https://docs.composio.dev/toolkits/blackbaud",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Blackboard",
+      "slug": "BLACKBOARD",
+      "url": "https://docs.composio.dev/toolkits/blackboard",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Blitz API MCP",
+      "slug": "BLITZ_API_MCP",
+      "url": "https://docs.composio.dev/toolkits/blitz_api_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Bluebox MCP",
+      "slug": "BLUEBOX_MCP",
+      "url": "https://docs.composio.dev/toolkits/bluebox_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Boldsign",
+      "slug": "BOLDSIGN",
+      "url": "https://docs.composio.dev/toolkits/boldsign",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Borneo",
+      "slug": "BORNEO",
+      "url": "https://docs.composio.dev/toolkits/borneo",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Box",
+      "slug": "BOX",
+      "url": "https://docs.composio.dev/toolkits/box",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Box MCP",
+      "slug": "BOX_MCP",
+      "url": "https://docs.composio.dev/toolkits/box_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Braintrust MCP",
+      "slug": "BRAINTRUST_MCP",
+      "url": "https://docs.composio.dev/toolkits/braintrust_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Brevo",
+      "slug": "BREVO",
+      "url": "https://docs.composio.dev/toolkits/brevo",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Brex",
+      "slug": "BREX",
+      "url": "https://docs.composio.dev/toolkits/brex",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Bright Data MCP",
+      "slug": "BRIGHTDATA_MCP",
+      "url": "https://docs.composio.dev/toolkits/brightdata_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Buddy.Works",
+      "slug": "BUDDY_WORKS",
+      "url": "https://docs.composio.dev/toolkits/buddy_works",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Buffer",
+      "slug": "BUFFER",
+      "url": "https://docs.composio.dev/toolkits/buffer",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Cal",
+      "slug": "CAL",
+      "url": "https://docs.composio.dev/toolkits/cal",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Calendly",
+      "slug": "CALENDLY",
+      "url": "https://docs.composio.dev/toolkits/calendly",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Calendly MCP",
+      "slug": "CALENDLY_MCP",
+      "url": "https://docs.composio.dev/toolkits/calendly_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Candid MCP",
+      "slug": "CANDID_MCP",
+      "url": "https://docs.composio.dev/toolkits/candid_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Canva",
+      "slug": "CANVA",
+      "url": "https://docs.composio.dev/toolkits/canva",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Canva MCP",
+      "slug": "CANVA_MCP",
+      "url": "https://docs.composio.dev/toolkits/canva_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Canvas",
+      "slug": "CANVAS",
+      "url": "https://docs.composio.dev/toolkits/canvas",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Capsule CRM",
+      "slug": "CAPSULE_CRM",
+      "url": "https://docs.composio.dev/toolkits/capsule_crm",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Carbon Voice MCP",
+      "slug": "CARBON_VOICE_MCP",
+      "url": "https://docs.composio.dev/toolkits/carbon_voice_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Carbone MCP",
+      "slug": "CARBONE_MCP",
+      "url": "https://docs.composio.dev/toolkits/carbone_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Cardboard MCP",
+      "slug": "CARDBOARD_MCP",
+      "url": "https://docs.composio.dev/toolkits/cardboard_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Carta",
+      "slug": "CARTA",
+      "url": "https://docs.composio.dev/toolkits/carta",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Cashfree MCP",
+      "slug": "CASHFREE_PAYMENTS_MCP",
+      "url": "https://docs.composio.dev/toolkits/cashfree_payments_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ceramic MCP",
+      "slug": "CERAMIC_MCP",
+      "url": "https://docs.composio.dev/toolkits/ceramic_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ChartMogul MCP",
+      "slug": "CHARTMOGUL_MCP",
+      "url": "https://docs.composio.dev/toolkits/chartmogul_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Chatfuel MCP",
+      "slug": "CHATFUEL_MCP",
+      "url": "https://docs.composio.dev/toolkits/chatfuel_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Circleback MCP",
+      "slug": "CIRCLEBACK_MCP",
+      "url": "https://docs.composio.dev/toolkits/circleback_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Clarify MCP",
+      "slug": "CLARIFY_MCP",
+      "url": "https://docs.composio.dev/toolkits/clarify_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Clay MCP",
+      "slug": "CLAY_MCP",
+      "url": "https://docs.composio.dev/toolkits/clay_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Clerkfield MCP",
+      "slug": "CLERKFIELD_MCP",
+      "url": "https://docs.composio.dev/toolkits/clerkfield_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "CleverReach",
+      "slug": "CLEVERREACH",
+      "url": "https://docs.composio.dev/toolkits/cleverreach",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ClickFunnels 2.0",
+      "slug": "CLICKFUNNELS",
+      "url": "https://docs.composio.dev/toolkits/clickfunnels",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ClickHouse MCP",
+      "slug": "CLICKHOUSE_MCP",
+      "url": "https://docs.composio.dev/toolkits/clickhouse_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ClickUp",
+      "slug": "CLICKUP",
+      "url": "https://docs.composio.dev/toolkits/clickup",
+      "composioSharedApp": true
+    },
+    {
+      "name": "ClickUp MCP",
+      "slug": "CLICKUP_MCP",
+      "url": "https://docs.composio.dev/toolkits/clickup_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Clientify MCP",
+      "slug": "CLIENTIFY_MCP",
+      "url": "https://docs.composio.dev/toolkits/clientify_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Clio Manage",
+      "slug": "CLIO_MANAGE",
+      "url": "https://docs.composio.dev/toolkits/clio_manage",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Clockify",
+      "slug": "CLOCKIFY",
+      "url": "https://docs.composio.dev/toolkits/clockify",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Close MCP",
+      "slug": "CLOSE_MCP",
+      "url": "https://docs.composio.dev/toolkits/close_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Cloud 66",
+      "slug": "CLOUD_66",
+      "url": "https://docs.composio.dev/toolkits/cloud_66",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Cloudflare MCP",
+      "slug": "CLOUDFLARE_MCP",
+      "url": "https://docs.composio.dev/toolkits/cloudflare_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Cloudinary Analysis MCP",
+      "slug": "CLOUDINARY_ANALYSIS_MCP",
+      "url": "https://docs.composio.dev/toolkits/cloudinary_analysis_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Clover",
+      "slug": "CLOVER",
+      "url": "https://docs.composio.dev/toolkits/clover",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Clueso MCP",
+      "slug": "CLUESO_MCP",
+      "url": "https://docs.composio.dev/toolkits/clueso_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Coinbase for Agents",
+      "slug": "COINBASE_AGENTS_MCP",
+      "url": "https://docs.composio.dev/toolkits/coinbase_agents_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Coinbase Wallet MCP",
+      "slug": "COINBASE_WALLET_MCP",
+      "url": "https://docs.composio.dev/toolkits/coinbase_wallet_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Commerce Layer",
+      "slug": "COMMERCE_LAYER",
+      "url": "https://docs.composio.dev/toolkits/commerce_layer",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Common Room MCP",
+      "slug": "COMMON_ROOM_MCP",
+      "url": "https://docs.composio.dev/toolkits/common_room_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Confluence",
+      "slug": "CONFLUENCE",
+      "url": "https://docs.composio.dev/toolkits/confluence",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Conqueror MCP",
+      "slug": "CONQUEROR_MCP",
+      "url": "https://docs.composio.dev/toolkits/conqueror_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Consensus MCP",
+      "slug": "CONSENSUS_MCP",
+      "url": "https://docs.composio.dev/toolkits/consensus_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Constant Contact",
+      "slug": "CONSTANT_CONTACT",
+      "url": "https://docs.composio.dev/toolkits/constant_contact",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Contacts+",
+      "slug": "CONTACTS_PLUS",
+      "url": "https://docs.composio.dev/toolkits/contacts_plus",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Contentful",
+      "slug": "CONTENTFUL",
+      "url": "https://docs.composio.dev/toolkits/contentful",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Contentful MCP",
+      "slug": "CONTENTFUL_MCP",
+      "url": "https://docs.composio.dev/toolkits/contentful_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Contentsquare MCP",
+      "slug": "CONTENTSQUARE_MCP",
+      "url": "https://docs.composio.dev/toolkits/contentsquare_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Coupa",
+      "slug": "COUPA",
+      "url": "https://docs.composio.dev/toolkits/coupa",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Cradl AI",
+      "slug": "CRADL_AI",
+      "url": "https://docs.composio.dev/toolkits/cradl_ai",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Craft MCP",
+      "slug": "CRAFT_MCP",
+      "url": "https://docs.composio.dev/toolkits/craft_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Creatify MCP",
+      "slug": "CREATIFY_MCP",
+      "url": "https://docs.composio.dev/toolkits/creatify_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Creatomate MCP",
+      "slug": "CREATOMATE_MCP",
+      "url": "https://docs.composio.dev/toolkits/creatomate_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Crowdin",
+      "slug": "CROWDIN",
+      "url": "https://docs.composio.dev/toolkits/crowdin",
+      "composioSharedApp": true
+    },
+    {
+      "name": "CrowdStrike Falcon",
+      "slug": "CROWDSTRIKE_FALCON",
+      "url": "https://docs.composio.dev/toolkits/crowdstrike_falcon",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Customer.io MCP",
+      "slug": "CUSTOMERIO_MCP",
+      "url": "https://docs.composio.dev/toolkits/customerio_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Cypress MCP",
+      "slug": "CYPRESS_MCP",
+      "url": "https://docs.composio.dev/toolkits/cypress_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "D2L Brightspace",
+      "slug": "D2LBRIGHTSPACE",
+      "url": "https://docs.composio.dev/toolkits/d2lbrightspace",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Dart",
+      "slug": "DART",
+      "url": "https://docs.composio.dev/toolkits/dart",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Data Galactica MCP",
+      "slug": "DATAGALACTICA_MCP",
+      "url": "https://docs.composio.dev/toolkits/datagalactica_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Databox MCP",
+      "slug": "DATABOX_MCP",
+      "url": "https://docs.composio.dev/toolkits/databox_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Databricks",
+      "slug": "DATABRICKS",
+      "url": "https://docs.composio.dev/toolkits/databricks",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Datadog",
+      "slug": "DATADOG",
+      "url": "https://docs.composio.dev/toolkits/datadog",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Datadog MCP",
+      "slug": "DATADOG_MCP",
+      "url": "https://docs.composio.dev/toolkits/datadog_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DataForB2B MCP",
+      "slug": "DATAFORB2B_MCP",
+      "url": "https://docs.composio.dev/toolkits/dataforb2b_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Daytona",
+      "slug": "DAYTONA",
+      "url": "https://docs.composio.dev/toolkits/daytona",
+      "composioSharedApp": true
+    },
+    {
+      "name": "dbt Cloud",
+      "slug": "DBT_CLOUD",
+      "url": "https://docs.composio.dev/toolkits/dbt_cloud",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Deel",
+      "slug": "DEEL",
+      "url": "https://docs.composio.dev/toolkits/deel",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DeepL MCP",
+      "slug": "DEEPL_MCP",
+      "url": "https://docs.composio.dev/toolkits/deepl_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Deputy",
+      "slug": "DEPUTY",
+      "url": "https://docs.composio.dev/toolkits/deputy",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Descope MCP",
+      "slug": "DESCOPE_MCP",
+      "url": "https://docs.composio.dev/toolkits/descope_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Descript MCP",
+      "slug": "DESCRIPT_MCP",
+      "url": "https://docs.composio.dev/toolkits/descript_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Details MCP",
+      "slug": "DETAILS_MCP",
+      "url": "https://docs.composio.dev/toolkits/details_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Deutero MCP",
+      "slug": "DEUTERO_MCP",
+      "url": "https://docs.composio.dev/toolkits/deutero_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DevCycle",
+      "slug": "DEV_CYCLE",
+      "url": "https://docs.composio.dev/toolkits/dev_cycle",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DevCycle MCP",
+      "slug": "DEVCYCLE_MCP",
+      "url": "https://docs.composio.dev/toolkits/devcycle_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Dialogflow CX",
+      "slug": "DIALOGFLOW_CX",
+      "url": "https://docs.composio.dev/toolkits/dialogflow_cx",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Dialpad",
+      "slug": "DIALPAD",
+      "url": "https://docs.composio.dev/toolkits/dialpad",
+      "composioSharedApp": true
+    },
+    {
+      "name": "DigitalOcean",
+      "slug": "DIGITAL_OCEAN",
+      "url": "https://docs.composio.dev/toolkits/digital_ocean",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DigitalOcean MCP",
+      "slug": "DIGITALOCEAN_MCP",
+      "url": "https://docs.composio.dev/toolkits/digitalocean_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Discord",
+      "slug": "DISCORD",
+      "url": "https://docs.composio.dev/toolkits/discord",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Discord Bot",
+      "slug": "DISCORDBOT",
+      "url": "https://docs.composio.dev/toolkits/discordbot",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Disqus",
+      "slug": "DISQUS",
+      "url": "https://docs.composio.dev/toolkits/disqus",
+      "composioSharedApp": false
+    },
+    {
+      "name": "District MCP",
+      "slug": "DISTRICT_MCP",
+      "url": "https://docs.composio.dev/toolkits/district_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DocsAutomator MCP",
+      "slug": "DOCSAUTOMATOR_MCP",
+      "url": "https://docs.composio.dev/toolkits/docsautomator_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DocuPost MCP",
+      "slug": "DOCUPOST_MCP",
+      "url": "https://docs.composio.dev/toolkits/docupost_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DocuSign",
+      "slug": "DOCUSIGN",
+      "url": "https://docs.composio.dev/toolkits/docusign",
+      "composioSharedApp": false
+    },
+    {
+      "name": "DoneThat MCP",
+      "slug": "DONETHAT_MCP",
+      "url": "https://docs.composio.dev/toolkits/donethat_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Dribbble",
+      "slug": "DRIBBBLE",
+      "url": "https://docs.composio.dev/toolkits/dribbble",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Dropbox",
+      "slug": "DROPBOX",
+      "url": "https://docs.composio.dev/toolkits/dropbox",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Dropbox Sign",
+      "slug": "DROPBOX_SIGN",
+      "url": "https://docs.composio.dev/toolkits/dropbox_sign",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Dub",
+      "slug": "DUB",
+      "url": "https://docs.composio.dev/toolkits/dub",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Dynamics 365",
+      "slug": "DYNAMICS365",
+      "url": "https://docs.composio.dev/toolkits/dynamics365",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Dynatrace",
+      "slug": "DYNATRACE",
+      "url": "https://docs.composio.dev/toolkits/dynatrace",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Earnings Feed MCP",
+      "slug": "EARNINGSFEED_MCP",
+      "url": "https://docs.composio.dev/toolkits/earningsfeed_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Easy Email Verification MCP",
+      "slug": "EASY_EMAIL_VERIFICATION_MCP",
+      "url": "https://docs.composio.dev/toolkits/easy_email_verification_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "eBay",
+      "slug": "EBAY",
+      "url": "https://docs.composio.dev/toolkits/ebay",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Educaplay MCP",
+      "slug": "EDUCAPLAY_MCP",
+      "url": "https://docs.composio.dev/toolkits/educaplay_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Egnyte",
+      "slug": "EGNYTE",
+      "url": "https://docs.composio.dev/toolkits/egnyte",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Elastic Email MCP",
+      "slug": "ELASTICEMAIL_MCP",
+      "url": "https://docs.composio.dev/toolkits/elasticemail_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Elead",
+      "slug": "ELEAD",
+      "url": "https://docs.composio.dev/toolkits/elead",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Elfsight MCP",
+      "slug": "ELFSIGHT_MCP",
+      "url": "https://docs.composio.dev/toolkits/elfsight_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Emelia MCP",
+      "slug": "EMELIA_MCP",
+      "url": "https://docs.composio.dev/toolkits/emelia_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Enhancv MCP",
+      "slug": "ENHANCV_MCP",
+      "url": "https://docs.composio.dev/toolkits/enhancv_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Epic Games",
+      "slug": "EPIC_GAMES",
+      "url": "https://docs.composio.dev/toolkits/epic_games",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Era Context MCP",
+      "slug": "ERA_CONTEXT_MCP",
+      "url": "https://docs.composio.dev/toolkits/era_context_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Eraser MCP",
+      "slug": "ERASER_MCP",
+      "url": "https://docs.composio.dev/toolkits/eraser_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Eventbrite",
+      "slug": "EVENTBRITE",
+      "url": "https://docs.composio.dev/toolkits/eventbrite",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Everhour MCP",
+      "slug": "EVERHOUR_MCP",
+      "url": "https://docs.composio.dev/toolkits/everhour_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Excel",
+      "slug": "EXCEL",
+      "url": "https://docs.composio.dev/toolkits/excel",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Exist",
+      "slug": "EXIST",
+      "url": "https://docs.composio.dev/toolkits/exist",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Expo MCP",
+      "slug": "EXPO_MCP",
+      "url": "https://docs.composio.dev/toolkits/expo_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Extend MCP",
+      "slug": "EXTEND_MCP",
+      "url": "https://docs.composio.dev/toolkits/extend_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Facebook",
+      "slug": "FACEBOOK",
+      "url": "https://docs.composio.dev/toolkits/facebook",
+      "composioSharedApp": true
+    },
+    {
+      "name": "FairValid MCP",
+      "slug": "FAIRVALID_MCP",
+      "url": "https://docs.composio.dev/toolkits/fairvalid_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Fathom",
+      "slug": "FATHOM",
+      "url": "https://docs.composio.dev/toolkits/fathom",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Fathom MCP",
+      "slug": "FATHOM_MCP",
+      "url": "https://docs.composio.dev/toolkits/fathom_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Fellow.ai MCP",
+      "slug": "FELLOW_AI_MCP",
+      "url": "https://docs.composio.dev/toolkits/fellow_ai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Felt MCP",
+      "slug": "FELT_MCP",
+      "url": "https://docs.composio.dev/toolkits/felt_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Fever MCP",
+      "slug": "FEVER_MCP",
+      "url": "https://docs.composio.dev/toolkits/fever_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Figma",
+      "slug": "FIGMA",
+      "url": "https://docs.composio.dev/toolkits/figma",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Financial Datasets AI MCP",
+      "slug": "FINANCIAL_DATASETS_AI_MCP",
+      "url": "https://docs.composio.dev/toolkits/financial_datasets_ai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "FineGuide MCP",
+      "slug": "FINEGUIDE_MCP",
+      "url": "https://docs.composio.dev/toolkits/fineguide_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "FLORA MCP",
+      "slug": "FLORA_MCP",
+      "url": "https://docs.composio.dev/toolkits/flora_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Flowstep MCP",
+      "slug": "FLOWSTEP_MCP",
+      "url": "https://docs.composio.dev/toolkits/flowstep_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "folk MCP",
+      "slug": "FOLK_MCP",
+      "url": "https://docs.composio.dev/toolkits/folk_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Follow Up Boss",
+      "slug": "FOLLOW_UP_BOSS",
+      "url": "https://docs.composio.dev/toolkits/follow_up_boss",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Formcarry MCP",
+      "slug": "FORMCARRY_MCP",
+      "url": "https://docs.composio.dev/toolkits/formcarry_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Fotor MCP",
+      "slug": "FOTOR_MCP",
+      "url": "https://docs.composio.dev/toolkits/fotor_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Frame.io V4",
+      "slug": "FRAME_IO_V4",
+      "url": "https://docs.composio.dev/toolkits/frame_io_v4",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Frameo MCP",
+      "slug": "FRAMEO_MCP",
+      "url": "https://docs.composio.dev/toolkits/frameo_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Framer MCP",
+      "slug": "FRAMER_MCP",
+      "url": "https://docs.composio.dev/toolkits/framer_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Freeagent",
+      "slug": "FREEAGENT",
+      "url": "https://docs.composio.dev/toolkits/freeagent",
+      "composioSharedApp": true
+    },
+    {
+      "name": "freee",
+      "slug": "FREEE",
+      "url": "https://docs.composio.dev/toolkits/freee",
+      "composioSharedApp": false
+    },
+    {
+      "name": "FreshBooks",
+      "slug": "FRESHBOOKS",
+      "url": "https://docs.composio.dev/toolkits/freshbooks",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Freshsales",
+      "slug": "FRESHSALES",
+      "url": "https://docs.composio.dev/toolkits/freshsales",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Front",
+      "slug": "FRONT",
+      "url": "https://docs.composio.dev/toolkits/front",
+      "composioSharedApp": false
+    },
+    {
+      "name": "FuseAI MCP",
+      "slug": "FUSEAI_MCP",
+      "url": "https://docs.composio.dev/toolkits/fuseai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Gagelist",
+      "slug": "GAGELIST",
+      "url": "https://docs.composio.dev/toolkits/gagelist",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Gender API MCP",
+      "slug": "GENDER_API_MCP",
+      "url": "https://docs.composio.dev/toolkits/gender_api_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "GetResponse",
+      "slug": "GETRESPONSE",
+      "url": "https://docs.composio.dev/toolkits/getresponse",
+      "composioSharedApp": false
+    },
+    {
+      "name": "GetResponse MCP",
+      "slug": "GETRESPONSE_MCP",
+      "url": "https://docs.composio.dev/toolkits/getresponse_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "GitBook MCP",
+      "slug": "GITBOOK_MCP",
+      "url": "https://docs.composio.dev/toolkits/gitbook_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "GitHub",
+      "slug": "GITHUB",
+      "url": "https://docs.composio.dev/toolkits/github",
+      "composioSharedApp": true
+    },
+    {
+      "name": "GitLab",
+      "slug": "GITLAB",
+      "url": "https://docs.composio.dev/toolkits/gitlab",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Glen MCP",
+      "slug": "GLEN_MCP",
+      "url": "https://docs.composio.dev/toolkits/glen_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Glide MCP",
+      "slug": "GLIDE_MCP",
+      "url": "https://docs.composio.dev/toolkits/glide_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Gmail",
+      "slug": "GMAIL",
+      "url": "https://docs.composio.dev/toolkits/gmail",
+      "composioSharedApp": true
+    },
+    {
+      "name": "GoCardless MCP",
+      "slug": "GOCARDLESS_MCP",
+      "url": "https://docs.composio.dev/toolkits/gocardless_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Gong",
+      "slug": "GONG",
+      "url": "https://docs.composio.dev/toolkits/gong",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Admin",
+      "slug": "GOOGLE_ADMIN",
+      "url": "https://docs.composio.dev/toolkits/google_admin",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Ads",
+      "slug": "GOOGLEADS",
+      "url": "https://docs.composio.dev/toolkits/googleads",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google AdSense",
+      "slug": "GOOGLE_ADSENSE",
+      "url": "https://docs.composio.dev/toolkits/google_adsense",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Analytics",
+      "slug": "GOOGLE_ANALYTICS",
+      "url": "https://docs.composio.dev/toolkits/google_analytics",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Apps Script",
+      "slug": "GOOGLE_APPS_SCRIPT",
+      "url": "https://docs.composio.dev/toolkits/google_apps_script",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google BigQuery",
+      "slug": "GOOGLEBIGQUERY",
+      "url": "https://docs.composio.dev/toolkits/googlebigquery",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Business Profile",
+      "slug": "GOOGLE_BUSINESS_PROFILE",
+      "url": "https://docs.composio.dev/toolkits/google_business_profile",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Calendar",
+      "slug": "GOOGLECALENDAR",
+      "url": "https://docs.composio.dev/toolkits/googlecalendar",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Chat",
+      "slug": "GOOGLE_CHAT",
+      "url": "https://docs.composio.dev/toolkits/google_chat",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Classroom",
+      "slug": "GOOGLE_CLASSROOM",
+      "url": "https://docs.composio.dev/toolkits/google_classroom",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Cloud Console",
+      "slug": "GOOGLE_CLOUD_CONSOLE",
+      "url": "https://docs.composio.dev/toolkits/google_cloud_console",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Cloud Logging",
+      "slug": "GOOGLE_CLOUD_LOGGING",
+      "url": "https://docs.composio.dev/toolkits/google_cloud_logging",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Data Studio",
+      "slug": "GOOGLE_DATA_STUDIO",
+      "url": "https://docs.composio.dev/toolkits/google_data_studio",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Docs",
+      "slug": "GOOGLEDOCS",
+      "url": "https://docs.composio.dev/toolkits/googledocs",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Drive",
+      "slug": "GOOGLEDRIVE",
+      "url": "https://docs.composio.dev/toolkits/googledrive",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Drive Activity",
+      "slug": "GOOGLE_DRIVE_ACTIVITY",
+      "url": "https://docs.composio.dev/toolkits/google_drive_activity",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Keep",
+      "slug": "GOOGLEKEEP",
+      "url": "https://docs.composio.dev/toolkits/googlekeep",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Maps",
+      "slug": "GOOGLE_MAPS",
+      "url": "https://docs.composio.dev/toolkits/google_maps",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Meet",
+      "slug": "GOOGLEMEET",
+      "url": "https://docs.composio.dev/toolkits/googlemeet",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Merchant Center",
+      "slug": "GOOGLE_MERCHANT",
+      "url": "https://docs.composio.dev/toolkits/google_merchant",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Photos",
+      "slug": "GOOGLEPHOTOS",
+      "url": "https://docs.composio.dev/toolkits/googlephotos",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Search Console",
+      "slug": "GOOGLE_SEARCH_CONSOLE",
+      "url": "https://docs.composio.dev/toolkits/google_search_console",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Sheets",
+      "slug": "GOOGLESHEETS",
+      "url": "https://docs.composio.dev/toolkits/googlesheets",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Site Verification",
+      "slug": "GOOGLE_SITE_VERIFICATION",
+      "url": "https://docs.composio.dev/toolkits/google_site_verification",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Slides",
+      "slug": "GOOGLESLIDES",
+      "url": "https://docs.composio.dev/toolkits/googleslides",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Super",
+      "slug": "GOOGLESUPER",
+      "url": "https://docs.composio.dev/toolkits/googlesuper",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Google Tag Manager",
+      "slug": "GOOGLE_TAG_MANAGER",
+      "url": "https://docs.composio.dev/toolkits/google_tag_manager",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Google Tasks",
+      "slug": "GOOGLETASKS",
+      "url": "https://docs.composio.dev/toolkits/googletasks",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Googlecontacts",
+      "slug": "GOOGLECONTACTS",
+      "url": "https://docs.composio.dev/toolkits/googlecontacts",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Googleforms",
+      "slug": "GOOGLEFORMS",
+      "url": "https://docs.composio.dev/toolkits/googleforms",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Gorgias",
+      "slug": "GORGIAS",
+      "url": "https://docs.composio.dev/toolkits/gorgias",
+      "composioSharedApp": true
+    },
+    {
+      "name": "GoTo Training",
+      "slug": "GO_TO_TRAINING",
+      "url": "https://docs.composio.dev/toolkits/go_to_training",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Grafana Cloud MCP",
+      "slug": "GRAFANA_CLOUD_MCP",
+      "url": "https://docs.composio.dev/toolkits/grafana_cloud_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Granola MCP",
+      "slug": "GRANOLA_MCP",
+      "url": "https://docs.composio.dev/toolkits/granola_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Greenhouse",
+      "slug": "GREENHOUSE",
+      "url": "https://docs.composio.dev/toolkits/greenhouse",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Greptile MCP",
+      "slug": "GREPTILE_MCP",
+      "url": "https://docs.composio.dev/toolkits/greptile_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "GrowthBook MCP",
+      "slug": "GROWTHBOOK_MCP",
+      "url": "https://docs.composio.dev/toolkits/growthbook_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "GTmetrix MCP",
+      "slug": "GTMETRIX_MCP",
+      "url": "https://docs.composio.dev/toolkits/gtmetrix_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Gumroad",
+      "slug": "GUMROAD",
+      "url": "https://docs.composio.dev/toolkits/gumroad",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Gusto",
+      "slug": "GUSTO",
+      "url": "https://docs.composio.dev/toolkits/gusto",
+      "composioSharedApp": false
+    },
+    {
+      "name": "HaloPSA",
+      "slug": "HALOPSA",
+      "url": "https://docs.composio.dev/toolkits/halopsa",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Harvest",
+      "slug": "HARVEST",
+      "url": "https://docs.composio.dev/toolkits/harvest",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Hashnode MCP",
+      "slug": "HASHNODE_MCP",
+      "url": "https://docs.composio.dev/toolkits/hashnode_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "HelixDB MCP",
+      "slug": "HELIXDB_MCP",
+      "url": "https://docs.composio.dev/toolkits/helixdb_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Help Scout",
+      "slug": "HELP_SCOUT",
+      "url": "https://docs.composio.dev/toolkits/help_scout",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Hex MCP",
+      "slug": "HEX_MCP",
+      "url": "https://docs.composio.dev/toolkits/hex_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Higgsfield MCP",
+      "slug": "HIGGSFIELD_MCP",
+      "url": "https://docs.composio.dev/toolkits/higgsfield_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "HighLevel Agency",
+      "slug": "HIGHLEVEL_AGENCY",
+      "url": "https://docs.composio.dev/toolkits/highlevel_agency",
+      "composioSharedApp": false
+    },
+    {
+      "name": "HighLevel Location",
+      "slug": "HIGHLEVEL_LOCATION",
+      "url": "https://docs.composio.dev/toolkits/highlevel_location",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Hjarni MCP",
+      "slug": "HJARNI_MCP",
+      "url": "https://docs.composio.dev/toolkits/hjarni_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Honeycomb MCP",
+      "slug": "HONEYCOMB_MCP",
+      "url": "https://docs.composio.dev/toolkits/honeycomb_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Hostinger MCP",
+      "slug": "HOSTINGER_MCP",
+      "url": "https://docs.composio.dev/toolkits/hostinger_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "HubSpot",
+      "slug": "HUBSPOT",
+      "url": "https://docs.composio.dev/toolkits/hubspot",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Hugging Face",
+      "slug": "HUGGING_FACE",
+      "url": "https://docs.composio.dev/toolkits/hugging_face",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Hunter MCP",
+      "slug": "HUNTER_MCP",
+      "url": "https://docs.composio.dev/toolkits/hunter_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Hypotize MCP",
+      "slug": "HYPOTIZE_MCP",
+      "url": "https://docs.composio.dev/toolkits/hypotize_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Icons8 MCP",
+      "slug": "ICONS8_MCP",
+      "url": "https://docs.composio.dev/toolkits/icons8_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ideogram MCP",
+      "slug": "IDEOGRAM_MCP",
+      "url": "https://docs.composio.dev/toolkits/ideogram_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ignav Flights MCP",
+      "slug": "IGNAV_FLIGHTS_MCP",
+      "url": "https://docs.composio.dev/toolkits/ignav_flights_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Imejis.io MCP",
+      "slug": "IMEJIS_IO_MCP",
+      "url": "https://docs.composio.dev/toolkits/imejis_io_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Imply Polaris",
+      "slug": "IMPLY_POLARIS",
+      "url": "https://docs.composio.dev/toolkits/imply_polaris",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Infisical",
+      "slug": "INFISICAL",
+      "url": "https://docs.composio.dev/toolkits/infisical",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Instagram",
+      "slug": "INSTAGRAM",
+      "url": "https://docs.composio.dev/toolkits/instagram",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Instatus MCP",
+      "slug": "INSTATUS_MCP",
+      "url": "https://docs.composio.dev/toolkits/instatus_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Intercom",
+      "slug": "INTERCOM",
+      "url": "https://docs.composio.dev/toolkits/intercom",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Ironclad",
+      "slug": "IRONCLAD",
+      "url": "https://docs.composio.dev/toolkits/ironclad",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Jam MCP",
+      "slug": "JAM_MCP",
+      "url": "https://docs.composio.dev/toolkits/jam_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Jentic MCP",
+      "slug": "JENTIC_MCP",
+      "url": "https://docs.composio.dev/toolkits/jentic_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Jibble",
+      "slug": "JIBBLE",
+      "url": "https://docs.composio.dev/toolkits/jibble",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Jira",
+      "slug": "JIRA",
+      "url": "https://docs.composio.dev/toolkits/jira",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Jira Service Management",
+      "slug": "JIRA_SERVICE_MANAGEMENT",
+      "url": "https://docs.composio.dev/toolkits/jira_service_management",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Jobber",
+      "slug": "JOBBER",
+      "url": "https://docs.composio.dev/toolkits/jobber",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Judge.me",
+      "slug": "JUDGE_ME",
+      "url": "https://docs.composio.dev/toolkits/judge_me",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kahoot MCP",
+      "slug": "KAHOOT_MCP",
+      "url": "https://docs.composio.dev/toolkits/kahoot_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kajabi",
+      "slug": "KAJABI",
+      "url": "https://docs.composio.dev/toolkits/kajabi",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kapso MCP",
+      "slug": "KAPSO_MCP",
+      "url": "https://docs.composio.dev/toolkits/kapso_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kapwing MCP",
+      "slug": "KAPWING_MCP",
+      "url": "https://docs.composio.dev/toolkits/kapwing_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Keiki MCP",
+      "slug": "KEIKI_MCP",
+      "url": "https://docs.composio.dev/toolkits/keiki_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kernel MCP",
+      "slug": "KERNEL_MCP",
+      "url": "https://docs.composio.dev/toolkits/kernel_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kick",
+      "slug": "KICK",
+      "url": "https://docs.composio.dev/toolkits/kick",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kintone REST",
+      "slug": "KINTONE_REST",
+      "url": "https://docs.composio.dev/toolkits/kintone_rest",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kit",
+      "slug": "KIT",
+      "url": "https://docs.composio.dev/toolkits/kit",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Klaviyo",
+      "slug": "KLAVIYO",
+      "url": "https://docs.composio.dev/toolkits/klaviyo",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Klaviyo MCP",
+      "slug": "KLAVIYO_MCP",
+      "url": "https://docs.composio.dev/toolkits/klaviyo_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kommo",
+      "slug": "KOMMO",
+      "url": "https://docs.composio.dev/toolkits/kommo",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kong Konnect MCP",
+      "slug": "KONGHQ_MCP",
+      "url": "https://docs.composio.dev/toolkits/konghq_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Krea MCP",
+      "slug": "KREA_MCP",
+      "url": "https://docs.composio.dev/toolkits/krea_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kroger",
+      "slug": "KROGER",
+      "url": "https://docs.composio.dev/toolkits/kroger",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Kuliko AI MCP",
+      "slug": "KULIKO_MCP",
+      "url": "https://docs.composio.dev/toolkits/kuliko_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Lark",
+      "slug": "LARK",
+      "url": "https://docs.composio.dev/toolkits/lark",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LaunchDarkly",
+      "slug": "LAUNCH_DARKLY",
+      "url": "https://docs.composio.dev/toolkits/launch_darkly",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LaunchDarkly MCP",
+      "slug": "LAUNCH_DARKLY_MCP",
+      "url": "https://docs.composio.dev/toolkits/launch_darkly_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Lawmatics",
+      "slug": "LAWMATICS",
+      "url": "https://docs.composio.dev/toolkits/lawmatics",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Legal Data Hunter MCP",
+      "slug": "LEGAL_DATA_HUNTER_MCP",
+      "url": "https://docs.composio.dev/toolkits/legal_data_hunter_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Lever",
+      "slug": "LEVER",
+      "url": "https://docs.composio.dev/toolkits/lever",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Lightspeed Retail X-Series",
+      "slug": "LIGHTSPEED",
+      "url": "https://docs.composio.dev/toolkits/lightspeed",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LILT MCP",
+      "slug": "LILT_MCP",
+      "url": "https://docs.composio.dev/toolkits/lilt_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Linear",
+      "slug": "LINEAR",
+      "url": "https://docs.composio.dev/toolkits/linear",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Linear MCP",
+      "slug": "LINEAR_MCP",
+      "url": "https://docs.composio.dev/toolkits/linear_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LinkedIn",
+      "slug": "LINKEDIN",
+      "url": "https://docs.composio.dev/toolkits/linkedin",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Linkedin Ads",
+      "slug": "LINKEDIN_ADS",
+      "url": "https://docs.composio.dev/toolkits/linkedin_ads",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Linkhut",
+      "slug": "LINKHUT",
+      "url": "https://docs.composio.dev/toolkits/linkhut",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Linkly MCP",
+      "slug": "LINKLY_MCP",
+      "url": "https://docs.composio.dev/toolkits/linkly_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Linode",
+      "slug": "LINODE",
+      "url": "https://docs.composio.dev/toolkits/linode",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LiveChat",
+      "slug": "LIVECHAT",
+      "url": "https://docs.composio.dev/toolkits/livechat",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Livestorm MCP",
+      "slug": "LIVESTORM_MCP",
+      "url": "https://docs.composio.dev/toolkits/livestorm_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LlamaIndex MCP",
+      "slug": "LLAMAINDEX_MCP",
+      "url": "https://docs.composio.dev/toolkits/llamaindex_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Lodgify",
+      "slug": "LODGIFY",
+      "url": "https://docs.composio.dev/toolkits/lodgify",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Logfire MCP",
+      "slug": "LOGFIRE_MCP",
+      "url": "https://docs.composio.dev/toolkits/logfire_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Logo.dev MCP",
+      "slug": "LOGO_DEV_MCP",
+      "url": "https://docs.composio.dev/toolkits/logo_dev_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LogRocket MCP",
+      "slug": "LOGROCKET_MCP",
+      "url": "https://docs.composio.dev/toolkits/logrocket_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Longbridge MCP",
+      "slug": "LONGBRIDGE_MCP",
+      "url": "https://docs.composio.dev/toolkits/longbridge_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LottieFiles MCP",
+      "slug": "LOTTIEFILES_MCP",
+      "url": "https://docs.composio.dev/toolkits/lottiefiles_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Lucid MCP",
+      "slug": "LUCID_MCP",
+      "url": "https://docs.composio.dev/toolkits/lucid_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "LunarCrush MCP",
+      "slug": "LUNARCRUSH_MCP",
+      "url": "https://docs.composio.dev/toolkits/lunarcrush_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Magic Patterns MCP",
+      "slug": "MAGIC_PATTERNS_MCP",
+      "url": "https://docs.composio.dev/toolkits/magic_patterns_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Mailchimp",
+      "slug": "MAILCHIMP",
+      "url": "https://docs.composio.dev/toolkits/mailchimp",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Mailercloud MCP",
+      "slug": "MAILERCLOUD_MCP",
+      "url": "https://docs.composio.dev/toolkits/mailercloud_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "MailUp",
+      "slug": "MAIL_UP",
+      "url": "https://docs.composio.dev/toolkits/mail_up",
+      "composioSharedApp": false
+    },
+    {
+      "name": "MarcoPolo MCP",
+      "slug": "MARCOPOLO_MCP",
+      "url": "https://docs.composio.dev/toolkits/marcopolo_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Marky MCP",
+      "slug": "MYMARKY_MCP",
+      "url": "https://docs.composio.dev/toolkits/mymarky_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Matterport",
+      "slug": "MATTERPORT",
+      "url": "https://docs.composio.dev/toolkits/matterport",
+      "composioSharedApp": false
+    },
+    {
+      "name": "MeisterTask",
+      "slug": "MEISTER_TASK",
+      "url": "https://docs.composio.dev/toolkits/meister_task",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Mem0 MCP",
+      "slug": "MEM0_MCP",
+      "url": "https://docs.composio.dev/toolkits/mem0_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Memelord MCP",
+      "slug": "MEMELORD_MCP",
+      "url": "https://docs.composio.dev/toolkits/memelord_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Mercury MCP",
+      "slug": "MERCURY_MCP",
+      "url": "https://docs.composio.dev/toolkits/mercury_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Meta Ads",
+      "slug": "METAADS",
+      "url": "https://docs.composio.dev/toolkits/metaads",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Metricool MCP",
+      "slug": "METRICOOL_MCP",
+      "url": "https://docs.composio.dev/toolkits/metricool_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft 365",
+      "slug": "MICROSOFT_365",
+      "url": "https://docs.composio.dev/toolkits/microsoft_365",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft 365 Copilot",
+      "slug": "MICROSOFT_COPILOT",
+      "url": "https://docs.composio.dev/toolkits/microsoft_copilot",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Advertising",
+      "slug": "MICROSOFT_ADVERTISING",
+      "url": "https://docs.composio.dev/toolkits/microsoft_advertising",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Bookings",
+      "slug": "MICROSOFT_BOOKINGS",
+      "url": "https://docs.composio.dev/toolkits/microsoft_bookings",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft Dataverse",
+      "slug": "MICROSOFT_DATAVERSE",
+      "url": "https://docs.composio.dev/toolkits/microsoft_dataverse",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Defender",
+      "slug": "MICROSOFT_DEFENDER",
+      "url": "https://docs.composio.dev/toolkits/microsoft_defender",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Dynamics 365 Business Central",
+      "slug": "MICROSOFT_DYNAMICS_365_BUSINESS_CENTRAL",
+      "url": "https://docs.composio.dev/toolkits/microsoft_dynamics_365_business_central",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Entra ID",
+      "slug": "MICROSOFT_ENTRA_ID",
+      "url": "https://docs.composio.dev/toolkits/microsoft_entra_id",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Fabric",
+      "slug": "MICROSOFT_FABRIC",
+      "url": "https://docs.composio.dev/toolkits/microsoft_fabric",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft Intune",
+      "slug": "MICROSOFT_INTUNE",
+      "url": "https://docs.composio.dev/toolkits/microsoft_intune",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft OneNote",
+      "slug": "ONENOTE",
+      "url": "https://docs.composio.dev/toolkits/onenote",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft Planner",
+      "slug": "MICROSOFT_PLANNER",
+      "url": "https://docs.composio.dev/toolkits/microsoft_planner",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft Power Bi",
+      "slug": "MICROSOFT_POWER_BI",
+      "url": "https://docs.composio.dev/toolkits/microsoft_power_bi",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft PowerPoint",
+      "slug": "MICROSOFT_POWERPOINT",
+      "url": "https://docs.composio.dev/toolkits/microsoft_powerpoint",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft Purview",
+      "slug": "MICROSOFT_PURVIEW",
+      "url": "https://docs.composio.dev/toolkits/microsoft_purview",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Sentinel",
+      "slug": "MICROSOFT_SENTINEL",
+      "url": "https://docs.composio.dev/toolkits/microsoft_sentinel",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Teams",
+      "slug": "MICROSOFT_TEAMS",
+      "url": "https://docs.composio.dev/toolkits/microsoft_teams",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft To Do",
+      "slug": "MICROSOFT_TODO",
+      "url": "https://docs.composio.dev/toolkits/microsoft_todo",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Microsoft Viva Engage",
+      "slug": "MICROSOFT_VIVA_ENGAGE",
+      "url": "https://docs.composio.dev/toolkits/microsoft_viva_engage",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Microsoft Word",
+      "slug": "MICROSOFT_WORD",
+      "url": "https://docs.composio.dev/toolkits/microsoft_word",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Midpage MCP",
+      "slug": "MIDPAGE_MCP",
+      "url": "https://docs.composio.dev/toolkits/midpage_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Mintlify MCP",
+      "slug": "MINTLIFY_MCP",
+      "url": "https://docs.composio.dev/toolkits/mintlify_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Miro",
+      "slug": "MIRO",
+      "url": "https://docs.composio.dev/toolkits/miro",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Mixcloud",
+      "slug": "MIXCLOUD",
+      "url": "https://docs.composio.dev/toolkits/mixcloud",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Mixpanel MCP",
+      "slug": "MIXPANEL_MCP",
+      "url": "https://docs.composio.dev/toolkits/mixpanel_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Mobbin MCP",
+      "slug": "MOBBIN_MCP",
+      "url": "https://docs.composio.dev/toolkits/mobbin_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Mobile Text Alerts MCP",
+      "slug": "MOBILE_TEXT_ALERTS_MCP",
+      "url": "https://docs.composio.dev/toolkits/mobile_text_alerts_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Modem MCP",
+      "slug": "MODEM_MCP",
+      "url": "https://docs.composio.dev/toolkits/modem_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Monday",
+      "slug": "MONDAY",
+      "url": "https://docs.composio.dev/toolkits/monday",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Monday MCP",
+      "slug": "MONDAY_MCP",
+      "url": "https://docs.composio.dev/toolkits/monday_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Money Forward",
+      "slug": "MONEY_FORWARD",
+      "url": "https://docs.composio.dev/toolkits/money_forward",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Moneybird",
+      "slug": "MONEYBIRD",
+      "url": "https://docs.composio.dev/toolkits/moneybird",
+      "composioSharedApp": true
+    },
+    {
+      "name": "MongoDB",
+      "slug": "MONGODB",
+      "url": "https://docs.composio.dev/toolkits/mongodb",
+      "composioSharedApp": false
+    },
+    {
+      "name": "MongoDB MCP",
+      "slug": "MONGODB_MCP",
+      "url": "https://docs.composio.dev/toolkits/mongodb_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Morgen MCP",
+      "slug": "MORGEN_MCP",
+      "url": "https://docs.composio.dev/toolkits/morgen_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "MotherDuck MCP",
+      "slug": "MOTHERDUCK_MCP",
+      "url": "https://docs.composio.dev/toolkits/motherduck_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Motion by Mosaic MCP",
+      "slug": "MOSAIC_MOTION_MCP",
+      "url": "https://docs.composio.dev/toolkits/mosaic_motion_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Mural",
+      "slug": "MURAL",
+      "url": "https://docs.composio.dev/toolkits/mural",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Mux MCP",
+      "slug": "MUX_MCP",
+      "url": "https://docs.composio.dev/toolkits/mux_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Navan",
+      "slug": "NAVAN",
+      "url": "https://docs.composio.dev/toolkits/navan",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Needle MCP",
+      "slug": "NEEDLE_MCP",
+      "url": "https://docs.composio.dev/toolkits/needle_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Neo4J",
+      "slug": "NEO4J",
+      "url": "https://docs.composio.dev/toolkits/neo4j",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Neon",
+      "slug": "NEON",
+      "url": "https://docs.composio.dev/toolkits/neon",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Neon MCP",
+      "slug": "NEON_MCP",
+      "url": "https://docs.composio.dev/toolkits/neon_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Netlify MCP",
+      "slug": "NETLIFY_MCP",
+      "url": "https://docs.composio.dev/toolkits/netlify_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Netsuite",
+      "slug": "NETSUITE",
+      "url": "https://docs.composio.dev/toolkits/netsuite",
+      "composioSharedApp": false
+    },
+    {
+      "name": "NewsCatcher MCP",
+      "slug": "NEWSCATCHER_MCP",
+      "url": "https://docs.composio.dev/toolkits/newscatcher_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Nmbrs",
+      "slug": "NMBRS",
+      "url": "https://docs.composio.dev/toolkits/nmbrs",
+      "composioSharedApp": false
+    },
+    {
+      "name": "NocoDB MCP",
+      "slug": "NOCODB_MCP",
+      "url": "https://docs.composio.dev/toolkits/nocodb_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "NotebookLM",
+      "slug": "NOTEBOOK_LM",
+      "url": "https://docs.composio.dev/toolkits/notebook_lm",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Notion",
+      "slug": "NOTION",
+      "url": "https://docs.composio.dev/toolkits/notion",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Notion MCP",
+      "slug": "NOTION_MCP",
+      "url": "https://docs.composio.dev/toolkits/notion_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Notra MCP",
+      "slug": "USENOTRA_MCP",
+      "url": "https://docs.composio.dev/toolkits/usenotra_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Octagon MCP",
+      "slug": "OCTAGON_MCP",
+      "url": "https://docs.composio.dev/toolkits/octagon_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Oh Dear MCP",
+      "slug": "OHDEAR_MCP",
+      "url": "https://docs.composio.dev/toolkits/ohdear_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Omnisend",
+      "slug": "OMNISEND",
+      "url": "https://docs.composio.dev/toolkits/omnisend",
+      "composioSharedApp": true
+    },
+    {
+      "name": "OneDrive",
+      "slug": "ONE_DRIVE",
+      "url": "https://docs.composio.dev/toolkits/one_drive",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Onepage MCP",
+      "slug": "ONEPAGE_MCP",
+      "url": "https://docs.composio.dev/toolkits/onepage_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ONLYOFFICE DocSpace MCP",
+      "slug": "ONLYOFFICE_DOCSPACE_MCP",
+      "url": "https://docs.composio.dev/toolkits/onlyoffice_docspace_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "OpenAlex MCP",
+      "slug": "OPENALEX_MCP",
+      "url": "https://docs.composio.dev/toolkits/openalex_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Openlayer MCP",
+      "slug": "OPENLAYER_MCP",
+      "url": "https://docs.composio.dev/toolkits/openlayer_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "OpenRouter MCP",
+      "slug": "OPENROUTER_MCP",
+      "url": "https://docs.composio.dev/toolkits/openrouter_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "OpenSEO MCP",
+      "slug": "OPENSEO_MCP",
+      "url": "https://docs.composio.dev/toolkits/openseo_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "OpenTable",
+      "slug": "OPEN_TABLE",
+      "url": "https://docs.composio.dev/toolkits/open_table",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Opik MCP",
+      "slug": "OPIK_MCP",
+      "url": "https://docs.composio.dev/toolkits/opik_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Opper MCP",
+      "slug": "OPPER_MCP",
+      "url": "https://docs.composio.dev/toolkits/opper_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ORCID",
+      "slug": "ORCID",
+      "url": "https://docs.composio.dev/toolkits/orcid",
+      "composioSharedApp": false
+    },
+    {
+      "name": "OrgX MCP",
+      "slug": "ORGX_MCP",
+      "url": "https://docs.composio.dev/toolkits/orgx_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Orshot MCP",
+      "slug": "ORSHOT_MCP",
+      "url": "https://docs.composio.dev/toolkits/orshot_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Otter.ai MCP",
+      "slug": "OTTER_AI_MCP",
+      "url": "https://docs.composio.dev/toolkits/otter_ai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Outbound MCP",
+      "slug": "OUTBOUND_DEV_MCP",
+      "url": "https://docs.composio.dev/toolkits/outbound_dev_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Outlook",
+      "slug": "OUTLOOK",
+      "url": "https://docs.composio.dev/toolkits/outlook",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Padlet MCP",
+      "slug": "PADLET_MCP",
+      "url": "https://docs.composio.dev/toolkits/padlet_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "PagerDuty",
+      "slug": "PAGERDUTY",
+      "url": "https://docs.composio.dev/toolkits/pagerduty",
+      "composioSharedApp": true
+    },
+    {
+      "name": "PandaDoc MCP",
+      "slug": "PANDADOC_MCP",
+      "url": "https://docs.composio.dev/toolkits/pandadoc_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Parallel Task MCP",
+      "slug": "PARALLEL_TASK_MCP",
+      "url": "https://docs.composio.dev/toolkits/parallel_task_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Park Graph MCP",
+      "slug": "PARK_GRAPH_MCP",
+      "url": "https://docs.composio.dev/toolkits/park_graph_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Parma",
+      "slug": "PARMA",
+      "url": "https://docs.composio.dev/toolkits/parma",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Particl MCP",
+      "slug": "PARTICL_MCP",
+      "url": "https://docs.composio.dev/toolkits/particl_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Paypal",
+      "slug": "PAYPAL",
+      "url": "https://docs.composio.dev/toolkits/paypal",
+      "composioSharedApp": false
+    },
+    {
+      "name": "PayPal Zettle",
+      "slug": "ZETTLE",
+      "url": "https://docs.composio.dev/toolkits/zettle",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Peec AI MCP",
+      "slug": "PEEC_AI_MCP",
+      "url": "https://docs.composio.dev/toolkits/peec_ai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Perigon MCP",
+      "slug": "PERIGON_MCP",
+      "url": "https://docs.composio.dev/toolkits/perigon_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Personio",
+      "slug": "PERSONIO",
+      "url": "https://docs.composio.dev/toolkits/personio",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Perspective AI MCP",
+      "slug": "GETPERSPECTIVE_MCP",
+      "url": "https://docs.composio.dev/toolkits/getperspective_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Photon MCP",
+      "slug": "PHOTON_MCP",
+      "url": "https://docs.composio.dev/toolkits/photon_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Picsart MCP",
+      "slug": "PICSART_MCP",
+      "url": "https://docs.composio.dev/toolkits/picsart_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Pinata MCP",
+      "slug": "PINATA_MCP",
+      "url": "https://docs.composio.dev/toolkits/pinata_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Pinecone",
+      "slug": "PINECONE",
+      "url": "https://docs.composio.dev/toolkits/pinecone",
+      "composioSharedApp": false
+    },
+    {
+      "name": "PingOne",
+      "slug": "PINGONE",
+      "url": "https://docs.composio.dev/toolkits/pingone",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Pinterest",
+      "slug": "PINTEREST",
+      "url": "https://docs.composio.dev/toolkits/pinterest",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Pinterest Ads",
+      "slug": "PINTEREST_ADS",
+      "url": "https://docs.composio.dev/toolkits/pinterest_ads",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Pipedrive",
+      "slug": "PIPEDRIVE",
+      "url": "https://docs.composio.dev/toolkits/pipedrive",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Pixelbin MCP",
+      "slug": "PIXELBIN_MCP",
+      "url": "https://docs.composio.dev/toolkits/pixelbin_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Plaid MCP",
+      "slug": "PLAID_MCP",
+      "url": "https://docs.composio.dev/toolkits/plaid_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Plain MCP",
+      "slug": "PLAIN_MCP",
+      "url": "https://docs.composio.dev/toolkits/plain_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "PlanetScale",
+      "slug": "PLANETSCALE",
+      "url": "https://docs.composio.dev/toolkits/planetscale",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Podio",
+      "slug": "PODIO",
+      "url": "https://docs.composio.dev/toolkits/podio",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Polar",
+      "slug": "POLAR",
+      "url": "https://docs.composio.dev/toolkits/polar",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Portant MCP",
+      "slug": "PORTANT_MCP",
+      "url": "https://docs.composio.dev/toolkits/portant_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Porter MCP",
+      "slug": "PORTER_MCP",
+      "url": "https://docs.composio.dev/toolkits/porter_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "PostHog MCP",
+      "slug": "POSTHOG_MCP",
+      "url": "https://docs.composio.dev/toolkits/posthog_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Postman MCP",
+      "slug": "POSTMAN_MCP",
+      "url": "https://docs.composio.dev/toolkits/postman_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "PredictLeads MCP",
+      "slug": "PREDICTLEADS_MCP",
+      "url": "https://docs.composio.dev/toolkits/predictleads_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Printful",
+      "slug": "PRINTFUL",
+      "url": "https://docs.composio.dev/toolkits/printful",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Prisma",
+      "slug": "PRISMA",
+      "url": "https://docs.composio.dev/toolkits/prisma",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Process Street MCP",
+      "slug": "PROCESS_STREET_MCP",
+      "url": "https://docs.composio.dev/toolkits/process_street_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Procore Company Admin",
+      "slug": "PROCORE_COMPANY_ADMIN",
+      "url": "https://docs.composio.dev/toolkits/procore_company_admin",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Procore Core",
+      "slug": "PROCORE_CORE",
+      "url": "https://docs.composio.dev/toolkits/procore_core",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Procore Field Operations",
+      "slug": "PROCORE_FIELD_OPERATIONS",
+      "url": "https://docs.composio.dev/toolkits/procore_field_operations",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Procore Financials",
+      "slug": "PROCORE_FINANCIALS",
+      "url": "https://docs.composio.dev/toolkits/procore_financials",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Procore Preconstruction",
+      "slug": "PROCORE_PRECONSTRUCTION",
+      "url": "https://docs.composio.dev/toolkits/procore_preconstruction",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Procore Project Documents",
+      "slug": "PROCORE_PROJECT_DOCUMENTS",
+      "url": "https://docs.composio.dev/toolkits/procore_project_documents",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Procore Quality & Safety",
+      "slug": "PROCORE_QUALITY_SAFETY",
+      "url": "https://docs.composio.dev/toolkits/procore_quality_safety",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Procore Resource Management",
+      "slug": "PROCORE_RESOURCE_MANAGEMENT",
+      "url": "https://docs.composio.dev/toolkits/procore_resource_management",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Product Hunt",
+      "slug": "PRODUCT_HUNT",
+      "url": "https://docs.composio.dev/toolkits/product_hunt",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Product Hunt MCP",
+      "slug": "PRODUCT_HUNT_MCP",
+      "url": "https://docs.composio.dev/toolkits/product_hunt_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Productboard",
+      "slug": "PRODUCTBOARD",
+      "url": "https://docs.composio.dev/toolkits/productboard",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Productboard MCP",
+      "slug": "PRODUCTBOARD_MCP",
+      "url": "https://docs.composio.dev/toolkits/productboard_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ProductNow MCP",
+      "slug": "PRODUCTNOW_MCP",
+      "url": "https://docs.composio.dev/toolkits/productnow_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Pushbullet",
+      "slug": "PUSHBULLET",
+      "url": "https://docs.composio.dev/toolkits/pushbullet",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Pylon MCP",
+      "slug": "PYLON_MCP",
+      "url": "https://docs.composio.dev/toolkits/pylon_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "QuickBooks",
+      "slug": "QUICKBOOKS",
+      "url": "https://docs.composio.dev/toolkits/quickbooks",
+      "composioSharedApp": true
+    },
+    {
+      "name": "QuickNode MCP",
+      "slug": "QUICKNODE_MCP",
+      "url": "https://docs.composio.dev/toolkits/quicknode_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Quire",
+      "slug": "QUIRE",
+      "url": "https://docs.composio.dev/toolkits/quire",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Quire MCP",
+      "slug": "QUIRE_MCP",
+      "url": "https://docs.composio.dev/toolkits/quire_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Quo MCP",
+      "slug": "QUO_MCP",
+      "url": "https://docs.composio.dev/toolkits/quo_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Railway",
+      "slug": "RAILWAY",
+      "url": "https://docs.composio.dev/toolkits/railway",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Railway MCP",
+      "slug": "RAILWAY_MCP",
+      "url": "https://docs.composio.dev/toolkits/railway_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ramp",
+      "slug": "RAMP",
+      "url": "https://docs.composio.dev/toolkits/ramp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ramp MCP",
+      "slug": "RAMP_MCP",
+      "url": "https://docs.composio.dev/toolkits/ramp_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Razorpay",
+      "slug": "RAZORPAY",
+      "url": "https://docs.composio.dev/toolkits/razorpay",
+      "composioSharedApp": false
+    },
+    {
+      "name": "RD Station Marketing",
+      "slug": "RD_STATION_MARKETING",
+      "url": "https://docs.composio.dev/toolkits/rd_station_marketing",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Read AI MCP",
+      "slug": "READ_AI_MCP",
+      "url": "https://docs.composio.dev/toolkits/read_ai_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Rebrandly",
+      "slug": "REBRANDLY",
+      "url": "https://docs.composio.dev/toolkits/rebrandly",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Recraft MCP",
+      "slug": "RECRAFT_MCP",
+      "url": "https://docs.composio.dev/toolkits/recraft_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Recruitee",
+      "slug": "RECRUITEE",
+      "url": "https://docs.composio.dev/toolkits/recruitee",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Reddit",
+      "slug": "REDDIT",
+      "url": "https://docs.composio.dev/toolkits/reddit",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Reddit Ads",
+      "slug": "REDDIT_ADS",
+      "url": "https://docs.composio.dev/toolkits/reddit_ads",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Reloadly",
+      "slug": "RELOADLY",
+      "url": "https://docs.composio.dev/toolkits/reloadly",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Resend",
+      "slug": "RESEND",
+      "url": "https://docs.composio.dev/toolkits/resend",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Resend MCP",
+      "slug": "RESEND_MCP",
+      "url": "https://docs.composio.dev/toolkits/resend_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Rillet",
+      "slug": "RILLET",
+      "url": "https://docs.composio.dev/toolkits/rillet",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Rize MCP",
+      "slug": "RIZE_MCP",
+      "url": "https://docs.composio.dev/toolkits/rize_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Roam",
+      "slug": "ROAM",
+      "url": "https://docs.composio.dev/toolkits/roam",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Roblox",
+      "slug": "ROBLOX",
+      "url": "https://docs.composio.dev/toolkits/roblox",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Roboflow MCP",
+      "slug": "ROBOFLOW_MCP",
+      "url": "https://docs.composio.dev/toolkits/roboflow_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Rootly MCP",
+      "slug": "ROOTLY_MCP",
+      "url": "https://docs.composio.dev/toolkits/rootly_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Sage Intacct",
+      "slug": "SAGE_INTACCT",
+      "url": "https://docs.composio.dev/toolkits/sage_intacct",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Salesforce",
+      "slug": "SALESFORCE",
+      "url": "https://docs.composio.dev/toolkits/salesforce",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Salesforce Data 360",
+      "slug": "SALESFORCE_DATA_360",
+      "url": "https://docs.composio.dev/toolkits/salesforce_data_360",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Salesforce Service Cloud",
+      "slug": "SALESFORCE_SERVICE_CLOUD",
+      "url": "https://docs.composio.dev/toolkits/salesforce_service_cloud",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Sanity MCP",
+      "slug": "SANITY_MCP",
+      "url": "https://docs.composio.dev/toolkits/sanity_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SavvyCal",
+      "slug": "SAVVYCAL",
+      "url": "https://docs.composio.dev/toolkits/savvycal",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Scheduleonce",
+      "slug": "SCHEDULEONCE",
+      "url": "https://docs.composio.dev/toolkits/scheduleonce",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Schedulin MCP",
+      "slug": "SCHEDULIN_MCP",
+      "url": "https://docs.composio.dev/toolkits/schedulin_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Scorecard MCP",
+      "slug": "SCORECARD_MCP",
+      "url": "https://docs.composio.dev/toolkits/scorecard_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Search Atlas MCP",
+      "slug": "SEARCHATLAS_MCP",
+      "url": "https://docs.composio.dev/toolkits/searchatlas_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Search1API MCP",
+      "slug": "SEARCH1API_MCP",
+      "url": "https://docs.composio.dev/toolkits/search1api_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SearchAPI MCP",
+      "slug": "SEARCHAPI_MCP",
+      "url": "https://docs.composio.dev/toolkits/searchapi_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Sellfy MCP",
+      "slug": "SELLFY_MCP",
+      "url": "https://docs.composio.dev/toolkits/sellfy_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Semrush MCP",
+      "slug": "SEMRUSH_MCP",
+      "url": "https://docs.composio.dev/toolkits/semrush_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Sendloop",
+      "slug": "SENDLOOP",
+      "url": "https://docs.composio.dev/toolkits/sendloop",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SendPulse",
+      "slug": "SEND_PULSE",
+      "url": "https://docs.composio.dev/toolkits/send_pulse",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Sentry",
+      "slug": "SENTRY",
+      "url": "https://docs.composio.dev/toolkits/sentry",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Sentry MCP",
+      "slug": "SENTRY_MCP",
+      "url": "https://docs.composio.dev/toolkits/sentry_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Serpstat MCP",
+      "slug": "SERPSTAT_MCP",
+      "url": "https://docs.composio.dev/toolkits/serpstat_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Servicem8",
+      "slug": "SERVICEM8",
+      "url": "https://docs.composio.dev/toolkits/servicem8",
+      "composioSharedApp": true
+    },
+    {
+      "name": "ServiceM8 MCP",
+      "slug": "SERVICEM8_MCP",
+      "url": "https://docs.composio.dev/toolkits/servicem8_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ServiceNow",
+      "slug": "SERVICENOW",
+      "url": "https://docs.composio.dev/toolkits/servicenow",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ServiceTitan",
+      "slug": "SERVICETITAN",
+      "url": "https://docs.composio.dev/toolkits/servicetitan",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SharePoint",
+      "slug": "SHARE_POINT",
+      "url": "https://docs.composio.dev/toolkits/share_point",
+      "composioSharedApp": true
+    },
+    {
+      "name": "SharePoint Graph",
+      "slug": "SHAREPOINT_GRAPH",
+      "url": "https://docs.composio.dev/toolkits/sharepoint_graph",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Shipeasy MCP",
+      "slug": "SHIPEASY_MCP",
+      "url": "https://docs.composio.dev/toolkits/shipeasy_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Shippo",
+      "slug": "SHIPPO",
+      "url": "https://docs.composio.dev/toolkits/shippo",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Shopify",
+      "slug": "SHOPIFY",
+      "url": "https://docs.composio.dev/toolkits/shopify",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Shotlane MCP",
+      "slug": "SHOTLANE_MCP",
+      "url": "https://docs.composio.dev/toolkits/shotlane_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Shutterstock",
+      "slug": "SHUTTERSTOCK",
+      "url": "https://docs.composio.dev/toolkits/shutterstock",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Sideshow MCP",
+      "slug": "SIDESHOW_MCP",
+      "url": "https://docs.composio.dev/toolkits/sideshow_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Signeasy",
+      "slug": "SIGNEASY",
+      "url": "https://docs.composio.dev/toolkits/signeasy",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SignNow",
+      "slug": "SIGN_NOW",
+      "url": "https://docs.composio.dev/toolkits/sign_now",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SignWith MCP",
+      "slug": "SIGNWITH_MCP",
+      "url": "https://docs.composio.dev/toolkits/signwith_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SimpleLocalize MCP",
+      "slug": "SIMPLELOCALIZE_MCP",
+      "url": "https://docs.composio.dev/toolkits/simplelocalize_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Simplescraper MCP",
+      "slug": "SIMPLESCRAPER_MCP",
+      "url": "https://docs.composio.dev/toolkits/simplescraper_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SingularityApp MCP",
+      "slug": "SINGULARITYAPP_MCP",
+      "url": "https://docs.composio.dev/toolkits/singularityapp_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Site24x7",
+      "slug": "SITE24X7",
+      "url": "https://docs.composio.dev/toolkits/site24x7",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Slack",
+      "slug": "SLACK",
+      "url": "https://docs.composio.dev/toolkits/slack",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Slackbot",
+      "slug": "SLACKBOT",
+      "url": "https://docs.composio.dev/toolkits/slackbot",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Slite MCP",
+      "slug": "SLITE_MCP",
+      "url": "https://docs.composio.dev/toolkits/slite_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Smartsheet",
+      "slug": "SMARTSHEET",
+      "url": "https://docs.composio.dev/toolkits/smartsheet",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Smokeball",
+      "slug": "SMOKEBALL",
+      "url": "https://docs.composio.dev/toolkits/smokeball",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Snapchat",
+      "slug": "SNAPCHAT",
+      "url": "https://docs.composio.dev/toolkits/snapchat",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SnapRender MCP",
+      "slug": "SNAPRENDER_MCP",
+      "url": "https://docs.composio.dev/toolkits/snaprender_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Snitcher MCP",
+      "slug": "SNITCHER_MCP",
+      "url": "https://docs.composio.dev/toolkits/snitcher_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Snowflake",
+      "slug": "SNOWFLAKE",
+      "url": "https://docs.composio.dev/toolkits/snowflake",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Snyk",
+      "slug": "SNYK",
+      "url": "https://docs.composio.dev/toolkits/snyk",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Sophos Central",
+      "slug": "SOPHOS_CENTRAL",
+      "url": "https://docs.composio.dev/toolkits/sophos_central",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Soundcloud",
+      "slug": "SOUNDCLOUD",
+      "url": "https://docs.composio.dev/toolkits/soundcloud",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Spider MCP",
+      "slug": "SPIDER_MCP",
+      "url": "https://docs.composio.dev/toolkits/spider_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Splice MCP",
+      "slug": "SPLICE_MCP",
+      "url": "https://docs.composio.dev/toolkits/splice_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Splitwise",
+      "slug": "SPLITWISE",
+      "url": "https://docs.composio.dev/toolkits/splitwise",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Spotify",
+      "slug": "SPOTIFY",
+      "url": "https://docs.composio.dev/toolkits/spotify",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Spreaker",
+      "slug": "SPREAKER",
+      "url": "https://docs.composio.dev/toolkits/spreaker",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Sprout Social",
+      "slug": "SPROUT_SOCIAL",
+      "url": "https://docs.composio.dev/toolkits/sprout_social",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Square",
+      "slug": "SQUARE",
+      "url": "https://docs.composio.dev/toolkits/square",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Squarespace",
+      "slug": "SQUARESPACE",
+      "url": "https://docs.composio.dev/toolkits/squarespace",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Stack Exchange",
+      "slug": "STACK_EXCHANGE",
+      "url": "https://docs.composio.dev/toolkits/stack_exchange",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Starcovery MCP",
+      "slug": "STARCOVERY_MCP",
+      "url": "https://docs.composio.dev/toolkits/starcovery_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Statsig MCP",
+      "slug": "STATSIG_MCP",
+      "url": "https://docs.composio.dev/toolkits/statsig_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Storyblok",
+      "slug": "STORYBLOK",
+      "url": "https://docs.composio.dev/toolkits/storyblok",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Stripe",
+      "slug": "STRIPE",
+      "url": "https://docs.composio.dev/toolkits/stripe",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Stripe MCP",
+      "slug": "STRIPE_MCP",
+      "url": "https://docs.composio.dev/toolkits/stripe_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Stytch MCP",
+      "slug": "STYTCH_MCP",
+      "url": "https://docs.composio.dev/toolkits/stytch_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Suno MCP",
+      "slug": "SUNO_MCP",
+      "url": "https://docs.composio.dev/toolkits/suno_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Supabase",
+      "slug": "SUPABASE",
+      "url": "https://docs.composio.dev/toolkits/supabase",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Supabase MCP",
+      "slug": "SUPABASE_MCP",
+      "url": "https://docs.composio.dev/toolkits/supabase_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Supabase Read MCP",
+      "slug": "SUPABASE_READ_MCP",
+      "url": "https://docs.composio.dev/toolkits/supabase_read_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Supadata MCP",
+      "slug": "SUPADATA_MCP",
+      "url": "https://docs.composio.dev/toolkits/supadata_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Superhuman Docs MCP",
+      "slug": "SUPERHUMAN_DOCS_MCP",
+      "url": "https://docs.composio.dev/toolkits/superhuman_docs_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "SurveyMonkey",
+      "slug": "SURVEY_MONKEY",
+      "url": "https://docs.composio.dev/toolkits/survey_monkey",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Survicate MCP",
+      "slug": "SURVICATE_MCP",
+      "url": "https://docs.composio.dev/toolkits/survicate_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Synthesize Bio MCP",
+      "slug": "SYNTHESIZE_BIO_MCP",
+      "url": "https://docs.composio.dev/toolkits/synthesize_bio_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Tally",
+      "slug": "TALLY",
+      "url": "https://docs.composio.dev/toolkits/tally",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Tally MCP",
+      "slug": "TALLY_MCP",
+      "url": "https://docs.composio.dev/toolkits/tally_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Tavily MCP",
+      "slug": "TAVILY_MCP",
+      "url": "https://docs.composio.dev/toolkits/tavily_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Teamleader Focus",
+      "slug": "TEAMLEADER",
+      "url": "https://docs.composio.dev/toolkits/teamleader",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Templated MCP",
+      "slug": "TEMPLATED_MCP",
+      "url": "https://docs.composio.dev/toolkits/templated_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "TheirStack MCP",
+      "slug": "THEIRSTACK_MCP",
+      "url": "https://docs.composio.dev/toolkits/theirstack_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ThoughtSpot Spotter MCP",
+      "slug": "THOUGHTSPOT_SPOTTER_MCP",
+      "url": "https://docs.composio.dev/toolkits/thoughtspot_spotter_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Threads",
+      "slug": "THREADS",
+      "url": "https://docs.composio.dev/toolkits/threads",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ThunderPhone MCP",
+      "slug": "THUNDERPHONE_MCP",
+      "url": "https://docs.composio.dev/toolkits/thunderphone_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ticket Tailor MCP",
+      "slug": "TICKET_TAILOR_MCP",
+      "url": "https://docs.composio.dev/toolkits/ticket_tailor_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ticketdesk AI MCP",
+      "slug": "TICKETDESK_MCP",
+      "url": "https://docs.composio.dev/toolkits/ticketdesk_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Ticketmaster",
+      "slug": "TICKETMASTER",
+      "url": "https://docs.composio.dev/toolkits/ticketmaster",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Ticktick",
+      "slug": "TICKTICK",
+      "url": "https://docs.composio.dev/toolkits/ticktick",
+      "composioSharedApp": true
+    },
+    {
+      "name": "TIDAL",
+      "slug": "TIDAL",
+      "url": "https://docs.composio.dev/toolkits/tidal",
+      "composioSharedApp": false
+    },
+    {
+      "name": "TidyCal",
+      "slug": "TIDYCAL",
+      "url": "https://docs.composio.dev/toolkits/tidycal",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Tiktok",
+      "slug": "TIKTOK",
+      "url": "https://docs.composio.dev/toolkits/tiktok",
+      "composioSharedApp": false
+    },
+    {
+      "name": "TikTok Ads",
+      "slug": "TIKTOK_ADS",
+      "url": "https://docs.composio.dev/toolkits/tiktok_ads",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Timely",
+      "slug": "TIMELY",
+      "url": "https://docs.composio.dev/toolkits/timely",
+      "composioSharedApp": true
+    },
+    {
+      "name": "TinyFish MCP",
+      "slug": "TINYFISH_MCP",
+      "url": "https://docs.composio.dev/toolkits/tinyfish_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Tipalti",
+      "slug": "TIPALTI",
+      "url": "https://docs.composio.dev/toolkits/tipalti",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Todoist",
+      "slug": "TODOIST",
+      "url": "https://docs.composio.dev/toolkits/todoist",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Todoist MCP",
+      "slug": "TODOIST_MCP",
+      "url": "https://docs.composio.dev/toolkits/todoist_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Toneden",
+      "slug": "TONEDEN",
+      "url": "https://docs.composio.dev/toolkits/toneden",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Transifex MCP",
+      "slug": "TRANSIFEX_MCP",
+      "url": "https://docs.composio.dev/toolkits/transifex_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Trello",
+      "slug": "TRELLO",
+      "url": "https://docs.composio.dev/toolkits/trello",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Trello MCP",
+      "slug": "TRELLO_MCP",
+      "url": "https://docs.composio.dev/toolkits/trello_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Trellus MCP",
+      "slug": "TRELLUS_MCP",
+      "url": "https://docs.composio.dev/toolkits/trellus_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Triple Whale",
+      "slug": "TRIPLE_WHALE",
+      "url": "https://docs.composio.dev/toolkits/triple_whale",
+      "composioSharedApp": false
+    },
+    {
+      "name": "TrueList MCP",
+      "slug": "TRUELIST_MCP",
+      "url": "https://docs.composio.dev/toolkits/truelist_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "TruthScan MCP",
+      "slug": "TRUTHSCAN_MCP",
+      "url": "https://docs.composio.dev/toolkits/truthscan_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Twelve Data MCP",
+      "slug": "TWELVE_DATA_MCP",
+      "url": "https://docs.composio.dev/toolkits/twelve_data_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Twilio",
+      "slug": "TWILIO",
+      "url": "https://docs.composio.dev/toolkits/twilio",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Twitch",
+      "slug": "TWITCH",
+      "url": "https://docs.composio.dev/toolkits/twitch",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Twitter",
+      "slug": "TWITTER",
+      "url": "https://docs.composio.dev/toolkits/twitter",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Typeform",
+      "slug": "TYPEFORM",
+      "url": "https://docs.composio.dev/toolkits/typeform",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Typeform MCP",
+      "slug": "TYPEFORM_MCP",
+      "url": "https://docs.composio.dev/toolkits/typeform_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Typefully MCP",
+      "slug": "TYPEFULLY_MCP",
+      "url": "https://docs.composio.dev/toolkits/typefully_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Uku MCP",
+      "slug": "UKU_MCP",
+      "url": "https://docs.composio.dev/toolkits/uku_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Unbounce MCP",
+      "slug": "UNBOUNCE_MCP",
+      "url": "https://docs.composio.dev/toolkits/unbounce_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Universe",
+      "slug": "UNIVERSE",
+      "url": "https://docs.composio.dev/toolkits/universe",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Unkey MCP",
+      "slug": "UNKEY_MCP",
+      "url": "https://docs.composio.dev/toolkits/unkey_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Unsplash",
+      "slug": "UNSPLASH",
+      "url": "https://docs.composio.dev/toolkits/unsplash",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Unstoppable Domains MCP",
+      "slug": "UNSTOPPABLEDOMAINS_MCP",
+      "url": "https://docs.composio.dev/toolkits/unstoppabledomains_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Upstash MCP",
+      "slug": "UPSTASH_MCP",
+      "url": "https://docs.composio.dev/toolkits/upstash_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "UserJot MCP",
+      "slug": "USERJOT_MCP",
+      "url": "https://docs.composio.dev/toolkits/userjot_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Vantage MCP",
+      "slug": "VANTAGE_MCP",
+      "url": "https://docs.composio.dev/toolkits/vantage_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Vapi MCP",
+      "slug": "VAPI_MCP",
+      "url": "https://docs.composio.dev/toolkits/vapi_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "VEED MCP",
+      "slug": "VEED_MCP",
+      "url": "https://docs.composio.dev/toolkits/veed_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Vercel",
+      "slug": "VERCEL",
+      "url": "https://docs.composio.dev/toolkits/vercel",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Vercel MCP",
+      "slug": "VERCEL_MCP",
+      "url": "https://docs.composio.dev/toolkits/vercel_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Vibe",
+      "slug": "VIBE",
+      "url": "https://docs.composio.dev/toolkits/vibe",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Vibe Prospecting MCP",
+      "slug": "VIBE_PROSPECTING_MCP",
+      "url": "https://docs.composio.dev/toolkits/vibe_prospecting_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "VideoDB MCP",
+      "slug": "VIDEODB_MCP",
+      "url": "https://docs.composio.dev/toolkits/videodb_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "vidIQ MCP",
+      "slug": "VIDIQ_MCP",
+      "url": "https://docs.composio.dev/toolkits/vidiq_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "ViewMax MCP",
+      "slug": "VIEWMAX_MCP",
+      "url": "https://docs.composio.dev/toolkits/viewmax_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Vimeo",
+      "slug": "VIMEO",
+      "url": "https://docs.composio.dev/toolkits/vimeo",
+      "composioSharedApp": false
+    },
+    {
+      "name": "VirusTotal MCP",
+      "slug": "VIRUSTOTAL_MCP",
+      "url": "https://docs.composio.dev/toolkits/virustotal_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Vonage Business Communications",
+      "slug": "VONAGE_BUSINESS_COMMUNICATIONS",
+      "url": "https://docs.composio.dev/toolkits/vonage_business_communications",
+      "composioSharedApp": false
+    },
+    {
+      "name": "WakaTime",
+      "slug": "WAKATIME",
+      "url": "https://docs.composio.dev/toolkits/wakatime",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Webex",
+      "slug": "WEBEX",
+      "url": "https://docs.composio.dev/toolkits/webex",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Webex Calling",
+      "slug": "WEBEX_CALLING",
+      "url": "https://docs.composio.dev/toolkits/webex_calling",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Webflow",
+      "slug": "WEBFLOW",
+      "url": "https://docs.composio.dev/toolkits/webflow",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Webflow MCP",
+      "slug": "WEBFLOW_MCP",
+      "url": "https://docs.composio.dev/toolkits/webflow_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Webshare MCP",
+      "slug": "WEBSHARE_MCP",
+      "url": "https://docs.composio.dev/toolkits/webshare_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "WhatsApp",
+      "slug": "WHATSAPP",
+      "url": "https://docs.composio.dev/toolkits/whatsapp",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Whimsical MCP",
+      "slug": "WHIMSICAL_MCP",
+      "url": "https://docs.composio.dev/toolkits/whimsical_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Whop",
+      "slug": "WHOP",
+      "url": "https://docs.composio.dev/toolkits/whop",
+      "composioSharedApp": false
+    },
+    {
+      "name": "WildApricot",
+      "slug": "WILD_APRICOT",
+      "url": "https://docs.composio.dev/toolkits/wild_apricot",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Wispr Flow MCP",
+      "slug": "WISPR_FLOW_MCP",
+      "url": "https://docs.composio.dev/toolkits/wispr_flow_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Wix",
+      "slug": "WIX",
+      "url": "https://docs.composio.dev/toolkits/wix",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Wix MCP",
+      "slug": "WIX_MCP",
+      "url": "https://docs.composio.dev/toolkits/wix_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Wonder MCP",
+      "slug": "WONDER_MCP",
+      "url": "https://docs.composio.dev/toolkits/wonder_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Wonderchat MCP",
+      "slug": "WONDERCHAT_MCP",
+      "url": "https://docs.composio.dev/toolkits/wonderchat_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "WoopSocial MCP",
+      "slug": "WOOPSOCIAL_MCP",
+      "url": "https://docs.composio.dev/toolkits/woopsocial_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "WordPress.com",
+      "slug": "WORDPRESS_COM",
+      "url": "https://docs.composio.dev/toolkits/wordpress_com",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Workable",
+      "slug": "WORKABLE",
+      "url": "https://docs.composio.dev/toolkits/workable",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Workday",
+      "slug": "WORKDAY",
+      "url": "https://docs.composio.dev/toolkits/workday",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Workday Adaptive Planning",
+      "slug": "WORKDAY_ADAPTIVE_PLANNING",
+      "url": "https://docs.composio.dev/toolkits/workday_adaptive_planning",
+      "composioSharedApp": false
+    },
+    {
+      "name": "WorkOS MCP",
+      "slug": "WORKOS_MCP",
+      "url": "https://docs.composio.dev/toolkits/workos_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Wrike",
+      "slug": "WRIKE",
+      "url": "https://docs.composio.dev/toolkits/wrike",
+      "composioSharedApp": true
+    },
+    {
+      "name": "X MCP",
+      "slug": "X_MCP",
+      "url": "https://docs.composio.dev/toolkits/x_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Xero",
+      "slug": "XERO",
+      "url": "https://docs.composio.dev/toolkits/xero",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Yandex",
+      "slug": "YANDEX",
+      "url": "https://docs.composio.dev/toolkits/yandex",
+      "composioSharedApp": true
+    },
+    {
+      "name": "YNAB",
+      "slug": "YNAB",
+      "url": "https://docs.composio.dev/toolkits/ynab",
+      "composioSharedApp": true
+    },
+    {
+      "name": "YouTube",
+      "slug": "YOUTUBE",
+      "url": "https://docs.composio.dev/toolkits/youtube",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zelt",
+      "slug": "ZELT",
+      "url": "https://docs.composio.dev/toolkits/zelt",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Zendesk",
+      "slug": "ZENDESK",
+      "url": "https://docs.composio.dev/toolkits/zendesk",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zeplin",
+      "slug": "ZEPLIN",
+      "url": "https://docs.composio.dev/toolkits/zeplin",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zernio MCP",
+      "slug": "ZERNIO_MCP",
+      "url": "https://docs.composio.dev/toolkits/zernio_mcp",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Zoho",
+      "slug": "ZOHO",
+      "url": "https://docs.composio.dev/toolkits/zoho",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Analytics",
+      "slug": "ZOHO_ANALYTICS",
+      "url": "https://docs.composio.dev/toolkits/zoho_analytics",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Bigin",
+      "slug": "ZOHO_BIGIN",
+      "url": "https://docs.composio.dev/toolkits/zoho_bigin",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Billing",
+      "slug": "ZOHO_BILLING",
+      "url": "https://docs.composio.dev/toolkits/zoho_billing",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Bookings",
+      "slug": "ZOHO_BOOKINGS",
+      "url": "https://docs.composio.dev/toolkits/zoho_bookings",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Books",
+      "slug": "ZOHO_BOOKS",
+      "url": "https://docs.composio.dev/toolkits/zoho_books",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho BugTracker",
+      "slug": "ZOHO_BUGTRACKER",
+      "url": "https://docs.composio.dev/toolkits/zoho_bugtracker",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Calendar",
+      "slug": "ZOHO_CALENDAR",
+      "url": "https://docs.composio.dev/toolkits/zoho_calendar",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Campaigns",
+      "slug": "ZOHO_CAMPAIGNS",
+      "url": "https://docs.composio.dev/toolkits/zoho_campaigns",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Cliq",
+      "slug": "ZOHO_CLIQ",
+      "url": "https://docs.composio.dev/toolkits/zoho_cliq",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Creator",
+      "slug": "ZOHO_CREATOR",
+      "url": "https://docs.composio.dev/toolkits/zoho_creator",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Desk",
+      "slug": "ZOHO_DESK",
+      "url": "https://docs.composio.dev/toolkits/zoho_desk",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Expense",
+      "slug": "ZOHO_EXPENSE",
+      "url": "https://docs.composio.dev/toolkits/zoho_expense",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Forms",
+      "slug": "ZOHO_FORMS",
+      "url": "https://docs.composio.dev/toolkits/zoho_forms",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho FSM",
+      "slug": "ZOHO_FSM",
+      "url": "https://docs.composio.dev/toolkits/zoho_fsm",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Zoho Inventory",
+      "slug": "ZOHO_INVENTORY",
+      "url": "https://docs.composio.dev/toolkits/zoho_inventory",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Invoice",
+      "slug": "ZOHO_INVOICE",
+      "url": "https://docs.composio.dev/toolkits/zoho_invoice",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Mail",
+      "slug": "ZOHO_MAIL",
+      "url": "https://docs.composio.dev/toolkits/zoho_mail",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Meeting",
+      "slug": "ZOHO_MEETING",
+      "url": "https://docs.composio.dev/toolkits/zoho_meeting",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho People",
+      "slug": "ZOHO_PEOPLE",
+      "url": "https://docs.composio.dev/toolkits/zoho_people",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Projects",
+      "slug": "ZOHO_PROJECTS",
+      "url": "https://docs.composio.dev/toolkits/zoho_projects",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Recruit",
+      "slug": "ZOHO_RECRUIT",
+      "url": "https://docs.composio.dev/toolkits/zoho_recruit",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho SalesIQ",
+      "slug": "ZOHO_SALESIQ",
+      "url": "https://docs.composio.dev/toolkits/zoho_salesiq",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Sheet",
+      "slug": "ZOHO_SHEET",
+      "url": "https://docs.composio.dev/toolkits/zoho_sheet",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Sign",
+      "slug": "ZOHO_SIGN",
+      "url": "https://docs.composio.dev/toolkits/zoho_sign",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho Survey",
+      "slug": "ZOHO_SURVEY",
+      "url": "https://docs.composio.dev/toolkits/zoho_survey",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoho WorkDrive",
+      "slug": "ZOHO_WORK_DRIVE",
+      "url": "https://docs.composio.dev/toolkits/zoho_work_drive",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoom",
+      "slug": "ZOOM",
+      "url": "https://docs.composio.dev/toolkits/zoom",
+      "composioSharedApp": true
+    },
+    {
+      "name": "Zoom Contact Center",
+      "slug": "ZOOM_CONTACT_CENTER",
+      "url": "https://docs.composio.dev/toolkits/zoom_contact_center",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Zoom Phone",
+      "slug": "ZOOM_PHONE",
+      "url": "https://docs.composio.dev/toolkits/zoom_phone",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Zoom Team Chat",
+      "slug": "ZOOM_CHAT",
+      "url": "https://docs.composio.dev/toolkits/zoom_chat",
+      "composioSharedApp": false
+    },
+    {
+      "name": "Zoominfo",
+      "slug": "ZOOMINFO",
+      "url": "https://docs.composio.dev/toolkits/zoominfo",
+      "composioSharedApp": false
+    }
+  ]
+}

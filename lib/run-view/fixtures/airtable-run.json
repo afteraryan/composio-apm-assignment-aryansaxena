@@ -1,0 +1,239 @@
+{
+  "runId": "airtable-mxdf5o36",
+  "slug": "airtable",
+  "input": "Airtabel",
+  "providerName": "Airtable",
+  "status": "done",
+  "startedAt": "2026-12-07T15:22:26.226Z",
+  "finishedAt": "2026-12-07T15:24:13.661Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-07T15:22:26.226Z",
+      "elapsedMs": 0,
+      "kind": "status",
+      "message": "Writing a guide for Airtable",
+      "data": {
+        "providerName": "Airtable",
+        "slug": "airtable"
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-07T15:22:26.226Z",
+      "elapsedMs": 0,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-07T15:22:27.401Z",
+      "elapsedMs": 1175,
+      "kind": "early_answer",
+      "message": "Not to start. Composio supplies a managed OAuth app for Airtable. You can prototype without registering your own app. For production you will probably still want your own app. Developer console: https://airtable.com/developers/web/api.",
+      "data": {
+        "providerName": "Airtable",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/airtable",
+        "developerConsoleUrl": "https://airtable.com/developers/web/api",
+        "consoleUrlChecked": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-07T15:22:27.402Z",
+      "elapsedMs": 1176,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-07T15:22:30.549Z",
+      "elapsedMs": 4323,
+      "kind": "search",
+      "message": "Searching: Airtable create OAuth integration register"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-07T15:22:31.013Z",
+      "elapsedMs": 4787,
+      "kind": "search",
+      "message": "Searching: Airtable OAuth integration review approval marketplace listing"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-07T15:22:31.405Z",
+      "elapsedMs": 5179,
+      "kind": "search",
+      "message": "Searching: Airtable OAuth integration community forum PKCE refresh token problem"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-07T15:22:40.307Z",
+      "elapsedMs": 14081,
+      "kind": "read",
+      "message": "Reading: https://airtable.com/developers/web/guides/oauth-integrations",
+      "url": "https://airtable.com/developers/web/guides/oauth-integrations"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-07T15:22:40.656Z",
+      "elapsedMs": 14430,
+      "kind": "read",
+      "message": "Reading: https://airtable.com/developers/web/api/oauth-reference",
+      "url": "https://airtable.com/developers/web/api/oauth-reference"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-07T15:22:42.844Z",
+      "elapsedMs": 16618,
+      "kind": "read",
+      "message": "Reading: https://airtable.com/developers/web/guides/oauth-integrations.md",
+      "url": "https://airtable.com/developers/web/guides/oauth-integrations.md"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-07T15:22:43.113Z",
+      "elapsedMs": 16887,
+      "kind": "read",
+      "message": "Reading: https://airtable.com/developers/web/api/oauth-reference.md",
+      "url": "https://airtable.com/developers/web/api/oauth-reference.md"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-07T15:22:44.835Z",
+      "elapsedMs": 18609,
+      "kind": "read",
+      "message": "Reading: https://airtable.com/developers/web/api/oauth-reference.md",
+      "url": "https://airtable.com/developers/web/api/oauth-reference.md"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-07T15:22:45.181Z",
+      "elapsedMs": 18955,
+      "kind": "read",
+      "message": "Reading: https://airtable.com/developers/web/api/scopes.md",
+      "url": "https://airtable.com/developers/web/api/scopes.md"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-07T15:22:45.833Z",
+      "elapsedMs": 19607,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://airtable.com/.well-known/oauth-authorization-server",
+      "url": "https://airtable.com/.well-known/oauth-authorization-server"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-07T15:22:46.061Z",
+      "elapsedMs": 19835,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://airtable.com/.well-known/oauth-authorization-server",
+      "url": "https://airtable.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      }
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-07T15:22:47.826Z",
+      "elapsedMs": 21600,
+      "kind": "read",
+      "message": "Reading: https://community.airtable.com/t5/development-apis/are-airtable-integrations-still-being-reviewed/m-p/94299",
+      "url": "https://community.airtable.com/t5/development-apis/are-airtable-integrations-still-being-reviewed/m-p/94299"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-07T15:22:48.682Z",
+      "elapsedMs": 22456,
+      "kind": "read",
+      "message": "Reading: https://www.airtable.com/developer-policy (looking for \"review\")",
+      "url": "https://www.airtable.com/developer-policy"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-07T15:22:49.691Z",
+      "elapsedMs": 23465,
+      "kind": "read",
+      "message": "Reading: https://support.airtable.com/docs/third-party-integrations-via-oauth-overview",
+      "url": "https://support.airtable.com/docs/third-party-integrations-via-oauth-overview"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-07T15:22:53.725Z",
+      "elapsedMs": 27499,
+      "kind": "read",
+      "message": "Reading: https://community.airtable.com/development-apis-11/oauth-refresh-token-grant-fails-intermittently-4278",
+      "url": "https://community.airtable.com/development-apis-11/oauth-refresh-token-grant-fails-intermittently-4278"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-07T15:22:59.487Z",
+      "elapsedMs": 33261,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute."
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-07T15:23:48.630Z",
+      "elapsedMs": 82404,
+      "kind": "verify",
+      "message": "Checking 35 quotes against the pages"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-07T15:23:48.710Z",
+      "elapsedMs": 82484,
+      "kind": "verify",
+      "message": "Quote check: 33 of 35 found",
+      "data": {
+        "found": 33,
+        "total": 35,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-07T15:23:48.710Z",
+      "elapsedMs": 82484,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 20 claims follow from their quotes (12 behind the difficulty facts and time estimates, 8 sampled)"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-07T15:24:06.541Z",
+      "elapsedMs": 100315,
+      "kind": "verify",
+      "message": "Second check: 14 supported, 6 partly supported, 0 not supported",
+      "data": {
+        "supported": 14,
+        "partlySupported": 6,
+        "notSupported": 0
+      }
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-07T15:24:13.658Z",
+      "elapsedMs": 107432,
+      "kind": "verify",
+      "message": "Rewrote 6 claims so they say only what their quotes support",
+      "data": {
+        "corrected": 6
+      }
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-07T15:24:13.661Z",
+      "elapsedMs": 107435,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "airtable",
+        "status": "complete",
+        "costUsd": 0.304,
+        "durationMs": 107435
+      }
+    }
+  ],
+  "error": null
+}

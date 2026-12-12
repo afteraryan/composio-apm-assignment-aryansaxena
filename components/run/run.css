@@ -1,0 +1,387 @@
+/* The run page. Everything is scoped under .rp. Softer corners than the rest of the app (8px outer, 6px inner,
+   4px chips), low-contrast borders, no box inside a box. Motion is eased 160 to 260ms; nothing moves under
+   prefers-reduced-motion. */
+@property --n { syntax: "<integer>"; initial-value: 0; inherits: false; }
+
+.rp {
+  --r-out: 8px; --r-in: 6px; --r-chip: 4px;
+  --rp-line: rgba(255, 255, 255, .07); --rp-line-2: rgba(255, 255, 255, .12); --rp-line-3: rgba(255, 255, 255, .18);
+  --rp-surface: #151515; --rp-surface-2: #1c1c1c;
+  --done: #7fc495; --warn: #dfb35f; --fail: #e8806f; --run: #e8955c;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  max-width: 720px; margin: -16px auto 0; font-size: 15px; line-height: 1.5;
+}
+.rp button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+.rp button:disabled { cursor: default; }
+.rp :focus-visible { outline: 1px solid var(--t2); outline-offset: 2px; }
+.rp p { margin: 0; }
+
+/* Height animation: a grid row that goes from 0fr to 1fr. */
+.rp-collapse { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .18s var(--ease), opacity .18s var(--ease); }
+.rp-collapse.open { grid-template-rows: 1fr; opacity: 1; }
+.rp-collapse > div { overflow: hidden; min-height: 0; }
+
+/* ---------- Header ---------- */
+.rp-head { display: flex; align-items: center; gap: 14px; }
+.rp-logo { width: 44px; height: 44px; flex: none; border-radius: var(--r-out); position: relative; overflow: hidden; }
+.rp-logo.small { width: 40px; height: 40px; }
+/* Until the logo has loaded: a plain block with a soft shimmer, like the Composio card's skeleton. */
+.rp-logo .ph { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(90deg, rgba(255,255,255,.06) 0%, rgba(255,255,255,.06) 35%, rgba(255,255,255,.13) 50%, rgba(255,255,255,.06) 65%, rgba(255,255,255,.06) 100%); background-size: 300% 100%; animation: rp-skel 1.5s ease-in-out infinite; transition: opacity .24s var(--ease); }
+.rp-logo .lg { position: absolute; inset: 0; background: #dcdcdc; padding: 8px; border-radius: inherit; opacity: 0; transform: scale(.92); transition: opacity .24s var(--ease), transform .24s var(--ease); }
+.rp-logo .lg img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.rp-logo.has .ph { opacity: 0; animation: none; }
+.rp-logo.has .lg { opacity: 1; transform: none; }
+.rp-logo.still .ph, .rp-logo.still .lg { transition: none; }
+/* The run ended without a logo: a still, outlined tile instead of a placeholder that keeps loading. */
+.rp-logo.none .ph { animation: none; opacity: 1; background: transparent; border: 1px dashed var(--rp-line-3); }
+.rp-who { min-width: 0; }
+.rp-head h1 { font-size: 26px; line-height: 1.1; font-weight: 300; letter-spacing: -.02em; margin: 0; }
+.rp-sub { font-size: 13.5px; color: var(--t2); margin-top: 3px; }
+.rp-note { font-size: 12.5px; color: var(--t3); margin-top: 2px; }
+.rp-right { margin-left: auto; display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+.rp-timer { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); padding: 4px 9px; font-family: var(--mono); font-size: 14px; color: var(--t1); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rp-clock { width: 13px; height: 13px; fill: var(--t2); shape-rendering: crispEdges; }
+.rp-estimate { font-family: var(--mono); font-size: 11.5px; color: var(--t3); transition: opacity .2s var(--ease); white-space: nowrap; }
+.rp-estimate.gone { opacity: 0; }
+.rp-reconnect { color: var(--warn); }
+/* While the run waits the row keeps its space (so the page does not jump when the run starts) but shows nothing. */
+.rp-right.off { visibility: hidden; }
+@media (max-width: 560px) {
+  .rp { margin-top: -28px; }
+  .rp-head { flex-wrap: wrap; gap: 12px; }
+  .rp-right { margin-left: 0; width: 100%; justify-content: flex-end; }
+}
+
+/* ---------- Phase strip: segment width follows the usual length of each phase ---------- */
+.rp-phases { margin: 22px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.rp-ph { min-width: 0; }
+.rp-ph .bar { height: 3px; border-radius: 2px; background: var(--rp-line-2); position: relative; overflow: hidden; }
+.rp-ph .bar b { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--run); border-radius: 2px; transition: background-color .3s var(--ease); }
+.rp-ph.done .bar b { background: var(--done); width: 100%; }
+.rp-ph.failed .bar b { background: var(--fail); }
+/* A run that found no such app: the last segment is amber and says "Not found". */
+.rp-ph.notfound .bar b { background: var(--warn); width: 100%; }
+.rp-ph.notfound .nm { color: var(--warn); }
+.rp-ph.flash .bar b { animation: rp-flash .6s var(--ease); }
+@keyframes rp-flash { 0% { filter: brightness(1.9); } 100% { filter: none; } }
+.rp-ph .nm { font-size: 12.5px; margin-top: 7px; color: var(--t3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color .25s var(--ease); }
+.rp-ph.active .nm, .rp-ph.done .nm, .rp-ph.failed .nm { color: var(--t1); }
+.rp-ph .st { font-family: var(--mono); font-size: 10.5px; color: var(--t3); font-variant-numeric: tabular-nums; min-height: 16px; opacity: 0; transition: opacity .3s var(--ease); }
+.rp-ph.done .st { opacity: 1; }
+@media (max-width: 560px) {
+  .rp-phases { grid-template-columns: 1fr !important; gap: 0; border: 1px solid var(--rp-line); border-radius: var(--r-out); }
+  .rp-ph { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 6px 12px; border-top: 1px solid var(--rp-line); gap: 0 10px; }
+  .rp-ph:first-child { border-top: 0; }
+  .rp-ph .bar { grid-column: 1 / -1; order: 3; margin: 5px 0 2px; }
+  .rp-ph .nm { margin-top: 0; }
+  .rp-ph:not(.active):not(.failed):not(.notfound) .bar { display: none; }
+}
+
+/* ---------- Marks: dots while working, a tick that draws in when done ---------- */
+.rp-mark { position: relative; width: 16px; height: 16px; flex: none; display: inline-block; }
+.rp-mark > * { position: absolute; inset: 0; margin: auto; opacity: 0; transition: opacity .18s var(--ease); }
+.rp-mark[data-s="live"] .rp-dots, .rp-mark[data-s="done"] .rp-tick, .rp-mark[data-s="warn"] .rp-tick { opacity: 1; }
+.rp-dots { display: flex; align-items: center; justify-content: center; gap: 2.5px; }
+.rp-dots i { width: 4px; height: 4px; border-radius: 50%; background: var(--run); animation: rp-wave 1s ease-in-out infinite; }
+.rp-dots i:nth-child(2) { animation-delay: .14s; }
+.rp-dots i:nth-child(3) { animation-delay: .28s; }
+@keyframes rp-wave { 0%, 70%, 100% { opacity: .35; transform: scale(.8); } 35% { opacity: 1; transform: scale(1); } }
+.rp-tick { width: 14px; height: 14px; fill: none; stroke: var(--done); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.rp-tick path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset .26s var(--ease) .04s; }
+.rp-mark[data-s="done"] .rp-tick path { stroke-dashoffset: 0; }
+
+/* ---------- Composio card: skeleton and answer share one grid cell, so the height never jumps ---------- */
+.rp-cz { margin-top: 18px; display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 14px; padding: 14px 16px 15px; background: var(--rp-surface); border: 1px solid var(--rp-line-2); border-radius: var(--r-out); }
+.rp-cz-tile { width: 34px; height: 34px; border-radius: var(--r-in); background: var(--rp-surface-2); border: 1px solid var(--rp-line-2); display: grid; place-items: center; color: #e6e6e6; }
+.rp-cz-label { font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--t3); line-height: 16px; }
+.rp-cz-stack { display: grid; margin-top: 4px; }
+.rp-cz-stack > div { grid-area: 1 / 1; transition: opacity .22s var(--ease); min-width: 0; }
+.rp-cz-ans { opacity: 0; }
+.rp-cz.answered .rp-cz-ans { opacity: 1; }
+.rp-cz.answered .rp-cz-skel { opacity: 0; pointer-events: none; }
+.rp-cz-ans h2 { font-size: 15px; font-weight: 500; margin: 0 0 4px; padding: 0; border: 0; letter-spacing: -.005em; line-height: 1.35; }
+.rp-cz-ans p { font-size: 13.5px; color: var(--t2); line-height: 1.5; }
+.rp-cz-ans .links { margin-top: 7px; display: flex; gap: 4px 16px; flex-wrap: wrap; font-size: 13px; }
+.rp-sk { height: 11px; border-radius: var(--r-chip); margin: 5px 0 11px; background: linear-gradient(90deg, rgba(255,255,255,.06) 0%, rgba(255,255,255,.06) 35%, rgba(255,255,255,.13) 50%, rgba(255,255,255,.06) 65%, rgba(255,255,255,.06) 100%); background-size: 300% 100%; animation: rp-skel 1.5s ease-in-out infinite; }
+.rp-sk.h { height: 13px; width: 52%; margin-top: 3px; }
+@keyframes rp-skel { from { background-position: 100% 0; } to { background-position: 0% 0; } }
+.rp-cz-wait { display: flex; align-items: center; gap: 8px; margin-top: 2px; font-size: 13px; color: var(--t3); }
+
+/* ---------- Queue chip: shown below the stage strip while the run waits; same gap as the Composio card ---------- */
+.rp-queue { margin-top: 18px; display: flex; align-items: center; width: fit-content; max-width: 100%; gap: 10px; padding: 7px 14px 7px 11px; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); font-family: var(--mono); font-size: 16px; line-height: 22px; color: var(--t1); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rp-queue .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.rp-queue .lb { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--t2); }
+
+/* ---------- Starting line and agents ---------- */
+.rp-agents { margin-top: 14px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+.rp-agents > * { min-width: 0; }
+.rp-start-line { display: flex; align-items: center; gap: 10px; min-height: 38px; padding: 0 13px; color: var(--t2); font-size: 14px; }
+.rp-drawer.appear { animation: rp-appear .22s var(--ease) both; }
+@keyframes rp-appear { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* Drawer: one quiet container per agent. */
+.rp-drawer { scroll-margin-top: 16px; border: 1px solid var(--rp-line); border-radius: var(--r-out); transition: border-color .22s var(--ease), background-color .22s var(--ease); }
+.rp-drawer.is-live { border-color: var(--rp-line-3); background: rgba(255,255,255,.018); }
+.rp-drawer.is-wait { border-color: transparent; }
+.rp-drawer.is-failed { border-color: rgba(232,128,111,.35); }
+.rp-dh { width: 100%; height: 40px; display: flex; align-items: center; gap: 10px; padding: 0 12px !important; border-radius: var(--r-out); transition: height .2s var(--ease); }
+.rp-drawer.is-wait .rp-dh { height: 36px; }
+/* Name tag: robot cell and name share one quiet surface; the robot cell is fixed, so hops never resize it. */
+.rp-tag { display: inline-flex; align-items: stretch; flex: none; height: 28px; border: 1px solid var(--rp-line); border-radius: var(--r-in); background: rgba(255,255,255,.03); transition: opacity .2s var(--ease), border-color .15s; }
+.rp-tag-bot { width: 46px; display: grid; place-items: center; }
+.rp-tag .nm { display: inline-flex; align-items: center; gap: 6px; padding: 0 9px 0 2px; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; color: var(--t1); transition: color .2s; }
+.rp-tag .role { color: var(--t3); }
+.rp-tag .who-short { display: none; }
+.rp-drawer.is-wait .rp-tag { opacity: .6; }
+.rp-dh:hover:not(:disabled) .rp-tag { border-color: var(--rp-line-3); }
+.rp-dh:hover:not(:disabled) .rp-tag .who { color: #fff; }
+.rp-phr { font-size: 13.5px; color: var(--t3); min-width: 0; flex: 1; white-space: nowrap; overflow: hidden; -webkit-mask-image: linear-gradient(to right, #000 88%, transparent); mask-image: linear-gradient(to right, #000 88%, transparent); }
+/* Phrase: a fixed lead and two stacked tails that crossfade. Nothing moves, so the baseline stays still. */
+.rp-phr .tails { display: inline-grid; vertical-align: top; }
+.rp-phr .tails > span { grid-area: 1 / 1; opacity: 0; transition: opacity .12s ease-out; white-space: pre; }
+.rp-phr .tails > span.on { opacity: 1; transition: opacity .16s ease-out .05s; }
+.rp-phr .lead { white-space: pre; }
+.rp-drawer.is-live .rp-phr, .rp-drawer.is-done .rp-phr { color: var(--t2); }
+.rp-drawer.is-failed .rp-phr { color: var(--fail); }
+.rp-cnt { font-family: var(--mono); font-size: 11px; color: var(--t3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.rp-cnt.off { display: none; }
+.rp-tm { font-family: var(--mono); font-size: 11.5px; color: var(--t2); min-width: 34px; text-align: right; font-variant-numeric: tabular-nums; }
+.rp-chev { width: 14px; height: 14px; flex: none; fill: none; stroke: var(--t3); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform .18s var(--ease), stroke .15s, opacity .18s; }
+.rp [aria-expanded="true"] .rp-chev { transform: rotate(180deg); }
+.rp button:hover:not(:disabled) .rp-chev { stroke: var(--t1); }
+.rp-dh:disabled .rp-chev { opacity: 0; }
+/* Open body: one inset panel, its left edge on the agent name, its own quiet scroll. */
+.rp-rows { margin: 0 12px 10px; padding: 4px 10px; background: rgba(255,255,255,.028); border-radius: var(--r-in); max-height: 320px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.14) transparent; }
+.rp-rows::-webkit-scrollbar { width: 6px; }
+.rp-rows::-webkit-scrollbar-thumb { background: rgba(255,255,255,.14); border-radius: 3px; }
+.rp-notices { padding: 4px 22px; }
+@media (max-width: 560px) {
+  .rp-dh { flex-wrap: wrap; height: auto; min-height: 40px; padding: 8px 12px !important; row-gap: 0; }
+  .rp-drawer.is-wait .rp-dh { height: auto; min-height: 32px; padding: 6px 12px !important; }
+  .rp-tag .who.has-short { display: none; }
+  .rp-tag .who-short { display: inline; }
+  .rp-tm { order: 2; margin-left: auto; }
+  .rp-chev { order: 3; }
+  .rp-phr { order: 4; flex-basis: 100%; margin-top: 5px; }
+  .rp-cnt { order: 5; flex-basis: 100%; }
+  .rp-drawer.is-wait .rp-phr { margin-top: 3px; }
+}
+
+/* Rows: one flat, calm list. Icon dimmer than the words, verb dim, content one regular weight. */
+.rp-row { display: grid; grid-template-columns: 12px auto minmax(0, 1fr); gap: 9px; align-items: center; min-height: 28px; padding: 2px 0; font-size: 13px; line-height: 1.45; }
+.rp-ri { width: 12px; height: 12px; fill: rgba(255,255,255,.34); shape-rendering: crispEdges; transition: fill .2s var(--ease); }
+.rp-row.is-live .rp-ri { fill: var(--run); }
+.rp-row.warn .rp-ri { fill: var(--warn); }
+.rp-row .verb { white-space: nowrap; max-width: 240px; min-width: 0; overflow: hidden; text-overflow: ellipsis; color: var(--t3); }
+.rp-row.is-live .verb { color: transparent; background: linear-gradient(90deg, var(--t3) 0%, var(--t3) 38%, rgba(255,255,255,.95) 50%, var(--t3) 62%, var(--t3) 100%); background-size: 260% 100%; -webkit-background-clip: text; background-clip: text; animation: rp-shimmer 1.8s linear infinite; }
+@keyframes rp-shimmer { from { background-position: 100% 0; } to { background-position: 0% 0; } }
+.rp-row.wide .verb { max-width: none; }
+.rp-row .rc { color: rgba(255,255,255,.78); font-weight: 400; white-space: nowrap; overflow: hidden; min-width: 0; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+.rp-row .rc .add { animation: rp-addin .26s var(--ease) both; }
+@keyframes rp-addin { from { opacity: 0; } to { opacity: 1; } }
+.rp-row .t-ok { color: var(--done); } .rp-row .t-warn { color: var(--warn); } .rp-row .t-fail { color: var(--fail); }
+.rp-row.superseded { opacity: .42; transition: opacity .24s var(--ease); }
+.rp-row.enter { animation: rp-enter .18s var(--ease) both; }
+@keyframes rp-enter { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+@media (max-width: 560px) {
+  .rp-row { grid-template-columns: 12px minmax(0, 1fr); row-gap: 0; }
+  .rp-row .verb { grid-column: 2; max-width: none; }
+  .rp-row .rc { grid-column: 2; }
+}
+
+/* Robot: frames come from one shared 8 fps clock; moves are whole units only. */
+.rp-bot { width: 36px; height: 22px; flex: none; display: block; shape-rendering: crispEdges; fill: var(--t1); overflow: visible; }
+.rp-drawer.is-wait .rp-bot, .rp-drawer.is-failed .rp-bot { fill: var(--t3); }
+.rp-bot .ec, .rp-bot .lit { opacity: 0; }
+.rp-bot.blink .eo { opacity: 0; }
+.rp-bot.blink .ec { opacity: 1; }
+.rp-bot.lit-on .lit { opacity: 1; }
+.rp-bot .lit { fill: var(--run); }
+.rp-bot .tool { display: none; }
+.rp-drawer.is-live .rp-bot[data-tool="globe"] .t-globe,
+.rp-drawer.is-live .rp-bot[data-tool="search"] .t-search,
+.rp-drawer.is-live .rp-bot[data-tool="pencil"] .t-pencil,
+.rp-drawer.is-live .rp-bot[data-tool="quote"] .t-quote,
+.rp-drawer.is-live .rp-bot[data-tool="check"] .t-check,
+.rp-drawer.is-done .rp-bot .t-done { display: inline; }
+.rp-bot .tool > g { opacity: 0; }
+.rp-bot[data-v="0"] .tool > .v0, .rp-bot[data-v="1"] .tool > .v1, .rp-bot[data-v="2"] .tool > .v2, .rp-bot .t-done > g { opacity: 1; }
+.rp-bot .tool:not(.t-done) { fill: var(--t2); }
+.rp-bot .t-done { fill: var(--done); }
+
+/* ---------- Finished card: the one prominent element ---------- */
+.rp-ready { margin-top: 20px; border: 1px solid rgba(127,196,149,.35); border-radius: var(--r-out); background: var(--rp-surface); padding: 18px 20px 20px; }
+.rp-ready.muted { border-color: rgba(223,179,95,.35); }
+.rp-ready.arrive { animation: rp-arrive .34s var(--ease) both; }
+@keyframes rp-arrive { from { opacity: 0; transform: translateY(8px) scale(.985); } to { opacity: 1; transform: none; } }
+.rp-ready .top { display: flex; align-items: center; gap: 14px; }
+.rp-ready h2 { margin: 0; padding: 0; border: 0; font-size: 22px; font-weight: 400; letter-spacing: -.015em; line-height: 1.2; }
+.rp-ready .took { font-size: 13.5px; color: var(--t2); margin-top: 2px; }
+.rp-stats { margin: 16px 0 0; display: grid; border-top: 1px solid var(--rp-line); }
+.rp-stats > div { padding: 12px 12px 0 0; display: flex; flex-direction: column; }
+.rp-stats > div + div { padding-left: 12px; border-left: 1px solid var(--rp-line); }
+.rp-stats dt { font-size: 12.5px; color: var(--t3); margin-top: 2px; }
+.rp-stats dd { margin: 0; font-family: var(--mono); font-size: 20px; color: var(--t1); font-variant-numeric: tabular-nums; order: -1; }
+.rp-stats .n { --n: var(--to); counter-reset: n var(--n); }
+.rp-stats .n::after { content: counter(n); }
+.rp-ready.count .n { animation: rp-count .8s cubic-bezier(.15, .8, .25, 1) .12s both; }
+@keyframes rp-count { from { --n: 0; } to { --n: var(--to); } }
+.rp-stats .fine { font-size: 12px; color: var(--t3); margin-top: 2px; }
+.rp-open { margin-top: 18px; display: inline-flex; align-items: center; font-family: var(--mono); font-size: 12.5px !important; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; padding: 11px 18px !important; background: var(--t1) !important; color: var(--bg) !important; border-radius: var(--r-in); text-decoration: none; transition: background .15s, transform .15s var(--ease); -webkit-tap-highlight-color: transparent; }
+.rp-open:hover { background: #fff !important; }
+.rp-open:active { transform: scale(.98); }
+.rp-open:disabled { opacity: .5; }
+@media (max-width: 560px) {
+  .rp-stats { grid-template-columns: 1fr 1fr !important; }
+  .rp-stats > div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .rp-stats > div:nth-child(n+3) { border-top: 1px solid var(--rp-line); margin-top: 12px; }
+  .rp-open { width: 100%; justify-content: center; }
+}
+
+/* ---------- Failed card ---------- */
+.rp-failed { margin-top: 20px; border: 1px solid rgba(232,128,111,.45); border-left: 3px solid var(--fail); border-radius: var(--r-out); background: var(--rp-surface); padding: 16px 20px 18px; }
+.rp-failed h2 { margin: 0 0 4px; padding: 0; border: 0; font-size: 19px; font-weight: 400; letter-spacing: -.01em; line-height: 1.25; }
+.rp-failed p { font-size: 13.5px; color: var(--t2); overflow-wrap: anywhere; }
+.rp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.rp-actions .rp-open { margin-top: 14px; }
+.rp-back { margin-top: 14px; font-size: 13.5px; }
+.rp-retry-error { margin-top: 10px !important; color: var(--fail) !important; }
+
+/* ---------- "Guide ready" toast: top right on a desktop (below the site header), along the top on a phone. Slides in with a small pop,
+   then its tick draws (about half a second in all). Green accent on the left, a neutral close button. ---------- */
+.rp-toast-host { position: fixed; right: 20px; top: 72px; z-index: 50; }
+.rp-toast { display: flex; align-items: center; gap: 4px; padding: 5px; background: var(--rp-surface-2); border: 1px solid rgba(127,196,149,.4); border-left: 3px solid var(--tested); border-radius: var(--r-out); box-shadow: 0 10px 28px rgba(0,0,0,.5); animation: rp-toast-in .34s var(--ease) both; }
+.rp-toast-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 12px 0 6px !important; border-radius: var(--r-in); transition: background-color .15s; }
+.rp-toast-main:hover { background: rgba(255,255,255,.04); }
+.rp-toast-logo { width: 28px; height: 28px; flex: none; display: block; padding: 4px; border-radius: var(--r-chip); background: #dcdcdc; object-fit: contain; }
+.rp-toast-initial { display: grid; place-items: center; padding: 0; background: var(--rp-surface); border: 1px solid var(--rp-line-2); font-family: var(--mono); font-size: 13px; color: var(--t1); }
+.rp-toast-tick { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--tested); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.rp-toast-tick path { stroke-dasharray: 1; animation: rp-toast-tick .24s var(--ease) .24s both; }
+.rp-toast-text { font-size: 14.5px; color: var(--t1); white-space: nowrap; }
+.rp-toast-x { width: 40px; height: 40px; flex: none; display: grid !important; place-items: center; border-radius: var(--r-in); color: var(--t3) !important; transition: color .15s, background-color .15s; }
+.rp-toast-x:hover { color: var(--t1) !important; background: rgba(255,255,255,.06); }
+.rp-toast-x svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+@keyframes rp-toast-in { 0% { opacity: 0; transform: translateX(28px) scale(.96); } 70% { opacity: 1; transform: translateX(0) scale(1.02); } 100% { opacity: 1; transform: none; } }
+@keyframes rp-toast-up { 0% { opacity: 0; transform: translateY(-24px) scale(.97); } 70% { opacity: 1; transform: translateY(0) scale(1.015); } 100% { opacity: 1; transform: none; } }
+@keyframes rp-toast-tick { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@media (max-width: 560px) {
+  .rp-toast-host { left: 12px; right: 12px; top: calc(12px + env(safe-area-inset-top)); }
+  .rp-toast { animation-name: rp-toast-up; }
+}
+
+/* ---------- Walkthrough agent: one card per method; a browser method has a video area, then a row of screenshots ---------- */
+.wk-body { margin: 0 12px 10px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.wk-method { min-width: 0; padding: 10px 12px 12px; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); background: rgba(255,255,255,.018); }
+.wk-method.is-waiting { border-style: dashed; border-color: var(--rp-line); background: transparent; }
+.wk-sum { display: block; cursor: pointer; list-style: none; border-radius: var(--r-chip); width: auto; text-decoration: none; }
+.wk-sum::-webkit-details-marker { display: none; }
+.wk-sum:focus-visible { outline: 2px solid var(--t2); outline-offset: 2px; }
+.wk-sum:hover .step-chev, .wk-method[open] > .wk-sum .step-chev { background: var(--t1); }
+.wk-method[open] > .wk-sum .step-chev { transform: rotate(90deg); }
+.wk-mh .step-chev { flex: none; }
+.wk-mh { display: flex; align-items: center; gap: 8px; min-width: 0; margin: 0; padding: 0; border: 0; font-size: 13px; font-weight: 400; line-height: 20px; color: var(--t1); }
+.wk-method.is-waiting .wk-mh { color: var(--t3); }
+.wk-mn { flex: none; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--t3); }
+.wk-sep { flex: none; color: var(--t3); }
+.wk-mh .method-icon { flex: none; color: var(--t2); }
+.wk-mt { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* The method's status chip (methodStatuses), at the right end of its header. A long one ("Blocked: sign-in at step 3")
+   may wrap on a narrow screen instead of pushing the title out. */
+.wk-mh .status-chip { flex: 0 1 auto; min-width: 0; margin-left: auto; }
+.wk-mh .status-chip .tag { white-space: normal; }
+/* "Waiting" and "Working", where the chip will be. */
+.wk-state { flex: none; margin-left: auto; display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--t3); }
+.wk-state.is-working { color: var(--done); }
+.wk-state.is-working i { width: 8px; height: 8px; border-radius: 50%; background: var(--done); animation: wk-blink 1.4s ease-in-out infinite; }
+.wk-state.is-waiting i { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--t3); }
+@keyframes wk-blink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+.wk-empty { margin-top: 10px !important; font-size: 13px; color: var(--t3); }
+/* The reason under a method the failed run stopped. */
+.wk-reason { margin: 6px 0 0 20px !important; font-size: 13px; color: var(--t2); }
+
+/* Video area: the shape of the agent's browser window (1280 by 860). */
+.wk-video { position: relative; display: block; width: 100%; aspect-ratio: 1280 / 860; margin-top: 10px; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); background: #0b0b0b; overflow: hidden; }
+.wk-video img, .wk-video video { display: block; width: 100%; height: 100%; object-fit: contain; background: #0b0b0b; }
+.wk-video-wait { display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--t3); font-size: 13px; }
+.wk-video.wk-video-wait { border-style: dashed; background: transparent; }
+.wk-video-full { flex-direction: column; gap: 4px; text-align: center; padding: 0 16px; }
+.wk-video-full > span:first-child { color: var(--t2); font-size: 14px; }
+.wk-video-sub { font-size: 12.5px; color: var(--t3); }
+.wk-live-start { position: absolute; inset: 0; background: #0b0b0b; transition: opacity .2s var(--ease); }
+.wk-live.has-frame .wk-live-start { opacity: 0; pointer-events: none; }
+/* The live view's last frame, kept on a canvas: shown greyed while the stream is lost, as is once the method ended. */
+.wk-live-still { position: absolute; inset: 0; display: none; width: 100%; height: 100%; object-fit: contain; }
+.wk-live.is-lost .wk-live-still, .wk-live.is-ended .wk-live-still { display: block; }
+.wk-live.is-lost .wk-live-still { filter: grayscale(1) brightness(.45); }
+.wk-live.is-lost img { visibility: hidden; }
+.wk-live.is-lost .wk-live-start { opacity: 0; }
+.wk-live.is-lost .wk-badge-live, .wk-live.is-ended .wk-badge-live { display: none; }
+.wk-lost { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid var(--rp-line-3); border-radius: var(--r-in); background: rgba(10,10,10,.85); font-size: 13px; color: var(--t1); white-space: nowrap; }
+/* Making the video: the wait's time after the words. */
+.wk-making { display: inline-flex; align-items: center; gap: 10px; }
+.wk-making-t { font-variant-numeric: tabular-nums; }
+.wk-badge { position: absolute; top: 8px; left: 8px; display: inline-flex; align-items: center; gap: 6px; padding: 1px 7px; border-radius: var(--r-chip); background: rgba(0,0,0,.72); font-family: var(--mono); font-size: 10.5px; letter-spacing: .05em; line-height: 1.6; text-transform: uppercase; color: var(--t1); pointer-events: none; }
+.wk-badge-live i { width: 6px; height: 6px; border-radius: 50%; background: var(--done); animation: wk-blink 1.4s ease-in-out infinite; }
+.wk-badge-clock { left: auto; right: 8px; font-variant-numeric: tabular-nums; color: var(--t2); }
+.wk-video-shot:hover { border-color: var(--rp-line-3); }
+.wk-video-note { margin-top: 8px !important; font-size: 13px; color: var(--t2); }
+.wk-video-failed > .wk-video-note:first-child { margin-top: 10px !important; }
+
+/* Screenshots: one row that scrolls sideways, each picture about 220px wide with its caption under it. */
+.wk-shots { margin-top: 12px; min-width: 0; }
+.wk-shots-h { margin: 0 0 6px; font-family: var(--mono); font-size: 10.5px; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: var(--t3); }
+.wk-row { display: flex; gap: 10px; margin: 0; padding: 0 0 6px; list-style: none; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x proximity; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.14) transparent; }
+.wk-shot { flex: 0 0 220px; min-width: 0; scroll-snap-align: start; }
+.wk-shot.enter { animation: rp-addin .26s var(--ease) both; }
+/* Until the screenshot has loaded, the frame shimmers like the other skeletons. */
+.wk-pic { display: block; width: 100%; aspect-ratio: 1280 / 860; margin: 0; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); background: linear-gradient(90deg, #0d0d0d 30%, #1b1b1b 50%, #0d0d0d 70%); background-size: 300% 100%; animation: rp-skel 1.5s ease-in-out infinite; overflow: hidden; }
+a.wk-pic:hover { border-color: var(--rp-line-3); }
+.wk-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+/* A screenshot fades in once it has loaded; until then its frame shimmers. */
+.wk-pic img { opacity: 0; transition: opacity .3s var(--ease); }
+.wk-pic img.is-loaded { opacity: 1; }
+.wk-pic:has(img.is-loaded) { animation: none; }
+.wk-out { padding: 8px 10px; overflow: auto; font-family: var(--mono); font-size: 11.5px; line-height: 1.5; color: var(--t2); white-space: pre-wrap; overflow-wrap: anywhere; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.14) transparent; }
+.wk-cap { display: flex; align-items: center; gap: 6px; min-width: 0; margin-top: 6px !important; font-size: 12.5px; line-height: 18px; color: var(--t1); }
+.wk-n { flex: none; min-width: 18px; height: 18px; padding: 0 4px; display: inline-grid; place-items: center; border: 1px solid var(--rp-line-2); border-radius: var(--r-chip); font-family: var(--mono); font-size: 10.5px; color: var(--t3); font-variant-numeric: tabular-nums; }
+.wk-act { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wk-cap .wk-key { flex: none; margin: 0; padding: 0 5px; font-size: 9.5px; color: var(--warn); border-color: rgba(223, 179, 95, .45); }
+.wk-note { margin-top: 2px !important; font-size: 12px; line-height: 17px; color: var(--t3); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* Calls with no screenshot: one plain line each, what was fetched or sent, then the result in a few words. */
+.wk-lines { margin-top: 12px; min-width: 0; }
+.wk-lines ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; }
+.wk-lines li { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; row-gap: 2px; min-width: 0; font-size: 12.5px; line-height: 18px; color: var(--t1); }
+.wk-lines li.enter { animation: rp-addin .26s var(--ease) both; }
+.wk-line-what { min-width: 0; overflow-wrap: anywhere; }
+.wk-line-res { min-width: 0; color: var(--t3); overflow-wrap: anywhere; }
+.wk-line-res::before { content: "\2192\00a0"; }
+.wk-lines .wk-key { flex: none; margin: 0; padding: 0 5px; font-size: 9.5px; color: var(--warn); border-color: rgba(223, 179, 95, .45); }
+
+/* Create by code: what our code asked, and what came back. */
+.wk-code { display: grid; gap: 8px; margin-top: 10px; }
+.wk-code .wk-out { max-height: 240px; margin: 0; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); background: #0b0b0b; }
+.wk-code-frame.enter { animation: rp-addin .26s var(--ease) both; }
+.wk-code-text { margin-top: 8px !important; font-size: 13px; line-height: 1.5; color: var(--t2); }
+@media (max-width: 560px) {
+  .wk-body { margin: 0 8px 8px; }
+  .wk-method { padding: 10px; }
+  .wk-shot { flex-basis: 200px; }
+  /* The status goes under the method's name, so the name is not cut short. */
+  .wk-mh { flex-wrap: wrap; row-gap: 6px; }
+  .wk-mh .status-chip, .wk-mh .wk-state { flex-basis: 100%; margin-left: 20px; }
+  .wk-reason { margin-left: 0 !important; }
+  .wk-lost { white-space: normal; text-align: center; width: max-content; max-width: calc(100% - 24px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rp *, .rp *::before, .rp *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
+  .rp-dots i { opacity: 1 !important; transform: none !important; }
+  .rp-dots i:nth-child(2) { opacity: .65 !important; }
+  .rp-dots i:nth-child(3) { opacity: .4 !important; }
+  .rp-row.is-live .verb { color: var(--t2); background: none; }
+  .rp-logo .ph { animation: none !important; background: rgba(255,255,255,.08); }
+  .rp-sk { animation: none !important; background: rgba(255,255,255,.08); }
+  .wk-state.is-working i, .wk-badge-live i { animation: none !important; opacity: 1 !important; }
+  .wk-row { scroll-behavior: auto; }
+}

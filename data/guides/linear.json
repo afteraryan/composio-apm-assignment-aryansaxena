@@ -1,0 +1,3341 @@
+{
+  "schemaVersion": 1,
+  "slug": "linear",
+  "input": "Linear",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "Linear is a real product with public developer docs on OAuth 2.0 apps."
+  },
+  "answerDowngrades": {
+    "businessVerification": "Claim 12 says formal-company acceptance applies only to the optional directory, and no claim describes verifying a business or legal entity.",
+    "customerAdminApproval": "Claim 15 says members install themselves without approval by default, but claim 54 says admins generally must install, so the claims conflict with a clear no."
+  },
+  "answerWeak": {
+    "reviewBeforeOutsideUsers": "Claim 21 covers only the developer's own workspace and claim 8 (outside installs without review) is unverified, so the no-review answer is only implied.",
+    "optionalListingReview": "Claims 26 and 9 describe an optional directory that accepts integrations, and claim 19 shows outside installs, but the review and outside-connect link rests on unverified claims.",
+    "paidPlanRequired": "Claims 17 and 51 say API and webhook access is included on every plan including Free, but per-connection fees are not addressed."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-12T19:57:23.441Z",
+  "runId": "linear-mxku0h5j",
+  "provider": {
+    "name": "Linear",
+    "website": "https://linear.app",
+    "developerDocsUrl": "https://linear.app/developers/oauth-2-0-authentication",
+    "developerConsoleUrl": "https://linear.app/settings/api"
+  },
+  "summary": "Linear lets you create an OAuth app yourself in workspace settings, with no review, and the app works at once.",
+  "overview": {
+    "howItWorks": "You create the OAuth app yourself in your workspace's API settings and switch it to public so other workspaces can install it.[[1]][[12]][[13]]",
+    "surprises": "A customer workspace can turn on third-party app approvals, which makes its members request approval before they can install your app.[[2]][[14]]",
+    "decideFirst": "Decide whether the app stays private to your workspace or is public, because only a public app can be installed by other workspaces.[[3]][[15]][[16]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 authorization code flow. Scopes are requested in the authorization request. Client credentials tokens are also available for CI and scheduled automation.",
+    "claim": {
+      "text": "Linear documents OAuth 2.0 authentication with scopes such as admin.",
+      "sourceUrl": "https://linear.app/developers/oauth-2-0-authentication",
+      "quote": "admin - User actor only. Grants access to admin-level endpoints. Request it only when needed.",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...mages. - comments:create - Allows creating new issue comments and uploading files and images. Does not allow editing comments. - timeSchedule:write - Allows creating and modifying time schedules - admin - User actor only. Grants access to admin-level endpoints. Request it only when needed. - oauth:create - Allows creating OAuth applications. - customer:read - App actor only. Allows reading customer data. - customer:write - App actor only. Allows writing customer data. - initiative:...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote lists admin as a scope in Linear's OAuth 2.0 authentication page, showing scopes are documented.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    "endpointClaims": []
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "A developer creates the OAuth app through the OAuth application creation form, which is reached at linear.app/settings/api/applications/new and is described as workspace-agnostic.",
+        "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+        "quote": "Create a pre-populated OAuth application by adding allowed URL parameters to the workspace+agnostic version of the OAuth application creation form: https://linear.app/settings/api/applications/new",
+        "endpointUrl": null,
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...etup page. Use the JSON manifest format when you want to store the configuration in a file, validate it locally, or generate it programmatically. Pre-populated OAuth application with URL parameters ⁠ Create a pre-populated OAuth application by adding allowed URL parameters to the workspace+agnostic version of the OAuth application creation form: https://linear.app/settings/api/applications/new Example: https://linear.app/settings/api/applications/new?distribution=public &display.description=Adds+Linear+issue+creation+to+Acme+Agent&display.iconUrl=https%3A%2F%2Facme.dev%2Flinear-agent-icon....",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote says OAuth apps are created via the application creation form at linear.app/settings/api/applications/new, a workspace-agnostic version, not specifically in workspace settings.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "originalText": "A developer creates the OAuth app through the application creation form in workspace settings.",
+        "correctionReason": "Quote says OAuth apps are created via the application creation form at linear.app/settings/api/applications/new, a workspace-agnostic version, not specifically in workspace settings.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c2s1",
+            "text": "The application creation form is in workspace settings.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:56:30.373Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "yes",
+      "claim": {
+        "text": "The app is available in the current workspace by default; no provider action or activation delay is described.",
+        "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+        "quote": "Whether the app should be available only in the current workspace or installable by other workspaces.",
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...ue&webhook.url=https%3A%2F%2Facme.dev%2Fapi%2Flinear%2Fwebhook&webhook.resourceTypes=Issue&webhook.resourceTypes=Comment&webhook.resourceTypes=OAuthAuthorization Supported parameters ⁠ distribution ⁠ Whether the app should be available only in the current workspace or installable by other workspaces. - Allowed values: private , public - Default: private display.description ⁠ A short user-facing description of the application. - Max length: 1000 characters display.iconUrl ⁠ An HTTP or HTTPS U...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+          "quote": "Allowed values: private , public - Default: private"
+        }
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "no",
+      "claim": {
+        "text": "No user, install or workspace cap was found in Linear's docs.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "no",
+      "claim": {
+        "text": "Linear lets developers build with the API, and they can submit their own integration to the directory.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "Use Linear’s API to build your own integration and submit it to the directory following the instructions below.",
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...mmend doing your own research into the integration owner and permissions required before installing these integrations. You can find the creator’s website and contact in the sidebar. Build your own ⁠ Use Linear’s API to build your own integration and submit it to the directory following the instructions below. We recommend building applications using OAuth and having a separate workspace for the application, which gives all admins access to the application (instead of only the application creator). We’ll a...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "Quote says build with the API and submit to directory, but does not say that public apps can be installed by outside workspaces without review.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "originalText": "Linear lets developers build with the API; the directory listing is an optional step on top, so outside workspaces can install a public app without review.",
+        "correctionReason": "Quote says build with the API and submit to directory, but does not say that public apps can be installed by outside workspaces without review.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c5s1",
+            "text": "The directory listing is an optional step.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:56:30.373Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c5s2",
+            "text": "Outside workspaces can install a public app without review.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:56:30.373Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "optionalListingReview": {
+      "answer": "yes",
+      "claim": {
+        "text": "Linear has an optional Integration Directory where it accepts integrations it thinks are useful and built by formal companies.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists",
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...below. We recommend building applications using OAuth and having a separate workspace for the application, which gives all admins access to the application (instead of only the application creator). We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists, but feel free to reach out to integrations@linear.app if you think it should be included. You can also ask questions and see what others are building in our Slack community’s #api channel . [Image:...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states Linear accepts useful integrations built by formal companies; the optional nature of the directory follows from build-then-submit framing in the passage.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    },
+    "securityAssessment": {
+      "answer": "no",
+      "claim": {
+        "text": "A security assessment is not among the directory submission requirements Linear lists: a form and assets.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "Fill out this form . It includes a sample page to give you a sense of copy style and length.",
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-12T19:56:12.539Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "Quote lists a form only; absence of security assessment is not proven by a partial list, though the passage lists form and assets.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "originalText": "A security assessment is not among the directory submission requirements Linear lists: a form and assets.",
+        "correctionReason": "Quote lists a form only; absence of security assessment is not proven by a partial list, though the passage lists form and assets.",
+        "correctionKind": "unverified"
+      }
+    },
+    "paidAudit": {
+      "answer": "no",
+      "claim": {
+        "text": "A paid audit is not among the directory submission requirements Linear lists: a form and assets.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "Fill out this form . It includes a sample page to give you a sense of copy style and length.",
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-12T19:56:12.539Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "Quote shows only the form; a complete list of requirements is not given, so absence of a paid audit is not proven.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "originalText": "A paid audit is not among the directory submission requirements Linear lists: a form and assets.",
+        "correctionReason": "Quote shows only the form; a complete list of requirements is not given, so absence of a paid audit is not proven.",
+        "correctionKind": "unverified"
+      }
+    },
+    "businessVerification": {
+      "answer": "unknown",
+      "claim": {
+        "text": "For the optional directory listing only: Linear accepts integrations built by formal companies and generally does not accept hobbyist apps.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists",
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...below. We recommend building applications using OAuth and having a separate workspace for the application, which gives all admins access to the application (instead of only the application creator). We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists, but feel free to reach out to integrations@linear.app if you think it should be included. You can also ask questions and see what others are building in our Slack community’s #api channel . [Image:...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote directly states Linear accepts integrations by formal companies and generally does not accept hobbyist apps, in the directory context.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No page read states whether a privacy policy URL is required.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A demo video is not among the directory submission requirements Linear lists: a form and assets.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "Fill out this form . It includes a sample page to give you a sense of copy style and length.",
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-12T19:56:12.539Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "Quote shows only the form; it does not list all requirements, so absence of a demo video is not proven.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "originalText": "A demo video is not among the directory submission requirements Linear lists: a form and assets.",
+        "correctionReason": "Quote shows only the form; it does not list all requirements, so absence of a demo video is not proven.",
+        "correctionKind": "unverified"
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "unknown",
+      "claim": {
+        "text": "Linear shows a request-approval screen only when a workspace has third-party app approval on; otherwise members install themselves.",
+        "sourceUrl": "https://linear.app/docs/third-party-application-approvals",
+        "quote": "When a workspace member tries to install a third-party app, Linear will display a screen which allows the member to request approval and optionally include a reason for their request.",
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...aid workspace, can turn on third-party application approvals from Settings > Administration > Security . - Apps that have been approved or denied will show up in Applications . Requesting approval ⁠ When a workspace member tries to install a third-party app, Linear will display a screen which allows the member to request approval and optionally include a reason for their request. If the application has already been denied previously, Linear will let the requestor know and share the reason. Notifications ⁠ Workspace owners in Enterprise workspaces, and workspace admins in all o...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote and the text beside it on the page state the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "extraQuote": {
+          "sourceUrl": "https://linear.app/docs/third-party-application-approvals",
+          "quote": "A workspace owner in an Enterprise workspace, or a workspace admin in any other paid workspace, can turn on third-party application approvals from Settings > Administration > Security ."
+        }
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "A partner agreement or sales contact is not among the directory submission requirements Linear lists: a form and assets.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "Fill out this form . It includes a sample page to give you a sense of copy style and length.",
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "label": "unverified",
+          "reason": "no_quote",
+          "checkedAt": "2026-12-12T19:56:12.539Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": "The quote on file is not about this question, so it does not support this statement."
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "Quote shows only the form; it does not list all requirements, so absence of a partner agreement or sales contact is not proven.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "originalText": "A partner agreement or sales contact is not among the directory submission requirements Linear lists: a form and assets.",
+        "correctionReason": "Quote shows only the form; it does not list all requirements, so absence of a partner agreement or sales contact is not proven.",
+        "correctionKind": "unverified"
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "no",
+      "claim": {
+        "text": "API and webhook access is included on every plan, including Free.",
+        "sourceUrl": "https://linear.app/pricing.md",
+        "quote": "| API and webhook access | Included | Included | Included | Included | | API rate limits | Standard limits | Standard limits | 2× standard | 5× standard |",
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...projects, cycles, initiatives | Included | Included | Included | Included | | Documents | Included | Included | Included | Included | | Customer requests | Included | Included | Included | Included | | API and webhook access | Included | Included | Included | Included | | API rate limits | Standard limits | Standard limits | 2× standard | 5× standard | | Import and export | Included | Included | Included | Included | | Triage | Included | Included | Included | Included | | Pulse | Included | Included | Included | Included | | Issue sync | Included...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Table row shows API and webhook access Included in all four plans, and Free is the first column.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "Your own Linear workspace.",
+      "entryRequirements": [
+        "A Linear account in the workspace that will own the app"
+      ],
+      "claims": [
+        {
+          "text": "By default the app is available only in the current workspace.",
+          "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+          "quote": "Whether the app should be available only in the current workspace or installable by other workspaces.",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...ue&webhook.url=https%3A%2F%2Facme.dev%2Fapi%2Flinear%2Fwebhook&webhook.resourceTypes=Issue&webhook.resourceTypes=Comment&webhook.resourceTypes=OAuthAuthorization Supported parameters ⁠ distribution ⁠ Whether the app should be available only in the current workspace or installable by other workspaces. - Allowed values: private , public - Default: private display.description ⁠ A short user-facing description of the application. - Max length: 1000 characters display.iconUrl ⁠ An HTTP or HTTPS U...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote and the text beside it on the page state the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+            "quote": "Allowed values: private , public - Default: private"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "Other workspaces, once the app is public. No cap was found.",
+      "entryRequirements": [
+        "Turn on the Public switch for the app"
+      ],
+      "claims": [
+        {
+          "text": "The Public switch allows installation in other workspaces.",
+          "sourceUrl": "https://nango.dev/docs/api-integrations/linear/how-to-register-your-own-linear-api-oauth-app",
+          "quote": "toggle the Public switch to allow installation in other workspaces.",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...OAuth application, as each admin user will have access. 3 Configure your OAuth application - Fill in all the required information. For Callback URLs , add https://api.nango.dev/oauth/callback and toggle the Public switch to allow installation in other workspaces. Newly created OAuth applications will have the Refresh Tokens option enabled by default. If it is not enabled, you can turn it on to allow new connections to include refresh token functionality. - C...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Nango's page says to toggle the Public switch to allow installation in other workspaces.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Anyone with a Linear workspace; no review is needed. The directory listing is optional.",
+      "entryRequirements": [
+        "No review is needed"
+      ],
+      "claims": [
+        {
+          "text": "Linear says you can build with its API and submit to the directory as a further step.",
+          "sourceUrl": "https://linear.app/developers/integration-directory",
+          "quote": "Use Linear’s API to build your own integration and submit it to the directory following the instructions below.",
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...mmend doing your own research into the integration owner and permissions required before installing these integrations. You can find the creator’s website and contact in the sidebar. Build your own ⁠ Use Linear’s API to build your own integration and submit it to the directory following the instructions below. We recommend building applications using OAuth and having a separate workspace for the application, which gives all admins access to the application (instead of only the application creator). We’ll a...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says you use the API to build your own integration and submit it to the directory, which fits a further step.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 20,
+          "max": 40,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: create the app, create the Composio auth config and connect once."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "own_account",
+          "range": {
+            "min": 0,
+            "max": 0,
+            "unit": "minutes"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Linear lets you build with its API; no review is described before your own workspace can use the app.",
+            "sourceUrl": "https://linear.app/developers/integration-directory",
+            "quote": "Use Linear’s API to build your own integration and submit it to the directory following the instructions below.",
+            "endpointUrl": null,
+            "id": "c18",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_quote",
+              "checkedAt": "2026-12-12T19:56:12.539Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "The quote on file is not about this question, so it does not support this statement."
+            },
+            "check": {
+              "verdict": "not_supported",
+              "reason": "Quote only says to build with the API and submit to directory; it says nothing about review before your own workspace uses the app.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T19:55:49.014Z"
+            },
+            "originalText": "Linear lets you build with its API; no review is described before your own workspace can use the app.",
+            "correctionReason": "Quote only says to build with the API and submit to directory; it says nothing about review before your own workspace uses the app.",
+            "correctionKind": "unverified"
+          }
+        }
+      ]
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 25,
+          "max": 45,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: the own-account work plus switching the app to public."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": null,
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "Nothing about this was found in the sources read.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "id": "c19",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:55:59.524Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "A page read states the opposite, so this is unknown. The claim is listed under Removed on the evidence page."
+            },
+            "check": {
+              "verdict": "contradicted",
+              "reason": "Quote says you can build and submit to the directory, but nothing about no review gates; the passage even says Linear only accepts some integrations.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-12T19:55:49.014Z"
+            },
+            "originalText": "The directory listing is an optional step on top of building with the API, so no review gates outside users.",
+            "correctionReason": "Quote says you can build and submit to the directory, but nothing about no review gates; the passage even says Linear only accepts some integrations.",
+            "correctionKind": "unknown"
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Sign in to Linear",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [linear.app](https://linear.app) and sign in to the workspace that will own the app.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "your workspace opens.",
+      "role": "account",
+      "url": "https://linear.app",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Sign in with the account in the workspace that will own the OAuth app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "2 minutes",
+      "time": {
+        "min": 2,
+        "max": 2,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Create the OAuth app",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open [linear.app/settings/api](https://linear.app/settings/api).",
+          "paste": null
+        },
+        {
+          "text": "Click **New OAuth application**.",
+          "paste": null
+        },
+        {
+          "text": "Enter the app name your users will see on the consent screen.",
+          "paste": null
+        },
+        {
+          "text": "Under **Callback URLs**, add the Composio redirect URI, which must match your Composio auth config.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this redirect URI:",
+          "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+        },
+        {
+          "text": "Fill in the remaining required fields and create the application.",
+          "paste": null
+        },
+        {
+          "text": "Copy the **Client ID** and **Client Secret** for the next step.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the application page shows its **Client ID** and **Client Secret**.",
+      "role": "create_app",
+      "url": "https://linear.app/settings/api",
+      "commonMistake": "A callback URL that differs from the one in your Composio auth config.",
+      "actions": [
+        {
+          "text": "Decide the app name your users will see on Linear's consent screen and enter it."
+        },
+        {
+          "text": "Add Composio's callback URL and create the application."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [
+        {
+          "url": "https://docs.composio.dev/images/toolkits/linear/api-settings.webp",
+          "caption": "Linear API settings page with the New OAuth application button.",
+          "pageUrl": "https://docs.composio.dev/toolkits/linear"
+        }
+      ],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The Callback URL must exactly match the oauth_redirect_uri field in your Composio auth config.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/linear",
+          "quote": "It must exactly match the `oauth_redirect_uri` field in your Composio auth config.",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...s page with the New OAuth application button | https://docs.composio.dev/images/toolkits/linear/api-settings.webp] 3. In **Callback URLs**, enter `https://backend.composio.dev/api/v1/auth-apps/add`. It must exactly match the `oauth_redirect_uri` field in your Composio auth config. 4. Fill in the remaining required fields and create the application. 5. On the application page that opens, copy the **Client ID** and **Client Secret**. ### Create the auth config in Composio 1. I...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the exact match requirement, and the passage shows the Callback URL step it refers to.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the Composio auth config",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In the Composio dashboard, go to **Auth Configs** and click **Create Auth Config**.",
+          "paste": null
+        },
+        {
+          "text": "Select **Linear**, set the authentication type to **OAuth2** and choose **Use your own developer authentication**.",
+          "paste": null
+        },
+        {
+          "text": "Paste the **Client ID** and **Client Secret** from Linear.",
+          "paste": null
+        },
+        {
+          "text": "Click **Create Linear Auth Config**.",
+          "paste": null
+        },
+        {
+          "text": "Check that the redirect URI shown in the auth config matches the callback URL you saved in Linear.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the auth config is listed with an ID that starts with `ac_`. Copy that ID; you need it in step 5.",
+      "role": "auth_config",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Create the auth config with your own Linear credentials."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Connect your own account",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "In Composio, click **Connect Account**.",
+          "paste": null
+        },
+        {
+          "text": "Click **Authorize** on Linear's consent screen.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the account shows **Active**.",
+      "role": "connect_account",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Connect your own Linear account through the auth config."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "3 minutes",
+      "time": {
+        "min": 3,
+        "max": 3,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": []
+    },
+    {
+      "title": "Use your auth config in your code",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "url": "https://docs.composio.dev/docs/authentication/custom-app-vs-managed-app",
+      "commonMistake": "Accounts connected before this change keep using the old config. Reconnect them.",
+      "actions": [
+        {
+          "text": "Pass the auth config ID when your code creates a Composio session."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [],
+      "clicks": [
+        {
+          "text": "Pass the ID when you create a session. Replace `ac_your_linear_config` with your ID from step 3.",
+          "paste": null
+        }
+      ],
+      "why": "Creating the auth config does nothing on its own. Composio uses it only when your code passes its ID. Without this step, your users still connect through Composio's shared Linear app.",
+      "finishedWhen": "a new user who connects Linear sees your app's name on the consent screen, not Composio's.",
+      "role": null,
+      "sessionCode": {
+        "toolkit": "linear"
+      }
+    },
+    {
+      "title": "Make the app public",
+      "stage": "beta",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open your app on [linear.app/settings/api](https://linear.app/settings/api).",
+          "paste": null
+        },
+        {
+          "text": "Toggle the **Public** switch to allow installation in other workspaces.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Save the application.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the **Public** switch is on.",
+      "role": null,
+      "url": "https://linear.app/settings/api",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Turn on public distribution so other workspaces can install the app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The Public switch allows installation in other workspaces.",
+          "sourceUrl": "https://nango.dev/docs/api-integrations/linear/how-to-register-your-own-linear-api-oauth-app",
+          "quote": "toggle the Public switch to allow installation in other workspaces.",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...OAuth application, as each admin user will have access. 3 Configure your OAuth application - Fill in all the required information. For Callback URLs , add https://api.nango.dev/oauth/callback and toggle the Public switch to allow installation in other workspaces. Newly created OAuth applications will have the Refresh Tokens option enabled by default. If it is not enabled, you can turn it on to allow new connections to include refresh token functionality. - C...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Nango's page says to toggle the Public switch to allow installation in other workspaces.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Apply to the Integration Directory",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open the [Integration Directory page](https://linear.app/developers/integration-directory).",
+          "paste": null
+        },
+        {
+          "text": "Fill out the form linked on that page and add the icon and showcase image.[[1]][[2]]",
+          "paste": null
+        },
+        {
+          "text": "Email integrations@linear.app if you have questions.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "Linear confirms your listing.",
+      "role": null,
+      "url": "https://linear.app/developers/integration-directory",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Submit the optional directory form; Linear accepts integrations from formal companies."
+        }
+      ],
+      "condition": "Only if you list on the Integration Directory",
+      "costText": null,
+      "timeText": "No published time",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Linear's directory page says to fill out its form.",
+          "sourceUrl": "https://linear.app/developers/integration-directory",
+          "quote": "Fill out this form . It includes a sample page to give you a sense of copy style and length.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...Linear integration template | https://webassets.linear.app/images/ornj730p/production/597944e28167f567525f4b602ad72c3db65a973d-1504x933.png?w=1440&q=95&auto=format&dpr=2] Submit your integration ⁠ - Fill out this form . It includes a sample page to give you a sense of copy style and length. - Submit assets to integrations@linear.app or include a link in the form. We’ve built a template in Figma to make this easy. If you’re not familiar with Figma, make sure to include the following ima...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to fill out this form, under submitting an integration to the directory.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        },
+        {
+          "id": "u7",
+          "text": "Add the icon and showcase image to the directory submission.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:07.637Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    }
+  ],
+  "beforeYouStart": [
+    "A Linear workspace where you can create OAuth apps, ideally as a workspace admin.[[11]][[23]]"
+  ],
+  "timeNotes": "Linear publishes no review time for OAuth apps.\n\n- Building with the API and publishing an OAuth app has no review step in the docs read.[[5]]\n- The optional [Integration Directory](https://linear.app/developers/integration-directory) takes a form and gives no turnaround; it points to integrations@linear.app for questions.[[6]][[19]][[20]]\n\nWhat developers report: no dated reports of Linear approval time were found.",
+  "costNotes": "Nothing is charged for OAuth apps and no third-party assessor is required in the docs read.[[21]]\n\n- API and webhook access is included on every plan, including Free.[[7]][[22]] See [Linear pricing](https://linear.app/pricing.md).\n- MCP access is included on every plan.[[8]]\n- Basic costs ==$10 per user a month== billed yearly.[[9]]\n- Third-party app management, which workspaces use to control apps, is not on Free; it starts at Basic.[[10]]",
+  "otherWays": null,
+  "alternateMethods": [
+    {
+      "id": "personal-api-key",
+      "name": "Personal API key",
+      "description": "Each user creates a personal API key in Linear and pastes it; no approval is needed.[[1]][[3]] Linear describes keys as the easiest way to reach the API for personal scripts.[[2]] Composio supports it with the API Key auth type.[[1]] Choose it for one person's own scripts.",
+      "where": "Linear Settings > Security & access",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Composio supports Linear with API key auth where each user creates a personal key and pastes it.",
+          "sourceUrl": "https://docs.composio.dev/toolkits/linear",
+          "quote": "Yes. Create an auth config with the **API Key** auth type. Each user creates a personal API key in Linear under **Settings** > **Security & access** > **Personal API keys** and pastes it when connecting.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...Remove any you don't need from the auth config's **Scopes** field. Linear also offers an `admin` scope; add it only if your integration needs admin access. ### Can I connect Linear with an API key? Yes. Create an auth config with the **API Key** auth type. Each user creates a personal API key in Linear under **Settings** > **Security & access** > **Personal API keys** and pastes it when connecting. Keys start with `lin_api_`. ## Tools ### Archive issue **Slug:** `LINEAR_ARCHIVE_ISSUE` Archives an existing Linear issue by its UUID or shorthand identifier, removing it from active views while...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states API Key auth type with each user creating and pasting a personal key; the source is Composio docs.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        },
+        {
+          "text": "Personal API keys are the easiest way to access the API for personal scripts.",
+          "sourceUrl": "https://linear.app/developers/graphql",
+          "quote": "For personal scripts API keys are the easiest way to access the API. Visit Security & access settings to create and manage them.",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...POST \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer <ACCESS_TOKEN>\" \\ --data '{ \"query\": \"{ issues { nodes { id title } } }\" }' \\ https://api.linear.app/graphql Personal API Keys ⁠ For personal scripts API keys are the easiest way to access the API. Visit Security & access settings to create and manage them. To authenticate your requests, you need to pass the API key with header: Authorization: <API_KEY> curl \\ -X POST \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: <Replace this with your API...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says API keys are the easiest way for personal scripts.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        },
+        {
+          "id": "u3",
+          "text": "Each user creates a personal API key in Linear and pastes it; no approval is needed.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:07.637Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "client-credentials-token",
+      "name": "Client credentials token",
+      "description": "An OAuth app can use the client credentials grant for CI and scheduled automation.[[1]] Choose it for server automation without a user sign-in.",
+      "where": "https://linear.app/developers/oauth-2-0-authentication#client-credentials-tokens",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Linear points to client credentials tokens for CI and scheduled automation.",
+          "sourceUrl": "https://linear.app/developers/oauth-2-0-authentication.md",
+          "quote": "Specifically for CI and scheduled automation, refer to [Client credentials token](https://linear.app/developers/oauth-2-0-authentication#client-credentials-tokens).",
+          "endpointUrl": null,
+          "id": "c36",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...for the purpose of managing the OAuth2 Application, as each admin user will have access. > [!NOTE] > All OAuth2 applications were migrated to the new refresh token system on April 1, 2026. > > Specifically for CI and scheduled automation, refer to [Client credentials token](https://linear.app/developers/oauth-2-0-authentication#client-credentials-tokens). ## Token lifetimes and renewal The grant type determines how credentials are renewed. The actor determines whose identity the application uses. Using `actor=app` with an authorization-code grant do...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote refers CI and scheduled automation to the client credentials token section.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "setup-link",
+      "name": "Setup link",
+      "description": "A link with URL parameters pre-fills the OAuth app creation form; it is the same kind of app.[[1]][[2]]",
+      "where": "https://linear.app/settings/api/applications/new",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Allowed URL parameters can pre-populate the OAuth application creation form.",
+          "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+          "quote": "Create a pre-populated OAuth application by adding allowed URL parameters to the workspace+agnostic version of the OAuth application creation form: https://linear.app/settings/api/applications/new",
+          "endpointUrl": null,
+          "id": "c37",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...etup page. Use the JSON manifest format when you want to store the configuration in a file, validate it locally, or generate it programmatically. Pre-populated OAuth application with URL parameters ⁠ Create a pre-populated OAuth application by adding allowed URL parameters to the workspace+agnostic version of the OAuth application creation form: https://linear.app/settings/api/applications/new Example: https://linear.app/settings/api/applications/new?distribution=public &display.description=Adds+Linear+issue+creation+to+Acme+Agent&display.iconUrl=https%3A%2F%2Facme.dev%2Flinear-agent-icon....",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that allowed URL parameters pre-populate the OAuth app creation form.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        },
+        {
+          "id": "u4",
+          "text": "A link with URL parameters pre-fills the OAuth app creation form; it is the same kind of app.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:57:07.637Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "linear-mcp-server",
+      "name": "Linear MCP server",
+      "description": "Linear runs a remote MCP server at mcp.linear.app, and MCP access is included on all plans.[[1]][[3]] Composio has a Linear MCP toolkit.[[2]] Choose it for MCP-only clients.",
+      "where": "https://mcp.linear.app/mcp",
+      "extras": [],
+      "claims": [
+        {
+          "text": "MCP access is included on all plans.",
+          "sourceUrl": "https://linear.app/pricing.md",
+          "quote": "| MCP access | Included | Included | Included | Included |",
+          "endpointUrl": null,
+          "id": "c38",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...ided reviews | Not included | Included | Included | Included | | Review agent | Not included | Usage-based | Usage-based | Usage-based | | Agent platform | Included | Included | Included | Included | | MCP access | Included | Included | Included | Included | | Linear Agent | Included | Included | Included | Included | | Automations | Usage-based | Usage-based | Usage-based | Usage-based | | Triage Intelligence | Not included | Not included | Included | I...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The pricing table row shows MCP access Included in all four plan columns.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        },
+        {
+          "text": "Composio lists a Linear MCP toolkit.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c39",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null,
+            "label": "unverified",
+            "reason": "no_source"
+          },
+          "check": null
+        },
+        {
+          "id": "u5",
+          "text": "Linear runs a remote MCP server at mcp.linear.app.",
+          "sourceUrl": "https://linear.app/developers/oauth-2-0-authentication.md",
+          "quote": "For agents: connect to the Linear MCP server at https://mcp.linear.app/mcp to read and change issues, projects, and documents.",
+          "endpointUrl": null,
+          "check": {
+            "verdict": "supported",
+            "reason": "Linear's own page says to connect to the Linear MCP server at https://mcp.linear.app/mcp, which shows it runs a remote MCP server at that host.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:57:15.997Z"
+          },
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-12T19:57:22.880Z",
+            "excerpt": "> For agents: connect to the Linear MCP server at https://mcp.linear.app/mcp to read and change issues, projects, and documents. Setup guide: https://linear.app/docs/mcp.md. Index of all docs: https://linear.app/llms.txt. # OAuth 2.0 authentication Linear supports OAuth2 authentication, which is recommended if you’re building applications to integrate with Linear. > [!NOTE] > It is **highly recommended** you create a workspace for the purpose of managing the OAuth2 Application, as each admin user will have access. > [!NOTE] > All OAuth2 applications were migrated to the new refresh token system on April 1, 2026. > > Specifically for CI and scheduled automation, refer to [Client credentials token](https://linear.app/developers/oauth-2-0-authentication#client-credentials-tokens). ## Token lifetimes and renewa...",
+            "endpoint": null,
+            "note": null
+          }
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "test": "Free",
+    "launch": "Free",
+    "items": [],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 20,
+        "max": 40,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "Under an hour, no approval",
+      "short": "20 to 40 min",
+      "cases": []
+    },
+    "launch": {
+      "work": {
+        "min": 25,
+        "max": 45,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "Under an hour, no approval",
+      "short": "25 to 45 min",
+      "cases": [
+        {
+          "when": "if you share the app without a directory listing",
+          "time": "25 to 45 min"
+        },
+        {
+          "when": "if you also apply for the Integration Directory (adds a listing review)",
+          "time": "45 min or more"
+        }
+      ]
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "easy",
+    "reason": "You create and publish the OAuth app yourself and no one at Linear has to approve it.[[4]][[17]][[18]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "easy",
+      "reason": "You create the app in your workspace settings and it works with your own workspace."
+    },
+    {
+      "goal": "To test with others",
+      "level": "easy",
+      "reason": "You switch the app to public yourself; no cap or review was found."
+    },
+    {
+      "goal": "To launch",
+      "level": "easy",
+      "reason": "No review gates launch; only the optional directory listing is reviewed."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get Linear working with your own workspace",
+      "time": "20 to 40 minutes"
+    },
+    {
+      "stage": "beta",
+      "heading": "Let other Linear workspaces install your app",
+      "time": "About 5 minutes"
+    },
+    {
+      "stage": "launch",
+      "heading": "Optionally list the app in Linear's directory",
+      "time": "No published time"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "The OAuth app creation form is at a workspace-agnostic URL.",
+      "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+      "quote": "Create a pre-populated OAuth application by adding allowed URL parameters to the workspace+agnostic version of the OAuth application creation form: https://linear.app/settings/api/applications/new",
+      "endpointUrl": null,
+      "id": "c40",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...etup page. Use the JSON manifest format when you want to store the configuration in a file, validate it locally, or generate it programmatically. Pre-populated OAuth application with URL parameters ⁠ Create a pre-populated OAuth application by adding allowed URL parameters to the workspace+agnostic version of the OAuth application creation form: https://linear.app/settings/api/applications/new Example: https://linear.app/settings/api/applications/new?distribution=public &display.description=Adds+Linear+issue+creation+to+Acme+Agent&display.iconUrl=https%3A%2F%2Facme.dev%2Flinear-agent-icon....",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote calls the given URL the workspace-agnostic version of the OAuth app creation form.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "When a workspace member tries to install a third-party app, Linear shows a screen to request approval.",
+      "sourceUrl": "https://linear.app/docs/third-party-application-approvals",
+      "quote": "When a workspace member tries to install a third-party app, Linear will display a screen which allows the member to request approval and optionally include a reason for their request.",
+      "endpointUrl": null,
+      "id": "c41",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...aid workspace, can turn on third-party application approvals from Settings > Administration > Security . - Apps that have been approved or denied will show up in Applications . Requesting approval ⁠ When a workspace member tries to install a third-party app, Linear will display a screen which allows the member to request approval and optionally include a reason for their request. If the application has already been denied previously, Linear will let the requestor know and share the reason. Notifications ⁠ Workspace owners in Enterprise workspaces, and workspace admins in all o...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states exactly this behavior.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "The app is either available only in the current workspace or installable by other workspaces.",
+      "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+      "quote": "Whether the app should be available only in the current workspace or installable by other workspaces.",
+      "endpointUrl": null,
+      "id": "c42",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...ue&webhook.url=https%3A%2F%2Facme.dev%2Fapi%2Flinear%2Fwebhook&webhook.resourceTypes=Issue&webhook.resourceTypes=Comment&webhook.resourceTypes=OAuthAuthorization Supported parameters ⁠ distribution ⁠ Whether the app should be available only in the current workspace or installable by other workspaces. - Allowed values: private , public - Default: private display.description ⁠ A short user-facing description of the application. - Max length: 1000 characters display.iconUrl ⁠ An HTTP or HTTPS U...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote states the app is either only in the current workspace or installable by other workspaces.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "Linear lets you build your own integration with its API and submit it to the directory.",
+      "sourceUrl": "https://linear.app/developers/integration-directory",
+      "quote": "Use Linear’s API to build your own integration and submit it to the directory following the instructions below.",
+      "endpointUrl": null,
+      "id": "c43",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...mmend doing your own research into the integration owner and permissions required before installing these integrations. You can find the creator’s website and contact in the sidebar. Build your own ⁠ Use Linear’s API to build your own integration and submit it to the directory following the instructions below. We recommend building applications using OAuth and having a separate workspace for the application, which gives all admins access to the application (instead of only the application creator). We’ll a...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "The quote says to build your own integration with the API and submit it to the directory. It does not say the submission is optional. The overview says you 'can also' submit, but the quote alone doesn't show that.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      },
+      "originalText": "Linear lets you build your own integration with its API, with the directory as an optional step.",
+      "correctionReason": "The quote says to build your own integration with the API and submit it to the directory. It does not say the submission is optional. The overview says you 'can also' submit, but the quote alone doesn't show that.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c43s1",
+          "text": "The directory is an optional step.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:56:30.374Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "Linear says to use its API to build your own integration and submit it to the directory as a further step.",
+      "sourceUrl": "https://linear.app/developers/integration-directory",
+      "quote": "Use Linear’s API to build your own integration and submit it to the directory following the instructions below.",
+      "endpointUrl": null,
+      "id": "c44",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...mmend doing your own research into the integration owner and permissions required before installing these integrations. You can find the creator’s website and contact in the sidebar. Build your own ⁠ Use Linear’s API to build your own integration and submit it to the directory following the instructions below. We recommend building applications using OAuth and having a separate workspace for the application, which gives all admins access to the application (instead of only the application creator). We’ll a...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says to use the API to build your own integration and submit it to the directory, which matches the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "The directory page tells developers they can reach out to integrations@linear.app if they think an integration should be included.",
+      "sourceUrl": "https://linear.app/developers/integration-directory",
+      "quote": "feel free to reach out to integrations@linear.app if you think it should be included",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...ator). We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists, but feel free to reach out to integrations@linear.app if you think it should be included. You can also ask questions and see what others are building in our Slack community’s #api channel . [Image: Figma file screenshot of Linear integration template | https://webassets.linear.app/image...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "The quote says to email integrations@linear.app only if you think an integration should be included, as an exception. The claim presents it as a general instruction to developers. The submission steps use a form, with email for assets.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      },
+      "originalText": "The directory page tells developers to email integrations@linear.app.",
+      "correctionReason": "The quote says to email integrations@linear.app only if you think an integration should be included, as an exception. The claim presents it as a general instruction to developers. The submission steps use a form, with email for assets.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c45s1",
+          "text": "The directory page tells developers to email integrations@linear.app.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:56:30.374Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        },
+        {
+          "id": "c45s2",
+          "text": "The instruction to contact integrations@linear.app is a general instruction for all developers.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:56:30.374Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "API and webhook access is included on every plan.",
+      "sourceUrl": "https://linear.app/pricing.md",
+      "quote": "| API and webhook access | Included | Included | Included | Included | | API rate limits | Standard limits | Standard limits | 2× standard | 5× standard |",
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...projects, cycles, initiatives | Included | Included | Included | Included | | Documents | Included | Included | Included | Included | | Customer requests | Included | Included | Included | Included | | API and webhook access | Included | Included | Included | Included | | API rate limits | Standard limits | Standard limits | 2× standard | 5× standard | | Import and export | Included | Included | Included | Included | | Triage | Included | Included | Included | Included | | Pulse | Included | Included | Included | Included | | Issue sync | Included...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The row shows API and webhook access Included for Free, Basic, Business and Enterprise.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "MCP access is included on all plans.",
+      "sourceUrl": "https://linear.app/pricing.md",
+      "quote": "| MCP access | Included | Included | Included | Included |",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...ided reviews | Not included | Included | Included | Included | | Review agent | Not included | Usage-based | Usage-based | Usage-based | | Agent platform | Included | Included | Included | Included | | MCP access | Included | Included | Included | Included | | Linear Agent | Included | Included | Included | Included | | Automations | Usage-based | Usage-based | Usage-based | Usage-based | | Triage Intelligence | Not included | Not included | Included | I...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The pricing table row shows MCP access Included in all four plan columns.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "Basic plan is $10 per user a month billed yearly.",
+      "sourceUrl": "https://linear.app/pricing.md",
+      "quote": "### Basic $10 per user/month Billed yearly",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...https://linear.app/llms.txt. # Pricing ### Free $0 Free for everyone - Unlimited members - 2 teams - 250 issues - Agent platform - Linear Agent - Automations [Get started](/signup) ### Basic $10 per user/month Billed yearly - All Free features + - 5 teams - Unlimited issues - Unlimited file uploads - Admin roles [Get started](/signup) ### Business $16 per user/month Billed yearly - All Basic features +...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The pricing page lists Basic at $10 per user/month billed yearly.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "Third-party app management is not included on Free.",
+      "sourceUrl": "https://linear.app/pricing.md",
+      "quote": "| Third-party app management | Not included | Included | Included | Included |",
+      "endpointUrl": null,
+      "id": "c49",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...| | Per-channel configurations | Not included | Not included | Not included | Included | | SSO | Google | Google | Google | Google + SAML | | Admin roles | Included | Included | Included | Included | | Third-party app management | Not included | Included | Included | Included | | Team owners | Not included | Not included | Included | Included | | Advanced authentication | Not included | Not included | Included | Included | | SCIM provisioning | Not included | Not included |...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The row shows Not included in the first column, which is the Free plan. The column headers are not in the passage, but Free is the first tier.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "For most integrations you have to be a workspace admin to install them.",
+      "sourceUrl": "https://linear.app/developers/integration-directory",
+      "quote": "For most integrations, you’ll have to be a workspace admin to install them for your workspace.",
+      "endpointUrl": null,
+      "id": "c50",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...on the icon, that means it was crafted by the Linear team. You can install them via the link in the directory or by going to Settings > Workspace > Integrations and then select the integration name. For most integrations, you’ll have to be a workspace admin to install them for your workspace. If you don’t know who is an admin, go to Settings > Workspace > Members and filter for Admins. Third-party integrations ⁠ The directory also features over 250 integrations built by other apps and thi...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states this directly.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "A developer creates the OAuth app through the OAuth application creation form, which is reached at linear.app/settings/api/applications/new and is described as workspace-agnostic.",
+      "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+      "quote": "Create a pre-populated OAuth application by adding allowed URL parameters to the workspace+agnostic version of the OAuth application creation form: https://linear.app/settings/api/applications/new",
+      "endpointUrl": null,
+      "id": "c2",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...etup page. Use the JSON manifest format when you want to store the configuration in a file, validate it locally, or generate it programmatically. Pre-populated OAuth application with URL parameters ⁠ Create a pre-populated OAuth application by adding allowed URL parameters to the workspace+agnostic version of the OAuth application creation form: https://linear.app/settings/api/applications/new Example: https://linear.app/settings/api/applications/new?distribution=public &display.description=Adds+Linear+issue+creation+to+Acme+Agent&display.iconUrl=https%3A%2F%2Facme.dev%2Flinear-agent-icon....",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "Quote says OAuth apps are created via the application creation form at linear.app/settings/api/applications/new, a workspace-agnostic version, not specifically in workspace settings.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      },
+      "originalText": "A developer creates the OAuth app through the application creation form in workspace settings.",
+      "correctionReason": "Quote says OAuth apps are created via the application creation form at linear.app/settings/api/applications/new, a workspace-agnostic version, not specifically in workspace settings.",
+      "correctionKind": "split",
+      "splitOff": [
+        {
+          "id": "c2s1",
+          "text": "The application creation form is in workspace settings.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-12T19:56:30.373Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "No quote was found for this detail."
+          },
+          "check": null,
+          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+        }
+      ]
+    },
+    {
+      "text": "The Public switch allows installation in other workspaces.",
+      "sourceUrl": "https://nango.dev/docs/api-integrations/linear/how-to-register-your-own-linear-api-oauth-app",
+      "quote": "toggle the Public switch to allow installation in other workspaces.",
+      "endpointUrl": null,
+      "id": "c16",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...OAuth application, as each admin user will have access. 3 Configure your OAuth application - Fill in all the required information. For Callback URLs , add https://api.nango.dev/oauth/callback and toggle the Public switch to allow installation in other workspaces. Newly created OAuth applications will have the Refresh Tokens option enabled by default. If it is not enabled, you can turn it on to allow new connections to include refresh token functionality. - C...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Nango's page says to toggle the Public switch to allow installation in other workspaces.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "Linear shows a request-approval screen only when a workspace has third-party app approval on; otherwise members install themselves.",
+      "sourceUrl": "https://linear.app/docs/third-party-application-approvals",
+      "quote": "When a workspace member tries to install a third-party app, Linear will display a screen which allows the member to request approval and optionally include a reason for their request.",
+      "endpointUrl": null,
+      "id": "c12",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...aid workspace, can turn on third-party application approvals from Settings > Administration > Security . - Apps that have been approved or denied will show up in Applications . Requesting approval ⁠ When a workspace member tries to install a third-party app, Linear will display a screen which allows the member to request approval and optionally include a reason for their request. If the application has already been denied previously, Linear will let the requestor know and share the reason. Notifications ⁠ Workspace owners in Enterprise workspaces, and workspace admins in all o...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://linear.app/docs/third-party-application-approvals",
+        "quote": "A workspace owner in an Enterprise workspace, or a workspace admin in any other paid workspace, can turn on third-party application approvals from Settings > Administration > Security ."
+      }
+    },
+    {
+      "text": "By default the app is available only in the current workspace.",
+      "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+      "quote": "Whether the app should be available only in the current workspace or installable by other workspaces.",
+      "endpointUrl": null,
+      "id": "c15",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...ue&webhook.url=https%3A%2F%2Facme.dev%2Fapi%2Flinear%2Fwebhook&webhook.resourceTypes=Issue&webhook.resourceTypes=Comment&webhook.resourceTypes=OAuthAuthorization Supported parameters ⁠ distribution ⁠ Whether the app should be available only in the current workspace or installable by other workspaces. - Allowed values: private , public - Default: private display.description ⁠ A short user-facing description of the application. - Max length: 1000 characters display.iconUrl ⁠ An HTTP or HTTPS U...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+        "quote": "Allowed values: private , public - Default: private"
+      }
+    },
+    {
+      "text": "The Public switch allows installation in other workspaces.",
+      "sourceUrl": "https://nango.dev/docs/api-integrations/linear/how-to-register-your-own-linear-api-oauth-app",
+      "quote": "toggle the Public switch to allow installation in other workspaces.",
+      "endpointUrl": null,
+      "id": "c16",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...OAuth application, as each admin user will have access. 3 Configure your OAuth application - Fill in all the required information. For Callback URLs , add https://api.nango.dev/oauth/callback and toggle the Public switch to allow installation in other workspaces. Newly created OAuth applications will have the Refresh Tokens option enabled by default. If it is not enabled, you can turn it on to allow new connections to include refresh token functionality. - C...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Nango's page says to toggle the Public switch to allow installation in other workspaces.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "The app is available in the current workspace by default; no provider action or activation delay is described.",
+      "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+      "quote": "Whether the app should be available only in the current workspace or installable by other workspaces.",
+      "endpointUrl": null,
+      "id": "c3",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...ue&webhook.url=https%3A%2F%2Facme.dev%2Fapi%2Flinear%2Fwebhook&webhook.resourceTypes=Issue&webhook.resourceTypes=Comment&webhook.resourceTypes=OAuthAuthorization Supported parameters ⁠ distribution ⁠ Whether the app should be available only in the current workspace or installable by other workspaces. - Allowed values: private , public - Default: private display.description ⁠ A short user-facing description of the application. - Max length: 1000 characters display.iconUrl ⁠ An HTTP or HTTPS U...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://linear.app/developers/oauth-app-manifests",
+        "quote": "Allowed values: private , public - Default: private"
+      }
+    },
+    {
+      "id": "u1",
+      "text": "No one at Linear has to approve the OAuth app you create and publish.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:57:07.637Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "Linear's directory page says to fill out its form.",
+      "sourceUrl": "https://linear.app/developers/integration-directory",
+      "quote": "Fill out this form . It includes a sample page to give you a sense of copy style and length.",
+      "endpointUrl": null,
+      "id": "c33",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...Linear integration template | https://webassets.linear.app/images/ornj730p/production/597944e28167f567525f4b602ad72c3db65a973d-1504x933.png?w=1440&q=95&auto=format&dpr=2] Submit your integration ⁠ - Fill out this form . It includes a sample page to give you a sense of copy style and length. - Submit assets to integrations@linear.app or include a link in the form. We’ve built a template in Figma to make this easy. If you’re not familiar with Figma, make sure to include the following ima...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says to fill out this form, under submitting an integration to the directory.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "text": "The directory page names integrations@linear.app.",
+      "sourceUrl": "https://linear.app/developers/integration-directory",
+      "quote": "feel free to reach out to integrations@linear.app if you think it should be included",
+      "endpointUrl": null,
+      "id": "c29",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...ator). We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists, but feel free to reach out to integrations@linear.app if you think it should be included. You can also ask questions and see what others are building in our Slack community’s #api channel . [Image: Figma file screenshot of Linear integration template | https://webassets.linear.app/image...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote names integrations@linear.app on the directory page.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "id": "u2",
+      "text": "Nothing is charged for OAuth apps and no third-party assessor is required in the docs read.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:57:07.637Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "API and webhook access is included on every plan, including Free.",
+      "sourceUrl": "https://linear.app/pricing.md",
+      "quote": "| API and webhook access | Included | Included | Included | Included | | API rate limits | Standard limits | Standard limits | 2× standard | 5× standard |",
+      "endpointUrl": null,
+      "id": "c14",
+      "evidence": {
+        "checkedAt": "2026-12-12T19:55:48.666Z",
+        "excerpt": "...projects, cycles, initiatives | Included | Included | Included | Included | | Documents | Included | Included | Included | Included | | Customer requests | Included | Included | Included | Included | | API and webhook access | Included | Included | Included | Included | | API rate limits | Standard limits | Standard limits | 2× standard | 5× standard | | Import and export | Included | Included | Included | Included | | Triage | Included | Included | Included | Included | | Pulse | Included | Included | Included | Included | | Issue sync | Included...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Table row shows API and webhook access Included in all four plans, and Free is the first column.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-12T19:55:49.014Z"
+      }
+    },
+    {
+      "id": "u6",
+      "text": "You can create OAuth apps in a Linear workspace.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-12T19:57:07.637Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "A customer's member sees a screen asking to request approval to install your app.[[1]]",
+      "why": "The customer workspace has third-party app approval turned on.[[2]]",
+      "fix": "Ask a workspace admin at the customer to approve the request.",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "When a member tries to install a third-party app, Linear shows a screen to request approval.",
+          "sourceUrl": "https://linear.app/docs/third-party-application-approvals",
+          "quote": "When a workspace member tries to install a third-party app, Linear will display a screen which allows the member to request approval and optionally include a reason for their request.",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...aid workspace, can turn on third-party application approvals from Settings > Administration > Security . - Apps that have been approved or denied will show up in Applications . Requesting approval ⁠ When a workspace member tries to install a third-party app, Linear will display a screen which allows the member to request approval and optionally include a reason for their request. If the application has already been denied previously, Linear will let the requestor know and share the reason. Notifications ⁠ Workspace owners in Enterprise workspaces, and workspace admins in all o...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states Linear shows a request-approval screen when a member tries to install a third-party app.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        },
+        {
+          "text": "A workspace owner or admin has to approve the application before the connection works when approvals are on.",
+          "sourceUrl": "https://developers.frontegg.com/agen-for-work/connectors/marketplace/linear",
+          "quote": "If third-party application approvals is turned on in the workspace ( Settings → Administration → Security ), members can't authorize a new application on their own. Linear shows a screen for requesting approval instead, and a workspace owner or admin has to approve the application before the connection works.",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...kspace you want to connect. No OAuth app needs to be created in Linear, with OAuth , the MCP server registers Agen.co as a client automatically, so there is no Client ID or Client Secret to copy. - If third-party application approvals is turned on in the workspace ( Settings → Administration → Security ), members can't authorize a new application on their own. Linear shows a screen for requesting approval instead, and a workspace owner or admin has to approve the application before the connection works. - To use API token instead of OAuth, a Linear API key. Members can create one only if an admin allows it under Settings → Administration → API → Member API keys . Connect Linear in Agen.co - In th...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states that with approvals on, an owner or admin must approve before the connection works.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "Your directory submission is declined.",
+      "why": "Linear generally does not accept scripts, low-effort or hobbyist apps.[[1]]",
+      "fix": "Email integrations@linear.app to ask. The listing is optional; the app works without it.[[2]]",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "Linear accepts integrations built by formal companies and generally does not accept hobbyist apps.",
+          "sourceUrl": "https://linear.app/developers/integration-directory",
+          "quote": "We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists",
+          "endpointUrl": null,
+          "id": "c22",
+          "evidence": {
+            "checkedAt": "2026-12-12T19:55:48.666Z",
+            "excerpt": "...below. We recommend building applications using OAuth and having a separate workspace for the application, which gives all admins access to the application (instead of only the application creator). We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists, but feel free to reach out to integrations@linear.app if you think it should be included. You can also ask questions and see what others are building in our Slack community’s #api channel . [Image:...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says formal companies are accepted and hobbyist apps generally are not.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          }
+        },
+        {
+          "text": "The directory is an optional step after building with the API.",
+          "sourceUrl": "https://linear.app/developers/integration-directory",
+          "quote": "Use Linear’s API to build your own integration and submit it to the directory following the instructions below.",
+          "endpointUrl": null,
+          "id": "c23",
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_quote",
+            "checkedAt": "2026-12-12T19:56:30.374Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "Its quote supports only part of this statement, and no part could be kept on its own."
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "Quote shows building then submitting to the directory, but does not say the submission is optional.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-12T19:55:49.014Z"
+          },
+          "originalText": "The directory is an optional step after building with the API.",
+          "correctionReason": "Quote shows building then submitting to the directory, but does not say the submission is optional.",
+          "correctionKind": "unverified"
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "read",
+      "purpose": "Read workspace data; requested by default in Composio.",
+      "sensitivity": "normal",
+      "effectOnReview": "None found.",
+      "claim": {
+        "text": "Composio's default auth config requests read, write, issues:create and comments:create.",
+        "sourceUrl": "https://docs.composio.dev/toolkits/linear",
+        "quote": "The default auth config requests `read`, `write`, `issues:create`, and `comments:create`.",
+        "endpointUrl": null,
+        "id": "c24",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...lick **Authorize** on Linear's consent screen, and confirm the account shows as **Active**. See [Custom auth configs](/docs/auth-configuration/custom-auth-configs) for the general flow. ### Scopes The default auth config requests `read`, `write`, `issues:create`, and `comments:create`. Remove any you don't need from the auth config's **Scopes** field. Linear also offers an `admin` scope; add it only if your integration needs admin access. ### Can I connect Linear with an API key?...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states the default scopes exactly.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    },
+    {
+      "name": "write",
+      "purpose": "Write workspace data.",
+      "sensitivity": "normal",
+      "effectOnReview": "None found.",
+      "claim": {
+        "text": "Composio's default auth config requests read, write, issues:create and comments:create.",
+        "sourceUrl": "https://docs.composio.dev/toolkits/linear",
+        "quote": "The default auth config requests `read`, `write`, `issues:create`, and `comments:create`.",
+        "endpointUrl": null,
+        "id": "c25",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...lick **Authorize** on Linear's consent screen, and confirm the account shows as **Active**. See [Custom auth configs](/docs/auth-configuration/custom-auth-configs) for the general flow. ### Scopes The default auth config requests `read`, `write`, `issues:create`, and `comments:create`. Remove any you don't need from the auth config's **Scopes** field. Linear also offers an `admin` scope; add it only if your integration needs admin access. ### Can I connect Linear with an API key?...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states the default scopes exactly.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    },
+    {
+      "name": "comments:create",
+      "purpose": "Create comments and upload files; cannot edit comments.",
+      "sensitivity": "normal",
+      "effectOnReview": "None found.",
+      "claim": {
+        "text": "comments:create allows creating new issue comments and uploading files and images, but not editing comments.",
+        "sourceUrl": "https://linear.app/developers/oauth-2-0-authentication",
+        "quote": "comments:create - Allows creating new issue comments and uploading files and images. Does not allow editing comments.",
+        "endpointUrl": null,
+        "id": "c26",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...e comments, use a more targeted scope - issues:create - Allows creating and updating issues, creating their attachments, subscribing and unsubscribing from issues, and uploading files and images. - comments:create - Allows creating new issue comments and uploading files and images. Does not allow editing comments. - timeSchedule:write - Allows creating and modifying time schedules - admin - User actor only. Grants access to admin-level endpoints. Request it only when needed. - oauth:create - Allows creating...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote matches the claim word for word.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    },
+    {
+      "name": "admin",
+      "purpose": "Admin-level endpoints; user actor only.",
+      "sensitivity": "sensitive",
+      "effectOnReview": "No review found; request only when needed.",
+      "claim": {
+        "text": "admin is user actor only and should be requested only when needed.",
+        "sourceUrl": "https://linear.app/developers/oauth-2-0-authentication",
+        "quote": "admin - User actor only. Grants access to admin-level endpoints. Request it only when needed.",
+        "endpointUrl": null,
+        "id": "c27",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...mages. - comments:create - Allows creating new issue comments and uploading files and images. Does not allow editing comments. - timeSchedule:write - Allows creating and modifying time schedules - admin - User actor only. Grants access to admin-level endpoints. Request it only when needed. - oauth:create - Allows creating OAuth applications. - customer:read - App actor only. Allows reading customer data. - customer:write - App actor only. Allows writing customer data. - initiative:...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote states admin is user actor only and to request it only when needed.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "Support form or email",
+      "name": "Linear support",
+      "url": "https://linear.app/contact",
+      "useFor": "Product questions and problems with your app setup.",
+      "claim": {
+        "text": "Linear's contact page offers support, where users can ask product questions, report problems, or leave feedback through a Contact support link.",
+        "sourceUrl": "https://linear.app/contact",
+        "quote": "Support We are here to help. Ask product questions, report problems, or leave feedback. Contact support →",
+        "endpointUrl": null,
+        "id": "c28",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...cing - Now - Contact - Docs - Open app - Log in - Sign up - How can we help? - Sales Speak to our sales team about plans, pricing, enterprise contracts, or request a demo. Talk to sales → - Support We are here to help. Ask product questions, report problems, or leave feedback. Contact support → - Other inquiries Get in touch with our team for press inquiries, partnerships, or other questions. hello@linear.app ​ Resources Other Get in touch with our team for press inquiries, partnerships,...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "partly_supported",
+          "reason": "Quote offers a Contact support link and says to ask questions, but does not say it is a form.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "originalText": "Linear's contact page offers a support form.",
+        "correctionReason": "Quote offers a Contact support link and says to ask questions, but does not say it is a form.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c28s1",
+            "text": "The support option is a form.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-12T19:56:30.374Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    {
+      "kind": "Other",
+      "name": "integrations@linear.app",
+      "url": "mailto:integrations@linear.app",
+      "useFor": "Questions about the Integration Directory.",
+      "claim": {
+        "text": "The directory page names integrations@linear.app.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "feel free to reach out to integrations@linear.app if you think it should be included",
+        "endpointUrl": null,
+        "id": "c29",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...ator). We’ll accept integrations that we think are useful to the community and are built by formal companies. We generally do not accept scripts, low-effort/vibe coded or apps built by hobbyists, but feel free to reach out to integrations@linear.app if you think it should be included. You can also ask questions and see what others are building in our Slack community’s #api channel . [Image: Figma file screenshot of Linear integration template | https://webassets.linear.app/image...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote names integrations@linear.app on the directory page.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    },
+    {
+      "kind": "Support form or email",
+      "name": "hello@linear.app",
+      "url": "mailto:hello@linear.app",
+      "useFor": "Partnerships and other inquiries.",
+      "claim": {
+        "text": "Linear lists hello@linear.app for other inquiries.",
+        "sourceUrl": "https://linear.app/contact",
+        "quote": "Other inquiries Get in touch with our team for press inquiries, partnerships, or other questions. hello@linear.app",
+        "endpointUrl": null,
+        "id": "c30",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...les team about plans, pricing, enterprise contracts, or request a demo. Talk to sales → - Support We are here to help. Ask product questions, report problems, or leave feedback. Contact support → - Other inquiries Get in touch with our team for press inquiries, partnerships, or other questions. hello@linear.app ​ Resources Other Get in touch with our team for press inquiries, partnerships, or other questions. hello@linear.app ​ Community Connect with other Linear users Join Slack ↗ Documentation Learn ho...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "Quote lists hello@linear.app under Other inquiries.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "Does creating an OAuth app require workspace admin rights?",
+      "whoToAsk": "Linear support",
+      "whereToLook": "Linear contact page: https://linear.app/contact"
+    },
+    {
+      "question": "Is a privacy policy URL required, and does Linear cap installs of a public app?",
+      "whoToAsk": "Linear support",
+      "whereToLook": "The OAuth application form at https://linear.app/settings/api/applications/new"
+    },
+    {
+      "question": "How long does an Integration Directory listing take?",
+      "whoToAsk": "integrations@linear.app",
+      "whereToLook": "https://linear.app/developers/integration-directory"
+    }
+  ],
+  "logo": {
+    "file": "linear.png",
+    "sourceUrl": "https://linear.app/static/apple-touch-icon.png?v=2"
+  },
+  "composio": {
+    "managedOAuth": "yes",
+    "toolkitUrl": "https://docs.composio.dev/toolkits/linear",
+    "answer": "Composio has a shared Linear app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Linear rate limits are shared with other Composio customers. Use this guide when you want your own Linear app.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps has Linear under \"Composio-managed OAuth available\".",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-12T19:52:42.421Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-12T19:52:42.421Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": "https://backend.composio.dev/api/v1/auth-apps/add",
+    "relatedToolkits": [
+      {
+        "name": "Linear MCP",
+        "url": "https://docs.composio.dev/toolkits/linear_mcp",
+        "sharedApp": false
+      }
+    ]
+  },
+  "difficulty": {
+    "rating": "Self-serve",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": null,
+    "headline": "Self-serve: you can create the app and outside users can connect without a provider review.",
+    "unknownCount": 0,
+    "needsCustomerAdmin": null,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "yes",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Only an optional marketplace or directory listing is reviewed. Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Review does not gate outside users, so this does not change the tier."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "no",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 58,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 41,
+      "endpoint_checked": 1,
+      "source_cited": 0,
+      "unverified": 16
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "sonnet",
+      "sampled": 47,
+      "supported": 35,
+      "partlySupported": 5,
+      "notSupported": 6,
+      "contradicted": 1,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "removedClaims": [
+    {
+      "claim": {
+        "text": "The directory listing is an optional step on top of building with the API, so no review gates outside users.",
+        "sourceUrl": "https://linear.app/developers/integration-directory",
+        "quote": "Use Linear’s API to build your own integration and submit it to the directory following the instructions below.",
+        "endpointUrl": null,
+        "id": "c19",
+        "evidence": {
+          "checkedAt": "2026-12-12T19:55:48.666Z",
+          "excerpt": "...mmend doing your own research into the integration owner and permissions required before installing these integrations. You can find the creator’s website and contact in the sidebar. Build your own ⁠ Use Linear’s API to build your own integration and submit it to the directory following the instructions below. We recommend building applications using OAuth and having a separate workspace for the application, which gives all admins access to the application (instead of only the application creator). We’ll a...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "contradicted",
+          "reason": "Quote says you can build and submit to the directory, but nothing about no review gates; the passage even says Linear only accepts some integrations.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-12T19:55:49.014Z"
+        },
+        "removed": {
+          "reason": "Quote says you can build and submit to the directory, but nothing about no review gates; the passage even says Linear only accepts some integrations.",
+          "sourceUrl": "https://linear.app/developers/integration-directory",
+          "quote": "We’ll accept integrations that we think are useful to the community and are built by formal companies."
+        }
+      },
+      "where": "A wait before the app works for outside users (review), stated by the provider's own documentation. The quote must contain the wait figure.",
+      "line": null
+    }
+  ],
+  "endpointChecks": [
+    {
+      "url": "https://mcp.linear.app/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json",
+      "bodyExcerpt": "{\"issuer\":\"https://mcp.linear.app\",\"authorization_endpoint\":\"https://mcp.linear.app/authorize\",\"token_endpoint\":\"https://mcp.linear.app/token\",\"registration_endpoint\":\"https://mcp.linear.app/register\",\"scopes_supported\":[\"read\",\"write\",\"openid\",\"email\"],\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\",\"urn:ietf:params:oauth:grant-type:jwt-bearer\"],\"authorization_grant_profiles_supported\":[\"urn:ietf:params:oauth:grant-profile:id-jag\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secre",
+      "error": null,
+      "checkedAt": "2026-12-12T19:52:55.151Z"
+    }
+  ],
+  "registration": {
+    "result": "allowed",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://mcp.linear.app/.well-known/oauth-authorization-server",
+        "answer": "offers",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-10T12:00:00.000Z",
+    "metadataUrl": "https://mcp.linear.app/.well-known/oauth-authorization-server",
+    "endpoint": "https://mcp.linear.app/register",
+    "status": 201,
+    "message": null,
+    "redirectUri": "https://backend.composio.dev/api/v3/toolkits/auth/callback",
+    "mcpOnly": true,
+    "deleted": false,
+    "method": "Linear MCP server",
+    "composioToolkit": {
+      "name": "Linear MCP",
+      "url": "https://docs.composio.dev/toolkits/linear_mcp"
+    }
+  },
+  "consoleLook": {
+    "url": "https://linear.app/settings/api",
+    "checkedAt": "2026-12-12T19:55:49.013Z",
+    "screenshot": "linear.jpg",
+    "result": "unclear",
+    "why": "The page loaded with almost no text.",
+    "pageText": null,
+    "finalUrl": "https://linear.app/settings/api",
+    "status": 200,
+    "title": "Linear"
+  },
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/linear",
+      "finalUrl": "https://docs.composio.dev/toolkits/linear",
+      "status": 200,
+      "chars": 91740,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://linear.app/developers/oauth-2-0-authentication",
+      "finalUrl": "https://linear.app/developers/oauth-2-0-authentication",
+      "status": 200,
+      "chars": 20632,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/developers/oauth-2-0-authentication.md",
+      "finalUrl": "https://linear.app/developers/oauth-2-0-authentication.md",
+      "status": 200,
+      "chars": 18864,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/developers/integration-directory",
+      "finalUrl": "https://linear.app/developers/integration-directory",
+      "status": 200,
+      "chars": 4471,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/contact",
+      "finalUrl": "https://linear.app/contact",
+      "status": 200,
+      "chars": 1383,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/developers/oauth-app-manifests",
+      "finalUrl": "https://linear.app/developers/oauth-app-manifests",
+      "status": 200,
+      "chars": 12125,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/pricing.md",
+      "finalUrl": "https://linear.app/pricing.md",
+      "status": 200,
+      "chars": 6019,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://nango.dev/docs/api-integrations/linear/how-to-register-your-own-linear-api-oauth-app",
+      "finalUrl": "https://nango.dev/docs/api-integrations/linear/how-to-register-your-own-linear-api-oauth-app",
+      "status": 200,
+      "chars": 29795,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/docs/mcp",
+      "finalUrl": "https://linear.app/docs/mcp",
+      "status": 200,
+      "chars": 18646,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/docs/third-party-application-approvals",
+      "finalUrl": "https://linear.app/docs/third-party-application-approvals",
+      "status": 200,
+      "chars": 3045,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/developers/oauth-actor-authorization.md",
+      "finalUrl": "https://linear.app/developers/oauth-actor-authorization.md",
+      "status": 200,
+      "chars": 3652,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/developers/graphql",
+      "finalUrl": "https://linear.app/developers/graphql",
+      "status": 200,
+      "chars": 11165,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://linear.app/developers/oauth-application-manifests.md",
+      "finalUrl": "https://linear.app/developers/oauth-application-manifests.md",
+      "status": 404,
+      "chars": 9,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://linear.app/developers/oauth-application-manifests",
+      "finalUrl": "https://linear.app/developers/oauth-application-manifests",
+      "status": 404,
+      "chars": 59,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://developers.frontegg.com/agen-for-work/connectors/marketplace/linear",
+      "finalUrl": "https://developers.frontegg.com/agen-for-work/connectors/marketplace/linear",
+      "status": 200,
+      "chars": 10160,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://mcp.linear.app/.well-known/oauth-authorization-server",
+      "finalUrl": "https://mcp.linear.app/.well-known/oauth-authorization-server",
+      "status": 200,
+      "chars": 938,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 1.9206,
+    "durationMs": 282003,
+    "turns": 81,
+    "stopReason": "success"
+  },
+  "walkthrough": {
+    "slug": "linear",
+    "provider": "Linear",
+    "startedAt": "2026-12-12T19:57:23.456Z",
+    "model": "sonnet",
+    "calls": [],
+    "durationMs": 119222,
+    "costUsd": 0.1930134,
+    "failure": null,
+    "summary": "I could not get an account. The Linear sign-up and login pages show \"Continue with email\", but clicking it did nothing, so no email field appeared and no email was sent. Without an account I could not reach the OAuth app form, so main is not finished. The checks without an account passed. Linear's MCP server accepted dynamic client registration and returned a client ID (for the MCP server only). The client credentials docs were read but not run, since they need an OAuth app.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Sign in to Linear",
+        "reached": "sign_in",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened linear.app/signup and linear.app/login and tried the email option.",
+        "whatHappened": "Both pages opened but the email button did not respond, so I did not get in.",
+        "difference": null,
+        "proof": [
+          "s6",
+          "s21",
+          "s23"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Create the OAuth app",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened linear.app/settings/api at the start.",
+        "whatHappened": "It showed only 'Link opened in the Linear app' and needs a signed-in account.",
+        "difference": null,
+        "proof": [
+          "s1"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Create the Composio auth config",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried; it needs a Linear Client ID and secret.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 4,
+        "title": "Connect your own account",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried; it needs the auth config.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 5,
+        "title": "Use your auth config in your code",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried; it needs the auth config ID.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 6,
+        "title": "Make the app public",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried; it needs an app.",
+        "whatHappened": "Nothing seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 7,
+        "title": "Apply to the Integration Directory",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Fetched the page.",
+        "whatHappened": "HTTP 200, and the page opened.",
+        "difference": null,
+        "proof": [
+          "s26"
+        ]
+      }
+    ],
+    "tries": [
+      {
+        "kind": "create_by_code",
+        "target": "https://mcp.linear.app/register",
+        "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+        "difference": "An app can be created by code, with no account, for the MCP server only.",
+        "proof": [
+          "s28"
+        ],
+        "reached": "opened",
+        "guide": "adds",
+        "whatHappened": "The provider created an app and returned a client ID. It is for the provider's MCP server only, not its normal API."
+      },
+      {
+        "kind": "allow_page",
+        "target": "https://linear.app/oauth/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v1/auth-apps/add&response_type=code",
+        "reached": "sign_in",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened the authorize address with the made-up client ID and the Composio redirect address.",
+        "whatHappened": "The page showed 'Log in to Linear' with Google, email, SAML and passkey options. It gave no client error because it asks for login first.",
+        "difference": null,
+        "proof": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "kind": "sign_up_page",
+        "target": "https://linear.app/signup",
+        "reached": "opened",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened linear.app/signup.",
+        "whatHappened": "It shows 'Create your workspace' with Google, email and SAML options, so anyone can join. The email button did not respond.",
+        "difference": null,
+        "proof": [
+          "s5",
+          "s6",
+          "s10"
+        ]
+      },
+      {
+        "kind": "create_app_page",
+        "target": "https://linear.app/settings/api",
+        "reached": "sign_in",
+        "guide": "cannot_tell",
+        "whatWasTried": "The tab started on this page, then I opened the application form address.",
+        "whatHappened": "It showed 'Link opened in the Linear app'. Later pages led to a login. The application form needs an account.",
+        "difference": null,
+        "proof": [
+          "s1",
+          "s27"
+        ]
+      },
+      {
+        "kind": "guide_link",
+        "target": "https://linear.app/developers/integration-directory",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Fetched the Integration Directory page.",
+        "whatHappened": "HTTP 200, and the page opened.",
+        "difference": null,
+        "proof": [
+          "s26"
+        ]
+      }
+    ],
+    "signUp": {
+      "startUrl": "https://linear.app/settings/api",
+      "outcome": "stuck",
+      "stop": null,
+      "label": "Email sign-up button did not respond",
+      "summary": "I could not get an account. The Linear sign-up and login pages show \"Continue with email\", but clicking it did nothing, so no email field appeared and no email was sent. Without an account I could not reach the OAuth app form, so main is not finished. The checks without an account passed. Linear's MCP server accepted dynamic client registration and returned a client ID (for the MCP server only). The client credentials docs were read but not run, since they need an OAuth app.",
+      "emailsReceived": 0,
+      "emailLinksOpened": 0,
+      "finalUrl": "https://linear.app/settings/api/applications/new?noRedirect=1",
+      "costUsd": 0.1930134,
+      "failure": null,
+      "appCreatedAt": null,
+      "calls": [
+        {
+          "id": "s1",
+          "startedAt": "2026-12-12T19:57:34.728Z",
+          "at": "2026-12-12T19:57:35.262Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Method \"Browser\" starts now: code gives it about 2 minutes.\nScreenshot of https://linear.app/settings/api",
+          "screenshot": "s1.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s2",
+          "startedAt": "2026-12-12T19:57:36.823Z",
+          "at": "2026-12-12T19:57:37.618Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                545
+              ]
+            },
+            "step": 2,
+            "method": "steps"
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 545
+          },
+          "method": "Browser"
+        },
+        {
+          "id": "s3",
+          "startedAt": "2026-12-12T19:57:37.673Z",
+          "at": "2026-12-12T19:57:42.753Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://linear.app/oauth/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v1/auth-apps/add&response_type=code",
+            "method": "steps"
+          },
+          "output": "Asked for: https://linear.app/oauth/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v1/auth-apps/add&response_type=code\nEnded at: https://linear.app/oauth/authorize?client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v1/auth-apps/add&response_type=code\nHTTP status: 200\nContent type: text/html\nStart of the answer:\n<!doctype html> <html data-sw-cache=true lang=en> <head> <style></style> <script nonce=\"[hidden]\" type=text/javascript>performance.mark(\"appStart\"),window.__appStylesheetLoadFailed=!1,window.addEventListener(\"error\",function(e){const t=e.target;t instanceof HTMLLinkElement&&\"app-stylesheet\"===t.id&&(window.__appStylesheetLoadFailed=!0)},!0)</script> <meta charset=utf-8> <title>Linear</title> <link rel=preconnect href=https://static.linear.app crossorigin=anonymous> <link rel=preload href=\"https://static.linear.app/fonts/InterVariable.woff2?v=4.1\" as=font type=font/woff2 crossorigin=anonymous> <meta name=viewport content=\"width=device-width,height=device-height,initial-scale=1,maximum-scale=1,user-scalable=no,shrink-to-fit=no,viewport-fit=cover\"> <script nonce=\"[hidden]\" type=text/javascript>(()=>{let e,t=window.matchMedia(\"(prefers-color-scheme: dark)\").matches;try{const o=localStorage.getItem(\"splashScreenConfig\");if(o){const a=JSON.parse(o),i=sessionStorage.getItem(\"splashScreenConfig\");let n;if(i){const e=JSON.parse(i);n=e.navigationRail,void 0!==e.sidebarWidth&&(a.sidebarWidth=e.sidebarWidth),void 0!==e.navigationRail&&(a.navigationRail=e.navigationRail),void 0!==e.agentToolbarHeight&&(a.agentToolbarHeight=e.agentToolbarHeight),void 0!==e.desktopTabsHeight&&(a.desktopTabsHeight=e.desktopTabsHeight)}const s=\"system\"===a.appearance?t?\"dark\":\"light\":a.appearance,d=\"dark\"===s?a.darkColors:\"light\"===s?a.lightColors:void 0;d&&(t=!0===d.darkMode,e=d.bgSidebarColor,self.document.documentElement.style.setProperty(\"--bg-color\",d.bgSidebarColor),self.document.documentElement.style.setProperty(\"--bg-sidebar-color\",d.bgSidebarColor),self.document.documentElement.style.setProperty(\"--bg-base-color\",d.bgBaseColor),self.document.documentElement.style.setProperty(\"--bg-border-color\",d.bgBorderColor)),a.sidebarWidth&&self.document.documentElement.style.setProperty(\"--sidebar-width\",a.sidebarWidth+\"px\");const r=a.navigationRail,l=location.pathname.split(\"/\").filter(Boolean)[1];if(r&&\"settings\"!==l){self.document.documentElement.classList.add(\"navigation-rail\");const e=performance.getEntriesByType(\"navigation\")[0]?.type;let t;t=(\"reload\"===e||\"back_forward\"===e)&&n?.pathname===location.pathname?n.hasSidebar?r.sidebarWidth:0:!r.listWidths||\"inbox\"!==l&&\"reviews\"!==l?\"workbench\"===l&&void 0!==r.workbenchSidebarWidth?r.workbenchSidebarWidth:[\"pulse\",\"search\"].includes(l)?0:r.defaultSidebarWidth??r.sidebarWidth:r.listWidths[l],0===t&&a.windowButtonsInRailCorner&&(t=r.expandedSidebarWidth??0),self.document.documentElement.style.setProperty(\"--navigation-rail-width\",r.width+\"px\"),self.document.documentElement.style.setProperty(\"--sidebar-width\",r.width+t+\"px\")}a.agentToolbarHeight&&self.document.documentElement.style.setProperty(\"--agent-toolbar-height\",a.agentToolbarHeight+\"px\"),void 0!==a.desktopTabsHeight&&self.document.documentElement.style.setProperty(\"--desktop-tabs-height\",a.desktopTabsHeight+\"px\")}}catch(e){try{l\nCode's verdict on this page: unclear.",
+          "screenshot": "s3.jpg",
+          "verdict": "unclear",
+          "method": "Browser"
+        },
+        {
+          "id": "s4",
+          "startedAt": "2026-12-12T19:57:48.014Z",
+          "at": "2026-12-12T19:57:48.386Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://linear.app/oauth/authorize",
+          "screenshot": "s4.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s5",
+          "startedAt": "2026-12-12T19:57:53.339Z",
+          "at": "2026-12-12T19:57:57.903Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://linear.app/signup",
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Method \"Sign up\" starts now: code gives it about 7 minutes.\nNavigated to https://linear.app/signup\nCode's verdict on this page: unclear.",
+          "screenshot": "s5.jpg",
+          "verdict": "unclear",
+          "step": 1,
+          "stage": "sign up"
+        },
+        {
+          "id": "s6",
+          "startedAt": "2026-12-12T19:57:59.114Z",
+          "at": "2026-12-12T19:57:59.135Z",
+          "tool": "read_page",
+          "input": {},
+          "output": "ref_1 button(button) \"Continue with Google\"\nref_2 button(button) \"Continue with email\"\nref_3 button(button) \"Continue with SAML SSO\"\nref_4 a \"Terms of Service\"\nref_5 a \"Privacy Policy\"\nref_6 a \"Data Processing Agreement\"\nref_7 a \"Log in\""
+        },
+        {
+          "id": "s7",
+          "startedAt": "2026-12-12T19:58:00.714Z",
+          "at": "2026-12-12T19:58:01.986Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_2"
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s7.jpg",
+          "after": "s7-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 445
+          }
+        },
+        {
+          "id": "s8",
+          "startedAt": "2026-12-12T19:58:03.545Z",
+          "at": "2026-12-12T19:58:05.072Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s8.jpg"
+        },
+        {
+          "id": "s9",
+          "startedAt": "2026-12-12T19:58:05.149Z",
+          "at": "2026-12-12T19:58:05.441Z",
+          "tool": "key",
+          "input": {
+            "text": "Enter",
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Pressed.",
+          "screenshot": "s9.jpg"
+        },
+        {
+          "id": "s10",
+          "startedAt": "2026-12-12T19:58:06.681Z",
+          "at": "2026-12-12T19:58:06.986Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://linear.app/signup",
+          "screenshot": "s10.jpg"
+        },
+        {
+          "id": "s11",
+          "startedAt": "2026-12-12T19:58:07.048Z",
+          "at": "2026-12-12T19:58:07.618Z",
+          "tool": "check_inbox",
+          "input": {},
+          "output": "No email yet."
+        },
+        {
+          "id": "s12",
+          "startedAt": "2026-12-12T19:58:09.487Z",
+          "at": "2026-12-12T19:58:10.728Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                445
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s12.jpg",
+          "after": "s12-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 445
+          }
+        },
+        {
+          "id": "s13",
+          "startedAt": "2026-12-12T19:58:10.777Z",
+          "at": "2026-12-12T19:58:11.337Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://linear.app/signup",
+          "screenshot": "s13.jpg"
+        },
+        {
+          "id": "s14",
+          "startedAt": "2026-12-12T19:58:13.422Z",
+          "at": "2026-12-12T19:58:14.826Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_2"
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s14.jpg",
+          "after": "s14-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 445
+          }
+        },
+        {
+          "id": "s15",
+          "startedAt": "2026-12-12T19:58:14.875Z",
+          "at": "2026-12-12T19:58:14.895Z",
+          "tool": "read_page",
+          "input": {},
+          "output": "ref_1 button(button) \"Continue with Google\"\nref_2 button(button) \"Continue with email\"\nref_3 button(button) \"Continue with SAML SSO\"\nref_4 a \"Terms of Service\"\nref_5 a \"Privacy Policy\"\nref_6 a \"Data Processing Agreement\"\nref_7 a \"Log in\""
+        },
+        {
+          "id": "s16",
+          "startedAt": "2026-12-12T19:58:16.830Z",
+          "at": "2026-12-12T19:58:22.504Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://linear.app/signup?email=[hidden]",
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Navigated to https://linear.app/signup\nCode's verdict on this page: unclear.",
+          "screenshot": "s16.jpg",
+          "verdict": "unclear",
+          "step": 1,
+          "stage": "sign up"
+        },
+        {
+          "id": "s17",
+          "startedAt": "2026-12-12T19:58:22.533Z",
+          "at": "2026-12-12T19:58:22.701Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://linear.app/signup",
+          "screenshot": "s17.jpg"
+        },
+        {
+          "id": "s18",
+          "startedAt": "2026-12-12T19:58:24.416Z",
+          "at": "2026-12-12T19:58:28.113Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://linear.app/login",
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Navigated to https://linear.app/login\nCode's verdict on this page: sign in.",
+          "screenshot": "s18.jpg",
+          "verdict": "sign_in",
+          "step": 1,
+          "stage": "sign up"
+        },
+        {
+          "id": "s19",
+          "startedAt": "2026-12-12T19:58:28.151Z",
+          "at": "2026-12-12T19:58:28.171Z",
+          "tool": "read_page",
+          "input": {},
+          "output": "ref_1 button(button) \"Continue with Google\"\nref_2 button(button) \"Continue with email\"\nref_3 button(button) \"Continue with SAML SSO\"\nref_4 button(button) \"Log in with passkey\"\nref_5 a \"Sign up\"\nref_6 a \"learn more\""
+        },
+        {
+          "id": "s20",
+          "startedAt": "2026-12-12T19:58:36.136Z",
+          "at": "2026-12-12T19:58:37.157Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_2"
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s20.jpg",
+          "after": "s20-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 445
+          }
+        },
+        {
+          "id": "s21",
+          "startedAt": "2026-12-12T19:58:37.202Z",
+          "at": "2026-12-12T19:58:37.432Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://linear.app/login",
+          "screenshot": "s21.jpg"
+        },
+        {
+          "id": "s22",
+          "startedAt": "2026-12-12T19:58:38.976Z",
+          "at": "2026-12-12T19:58:42.015Z",
+          "tool": "wait",
+          "input": {
+            "duration": 3
+          },
+          "output": "Waited."
+        },
+        {
+          "id": "s23",
+          "startedAt": "2026-12-12T19:58:42.080Z",
+          "at": "2026-12-12T19:58:42.317Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://linear.app/login",
+          "screenshot": "s23.jpg"
+        },
+        {
+          "id": "s24",
+          "startedAt": "2026-12-12T19:58:44.398Z",
+          "at": "2026-12-12T19:58:53.672Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://linear.app/developers/[hidden]",
+            "find": "client_credentials",
+            "method": "Client credentials token"
+          },
+          "output": "Method \"Client credentials token\" starts now: code gives it about 4 minutes.\nAsked for: https://linear.app/developers/[hidden]\nEnded at: https://linear.app/developers/[hidden]\nHTTP status: 200\nTitle: OAuth 2.0 authentication – Linear Developers\norkspaces — those keep working, and will use your new secret the next time they’re refreshed. If you need to revoke those as well, do so separately (see “Revoking access tokens” above).\nRotating your webhook signing secret takes effect immediately. Update your webhook handler to verify incoming payloads with the new secret at the same time you rotate it.\nClient credentials tokens ⁠\nWe support the client_credentials grant type for OAuth2 apps that use tokens for server-to-server communication and cannot support a user-initiated OAuth flow involving refresh tokens.\nClient-credentials tokens use the app actor, are valid for 30 days, and do not include a refresh token. Reuse the token across API requests and request a replacement shortly before it expires, using expires_in to track expiration.\n---\nokens if its client secret is rotated.\nRequest ⁠\nFor authorization, you have two options:\n\n- Use HTTP basic authentication by passing a Base64-encoded client_id:client_secret string as an authorization header: Authorization: Basic <base64(client_id:client_secret)>\n\n- Pass client_id and client_secret as parameters\n\nPOST https://api.linear.app/oauth/token HTTP/1.1\n| Name\n| Description\n\n| grant_type=client_credentials\n\n| (required)\n\n| scope\n\n| (required) Comma-separated list of scopes\n\n| client_id\n\n| (optional if you’re using HTTP basic authentication) Application’s client ID\n\n| client_secret\n\n| (optional if you’re using HTTP basic authentication) Application’s client secret\n\nResponse ⁠\nAfter a successful request, a new valid access token will be returned in the response:\n{\n\"access_token\": \"f\n---\nl request, a new valid access token will be returned in the response:\n{\n\"access_token\": \"[hidden]\",\n\"token_type\": \"Bearer\",\n\"expires_in\": 2591999,\n\"scope\": \"read write\",\n}\nIf your OAuth2 app does not have client credentials tokens enabled, you will receive an error response:\n{\n\"error\":\"Error\",\n\"error_description\":\"Client does not support the client_credentials grant type\"\n}\n\nPrevious\n\nManaging Customers\n\nNext\n\nOAuth actor authorization\n\n- Token lifetimes and renewal\n\n- Create an OAuth2 application\n\n- Redirect user access requests to Linear\n\n- PKCE\n\n- Example\n\n- Handle the redirect URLs you specified in the OAuth2 Application\n\n- Example\n\n- Exchange code for an access token\n\n- PKCE\n\n- Response\n\n- Refresh an access token\n\n- Response\n\n- M\n---\n>' \\\n--data '{ \"query\": \"{ viewer { id name } }\" }' \\\n\nPOST https://api.linear.app/oauth/revoke HTTP / 1.1\n\nPOST https://api.linear.app/oauth/token HTTP / 1.1\n\n{\n\"access_token\" : \"[hidden]\" ,\n\"token_type\" : \"Bearer\" ,\n\"expires_in\" : 2591999 ,\n\"scope\" : \"read write\" ,\n}\n\n{\n\"error\" : \"Error\" ,\n\"error_description\" : \"Client does not support the client_credentials grant type\"\n}\n\nOAuth 2.0 authentication – Linear Developers\nCode's verdict on this page: opened.",
+          "screenshot": "s24.jpg",
+          "verdict": "opened",
+          "method": "Client credentials token"
+        },
+        {
+          "id": "s25",
+          "startedAt": "2026-12-12T19:58:53.714Z",
+          "at": "2026-12-12T19:58:53.997Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.linear.app/.well-known/oauth-authorization-server",
+            "method": "Linear MCP server"
+          },
+          "output": "Method \"Linear MCP server\" starts now: code gives it about 5 minutes.\nAsked for: https://mcp.linear.app/.well-known/oauth-authorization-server\nEnded at: https://mcp.linear.app/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://mcp.linear.app\",\"authorization_endpoint\":\"https://mcp.linear.app/authorize\",\"token_endpoint\":\"https://mcp.linear.app/token\",\"registration_endpoint\":\"https://mcp.linear.app/register\",\"scopes_supported\":[\"read\",\"write\",\"openid\",\"email\"],\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"grant_types_supported\":[\"authorization_code\",\"[hidden]\",\"urn:ietf:params:oauth:grant-type:jwt-bearer\"],\"authorization_grant_profiles_supported\":[\"urn:ietf:params:oauth:grant-profile:id-jag\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"],\"revocation_endpoint\":\"https://mcp.linear.app/token\",\"code_challenge_methods_supported\":[\"S256\"],\"authorization_response_iss_parameter_supported\":true,\"client_id_metadata_document_supported\":true,\"resource\":\"https://mcp.linear.app/mcp\",\"resource_metadata\":\"https://mcp.linear.app/.well-known/oauth-protected-resource/mcp\"}\nCode's verdict on this page: opened.",
+          "verdict": "opened",
+          "method": "Linear MCP server"
+        },
+        {
+          "id": "s26",
+          "startedAt": "2026-12-12T19:58:54.016Z",
+          "at": "2026-12-12T19:59:00.850Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://linear.app/developers/integration-directory",
+            "method": "steps"
+          },
+          "output": "Asked for: https://linear.app/developers/integration-directory\nEnded at: https://linear.app/developers/integration-directory\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n<!DOCTYPE html><html lang=\"en\" data-theme=\"dark\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, height=device-height, initial-scale=1, viewport-fit=cover\"/><link rel=\"preload\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].png?w=1440&amp;q=95&amp;auto=format&amp;dpr=2\" as=\"image\" fetchPriority=\"high\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" as=\"image\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].svg?q=95&amp;auto=format&amp;dpr=2\"/><link rel=\"preload\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].png?w=1440&amp;q=95&amp;auto=format&amp;dpr=2\" as=\"image\" fetchPriority=\"high\"/><link rel=\"preload\" href=\"https://webassets.linear.app/images/ornj730p/production/[hidden].png?w=1440&amp;q=95&amp;auto=format&amp;dpr=2\" as=\"image\" fetchPriority=\"high\"/><link rel=\"stylesheet\" href=\"https://static.linear.app/web/_next/static/css/Tpxbzi3N.css\" data-precedence=\"vite-rsc/client-reference\" crossorigin=\"\"/><link rel=\"stylesheet\" href=\"https://static.linear.app/web/_next/static/css/ChhNx6g1.css\" data-precedence=\"vite-rsc/client-reference\" crossorigin=\"\"/><link rel=\"stylesheet\" href=\"https://static.linear.app/web/_next/static/css/pcGZUK31.css\" data-precedence=\"vite-rsc/client-reference\" crossorigin=\"\"/><link rel=\"stylesheet\" href=\"https://static.linear.app/web/_next/static/css/mYgpGelO.css\" data-precedence=\"vite-rsc/client-referen\nCode's verdict on this page: opened.",
+          "screenshot": "s26.jpg",
+          "verdict": "opened",
+          "method": "Browser"
+        },
+        {
+          "id": "s27",
+          "startedAt": "2026-12-12T19:59:00.886Z",
+          "at": "2026-12-12T19:59:06.220Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://linear.app/settings/api/applications/new",
+            "method": "Setup link"
+          },
+          "output": "Method \"Setup link\" starts now: code gives it about 8 minutes.\nAsked for: https://linear.app/settings/api/applications/new\nEnded at: https://linear.app/settings/api/applications/new\nHTTP status: 200\nContent type: text/html\nStart of the answer:\n<!doctype html> <html data-sw-cache=true lang=en> <head> <style></style> <script nonce=\"[hidden]\" type=text/javascript>performance.mark(\"appStart\"),window.__appStylesheetLoadFailed=!1,window.addEventListener(\"error\",function(e){const t=e.target;t instanceof HTMLLinkElement&&\"app-stylesheet\"===t.id&&(window.__appStylesheetLoadFailed=!0)},!0)</script> <meta charset=utf-8> <title>Linear</title> <link rel=preconnect href=https://static.linear.app crossorigin=anonymous> <link rel=preload href=\"https://static.linear.app/fonts/InterVariable.woff2?v=4.1\" as=font type=font/woff2 crossorigin=anonymous> <meta name=viewport content=\"width=device-width,height=device-height,initial-scale=1,maximum-scale=1,user-scalable=no,shrink-to-fit=no,viewport-fit=cover\"> <script nonce=\"[hidden]\" type=text/javascript>(()=>{let e,t=window.matchMedia(\"(prefers-color-scheme: dark)\").matches;try{const o=localStorage.getItem(\"splashScreenConfig\");if(o){const a=JSON.parse(o),i=sessionStorage.getItem(\"splashScreenConfig\");let n;if(i){const e=JSON.parse(i);n=e.navigationRail,void 0!==e.sidebarWidth&&(a.sidebarWidth=e.sidebarWidth),void 0!==e.navigationRail&&(a.navigationRail=e.navigationRail),void 0!==e.agentToolbarHeight&&(a.agentToolbarHeight=e.agentToolbarHeight),void 0!==e.desktopTabsHeight&&(a.desktopTabsHeight=e.desktopTabsHeight)}const s=\"system\"===a.appearance?t?\"dark\":\"light\":a.appearance,d=\"dark\"===s?a.darkColors:\"light\"===s?a.lightColors:void 0;d&&(t=!0===d.darkMode,e=d.bgSidebarColor,self.document.documentElement.style.setProperty(\"--bg-color\",d.bgSidebarColor),self.document.documentElement.style.setProperty(\"--bg-sidebar-color\",d.bgSidebarColor),self.document.documentElement.style.setProperty(\"--bg-base-color\",d.bgBaseColor),self.document.documentElement.style.setProperty(\"--bg-border-color\",d.bgBorderColor)),a.sidebarWidth&&self.document.documentElement.style.setProperty(\"--sidebar-width\",a.sidebarWidth+\"px\");const r=a.navigationRail,l=location.pathname.split(\"/\").filter(Boolean)[1];if(r&&\"settings\"!==l){self.document.documentElement.classList.add(\"navigation-rail\");const e=performance.getEntriesByType(\"navigation\")[0]?.type;let t;t=(\"reload\"===e||\"back_forward\"===e)&&n?.pathname===location.pathname?n.hasSidebar?r.sidebarWidth:0:!r.listWidths||\"inbox\"!==l&&\"reviews\"!==l?\"workbench\"===l&&void 0!==r.workbenchSidebarWidth?r.workbenchSidebarWidth:[\"pulse\",\"search\"].includes(l)?0:r.defaultSidebarWidth??r.sidebarWidth:r.listWidths[l],0===t&&a.windowButtonsInRailCorner&&(t=r.expandedSidebarWidth??0),self.document.documentElement.style.setProperty(\"--navigation-rail-width\",r.width+\"px\"),self.document.documentElement.style.setProperty(\"--sidebar-width\",r.width+t+\"px\")}a.agentToolbarHeight&&self.document.documentElement.style.setProperty(\"--agent-toolbar-height\",a.agentToolbarHeight+\"px\"),void 0!==a.desktopTabsHeight&&self.document.documentElement.style.setProperty(\"--desktop-tabs-height\",a.desktopTabsHeight+\"px\")}}catch(e){try{l\nCode's verdict on this page: unclear.",
+          "screenshot": "s27.jpg",
+          "verdict": "unclear",
+          "method": "Setup link"
+        },
+        {
+          "id": "s28",
+          "startedAt": "2026-12-12T19:59:07.772Z",
+          "at": "2026-12-12T19:59:07.775Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://mcp.linear.app/register",
+            "method": "Linear MCP server"
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+          "method": "Linear MCP server"
+        }
+      ],
+      "stoppedAtStep": null
+    },
+    "methodResults": [
+      {
+        "name": "main",
+        "reason": "Could not sign up: the email button on Linear's sign-up and login pages never showed an email field, so no OAuth app was created.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s7",
+          "s13",
+          "s21",
+          "s23"
+        ]
+      },
+      {
+        "name": "Personal API key",
+        "reason": "Needs a signed-in account, which I could not create.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s23"
+        ]
+      },
+      {
+        "name": "Client credentials token",
+        "reason": "Docs read only. A token needs an OAuth app with a client secret, which needs an account.",
+        "status": "not_tried",
+        "extras": [
+          {
+            "label": "Token lifetime",
+            "type": "text",
+            "value": "30 days, no refresh token, uses the app actor"
+          },
+          {
+            "label": "Token request",
+            "type": "text",
+            "value": "POST https://api.linear.app/oauth/token with grant_type=client_credentials and a required scope"
+          },
+          {
+            "label": "Needs enabling",
+            "type": "text",
+            "value": "Docs say an app without client credentials enabled gets: Client does not support the client_credentials grant type"
+          }
+        ],
+        "proof": [
+          "s24"
+        ]
+      },
+      {
+        "name": "Setup link",
+        "reason": "The address returns the Linear app shell. The form needs a sign-in, which I did not have.",
+        "status": "not_tried",
+        "extras": [],
+        "proof": [
+          "s27"
+        ]
+      },
+      {
+        "name": "Linear MCP server",
+        "reason": "Dynamic client registration at https://mcp.linear.app/register returned HTTP 201 with a client ID, for the MCP server only. No account was needed.",
+        "status": "worked",
+        "extras": [
+          {
+            "label": "Registration endpoint",
+            "type": "link",
+            "value": "https://mcp.linear.app/register"
+          },
+          {
+            "label": "Scopes",
+            "type": "list",
+            "value": "read\nwrite\nopenid\nemail"
+          },
+          {
+            "label": "Scope of result",
+            "type": "text",
+            "value": "MCP-only client ID. It is not a connected Linear account and not a regular Linear OAuth app."
+          }
+        ],
+        "proof": [
+          "s25",
+          "s28"
+        ]
+      }
+    ],
+    "stoppedAtStep": 1,
+    "problems": [],
+    "videos": [
+      {
+        "method": "Sign up",
+        "file": "video-signup.mp4",
+        "durationMs": 38250,
+        "bytes": 31543,
+        "moments": []
+      },
+      {
+        "method": "Setup link",
+        "file": "video-setuplink.mp4",
+        "durationMs": 1500,
+        "bytes": 5150,
+        "moments": []
+      },
+      {
+        "method": "Browser",
+        "file": "video-browser.mp4",
+        "durationMs": 69500,
+        "bytes": 134010,
+        "moments": []
+      }
+    ],
+    "stepShots": [
+      {
+        "step": 1,
+        "callId": "s18",
+        "screenshot": "s18.jpg",
+        "method": "Sign up",
+        "atMs": 28750
+      }
+    ],
+    "stages": [
+      {
+        "name": "sign up",
+        "step": 1,
+        "callIds": [
+          "s5",
+          "s16",
+          "s18"
+        ],
+        "screenshot": "s18.jpg",
+        "method": "Sign up",
+        "atMs": 28750
+      }
+    ]
+  }
+}

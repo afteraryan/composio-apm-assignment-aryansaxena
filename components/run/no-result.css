@@ -1,0 +1,71 @@
+/* The finished results that are not a setup guide: not found (amber) and no OAuth (slate blue). Same size, place and
+   entrance as the run page's ready card. Self-contained, because the guide page shows the not-found card too. */
+.nr {
+  --acc: #dfb35f; --acc-line: rgba(223, 179, 95, .4); --acc-tint: rgba(223, 179, 95, .09); --acc-tint-2: rgba(223, 179, 95, .15);
+  --nr-surface: #151515; --nr-line: rgba(255, 255, 255, .07); --nr-line-2: rgba(255, 255, 255, .14);
+  --nr-ease: cubic-bezier(.2, .7, .2, 1);
+  margin-top: 20px; border: 1px solid var(--acc-line); border-left: 3px solid var(--acc); border-radius: 8px; background: var(--nr-surface);
+  padding: 18px 20px 18px 18px; font-size: 15px; line-height: 1.5;
+}
+.nr-slate { --acc: #93a9c7; --acc-line: rgba(147, 169, 199, .4); --acc-tint: rgba(147, 169, 199, .09); --acc-tint-2: rgba(147, 169, 199, .15); }
+.nr.arrive { animation: nr-arrive .34s var(--nr-ease) both; }
+@keyframes nr-arrive { from { opacity: 0; transform: translateY(8px) scale(.985); } to { opacity: 1; transform: none; } }
+.nr p { margin: 0; }
+.nr :focus-visible { outline: 1px solid rgba(255, 255, 255, .7); outline-offset: 2px; }
+
+.nr-top { display: flex; align-items: center; gap: 14px; }
+.nr-tile { width: 40px; height: 40px; flex: none; border-radius: 8px; display: grid; place-items: center; background: var(--acc-tint-2); border: 1px solid var(--acc-line); color: var(--acc); }
+.nr-initial { font-family: var(--mono); font-size: 15px; font-weight: 500; }
+.nr-head { min-width: 0; }
+.nr .nr-title { margin: 0; padding: 0; border: 0; font-size: 22px; font-weight: 400; letter-spacing: -.015em; line-height: 1.2; overflow-wrap: anywhere; }
+.nr-sum { font-size: 13.5px; color: var(--t2); margin-top: 3px !important; font-variant-numeric: tabular-nums; }
+.nr-body { margin-top: 14px !important; font-size: 14px; color: var(--t2); max-width: 62ch; }
+
+/* "Did you mean": one tinted band, name on the left, the action on the right. */
+.nr-mean { margin-top: 16px; display: flex; align-items: center; gap: 16px; padding: 12px 12px 12px 14px; border-radius: 6px; background: var(--acc-tint); }
+.nr-mean-text { min-width: 0; flex: 1; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 8px; align-items: baseline; }
+.nr-mean-k { font-size: 13px; color: var(--acc); }
+.nr-mean-name { font-size: 17px; color: var(--t1); font-weight: 500; letter-spacing: -.01em; }
+.nr-mean-why { grid-column: 1 / -1; font-size: 12.5px; color: var(--t3); margin-top: 1px; }
+
+.nr-actions { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.nr .nr-btn { display: inline-flex; align-items: center; justify-content: center; gap: 2px; font-family: var(--mono); font-size: 12.5px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; padding: 10px 16px; border-radius: 6px; text-decoration: none; cursor: pointer; white-space: nowrap; transition: background-color .15s, border-color .15s, transform .15s var(--nr-ease); -webkit-tap-highlight-color: transparent; border: 1px solid transparent; }
+.nr .nr-primary { background: var(--t1); color: var(--bg) !important; }
+.nr .nr-primary:hover { background: #fff; }
+.nr .nr-primary:active { transform: scale(.98); }
+.nr .nr-primary.is-pending:disabled { cursor: progress; background: rgba(255, 255, 255, .78); }
+.nr .nr-primary .sugg-dots { align-self: center; padding: 0; margin-top: 7px; }
+.nr-swap { display: grid; }
+.nr-swap > span { grid-area: 1 / 1; display: inline-flex; align-items: center; justify-content: center; gap: 2px; }
+.nr-swap > .off { visibility: hidden; }
+.nr .nr-secondary { background: transparent; color: var(--t1) !important; border-color: var(--nr-line-2); }
+.nr .nr-secondary:hover { border-color: rgba(255, 255, 255, .4); background: rgba(255, 255, 255, .03); }
+.nr-error { margin-top: 10px !important; font-size: 13.5px; color: #e8806f; }
+
+/* "What to check": a quiet toggle; the list opens below the buttons. */
+.nr .nr-toggle { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 13.5px; color: var(--t2); background: none; border: 0; padding: 6px 2px; cursor: pointer; }
+.nr .nr-toggle:hover { color: var(--t1); }
+.nr .nr-chev { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform .18s var(--nr-ease); }
+.nr .nr-toggle[aria-expanded="true"] .nr-chev { transform: rotate(180deg); }
+.nr-collapse { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .2s var(--nr-ease), opacity .2s var(--nr-ease); }
+.nr-collapse.open { grid-template-rows: 1fr; opacity: 1; }
+.nr-collapse > div { overflow: hidden; min-height: 0; }
+.nr-next { margin: 14px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--nr-line); }
+.nr-next li { padding: 10px 0; border-bottom: 1px solid var(--nr-line); display: grid; gap: 2px; }
+.nr-next li:last-child { border-bottom: 0; padding-bottom: 0; }
+.nr-next-q { font-size: 14px; color: var(--t1); }
+.nr-next-how { font-size: 13px; color: var(--t3); overflow-wrap: anywhere; }
+
+@media (max-width: 560px) {
+  .nr { padding: 16px 14px 16px 14px; }
+  .nr .nr-title { font-size: 19px; }
+  .nr-top { align-items: flex-start; }
+  .nr-mean { flex-direction: column; align-items: stretch; gap: 12px; }
+  .nr-actions { flex-direction: column; align-items: stretch; }
+  .nr .nr-btn { width: 100%; }
+  .nr .nr-toggle { align-self: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nr.arrive { animation: none; }
+  .nr-collapse, .nr .nr-chev, .nr .nr-btn { transition: none; }
+}

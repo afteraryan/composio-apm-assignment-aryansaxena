@@ -1,0 +1,83 @@
+/* "Time and cost of this run": the receipt button on the run rail and its pop-up (CostReceipt.tsx). */
+.rc-ic { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* The button */
+.rc-btn, .rp .rc-btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line-2); border-radius: 6px; background: transparent; color: var(--t2); font-family: var(--mono); font-size: 12px; cursor: pointer; transition: color .15s, border-color .15s, transform .15s cubic-bezier(.2, .7, .2, 1); animation: rc-btn-in .3s cubic-bezier(.2, .7, .2, 1) both; }
+.rc-btn:hover, .rp .rc-btn:hover { color: var(--t1); border-color: var(--t3); }
+.rc-btn:active { transform: scale(.96); }
+.rc-btn:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.rc-btn-head { height: 30px; padding: 0 8px; }
+.rc-btn-rail { position: relative; z-index: 1; width: 44px; margin-top: 6px; padding: 7px 0 5px; flex-direction: column; gap: 4px; font-size: 10px; letter-spacing: 0; }
+.rp .rc-btn-body { display: none; height: 34px; padding: 0 10px; margin: 0 0 12px; font-size: 12.5px; }
+.rc-btn-body .rc-btn-text { font-family: var(--sans); font-size: 13px; color: var(--t1); }
+@keyframes rc-btn-in { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+
+/* The rail of a hidden run: one area opens the run; the receipt button sits on top of it. */
+.rl-rail-hit { position: absolute; inset: 0; z-index: 0; border: 0; border-radius: inherit; background: transparent; cursor: pointer; }
+.rl-rail-hit:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+.rl-rail > :not(.rl-rail-hit):not(.rc-btn) { position: relative; pointer-events: none; }
+
+/* The pop-up */
+.rc-dialog { width: min(820px, calc(100vw - 24px)); max-width: none; max-height: min(88vh, 900px); padding: 0; border: 1px solid var(--line-2); border-radius: 8px; background: var(--surface); color: var(--t1); box-shadow: 0 24px 60px rgba(0,0,0,.6); overflow: hidden; }
+.rc-dialog[open] { display: flex; flex-direction: column; animation: rc-in .2s cubic-bezier(.2, .7, .2, 1) both; }
+.rc-dialog::backdrop { background: rgba(0,0,0,.6); animation: rc-fade-in .2s ease both; }
+.rc-dialog.is-closing { animation: rc-out .14s ease-in both; }
+.rc-dialog.is-closing::backdrop { animation: rc-fade-out .14s ease-in both; }
+@keyframes rc-in { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes rc-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(6px) scale(.985); } }
+@keyframes rc-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rc-fade-out { from { opacity: 1; } to { opacity: 0; } }
+
+.rc-panel { display: flex; flex-direction: column; min-height: 0; flex: 1; }
+.rc-head { display: flex; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+.rc-title { flex: 1; min-width: 0; margin: 0; padding: 0; border: 0; letter-spacing: normal; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 17px; font-weight: 500; line-height: 1.3; }
+.rc-logo { width: 22px; height: 22px; margin-left: 4px; border-radius: 5px; background: #dcdcdc; object-fit: contain; }
+.rc-date { font-family: var(--mono); font-size: 13px; font-weight: 400; color: var(--t2); }
+.rc-x { width: 30px; height: 30px; flex: none; display: grid; place-items: center; border: 1px solid var(--line-2); border-radius: 6px; background: transparent; color: var(--t2); cursor: pointer; transition: color .15s, border-color .15s, transform .15s; }
+.rc-x:hover { color: var(--t1); border-color: var(--t3); }
+.rc-x:active { transform: scale(.94); }
+
+.rc-body { overflow: auto; padding: 18px 20px 16px; overscroll-behavior: contain; }
+.rc-receipt { max-width: 620px; margin: 0 auto; font-family: var(--mono); font-size: 12.5px; }
+.rc-cols { display: flex; padding-bottom: 6px; border-bottom: 1px solid var(--line-2); font-size: 10.5px; letter-spacing: .08em; color: var(--t3); }
+.rc-cols > :first-child { flex: 1; }
+.rc-t { width: 56px; flex: none; text-align: right; }
+.rc-c { width: 76px; flex: none; text-align: right; }
+.rc-row { display: flex; align-items: flex-end; padding: 2px 0; }
+.rc-stage { margin-top: 12px; }
+.rc-stage-row { padding: 3px 0; font-weight: 500; }
+.rc-stage-row h3 { flex: 1; margin: 0; padding: 0; border: 0; font: inherit; letter-spacing: normal; }
+.rc-step .rc-row { padding-left: 14px; }
+.rc-name { min-width: 0; }
+.rc-lead { flex: 1; min-width: 12px; margin: 0 4px 5px; border-bottom: 1px dotted rgba(255,255,255,.25); }
+.rc-model { display: flex; padding: 1px 0 0 28px; font-size: 11.5px; color: var(--t3); }
+.rc-mname { width: 92px; flex: none; }
+.rc-tok { flex: 1; min-width: 0; }
+.rc-models { margin-top: 16px; padding-top: 10px; border-top: 1px dashed rgba(255,255,255,.3); }
+.rc-total { display: flex; margin-top: 8px; padding: 10px 0 2px; border-top: 1px solid rgba(255,255,255,.3); font-size: 15px; font-weight: 500; }
+.rc-total > :first-child { flex: 1; }
+.rc-tt { width: 90px; text-align: right; }
+
+.rc-notes { display: flex; gap: 10px; margin-top: 18px; padding: 10px 12px; border-radius: 6px; background: var(--surface-2); font-family: var(--mono); font-size: 11px; line-height: 17px; color: var(--t3); }
+.rc-note-ic { margin-top: 2px; }
+.rc-notes ul { margin: 0; padding-left: 14px; display: flex; flex-direction: column; gap: 4px; }
+
+/* Phones: the run is a drawer; its button sits at the top of the drawer's body, and the receipt narrows. */
+@media (max-width: 899px) {
+  .rp .rc-btn-body { display: inline-flex; }
+  .rc-btn-head { display: none; }
+  .rc-dialog { max-height: 90vh; }
+  .rc-head { padding: 14px 14px; }
+  .rc-title { font-size: 15px; }
+  .rc-body { padding: 14px; }
+  .rc-t { width: 44px; }
+  .rc-c { width: 60px; }
+  .rc-model { flex-wrap: wrap; padding-left: 14px; }
+  .rc-mname { width: auto; margin-right: 8px; }
+  .rc-tok { flex-basis: 100%; order: 3; padding-left: 0; }
+  .rc-model .rc-c { margin-left: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rc-btn, .rc-dialog[open], .rc-dialog::backdrop, .rc-dialog.is-closing, .rc-dialog.is-closing::backdrop { animation: none !important; }
+}
