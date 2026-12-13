@@ -1,0 +1,4123 @@
+{
+  "runId": "hugging-face-mxlmzp5d",
+  "slug": "hugging-face",
+  "input": "Hugging Face",
+  "providerName": "Hugging Face",
+  "status": "done",
+  "startedAt": "2026-12-13T09:23:54.005Z",
+  "finishedAt": "2026-12-13T09:29:21.579Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:23:54.008Z",
+      "elapsedMs": 3,
+      "kind": "status",
+      "message": "Writing a guide for Hugging Face",
+      "data": {
+        "providerName": "Hugging Face",
+        "slug": "hugging-face",
+        "triage": {
+          "reason": "Hugging Face is a well-known real platform where users create accounts and sign in, so a third-party OAuth app could access their data with permission. I answered from existing knowledge without searching, since the name is plainly a product.",
+          "searches": [],
+          "site": null,
+          "website": "https://huggingface.co",
+          "docsUrl": "https://huggingface.co/docs/hub/oauth"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:23:54.008Z",
+      "elapsedMs": 3,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:23:54.446Z",
+      "elapsedMs": 441,
+      "kind": "logo",
+      "message": "Logo found early at https://huggingface.co/favicon.ico",
+      "data": {
+        "url": "/api/logos/hugging-face?v=mxlmzphq",
+        "sourceUrl": "https://huggingface.co/favicon.ico",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:23:55.437Z",
+      "elapsedMs": 1432,
+      "kind": "early_answer",
+      "message": "Composio has a shared Hugging Face app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Hugging Face rate limits are shared with other Composio customers. Use this guide when you want your own Hugging Face app. Developer docs: https://huggingface.co/docs/hub/oauth.",
+      "data": {
+        "providerName": "Hugging Face",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/hugging_face",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Hugging Face",
+          "url": "https://docs.composio.dev/toolkits/hugging_face",
+          "auth": [
+            "API_KEY",
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://huggingface.co/docs/hub/oauth"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:23:55.437Z",
+      "elapsedMs": 1432,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:23:55.438Z",
+      "elapsedMs": 1433,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:23:55.442Z",
+      "elapsedMs": 1437,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:23:55.454Z",
+      "elapsedMs": 1449,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:23:55.465Z",
+      "elapsedMs": 1460,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:23:55.478Z",
+      "elapsedMs": 1473,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:23:58.778Z",
+      "elapsedMs": 4773,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/oauth",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:23:58.780Z",
+      "elapsedMs": 4775,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/oauth (looking for \"review\")",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "reports"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:23:58.814Z",
+      "elapsedMs": 4809,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/oauth",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "review"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:23:58.899Z",
+      "elapsedMs": 4894,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/oauth",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:23:58.916Z",
+      "elapsedMs": 4911,
+      "kind": "search",
+      "message": "Searching: Hugging Face OAuth app verification review organization admin approve",
+      "agent": "review"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:23:59.243Z",
+      "elapsedMs": 5238,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/hugging_face (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/hugging_face",
+      "agent": "app"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:23:59.285Z",
+      "elapsedMs": 5280,
+      "kind": "search",
+      "message": "Searching: Hugging Face \"Sign in with Hugging Face\" OAuth app approval review how long",
+      "agent": "reports"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:23:59.454Z",
+      "elapsedMs": 5449,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://huggingface.co/.well-known/openid-configuration",
+      "url": "https://huggingface.co/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:23:59.470Z",
+      "elapsedMs": 5465,
+      "kind": "search",
+      "message": "Searching: Hugging Face pricing Pro Team Enterprise Hub per user per month",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:23:59.747Z",
+      "elapsedMs": 5742,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://huggingface.co/.well-known/openid-configuration",
+      "url": "https://huggingface.co/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:23:59.821Z",
+      "elapsedMs": 5816,
+      "kind": "search",
+      "message": "Searching: Hugging Face MCP server huggingface.co/mcp authentication token",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:24:01.534Z",
+      "elapsedMs": 7529,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/hugging_face (looking for \"backend.composio.dev\")",
+      "url": "https://docs.composio.dev/toolkits/hugging_face",
+      "agent": "app"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:24:01.952Z",
+      "elapsedMs": 7947,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/spaces-oauth (looking for \"scope\")",
+      "url": "https://huggingface.co/docs/hub/spaces-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:24:02.384Z",
+      "elapsedMs": 8379,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://huggingface.co/.well-known/openid-configuration",
+      "url": "https://huggingface.co/.well-known/openid-configuration",
+      "agent": "app"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:24:02.607Z",
+      "elapsedMs": 8602,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://huggingface.co/.well-known/openid-configuration",
+      "url": "https://huggingface.co/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:24:04.397Z",
+      "elapsedMs": 10392,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/hugging_face (looking for \"callback\")",
+      "url": "https://docs.composio.dev/toolkits/hugging_face",
+      "agent": "app"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:24:04.751Z",
+      "elapsedMs": 10746,
+      "kind": "search",
+      "message": "Searching: Composio Hugging Face toolkit OAuth redirect URI callback auth config",
+      "agent": "app"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:24:05.676Z",
+      "elapsedMs": 11671,
+      "kind": "search",
+      "message": "Searching https://discuss.huggingface.co for: OAuth app approval",
+      "url": "https://discuss.huggingface.co",
+      "agent": "reports"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:24:06.313Z",
+      "elapsedMs": 12308,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/enterprise-advanced-security (looking for \"OAuth\")",
+      "url": "https://huggingface.co/docs/hub/enterprise-advanced-security",
+      "agent": "review"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:24:06.774Z",
+      "elapsedMs": 12769,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/support",
+      "url": "https://huggingface.co/support",
+      "agent": "review"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:24:08.928Z",
+      "elapsedMs": 14924,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/enterprise (looking for \"$\")",
+      "url": "https://huggingface.co/docs/hub/enterprise",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:24:09.225Z",
+      "elapsedMs": 15220,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/oauth (looking for \"contact\")",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "reports"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:24:09.234Z",
+      "elapsedMs": 15229,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/hf-mcp-server",
+      "url": "https://huggingface.co/docs/hub/hf-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:24:09.667Z",
+      "elapsedMs": 15662,
+      "kind": "search",
+      "message": "Searching: Hugging Face OAuth app create settings applications no approval needed immediately works",
+      "agent": "reports"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:24:09.806Z",
+      "elapsedMs": 15801,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/hugging_face (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/hugging_face",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:24:11.112Z",
+      "elapsedMs": 17107,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/docs/auth-configuration/custom-auth-configs (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:24:11.524Z",
+      "elapsedMs": 17519,
+      "kind": "search",
+      "message": "Searching: Hugging Face OAuth app limits unverified apps review \"OAuth\" huggingface settings applications create",
+      "agent": "app"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:24:12.474Z",
+      "elapsedMs": 18469,
+      "kind": "status",
+      "message": "Found (review_rules): The docs describe creating an OAuth app in settings with no review or approval step mentioned.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "review"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:24:12.483Z",
+      "elapsedMs": 18478,
+      "kind": "status",
+      "message": "Found (review_rules): Org-owned OAuth apps need a Team or Enterprise plan; token-exchange apps need Hugging Face support to set up.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "review"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:24:12.493Z",
+      "elapsedMs": 18488,
+      "kind": "status",
+      "message": "Found (customer_admin): Users authorize the app themselves through a permissions modal; users pick which organizations to grant access to. No admin approval is described.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "review"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:24:12.503Z",
+      "elapsedMs": 18498,
+      "kind": "status",
+      "message": "Found (contacts): Docs tell developers to contact Hugging Face for extra scopes and list Forum and Discord links; support page has Sales contact and Service Status link.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "review"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:24:12.507Z",
+      "elapsedMs": 18502,
+      "kind": "status",
+      "message": "Found (contacts): Enterprise support page offers priority support via Sales, and links a service status page.",
+      "url": "https://huggingface.co/support",
+      "agent": "review"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:24:12.677Z",
+      "elapsedMs": 18672,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/pro (looking for \"$\")",
+      "url": "https://huggingface.co/docs/hub/pro",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:24:13.015Z",
+      "elapsedMs": 19010,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/security-tokens (looking for \"fine-grained\")",
+      "url": "https://huggingface.co/docs/hub/security-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:24:14.459Z",
+      "elapsedMs": 20454,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:24:14.459Z",
+      "elapsedMs": 20454,
+      "kind": "status",
+      "message": "Closed review_time_official as not applicable",
+      "agent": "review"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:24:14.459Z",
+      "elapsedMs": 20454,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:24:15.928Z",
+      "elapsedMs": 21923,
+      "kind": "search",
+      "message": "Searching: Hugging Face contact support email api-enterprise forum discuss.huggingface.co",
+      "agent": "review"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:24:17.498Z",
+      "elapsedMs": 23493,
+      "kind": "status",
+      "message": "Found (review_time_reports): Official docs describe no review step for ordinary OAuth apps; the only provider-involved case is org-bound token-exchange apps, set up by contacting support (n",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "reports"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:24:18.142Z",
+      "elapsedMs": 24137,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:24:21.870Z",
+      "elapsedMs": 27865,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 26405,
+        "searches": 3,
+        "pages": 1,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:24:23.652Z",
+      "elapsedMs": 29647,
+      "kind": "status",
+      "message": "Closed contacts as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:24:25.204Z",
+      "elapsedMs": 31199,
+      "kind": "status",
+      "message": "Found (cost): Organization-owned OAuth apps need a Team or Enterprise plan; personal OAuth apps are created in user settings.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:24:25.213Z",
+      "elapsedMs": 31208,
+      "kind": "status",
+      "message": "Found (cost): Token Exchange for organizations needs the Enterprise plan.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:24:25.240Z",
+      "elapsedMs": 31235,
+      "kind": "status",
+      "message": "Found (alternate_methods): Device code flow lets a CLI app authorize with only a client ID, no redirect URI.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:24:25.252Z",
+      "elapsedMs": 31247,
+      "kind": "status",
+      "message": "Found (alternate_methods): Token Exchange lets an enterprise org issue tokens for members without consent, but needs HF support to set up the app.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:24:25.280Z",
+      "elapsedMs": 31275,
+      "kind": "status",
+      "message": "Found (alternate_methods): A link with query parameters can prefill the new token form; the user must click Create token.",
+      "url": "https://huggingface.co/docs/hub/security-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:24:25.285Z",
+      "elapsedMs": 31280,
+      "kind": "status",
+      "message": "Found (alternate_methods): Hugging Face hosts an official MCP server at huggingface.co/mcp, configured from the MCP settings page.",
+      "url": "https://huggingface.co/docs/hub/agents-mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:24:26.849Z",
+      "elapsedMs": 32844,
+      "kind": "status",
+      "message": "Found (create_app): Org-owned OAuth apps are created in org settings and need a Team or Enterprise plan; personal apps do not.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:24:26.860Z",
+      "elapsedMs": 32855,
+      "kind": "status",
+      "message": "Found (create_app): Apps can be created without a client secret (public apps, PKCE).",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:24:26.874Z",
+      "elapsedMs": 32869,
+      "kind": "status",
+      "message": "Found (create_app): Redirect URIs must exactly match a registered one, except loopback http URIs, where any port is accepted.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:24:26.902Z",
+      "elapsedMs": 32897,
+      "kind": "status",
+      "message": "Found (scopes): Additional scopes are available on request.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:24:26.921Z",
+      "elapsedMs": 32916,
+      "kind": "status",
+      "message": "Found (scopes): Org resources are not accessed by default; the user picks orgs at authorization, or the app adds orgIds.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:24:26.928Z",
+      "elapsedMs": 32923,
+      "kind": "status",
+      "message": "Found (composio_redirect): Some Composio toolkit defaults still use the v1 callback URL, which stays supported.",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:24:26.949Z",
+      "elapsedMs": 32944,
+      "kind": "status",
+      "message": "Found (alternate_methods): Spaces can get an OAuth app by setting hf_oauth: true in README metadata.",
+      "url": "https://huggingface.co/docs/hub/spaces-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:24:28.139Z",
+      "elapsedMs": 34134,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 32685,
+        "searches": 2,
+        "pages": 3,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:24:30.504Z",
+      "elapsedMs": 36499,
+      "kind": "status",
+      "message": "Found (alternate_methods): Composio's toolkit page lists API key and OAuth2 auth for Hugging Face, so a token route is supported by Composio.",
+      "url": "https://docs.composio.dev/toolkits/hugging_face",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:24:33.113Z",
+      "elapsedMs": 39108,
+      "kind": "status",
+      "message": "Found (create_app): Any user can create an OAuth app in their settings; the docs mention no approval step.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:24:33.123Z",
+      "elapsedMs": 39118,
+      "kind": "status",
+      "message": "Found (scopes): The docs list supported scopes such as read-repos and gated-repos, with no sensitive tier.",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:24:33.127Z",
+      "elapsedMs": 39122,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's callback URL for custom OAuth apps, from its general docs and not the Hugging Face page.",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:24:33.225Z",
+      "elapsedMs": 39220,
+      "kind": "status",
+      "message": "Found (alternate_methods): Composio lists API key and OAuth2 auth for Hugging Face.",
+      "url": "https://docs.composio.dev/toolkits/hugging_face",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:24:33.593Z",
+      "elapsedMs": 39589,
+      "kind": "status",
+      "message": "Found (cost): Team plan pricing is listed as $20/user/Mo; Enterprise custom.",
+      "url": "https://huggingface.co/docs/hub/enterprise",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:24:36.799Z",
+      "elapsedMs": 42794,
+      "kind": "status",
+      "message": "Found (alternate_methods): The openid-configuration lists a registration_endpoint.",
+      "url": "https://huggingface.co/.well-known/openid-configuration",
+      "agent": "app"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:24:36.975Z",
+      "elapsedMs": 42970,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:24:36.976Z",
+      "elapsedMs": 42971,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:24:41.326Z",
+      "elapsedMs": 47321,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 45848,
+        "searches": 2,
+        "pages": 6,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:24:41.647Z",
+      "elapsedMs": 47642,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:24:41.647Z",
+      "elapsedMs": 47642,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:24:43.215Z",
+      "elapsedMs": 49210,
+      "kind": "search",
+      "message": "Searching: Hugging Face OAuth app \"Sign in with Hugging Face\" third-party app approval limit users",
+      "agent": "app"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:24:43.635Z",
+      "elapsedMs": 49630,
+      "kind": "search",
+      "message": "Searching: composio hugging_face toolkit OAuth2 auth config redirect uri huggingface.co/settings/applications",
+      "agent": "app"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:24:52.481Z",
+      "elapsedMs": 58476,
+      "kind": "status",
+      "message": "Closed own_account as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:24:52.482Z",
+      "elapsedMs": 58477,
+      "kind": "status",
+      "message": "Closed user_limits as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:24:52.482Z",
+      "elapsedMs": 58477,
+      "kind": "status",
+      "message": "Closed composio_redirect as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:24:57.791Z",
+      "elapsedMs": 63786,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 62349,
+        "searches": 4,
+        "pages": 4,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:24:57.795Z",
+      "elapsedMs": 63790,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:25:00.709Z",
+      "elapsedMs": 66704,
+      "kind": "read",
+      "message": "Reading: https://huggingface.co/docs/hub/oauth",
+      "url": "https://huggingface.co/docs/hub/oauth",
+      "agent": "writer"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:25:33.865Z",
+      "elapsedMs": 99860,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:25:33.865Z",
+      "elapsedMs": 99860,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:25:33.866Z",
+      "elapsedMs": 99861,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:25:33.866Z",
+      "elapsedMs": 99861,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:25:33.867Z",
+      "elapsedMs": 99862,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:25:33.867Z",
+      "elapsedMs": 99862,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:25:33.867Z",
+      "elapsedMs": 99862,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:25:33.868Z",
+      "elapsedMs": 99863,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:25:35.024Z",
+      "elapsedMs": 101019,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the OAuth app yourself in your Hugging Face settings, and the docs describe no review or approval before users can authorize it.[[1]][[2]]",
+          "surprises": "Apps owned by an organization need a Team or Enterprise plan, and scopes beyond the published list must be requested from Hugging Face.[[3]][[4]]",
+          "decideFirst": "Decide whether the app belongs to your personal account or to an organization, because only organization-owned apps need a paid plan.[[3]]",
+          "claims": [
+            {
+              "text": "The docs say you can create your OAuth application in your settings.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            },
+            {
+              "text": "No review or approval step is described for ordinary OAuth apps (inferred from the docs describing only self-service creation).",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null
+            },
+            {
+              "text": "Organization-owned OAuth apps are part of the Team and Enterprise plans.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "Hugging Face asks developers to contact it for extra scopes.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:25:35.025Z",
+      "elapsedMs": 101020,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:25:36.265Z",
+      "elapsedMs": 102260,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:25:36.266Z",
+      "elapsedMs": 102261,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:25:41.359Z",
+      "elapsedMs": 107354,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:25:41.359Z",
+      "elapsedMs": 107354,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:25:43.096Z",
+      "elapsedMs": 109091,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:25:43.096Z",
+      "elapsedMs": 109091,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:25:45.517Z",
+      "elapsedMs": 111512,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:25:45.517Z",
+      "elapsedMs": 111512,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:25:45.720Z",
+      "elapsedMs": 111715,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:25:45.720Z",
+      "elapsedMs": 111715,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:25:46.429Z",
+      "elapsedMs": 112424,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:25:46.430Z",
+      "elapsedMs": 112425,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:25:47.192Z",
+      "elapsedMs": 113187,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:25:47.193Z",
+      "elapsedMs": 113188,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:25:48.959Z",
+      "elapsedMs": 114954,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:25:48.960Z",
+      "elapsedMs": 114955,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:26:16.128Z",
+      "elapsedMs": 142123,
+      "kind": "draft",
+      "message": "The writer started its answer again",
+      "data": {
+        "phase": "restart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:26:16.129Z",
+      "elapsedMs": 142124,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:26:16.327Z",
+      "elapsedMs": 142322,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:26:16.328Z",
+      "elapsedMs": 142323,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:26:16.777Z",
+      "elapsedMs": 142772,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:26:16.777Z",
+      "elapsedMs": 142772,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:26:17.001Z",
+      "elapsedMs": 142996,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:26:17.003Z",
+      "elapsedMs": 142998,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:26:18.879Z",
+      "elapsedMs": 144874,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the OAuth app yourself in your Hugging Face settings, and no review or approval before users can authorize it is described in the docs.[[1]][[2]]",
+          "surprises": "Apps owned by an organization need a Team or Enterprise plan, and scopes beyond the published list must be requested from Hugging Face.[[3]][[4]]",
+          "decideFirst": "Decide whether the app belongs to your personal account or to an organization, because only organization-owned apps need a paid plan.[[3]]",
+          "claims": [
+            {
+              "text": "The docs say you can create your OAuth application in your settings.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            },
+            {
+              "text": "No review or approval step is described for ordinary OAuth apps (inferred from the docs describing only self-service creation).",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null
+            },
+            {
+              "text": "Organization-owned OAuth apps are part of the Team and Enterprise plans.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "Hugging Face asks developers to contact it for extra scopes.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:26:18.879Z",
+      "elapsedMs": 144874,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:26:19.826Z",
+      "elapsedMs": 145821,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:26:19.827Z",
+      "elapsedMs": 145822,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:26:25.098Z",
+      "elapsedMs": 151093,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:26:25.099Z",
+      "elapsedMs": 151094,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:26:26.707Z",
+      "elapsedMs": 152702,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:26:26.708Z",
+      "elapsedMs": 152703,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:26:28.728Z",
+      "elapsedMs": 154723,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:26:28.728Z",
+      "elapsedMs": 154723,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:26:29.297Z",
+      "elapsedMs": 155292,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:26:29.297Z",
+      "elapsedMs": 155292,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:26:30.028Z",
+      "elapsedMs": 156023,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:26:30.029Z",
+      "elapsedMs": 156024,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:26:30.761Z",
+      "elapsedMs": 156756,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:26:30.762Z",
+      "elapsedMs": 156757,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:26:32.097Z",
+      "elapsedMs": 158092,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:26:32.097Z",
+      "elapsedMs": 158092,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:26:33.865Z",
+      "elapsedMs": 159860,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:26:33.865Z",
+      "elapsedMs": 159860,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:26:36.031Z",
+      "elapsedMs": 162026,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:26:36.031Z",
+      "elapsedMs": 162026,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:26:42.670Z",
+      "elapsedMs": 168665,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Client ID Metadata Document (CIMD)",
+            "description": "Hugging Face supports Client ID Metadata Documents, which let you create an OAuth app for your website automatically.[[1]] Your site serves a JSON file at /.well-known/oauth-cimd and you use that URL as the client ID with PKCE.[[1]] Composio supports only OAuth2 and API key for Hugging Face, so this route is not supported there.[[2]]",
+            "where": "https://huggingface.co/docs/hub/oauth",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Hugging Face supports CIMD, which lets you create an OAuth app for your website in an automated manner.",
+                "sourceUrl": "https://huggingface.co/docs/hub/oauth",
+                "quote": "Hugging Face supports CIMD aka Client ID Metadata Documents , which allows you to create an oauth app for your website in an automated manner:",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio lists API key and OAuth2 auth for Hugging Face.",
+                "sourceUrl": null,
+                "quote": "F20",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Dynamic registration endpoint",
+            "description": "The OpenID configuration lists a registration endpoint at /oauth/register.[[1]] Whether it accepts open registration was not tested.",
+            "where": "https://huggingface.co/oauth/register",
+            "extras": [],
+            "claims": [
+              {
+                "text": "The openid-configuration lists a registration_endpoint.",
+                "sourceUrl": null,
+                "quote": "F25",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Device code flow with a public app",
+            "description": "Public apps authenticate with only a client ID, for example in device code flow.[[1]] This suits CLIs. It is still an OAuth app created in settings.",
+            "where": "https://huggingface.co/oauth/device",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Public apps authenticate using only the client ID, for example in device code or PKCE flows.",
+                "sourceUrl": null,
+                "quote": "F9",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Organization token exchange",
+            "description": "Token Exchange lets an Enterprise organization issue tokens for its members without interactive consent.[[1]] Hugging Face support must set up the eligible OAuth app.[[2]]",
+            "where": "https://huggingface.co/docs/hub/oauth",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Token Exchange for Organizations is part of the Enterprise plan.",
+                "sourceUrl": null,
+                "quote": "F8",
+                "endpointUrl": null
+              },
+              {
+                "text": "You contact Hugging Face support to set up an eligible OAuth app.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "User access tokens",
+            "description": "A user can create an access token in their settings, and a link can prefill the token form.[[1]] Composio lists API key auth for Hugging Face.[[2]]",
+            "where": "https://huggingface.co/docs/hub/security-tokens",
+            "extras": [],
+            "claims": [
+              {
+                "text": "A link can prefill the new token form; the user must click Create token.",
+                "sourceUrl": null,
+                "quote": "F11",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio lists API key and OAuth2 auth for Hugging Face.",
+                "sourceUrl": null,
+                "quote": "F20",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Hugging Face MCP server",
+            "description": "Hugging Face hosts an official MCP server at huggingface.co/mcp.[[1]] Composio support for it was not found.",
+            "where": "https://huggingface.co/mcp",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Hugging Face hosts an MCP server.",
+                "sourceUrl": null,
+                "quote": "F12",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:26:42.671Z",
+      "elapsedMs": 168666,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:26:44.284Z",
+      "elapsedMs": 170279,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Hugging Face account",
+            "A Team or Enterprise organization, only if the app should be owned by an organization[[1]]"
+          ],
+          "claims": [
+            {
+              "text": "Organization-owned OAuth apps are part of the Team and Enterprise plans.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:26:44.284Z",
+      "elapsedMs": 170279,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:26:44.284Z",
+      "elapsedMs": 170279,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:26:44.285Z",
+      "elapsedMs": 170280,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:27:11.569Z",
+      "elapsedMs": 197564,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "An error that the redirect URI does not match when you authorize.",
+            "why": "The redirect_uri sent in an authorization request must exactly match one of the redirect URIs registered on your app.[[1]]",
+            "fix": "Copy the redirect URI from your Composio auth config and register it on the app exactly, then save.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The redirect_uri must exactly match a registered redirect URI.",
+                "sourceUrl": null,
+                "quote": "F15",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "You cannot create the app under an organization.",
+            "why": "Organization-owned apps are part of the Team and Enterprise plans.[[1]]",
+            "fix": "Upgrade the organization to Team or Enterprise, or create the app under your personal account.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Organization-owned OAuth apps are part of the Team and Enterprise plans.",
+                "sourceUrl": null,
+                "quote": "F13",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A scope you need is not in the supported list.",
+            "why": "Hugging Face asks you to contact it for extra scopes.[[1]]",
+            "fix": "Contact Hugging Face through its support channels and ask for the scope.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Please contact us if you need any extra scopes.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:27:11.569Z",
+      "elapsedMs": 197564,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:27:11.573Z",
+      "elapsedMs": 197568,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:27:11.574Z",
+      "elapsedMs": 197569,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:27:11.575Z",
+      "elapsedMs": 197570,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Whether a new OAuth app works for your own account with no activation delay.",
+            "whoToAsk": "Hugging Face support",
+            "whereToLook": "Hugging Face forum or the OAuth docs page"
+          },
+          {
+            "question": "Whether any cap on users applies to OAuth apps.",
+            "whoToAsk": "Hugging Face support",
+            "whereToLook": "https://huggingface.co/docs/hub/oauth and the Hugging Face forum"
+          },
+          {
+            "question": "The exact button names on the OAuth app creation form.",
+            "whoToAsk": "Hugging Face support",
+            "whereToLook": "https://huggingface.co/settings/applications"
+          },
+          {
+            "question": "The redirect URI Composio uses for Hugging Face.",
+            "whoToAsk": "Composio support",
+            "whereToLook": "The redirect URI shown in your Composio auth config"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:27:11.576Z",
+      "elapsedMs": 197571,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:27:11.577Z",
+      "elapsedMs": 197572,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:27:11.577Z",
+      "elapsedMs": 197572,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:27:11.578Z",
+      "elapsedMs": 197573,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to your Hugging Face account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Hugging Face account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:27:11.579Z",
+      "elapsedMs": 197574,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to your Hugging Face account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Hugging Face account",
+        "value": {
+          "title": "Sign in to your Hugging Face account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [huggingface.co](https://huggingface.co) and sign in, or sign up, with the account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you are signed in to Hugging Face.",
+          "role": "account",
+          "url": "https://huggingface.co",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the account that will own the OAuth app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 to 5 minutes",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:27:11.580Z",
+      "elapsedMs": 197575,
+      "kind": "draft",
+      "message": "Writing step 2: Create the OAuth app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:27:11.695Z",
+      "elapsedMs": 197690,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the OAuth app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth app",
+        "value": {
+          "title": "Create the OAuth app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [your Hugging Face application settings](https://huggingface.co/settings/applications).[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Start a new OAuth application and enter the app name your users will see.",
+              "paste": null
+            },
+            {
+              "text": "Decide whether to create the app with a client secret; an app without one is a public app.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the new app shows a client ID.",
+          "role": "create_app",
+          "url": "https://huggingface.co/settings/applications",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the OAuth app in your account settings."
+            },
+            {
+              "text": "Decide whether the app has a secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/oauth-create-application.png",
+              "caption": "The Hugging Face OAuth application creation form.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You create your application in your settings.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            },
+            {
+              "text": "When creating a new OAuth app, you can choose to create it without a secret.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:27:11.696Z",
+      "elapsedMs": 197691,
+      "kind": "draft",
+      "message": "Writing step 3: Add the redirect URI and scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URI and scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:27:11.703Z",
+      "elapsedMs": 197698,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the redirect URI and scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URI and scopes",
+        "value": {
+          "title": "Add the redirect URI and scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Copy the redirect URI shown in your Composio auth config.",
+              "paste": null
+            },
+            {
+              "text": "Add it as a redirect URI on the Hugging Face app, exactly as copied.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Select only the scopes your agent needs, for example `openid` and `read-repos`.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Save the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the redirect URI and scopes are saved on the app.",
+          "role": null,
+          "url": "https://huggingface.co/settings/applications",
+          "commonMistake": "A redirect URI that differs from the registered one, even slightly, is rejected.[[1]]",
+          "actions": [
+            {
+              "text": "Register the Composio redirect URI and choose the scopes."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The redirect_uri must exactly match a registered redirect URI.",
+              "sourceUrl": null,
+              "quote": "F15",
+              "endpointUrl": null
+            },
+            {
+              "text": "Supported scopes include read-repos and gated-repos.",
+              "sourceUrl": null,
+              "quote": "F22",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:27:11.704Z",
+      "elapsedMs": 197699,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:27:11.706Z",
+      "elapsedMs": 197701,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, create an auth config for Hugging Face with your own credentials.",
+              "paste": null
+            },
+            {
+              "text": "Paste the client ID and client secret from your Hugging Face app into the matching fields.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the one on your Hugging Face app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is saved in Composio.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config with your client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:27:11.706Z",
+      "elapsedMs": 197701,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:27:11.708Z",
+      "elapsedMs": 197703,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click Connect for the Hugging Face auth config.",
+              "paste": null
+            },
+            {
+              "text": "Sign in to Hugging Face if asked, then authorize the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "Composio shows the Hugging Face connected account as active.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect and authorize with your own account."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:27:11.708Z",
+      "elapsedMs": 197703,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:27:15.159Z",
+      "elapsedMs": 201154,
+      "kind": "verify",
+      "message": "Checking 44 quotes against the pages"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:27:15.662Z",
+      "elapsedMs": 201657,
+      "kind": "verify",
+      "message": "Quote check: 44 of 44 found",
+      "data": {
+        "found": 44,
+        "total": 44,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:27:15.665Z",
+      "elapsedMs": 201660,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to your Hugging Face account\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:27:15.666Z",
+      "elapsedMs": 201661,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 39 claims follow from their quotes (7 behind the difficulty facts and time estimates, 32 others)"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:27:27.016Z",
+      "elapsedMs": 213011,
+      "kind": "verify",
+      "message": "Second check: 36 supported, 4 partly supported, 4 not supported",
+      "data": {
+        "supported": 36,
+        "partlySupported": 4,
+        "notSupported": 4
+      }
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:27:56.815Z",
+      "elapsedMs": 242810,
+      "kind": "verify",
+      "message": "Repaired 8 claims: 0 got a better quote, 4 were split, 4 were marked unverified or unknown",
+      "data": {
+        "corrected": 8
+      }
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:28:08.872Z",
+      "elapsedMs": 254867,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 3 kept as probable"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:28:17.018Z",
+      "elapsedMs": 263013,
+      "kind": "verify",
+      "message": "Text check: 34 statements checked against the claims their numbers point to; 5 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:28:26.907Z",
+      "elapsedMs": 272902,
+      "kind": "verify",
+      "message": "Proof search: of 5 unproven statements, 0 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:28:27.334Z",
+      "elapsedMs": 273329,
+      "kind": "status",
+      "message": "Logo saved from https://huggingface.co/favicon.ico"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:28:27.335Z",
+      "elapsedMs": 273330,
+      "kind": "logo",
+      "message": "Logo saved from https://huggingface.co/favicon.ico",
+      "data": {
+        "url": "/api/logos/hugging-face?v=mxln5k1z",
+        "sourceUrl": "https://huggingface.co/favicon.ico",
+        "early": false
+      }
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:28:27.336Z",
+      "elapsedMs": 273331,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a password field.",
+      "url": "https://huggingface.co/settings/applications"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:28:27.338Z",
+      "elapsedMs": 273333,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:28:35.809Z",
+      "elapsedMs": 281804,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/hugging-face-mxlmzp5d"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:28:35.809Z",
+      "elapsedMs": 281804,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:28:35.589Z",
+          "at": "2026-12-13T09:28:35.808Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://huggingface.co/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:28:42.556Z",
+      "elapsedMs": 288551,
+      "kind": "walkthrough",
+      "message": "Sign-up: opened https://huggingface.co",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:28:38.143Z",
+          "at": "2026-12-13T09:28:42.555Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://huggingface.co",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Navigated to https://huggingface.co/\nCode's verdict on this page: opened.",
+          "screenshot": "s2.jpg",
+          "verdict": "opened",
+          "step": 1
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:28:43.674Z",
+      "elapsedMs": 289669,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:28:43.549Z",
+          "at": "2026-12-13T09:28:43.674Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://huggingface.co/"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:28:46.264Z",
+      "elapsedMs": 292259,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:28:45.183Z",
+          "at": "2026-12-13T09:28:46.262Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                1224,
+                33
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 1224,
+            "y": 33
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:28:47.293Z",
+      "elapsedMs": 293288,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:28:47.286Z",
+          "at": "2026-12-13T09:28:47.292Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "Nothing interactive."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:28:48.389Z",
+      "elapsedMs": 294384,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:28:48.340Z",
+          "at": "2026-12-13T09:28:48.389Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://huggingface.co/join"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:28:49.921Z",
+      "elapsedMs": 295916,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:28:49.919Z",
+          "at": "2026-12-13T09:28:49.921Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:28:50.491Z",
+      "elapsedMs": 296486,
+      "kind": "walkthrough",
+      "message": "Client ID Metadata Document (CIMD): you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Client ID Metadata Document (CIMD)",
+        "url": "/api/walkthrough-live/hugging-face-mxlmzp5d"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:28:50.491Z",
+      "elapsedMs": 296486,
+      "kind": "walkthrough",
+      "message": "Client ID Metadata Document (CIMD): fetched https://huggingface.co/.well-known/openid-configuration",
+      "data": {
+        "type": "call",
+        "player": "Client ID Metadata Document (CIMD)",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:28:50.252Z",
+          "at": "2026-12-13T09:28:50.491Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://huggingface.co/.well-known/openid-configuration",
+            "method": 2
+          },
+          "output": "Method \"Client ID Metadata Document (CIMD)\" starts now.\nAsked for: https://huggingface.co/.well-known/openid-configuration\nEnded at: https://huggingface.co/.well-known/openid-configuration\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://huggingface.co\",\"registration_endpoint\":\"https://huggingface.co/oauth/register\",\"token_endpoint\":\"https://huggingface.co/oauth/token\",\"authorization_endpoint\":\"https://huggingface.co/oauth/authorize\",\"userinfo_endpoint\":\"https://huggingface.co/oauth/userinfo\",\"device_authorization_endpoint\":\"https://huggingface.co/oauth/device\",\"jwks_uri\":\"https://huggingface.co/oauth/jwks\",\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"id_token_signing_alg_values_supported\":[\"RS256\"],\"subject_types_supported\":[\"public\"],\"code_challenge_methods_supported\":[\"S256\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\"],\"client_id_metadata_document_supported\":true,\"grant_types_supported\":[\"urn:ietf:params:oauth:grant-type:token-exchange\",\"urn:ietf:params:oauth:grant-type:device_code\",\"authorization_code\",\"refresh_token\"]}",
+          "method": "Client ID Metadata Document (CIMD)"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:28:52.190Z",
+      "elapsedMs": 298186,
+      "kind": "walkthrough",
+      "message": "Client ID Metadata Document (CIMD): said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Client ID Metadata Document (CIMD)",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:28:52.188Z",
+          "at": "2026-12-13T09:28:52.190Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Client ID Metadata Document (CIMD)"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:28:53.361Z",
+      "elapsedMs": 299356,
+      "kind": "walkthrough",
+      "message": "3: asked our code to register an app at https://huggingface.co/oauth/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:28:53.356Z",
+          "at": "2026-12-13T09:28:53.361Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://huggingface.co/oauth/register",
+            "method": 3
+          },
+          "output": "Method \"Dynamic registration endpoint\" starts now.\nResult: allowed. HTTP status 201. The provider returned a client ID (hidden).",
+          "method": "Dynamic registration endpoint"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:28:54.683Z",
+      "elapsedMs": 300678,
+      "kind": "walkthrough",
+      "message": "Dynamic registration endpoint: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Dynamic registration endpoint",
+        "url": "/api/walkthrough-live/hugging-face-mxlmzp5d"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:28:54.684Z",
+      "elapsedMs": 300679,
+      "kind": "walkthrough",
+      "message": "Dynamic registration endpoint: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Dynamic registration endpoint",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T09:28:54.679Z",
+          "at": "2026-12-13T09:28:54.683Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Dynamic registration endpoint"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:28:56.630Z",
+      "elapsedMs": 302625,
+      "kind": "walkthrough",
+      "message": "Device code flow with a public app: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Device code flow with a public app",
+        "url": "/api/walkthrough-live/hugging-face-mxlmzp5d"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:28:56.630Z",
+      "elapsedMs": 302625,
+      "kind": "walkthrough",
+      "message": "Device code flow with a public app: fetched https://huggingface.co/oauth/device",
+      "data": {
+        "type": "call",
+        "player": "Device code flow with a public app",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T09:28:54.980Z",
+          "at": "2026-12-13T09:28:56.627Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://huggingface.co/oauth/device",
+            "method": 4
+          },
+          "output": "Method \"Device code flow with a public app\" starts now.\nAsked for: https://huggingface.co/oauth/device\nEnded at: https://huggingface.co/login?next=%2Foauth%2Fdevice\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n<!doctype html>\n<html lang=\"en\" class=\"\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=no\" />\n\n\t\t<meta name=\"description\" content=\"We’re on a journey to advance and democratize artificial intelligence through open source and open science.\" />\n\n\t\t<meta property=\"fb:app_id\" content=\"1321688464574422\" />\n\n\t\t<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\n\t\t<meta name=\"twitter:site\" content=\"@huggingface\" />\n\n\t\t<meta name=\"twitter:image\" content=\"https://huggingface.co/front/thumbnails/v2-2.png\" />\n\n\t\t<meta property=\"og:title\" content=\"Hugging Face – The AI community building the future.\" />\n\n\t\t<meta property=\"og:description\" content=\"We’re on a journey to advance and democratize artificial intelligence through open source and open science.\" />\n\n\t\t<meta property=\"og:type\" content=\"website\" />\n\n\t\t<meta property=\"og:url\" content=\"https://huggingface.co/login\" />\n\n\t\t<meta property=\"og:image\" content=\"https://huggingface.co/front/thumbnails/v2-2.png\" />\n\n\t\t<link\n\t\t\trel=\"preload\"\n\t\t\thref=\"/front/assets/fonts/[hidden].woff2\"\n\t\t\tas=\"font\"\n\t\t\ttype=\"font/woff2\"\n\t\t\tcrossorigin\n\t\t/>\n\n\t\t<link\n\t\t\trel=\"preload\"\n\t\t\thref=\"/front/assets/fonts/[hidden].woff2\"\n\t\t\tas=\"font\"\n\t\t\ttype=\"font/woff2\"\n\t\t\tcrossorigin\n\t\t/>\n\n\t\t<link\n\t\t\trel=\"preload\"\n\t\t\thref=\"/front/assets/fonts/[hidden].woff2\"\n\t\t\tas=\"font\"\n\t\t\ttype=\"font/woff2\"\n\t\t\tcrossorigin\n\t\t/>\n\n\t\t<link rel=\"stylesheet\" href=\"/front/build/kube-75ef341/style.css\" />\n\n\t\t<link\n\t\t\trel=\"preload\"\n\t\t\thref=\"/front/build/kube-75ef341/katex.css\"\n\t\t\tas=\"style\"\n\t\t\tonload=\"\n\t\t\t\tthis.onload = null;\n\t\t\t\tthis.rel = 'stylesheet';\n\t\t\t\"\n\t\t/>\n\n\t\t<noscript>\n\t\t\t<link rel=\"stylesheet\" href=\"/front/build/kube-75ef341/katex.css\" />\n\t\t</noscript>\n\n\t\t<script>\n\twindow.pendingEvents = { controller: new AbortController() };\n\tdocument.addEventListener(\n\t\t\"click\",\n\t\tfunction (event) {\n\t\t\tconst target = event.target;\n\t\t\tif (!event.isTrusted || !(target instanceof Element) || !target.closest(\".SVELTE_HYDRATER\")) {\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tconst button = target.closest(\"button\");\n\t\t\tif (\n\t\t\t\ttarget.closest(\"a[href], label, summary, input, select, textarea, [contenteditable]\")\n\t\t\t\t|| (button && button.form && button.type === \"submit\")\n\t\t\t) {\n\t\t\t\treturn;\n\t\t\t}\n\t\t\twindow.pendingEvents.click = { target, event };\n\t\t},\n\t\t{ capture: true, signal: window.pendingEvents.controller.signal },\n\t);\n\tdocument.addEventListener(\n\t\t\"keydown\",\n\t\tfunction (event) {\n\t\t\tconst target = event.target;\n\t\t\tif (\n\t\t\t\tevent.isTrusted\n\t\t\t\t&& !event.repeat\n\t\t\t\t&& (event.metaKey || event.ctrlKey || event.altKey)\n\t\t\t\t&& target instanceof Element\n\t\t\t) {\n\t\t\t\twindow.pendingEvents.keydown = { target, event };\n\t\t\t}\n\t\t},\n\t\t{ capture: true, signal: window.pendingEvents.controller.signal },\n\t);\n</script>\n<script>const guestTheme = document.cookie.match(/theme=(\\w+)/)?.[1]; document.documentElement.classList.toggle('dark', guestTheme === 'dark' || ( (!\nCode's verdict on this page: failed.",
+          "screenshot": "s12.jpg",
+          "verdict": "failed",
+          "method": "Device code flow with a public app"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:28:57.814Z",
+      "elapsedMs": 303809,
+      "kind": "walkthrough",
+      "message": "Device code flow with a public app: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Device code flow with a public app",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T09:28:57.809Z",
+          "at": "2026-12-13T09:28:57.813Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 4
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Device code flow with a public app"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:29:07.758Z",
+      "elapsedMs": 313753,
+      "kind": "walkthrough",
+      "message": "Organization token exchange: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Organization token exchange",
+        "url": "/api/walkthrough-live/hugging-face-mxlmzp5d"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:29:07.758Z",
+      "elapsedMs": 313753,
+      "kind": "walkthrough",
+      "message": "Organization token exchange: read https://huggingface.co/docs/hub/oauth, looking for \"Token Exchange\"",
+      "data": {
+        "type": "call",
+        "player": "Organization token exchange",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T09:28:58.239Z",
+          "at": "2026-12-13T09:29:07.755Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://huggingface.co/docs/hub/oauth",
+            "find": "Token Exchange",
+            "method": 5
+          },
+          "output": "Method \"Organization token exchange\" starts now.\nAsked for: https://huggingface.co/docs/hub/oauth\nEnded at: https://huggingface.co/docs/hub/oauth\nHTTP status: 200\nTitle: Sign in with Hugging Face · Hugging Face\n app, and changes to the apps are recorded in the organization’s audit logs .\n\n[Image: no description | https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/oauth-org-applications.png]\n\n[Image: no description | https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/oauth-org-applications-dark.png]\n\nThe same page also lists the organization’s Token Exchange app , if one has been set up.\nYou can also transfer an existing OAuth app that you own to an organization you’re an admin of, from the Transfer to an organization section of the app’s settings page. The organization must be on a Team or Enterprise plan. After the transfer, the app is managed by all admins of the organization. Its client ID, client secret, and existing authorizations\n---\n is renamed, mappings that use its old name will stop matching.\n\n- Resource groups are not included. For organizations on a paid plan, the user’s resource groups and roles are listed in orgs[].resourceGroups .\n\nBranding\nYou are free to use your own design for the button. Below are some SVG images helpfully provided.\nCheck out our badges with explanations for integrating them in markdown or HTML.\n\nToken Exchange for Organizations (RFC 8693)\nThis feature is part of the Enterprise plan.\n\nToken Exchange allows organizations to programmatically issue access tokens for their members without requiring interactive user consent. This is particularly useful for building internal tools, automation pipelines, and enterprise integrations that need to access Hugging Face resources on behalf of organizat\n---\n included. For organizations on a paid plan, the user’s resource groups and roles are listed in orgs[].resourceGroups .\n\nBranding\nYou are free to use your own design for the button. Below are some SVG images helpfully provided.\nCheck out our badges with explanations for integrating them in markdown or HTML.\n\nToken Exchange for Organizations (RFC 8693)\nThis feature is part of the Enterprise plan.\n\nToken Exchange allows organizations to programmatically issue access tokens for their members without requiring interactive user consent. This is particularly useful for building internal tools, automation pipelines, and enterprise integrations that need to access Hugging Face resources on behalf of organization members.\nIf you only need keyless authentication from a CI/CD workflow (GitHub Actions\n---\nhalf of organization members.\nIf you only need keyless authentication from a CI/CD workflow (GitHub Actions, GitLab CI, CircleCI, …) — without per-member token issuance — see Trusted Publishers , which also uses /oauth/token but takes an OIDC id_token minted by your CI provider as the subject token (no Enterprise plan required, no client credentials).\n\nThis feature implements RFC 8693 - OAuth 2.0 Token Exchange , a standard protocol for token exchange scenarios.\nUse cases\nToken Exchange is designed for scenarios where your organization needs to:\n\n- Build internal platforms : Create dashboards or portals that access Hugging Face resources on behalf of your team members, without requiring each user to manually authenticate.\n\n- Automate CI/CD pipelines : Issue short-lived, scoped tokens for a\n---\n need keyless authentication from a CI/CD workflow (GitHub Actions, GitLab CI, CircleCI, …) — without per-member token issuance — see Trusted Publishers , which also uses /oauth/token but takes an OIDC id_token minted by your CI provider as the subject token (no Enterprise plan required, no client credentials).\n\nThis feature implements RFC 8693 - OAuth 2.0 Token Exchange , a standard protocol for token exchange scenarios.\nUse cases\nToken Exchange is designed for scenarios where your organization needs to:\n\n- Build internal platforms : Create dashboards or portals",
+          "screenshot": "s14.jpg",
+          "verdict": "unclear",
+          "key": "App registered",
+          "method": "Organization token exchange"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:29:09.274Z",
+      "elapsedMs": 315269,
+      "kind": "walkthrough",
+      "message": "Organization token exchange: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Organization token exchange",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T09:29:09.242Z",
+          "at": "2026-12-13T09:29:09.274Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 5
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Organization token exchange"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:29:10.774Z",
+      "elapsedMs": 316769,
+      "kind": "walkthrough",
+      "message": "User access tokens: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "User access tokens",
+        "url": "/api/walkthrough-live/hugging-face-mxlmzp5d"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:29:10.774Z",
+      "elapsedMs": 316769,
+      "kind": "walkthrough",
+      "message": "User access tokens: opened https://huggingface.co/settings/tokens/new?tokenType=fineGrained",
+      "data": {
+        "type": "call",
+        "player": "User access tokens",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T09:29:09.534Z",
+          "at": "2026-12-13T09:29:10.773Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://huggingface.co/settings/tokens/new?tokenType=fineGrained",
+            "method": 6
+          },
+          "output": "Method \"User access tokens\" starts now.\nNavigated to https://huggingface.co/login\nCode's verdict on this page: failed.",
+          "screenshot": "s16.jpg",
+          "verdict": "failed",
+          "method": "User access tokens"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:29:11.940Z",
+      "elapsedMs": 317935,
+      "kind": "walkthrough",
+      "message": "User access tokens: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "User access tokens",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T09:29:11.935Z",
+          "at": "2026-12-13T09:29:11.940Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 6
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "User access tokens"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:29:12.451Z",
+      "elapsedMs": 318446,
+      "kind": "walkthrough",
+      "message": "Hugging Face MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Hugging Face MCP server",
+        "url": "/api/walkthrough-live/hugging-face-mxlmzp5d"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:29:12.452Z",
+      "elapsedMs": 318447,
+      "kind": "walkthrough",
+      "message": "Hugging Face MCP server: fetched https://huggingface.co/mcp",
+      "data": {
+        "type": "call",
+        "player": "Hugging Face MCP server",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T09:29:12.191Z",
+          "at": "2026-12-13T09:29:12.451Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://huggingface.co/mcp",
+            "method": 7
+          },
+          "output": "Method \"Hugging Face MCP server\" starts now.\nAsked for: https://huggingface.co/mcp\nEnded at: https://huggingface.co/mcp\nHTTP status: 405\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32000,\"message\":\"Method not allowed. Use POST for stateless JSON-RPC requests.\"},\"id\":null}",
+          "method": "Hugging Face MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:29:13.579Z",
+      "elapsedMs": 319574,
+      "kind": "walkthrough",
+      "message": "Hugging Face MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Hugging Face MCP server",
+        "call": {
+          "id": "s19",
+          "startedAt": "2026-12-13T09:29:13.572Z",
+          "at": "2026-12-13T09:29:13.578Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 7
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Hugging Face MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:29:20.744Z",
+      "elapsedMs": 326739,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:29:20.745Z",
+      "elapsedMs": 326740,
+      "kind": "walkthrough",
+      "message": "Client ID Metadata Document (CIMD): making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Client ID Metadata Document (CIMD)"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:29:20.745Z",
+      "elapsedMs": 326740,
+      "kind": "walkthrough",
+      "message": "Dynamic registration endpoint: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Dynamic registration endpoint"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:29:20.745Z",
+      "elapsedMs": 326740,
+      "kind": "walkthrough",
+      "message": "Device code flow with a public app: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Device code flow with a public app"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:29:20.745Z",
+      "elapsedMs": 326740,
+      "kind": "walkthrough",
+      "message": "Organization token exchange: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Organization token exchange"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:29:20.745Z",
+      "elapsedMs": 326740,
+      "kind": "walkthrough",
+      "message": "User access tokens: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "User access tokens"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:29:20.746Z",
+      "elapsedMs": 326741,
+      "kind": "walkthrough",
+      "message": "Hugging Face MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Hugging Face MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:29:20.821Z",
+      "elapsedMs": 326816,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/hugging-face/video-signup.mp4",
+        "durationMs": 45000,
+        "bytes": 173096
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:29:20.979Z",
+      "elapsedMs": 326974,
+      "kind": "walkthrough",
+      "message": "Device code flow with a public app: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Device code flow with a public app",
+        "url": "/api/walkthrough/hugging-face/video-devicecodeflowwithapublicapp.mp4",
+        "durationMs": 1500,
+        "bytes": 12743
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:29:21.173Z",
+      "elapsedMs": 327168,
+      "kind": "walkthrough",
+      "message": "Organization token exchange: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Organization token exchange",
+        "url": "/api/walkthrough/hugging-face/video-organizationtokenexchange.mp4",
+        "durationMs": 1750,
+        "bytes": 34186
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:29:21.314Z",
+      "elapsedMs": 327309,
+      "kind": "walkthrough",
+      "message": "User access tokens: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "User access tokens",
+        "url": "/api/walkthrough/hugging-face/video-useraccesstokens.mp4",
+        "durationMs": 1500,
+        "bytes": 12669
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T09:29:21.564Z",
+      "elapsedMs": 327559,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/hugging-face/video-signup.mp4",
+        "durationMs": 12250,
+        "bytes": 78266
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T09:29:21.572Z",
+      "elapsedMs": 327567,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "hugging-face",
+          "provider": "Hugging Face",
+          "startedAt": "2026-12-13T09:28:27.350Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 53397,
+          "costUsd": 0.107741,
+          "failure": null,
+          "summary": "Sign-in and sign-up on huggingface.co returned a CloudFront 403 in the browser, so the primary method stopped at step 1. I did the no-account parts of the alternates. The OpenID configuration lists CIMD support and a registration endpoint. Registration at /oauth/register returned a client ID with no account. Device flow and token pages need a login. Token Exchange is Enterprise only. The MCP endpoint answered but needs POST.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to your Hugging Face account",
+              "reached": "refused",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The login and join pages returned a CloudFront 403 'Request blocked', so no account could be made.",
+              "difference": "The guide should note that sign-up and login pages can return a CloudFront 403 for automated browsers.",
+              "proof": [
+                "s1",
+                "s6"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://huggingface.co/oauth/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": "An app can be created by code, with no account.",
+              "proof": [
+                "s10"
+              ],
+              "reached": "opened",
+              "guide": "adds",
+              "whatHappened": "The provider created an app and returned a client ID."
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://huggingface.co/settings/applications",
+            "outcome": "app_created",
+            "stop": null,
+            "label": null,
+            "summary": "Sign-in and sign-up on huggingface.co returned a CloudFront 403 in the browser, so the primary method stopped at step 1. I did the no-account parts of the alternates. The OpenID configuration lists CIMD support and a registration endpoint. Registration at /oauth/register returned a client ID with no account. Device flow and token pages need a login. Token Exchange is Enterprise only. The MCP endpoint answered but needs POST.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://huggingface.co/login?next=%2Fsettings%2Ftokens%2Fnew%3FtokenType%3DfineGrained",
+            "costUsd": 0.107741,
+            "failure": null,
+            "appCreatedAt": "s14",
+            "agentOutcome": "account_created",
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:28:35.589Z",
+                "at": "2026-12-13T09:28:35.808Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://huggingface.co/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:28:38.143Z",
+                "at": "2026-12-13T09:28:42.555Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://huggingface.co",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Navigated to https://huggingface.co/\nCode's verdict on this page: opened.",
+                "screenshot": "s2.jpg",
+                "verdict": "opened",
+                "step": 1
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:28:43.549Z",
+                "at": "2026-12-13T09:28:43.674Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://huggingface.co/"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:28:45.183Z",
+                "at": "2026-12-13T09:28:46.262Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      1224,
+                      33
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 1224,
+                  "y": 33
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:28:47.286Z",
+                "at": "2026-12-13T09:28:47.292Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "Nothing interactive."
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:28:48.340Z",
+                "at": "2026-12-13T09:28:48.389Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://huggingface.co/join"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:28:49.919Z",
+                "at": "2026-12-13T09:28:49.921Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:28:50.252Z",
+                "at": "2026-12-13T09:28:50.491Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://huggingface.co/.well-known/openid-configuration",
+                  "method": 2
+                },
+                "output": "Method \"Client ID Metadata Document (CIMD)\" starts now.\nAsked for: https://huggingface.co/.well-known/openid-configuration\nEnded at: https://huggingface.co/.well-known/openid-configuration\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://huggingface.co\",\"registration_endpoint\":\"https://huggingface.co/oauth/register\",\"token_endpoint\":\"https://huggingface.co/oauth/token\",\"authorization_endpoint\":\"https://huggingface.co/oauth/authorize\",\"userinfo_endpoint\":\"https://huggingface.co/oauth/userinfo\",\"device_authorization_endpoint\":\"https://huggingface.co/oauth/device\",\"jwks_uri\":\"https://huggingface.co/oauth/jwks\",\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"id_token_signing_alg_values_supported\":[\"RS256\"],\"subject_types_supported\":[\"public\"],\"code_challenge_methods_supported\":[\"S256\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\"],\"client_id_metadata_document_supported\":true,\"grant_types_supported\":[\"urn:ietf:params:oauth:grant-type:token-exchange\",\"urn:ietf:params:oauth:grant-type:device_code\",\"authorization_code\",\"refresh_token\"]}",
+                "method": "Client ID Metadata Document (CIMD)"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:28:52.188Z",
+                "at": "2026-12-13T09:28:52.190Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Client ID Metadata Document (CIMD)"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:28:53.356Z",
+                "at": "2026-12-13T09:28:53.361Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://huggingface.co/oauth/register",
+                  "method": 3
+                },
+                "output": "Method \"Dynamic registration endpoint\" starts now.\nResult: allowed. HTTP status 201. The provider returned a client ID (hidden).",
+                "method": "Dynamic registration endpoint"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T09:28:54.679Z",
+                "at": "2026-12-13T09:28:54.683Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Dynamic registration endpoint"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T09:28:54.980Z",
+                "at": "2026-12-13T09:28:56.627Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://huggingface.co/oauth/device",
+                  "method": 4
+                },
+                "output": "Method \"Device code flow with a public app\" starts now.\nAsked for: https://huggingface.co/oauth/device\nEnded at: https://huggingface.co/login?next=%2Foauth%2Fdevice\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n<!doctype html>\n<html lang=\"en\" class=\"\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=no\" />\n\n\t\t<meta name=\"description\" content=\"We’re on a journey to advance and democratize artificial intelligence through open source and open science.\" />\n\n\t\t<meta property=\"fb:app_id\" content=\"1321688464574422\" />\n\n\t\t<meta name=\"twitter:card\" content=\"summary_large_image\" />\n\n\t\t<meta name=\"twitter:site\" content=\"@huggingface\" />\n\n\t\t<meta name=\"twitter:image\" content=\"https://huggingface.co/front/thumbnails/v2-2.png\" />\n\n\t\t<meta property=\"og:title\" content=\"Hugging Face – The AI community building the future.\" />\n\n\t\t<meta property=\"og:description\" content=\"We’re on a journey to advance and democratize artificial intelligence through open source and open science.\" />\n\n\t\t<meta property=\"og:type\" content=\"website\" />\n\n\t\t<meta property=\"og:url\" content=\"https://huggingface.co/login\" />\n\n\t\t<meta property=\"og:image\" content=\"https://huggingface.co/front/thumbnails/v2-2.png\" />\n\n\t\t<link\n\t\t\trel=\"preload\"\n\t\t\thref=\"/front/assets/fonts/[hidden].woff2\"\n\t\t\tas=\"font\"\n\t\t\ttype=\"font/woff2\"\n\t\t\tcrossorigin\n\t\t/>\n\n\t\t<link\n\t\t\trel=\"preload\"\n\t\t\thref=\"/front/assets/fonts/[hidden].woff2\"\n\t\t\tas=\"font\"\n\t\t\ttype=\"font/woff2\"\n\t\t\tcrossorigin\n\t\t/>\n\n\t\t<link\n\t\t\trel=\"preload\"\n\t\t\thref=\"/front/assets/fonts/[hidden].woff2\"\n\t\t\tas=\"font\"\n\t\t\ttype=\"font/woff2\"\n\t\t\tcrossorigin\n\t\t/>\n\n\t\t<link rel=\"stylesheet\" href=\"/front/build/kube-75ef341/style.css\" />\n\n\t\t<link\n\t\t\trel=\"preload\"\n\t\t\thref=\"/front/build/kube-75ef341/katex.css\"\n\t\t\tas=\"style\"\n\t\t\tonload=\"\n\t\t\t\tthis.onload = null;\n\t\t\t\tthis.rel = 'stylesheet';\n\t\t\t\"\n\t\t/>\n\n\t\t<noscript>\n\t\t\t<link rel=\"stylesheet\" href=\"/front/build/kube-75ef341/katex.css\" />\n\t\t</noscript>\n\n\t\t<script>\n\twindow.pendingEvents = { controller: new AbortController() };\n\tdocument.addEventListener(\n\t\t\"click\",\n\t\tfunction (event) {\n\t\t\tconst target = event.target;\n\t\t\tif (!event.isTrusted || !(target instanceof Element) || !target.closest(\".SVELTE_HYDRATER\")) {\n\t\t\t\treturn;\n\t\t\t}\n\t\t\tconst button = target.closest(\"button\");\n\t\t\tif (\n\t\t\t\ttarget.closest(\"a[href], label, summary, input, select, textarea, [contenteditable]\")\n\t\t\t\t|| (button && button.form && button.type === \"submit\")\n\t\t\t) {\n\t\t\t\treturn;\n\t\t\t}\n\t\t\twindow.pendingEvents.click = { target, event };\n\t\t},\n\t\t{ capture: true, signal: window.pendingEvents.controller.signal },\n\t);\n\tdocument.addEventListener(\n\t\t\"keydown\",\n\t\tfunction (event) {\n\t\t\tconst target = event.target;\n\t\t\tif (\n\t\t\t\tevent.isTrusted\n\t\t\t\t&& !event.repeat\n\t\t\t\t&& (event.metaKey || event.ctrlKey || event.altKey)\n\t\t\t\t&& target instanceof Element\n\t\t\t) {\n\t\t\t\twindow.pendingEvents.keydown = { target, event };\n\t\t\t}\n\t\t},\n\t\t{ capture: true, signal: window.pendingEvents.controller.signal },\n\t);\n</script>\n<script>const guestTheme = document.cookie.match(/theme=(\\w+)/)?.[1]; document.documentElement.classList.toggle('dark', guestTheme === 'dark' || ( (!\nCode's verdict on this page: failed.",
+                "screenshot": "s12.jpg",
+                "verdict": "failed",
+                "method": "Device code flow with a public app"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T09:28:57.809Z",
+                "at": "2026-12-13T09:28:57.813Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 4
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Device code flow with a public app"
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T09:28:58.239Z",
+                "at": "2026-12-13T09:29:07.755Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://huggingface.co/docs/hub/oauth",
+                  "find": "Token Exchange",
+                  "method": 5
+                },
+                "output": "Method \"Organization token exchange\" starts now.\nAsked for: https://huggingface.co/docs/hub/oauth\nEnded at: https://huggingface.co/docs/hub/oauth\nHTTP status: 200\nTitle: Sign in with Hugging Face · Hugging Face\n app, and changes to the apps are recorded in the organization’s audit logs .\n\n[Image: no description | https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/oauth-org-applications.png]\n\n[Image: no description | https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/oauth-org-applications-dark.png]\n\nThe same page also lists the organization’s Token Exchange app , if one has been set up.\nYou can also transfer an existing OAuth app that you own to an organization you’re an admin of, from the Transfer to an organization section of the app’s settings page. The organization must be on a Team or Enterprise plan. After the transfer, the app is managed by all admins of the organization. Its client ID, client secret, and existing authorizations\n---\n is renamed, mappings that use its old name will stop matching.\n\n- Resource groups are not included. For organizations on a paid plan, the user’s resource groups and roles are listed in orgs[].resourceGroups .\n\nBranding\nYou are free to use your own design for the button. Below are some SVG images helpfully provided.\nCheck out our badges with explanations for integrating them in markdown or HTML.\n\nToken Exchange for Organizations (RFC 8693)\nThis feature is part of the Enterprise plan.\n\nToken Exchange allows organizations to programmatically issue access tokens for their members without requiring interactive user consent. This is particularly useful for building internal tools, automation pipelines, and enterprise integrations that need to access Hugging Face resources on behalf of organizat\n---\n included. For organizations on a paid plan, the user’s resource groups and roles are listed in orgs[].resourceGroups .\n\nBranding\nYou are free to use your own design for the button. Below are some SVG images helpfully provided.\nCheck out our badges with explanations for integrating them in markdown or HTML.\n\nToken Exchange for Organizations (RFC 8693)\nThis feature is part of the Enterprise plan.\n\nToken Exchange allows organizations to programmatically issue access tokens for their members without requiring interactive user consent. This is particularly useful for building internal tools, automation pipelines, and enterprise integrations that need to access Hugging Face resources on behalf of organization members.\nIf you only need keyless authentication from a CI/CD workflow (GitHub Actions\n---\nhalf of organization members.\nIf you only need keyless authentication from a CI/CD workflow (GitHub Actions, GitLab CI, CircleCI, …) — without per-member token issuance — see Trusted Publishers , which also uses /oauth/token but takes an OIDC id_token minted by your CI provider as the subject token (no Enterprise plan required, no client credentials).\n\nThis feature implements RFC 8693 - OAuth 2.0 Token Exchange , a standard protocol for token exchange scenarios.\nUse cases\nToken Exchange is designed for scenarios where your organization needs to:\n\n- Build internal platforms : Create dashboards or portals that access Hugging Face resources on behalf of your team members, without requiring each user to manually authenticate.\n\n- Automate CI/CD pipelines : Issue short-lived, scoped tokens for a\n---\n need keyless authentication from a CI/CD workflow (GitHub Actions, GitLab CI, CircleCI, …) — without per-member token issuance — see Trusted Publishers , which also uses /oauth/token but takes an OIDC id_token minted by your CI provider as the subject token (no Enterprise plan required, no client credentials).\n\nThis feature implements RFC 8693 - OAuth 2.0 Token Exchange , a standard protocol for token exchange scenarios.\nUse cases\nToken Exchange is designed for scenarios where your organization needs to:\n\n- Build internal platforms : Create dashboards or portals",
+                "screenshot": "s14.jpg",
+                "verdict": "unclear",
+                "key": "App registered",
+                "method": "Organization token exchange"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T09:29:09.242Z",
+                "at": "2026-12-13T09:29:09.274Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 5
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Organization token exchange"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T09:29:09.534Z",
+                "at": "2026-12-13T09:29:10.773Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://huggingface.co/settings/tokens/new?tokenType=fineGrained",
+                  "method": 6
+                },
+                "output": "Method \"User access tokens\" starts now.\nNavigated to https://huggingface.co/login\nCode's verdict on this page: failed.",
+                "screenshot": "s16.jpg",
+                "verdict": "failed",
+                "method": "User access tokens"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T09:29:11.935Z",
+                "at": "2026-12-13T09:29:11.940Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 6
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "User access tokens"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T09:29:12.191Z",
+                "at": "2026-12-13T09:29:12.451Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://huggingface.co/mcp",
+                  "method": 7
+                },
+                "output": "Method \"Hugging Face MCP server\" starts now.\nAsked for: https://huggingface.co/mcp\nEnded at: https://huggingface.co/mcp\nHTTP status: 405\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32000,\"message\":\"Method not allowed. Use POST for stateless JSON-RPC requests.\"},\"id\":null}",
+                "method": "Hugging Face MCP server"
+              },
+              {
+                "id": "s19",
+                "startedAt": "2026-12-13T09:29:13.572Z",
+                "at": "2026-12-13T09:29:13.578Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 7
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Hugging Face MCP server"
+              }
+            ],
+            "stoppedAtStep": null
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "The login and join pages returned a CloudFront 403, so I could not sign up and never reached the app settings.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s6"
+              ]
+            },
+            {
+              "name": "Client ID Metadata Document (CIMD)",
+              "reason": "The OpenID configuration shows client_id_metadata_document_supported true. I did not serve a metadata file. The method does not work with Composio, as the walkthrough says.",
+              "status": "worked",
+              "extras": [],
+              "proof": [
+                "s8"
+              ]
+            },
+            {
+              "name": "Dynamic registration endpoint",
+              "reason": "A registration request to /oauth/register returned HTTP 201 with a client ID, with no account.",
+              "status": "worked",
+              "extras": [],
+              "proof": [
+                "s10"
+              ]
+            },
+            {
+              "name": "Device code flow with a public app",
+              "reason": "/oauth/device redirected to the login page. It needs a signed-in user and a client ID, and no account could be made.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s12"
+              ]
+            },
+            {
+              "name": "Organization token exchange",
+              "reason": "The docs say Token Exchange is an Enterprise plan feature, and I did not buy a plan.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s14"
+              ]
+            },
+            {
+              "name": "User access tokens",
+              "reason": "The token creation page redirected to the login page, and no account could be made.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s16"
+              ]
+            },
+            {
+              "name": "Hugging Face MCP server",
+              "reason": "huggingface.co/mcp responds with a JSON-RPC error saying to use POST, so the endpoint exists. I did not test a connection, and the walkthrough found no Composio support.",
+              "status": "worked",
+              "extras": [],
+              "proof": [
+                "s18"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The login and join pages returned a CloudFront 403 'Request blocked', so no account could be made.",
+            "pageAsked": "refused",
+            "proof": [
+              "s1",
+              "s6"
+            ]
+          },
+          "differences": [
+            {
+              "method": 3,
+              "step": null,
+              "difference": "The guide should say that /oauth/register accepts open registration and returns a client ID (HTTP 201) with no account.",
+              "proof": [
+                "s10"
+              ]
+            },
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "The guide should note that sign-up and login pages can return a CloudFront 403 for automated browsers.",
+              "proof": [
+                "s1",
+                "s6"
+              ]
+            }
+          ],
+          "stoppedAtStep": null,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 12250,
+              "bytes": 78266,
+              "moments": []
+            },
+            {
+              "method": "Device code flow with a public app",
+              "file": "video-devicecodeflowwithapublicapp.mp4",
+              "durationMs": 1500,
+              "bytes": 12743,
+              "moments": []
+            },
+            {
+              "method": "Organization token exchange",
+              "file": "video-organizationtokenexchange.mp4",
+              "durationMs": 1750,
+              "bytes": 34186,
+              "moments": [
+                {
+                  "callId": "s14",
+                  "key": "App registered",
+                  "atMs": 0,
+                  "step": 2
+                }
+              ]
+            },
+            {
+              "method": "User access tokens",
+              "file": "video-useraccesstokens.mp4",
+              "durationMs": 1500,
+              "bytes": 12669,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s4",
+              "screenshot": "s4-after.jpg",
+              "method": "Sign up",
+              "atMs": 8250
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s4"
+              ],
+              "screenshot": "s4-after.jpg",
+              "method": "Sign up",
+              "atMs": 8250
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T09:29:21.573Z",
+      "elapsedMs": 327568,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: allowed (the provider returned a client ID)",
+      "url": "https://huggingface.co/oauth/register"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T09:29:21.579Z",
+      "elapsedMs": 327574,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "hugging-face",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.537,
+        "durationMs": 327574
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.537,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:23:48.730Z",
+        "endedAt": "2026-12-13T09:23:53.119Z",
+        "durationMs": 4389,
+        "costUsd": 0.00087537,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1189,
+            "outputTokens": 652,
+            "cacheReadTokens": 2207,
+            "cacheWriteTokens": 2042,
+            "webSearches": 0,
+            "costUsd": 0.00087537
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:23:55.468Z",
+        "endedAt": "2026-12-13T09:24:21.181Z",
+        "durationMs": 25713,
+        "costUsd": 0.0952464,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 34314,
+            "outputTokens": 1328,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0240954
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 8,
+            "outputTokens": 1268,
+            "cacheReadTokens": 44790,
+            "cacheWriteTokens": 13494,
+            "webSearches": 0,
+            "costUsd": 0.07115099999999999
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:23:55.456Z",
+        "endedAt": "2026-12-13T09:24:27.595Z",
+        "durationMs": 32139,
+        "costUsd": 0.1790727,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 30174,
+            "outputTokens": 1709,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0238719
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 12,
+            "outputTokens": 2284,
+            "cacheReadTokens": 132128,
+            "cacheWriteTokens": 29781,
+            "webSearches": 0,
+            "costUsd": 0.15520080000000003
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:23:55.480Z",
+        "endedAt": "2026-12-13T09:24:40.814Z",
+        "durationMs": 45334,
+        "costUsd": 0.2572146,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 35194,
+            "outputTokens": 2208,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0246234
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 5095,
+            "cacheReadTokens": 239492,
+            "cacheWriteTokens": 39415,
+            "webSearches": 0,
+            "costUsd": 0.2325912
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:23:55.445Z",
+        "endedAt": "2026-12-13T09:24:57.231Z",
+        "durationMs": 61786,
+        "costUsd": 0.2836434,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 62864,
+            "outputTokens": 3135,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.0478539
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 6499,
+            "cacheReadTokens": 293155,
+            "cacheWriteTokens": 35360,
+            "webSearches": 0,
+            "costUsd": 0.23578949999999999
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:24:57.797Z",
+        "endedAt": "2026-12-13T09:27:11.793Z",
+        "durationMs": 133996,
+        "costUsd": 0.4130172,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 30580,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.003069
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 6,
+            "outputTokens": 22278,
+            "cacheReadTokens": 108682,
+            "cacheWriteTokens": 44072,
+            "webSearches": 0,
+            "costUsd": 0.4099482
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:16.136Z",
+        "endedAt": "2026-12-13T09:27:22.148Z",
+        "durationMs": 6012,
+        "costUsd": 0.020751,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2938,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00030480000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 230,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 4520,
+            "webSearches": 0,
+            "costUsd": 0.020446199999999998
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:16.093Z",
+        "endedAt": "2026-12-13T09:27:22.930Z",
+        "durationMs": 6837,
+        "costUsd": 0.0453456,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8039,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008154
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 598,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9621,
+            "webSearches": 0,
+            "costUsd": 0.0445302
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:15.982Z",
+        "endedAt": "2026-12-13T09:27:23.168Z",
+        "durationMs": 7186,
+        "costUsd": 0.046837,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8173,
+            "outputTokens": 27,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008307999999999999
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 692,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9755,
+            "webSearches": 0,
+            "costUsd": 0.0460062
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:15.843Z",
+        "endedAt": "2026-12-13T09:27:25.452Z",
+        "durationMs": 9609,
+        "costUsd": 0.0508227,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8475,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008585000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 967,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10057,
+            "webSearches": 0,
+            "costUsd": 0.0499642
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:27.020Z",
+        "endedAt": "2026-12-13T09:27:37.272Z",
+        "durationMs": 10252,
+        "costUsd": 0.00142322,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1952,
+            "outputTokens": 1320,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2805,
+            "webSearches": 0,
+            "costUsd": 0.00142322
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:37.944Z",
+        "endedAt": "2026-12-13T09:27:47.218Z",
+        "durationMs": 9274,
+        "costUsd": 0.00244063,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4301,
+            "outputTokens": 1940,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 5154,
+            "webSearches": 0,
+            "costUsd": 0.00244063
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:47.851Z",
+        "endedAt": "2026-12-13T09:27:51.810Z",
+        "durationMs": 3959,
+        "costUsd": 0.0208667,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3512,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0003617
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 298,
+            "cacheReadTokens": 1370,
+            "cacheWriteTokens": 4346,
+            "webSearches": 0,
+            "costUsd": 0.020505
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:53.334Z",
+        "endedAt": "2026-12-13T09:27:55.867Z",
+        "durationMs": 2533,
+        "costUsd": 0.00052523,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2,
+            "outputTokens": 154,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2199,
+            "webSearches": 0,
+            "costUsd": 0.00052523
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:56.838Z",
+        "endedAt": "2026-12-13T09:28:07.471Z",
+        "durationMs": 10633,
+        "costUsd": 0.00177842,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2281,
+            "outputTokens": 1821,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 3134,
+            "webSearches": 0,
+            "costUsd": 0.00177842
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:56.851Z",
+        "endedAt": "2026-12-13T09:28:07.811Z",
+        "durationMs": 10960,
+        "costUsd": 0.0018068300000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2940,
+            "outputTokens": 1492,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3793,
+            "webSearches": 0,
+            "costUsd": 0.0018068300000000002
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:56.828Z",
+        "endedAt": "2026-12-13T09:28:15.134Z",
+        "durationMs": 18306,
+        "costUsd": 0.0032204200000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3976,
+            "outputTokens": 3688,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 4829,
+            "webSearches": 0,
+            "costUsd": 0.0032204200000000003
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:56.817Z",
+        "endedAt": "2026-12-13T09:28:16.517Z",
+        "durationMs": 19700,
+        "costUsd": 0.0038396199999999998,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5060,
+            "outputTokens": 4276,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5913,
+            "webSearches": 0,
+            "costUsd": 0.0038396199999999998
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:28:19.991Z",
+        "endedAt": "2026-12-13T09:28:26.342Z",
+        "durationMs": 6351,
+        "costUsd": 0.00140833,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2315,
+            "outputTokens": 1070,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3168,
+            "webSearches": 0,
+            "costUsd": 0.00140833
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:28:32.659Z",
+        "endedAt": "2026-12-13T09:29:19.766Z",
+        "durationMs": 47107,
+        "costUsd": 0.107741,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3094,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00032040000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 28,
+            "outputTokens": 2600,
+            "cacheReadTokens": 240206,
+            "cacheWriteTokens": 14336,
+            "webSearches": 0,
+            "costUsd": 0.1074206
+          }
+        ]
+      }
+    ]
+  }
+}

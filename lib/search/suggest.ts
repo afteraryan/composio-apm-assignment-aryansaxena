@@ -17,6 +17,8 @@ export type LibraryEntry = {
   host: string | null;
   level: DifficultyLevel | null;
   noOauth: boolean;
+  /** No page from the provider says whether it offers OAuth. Missing means false. */
+  oauthUnknown?: boolean;
   logo: string | null;
 };
 

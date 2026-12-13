@@ -58,9 +58,9 @@ const urlOf = (c: LoggedCall | undefined) => (typeof c?.input.url === "string" ?
 /** The frames of the sign-up try on the guide page: its screenshots in order, each with a short label and the proof number. */
 export function signUpFrames(slug: string, w: Walkthrough, n: number): PlayerFrame[] {
   // An action has two pictures: just before it (with a pointer where the agent acts), then the page after.
-  // Only the main method's actions: since the one agent, signUp.calls also holds the steps check and every other method.
+  // Only the primary method's actions: since the one agent, signUp.calls also holds the steps check and every other method.
   return (w.signUp?.calls ?? [])
-    .filter((c) => c.screenshot && playerOf(c) === PLAYERS.sign_up)
+    .filter((c) => c.screenshot && playerOf(c) === PLAYERS.primary)
     .flatMap((c) => {
       const label = signUpLabel(c);
       const proof = { href: `/guides/${slug}/evidence#proof-${n}`, n };

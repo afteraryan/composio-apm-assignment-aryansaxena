@@ -7,7 +7,11 @@ node_modules/
 *.db
 research/
 next-env.d.ts
-data/runs/
+# Runs: the run record of each guide (data/runs/<runId>.json) is committed next to the guide, so its run panel
+# works in the library and on the server. The agent's full conversation, its notes and other run folders stay local.
+data/runs/*
+!data/runs/*.json
+data/runs/*.findings.json
 data/spend/
 data/test-accounts/
 data/browser-profiles/

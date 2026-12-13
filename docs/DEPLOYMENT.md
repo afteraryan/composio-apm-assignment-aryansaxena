@@ -54,6 +54,7 @@ A deploy restarts the server. A run that is in progress at that moment is cut of
 |---|---|---|
 | Code and library guides | Git, built into the container image | Yes |
 | Visitor-generated guides, run logs, spend record | Railway disk, mounted at `/data` | Yes |
+| Run records of library guides (`data/runs/<runId>.json`) | Git, built into the image, copied onto the disk at start when missing | Yes |
 | API key, admin secret, alert topic | Railway secrets | Yes |
 | A run in progress | Server memory | No |
 

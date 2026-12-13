@@ -9,7 +9,7 @@ export const ConsoleLookSchema = z.object({
    * opened: the page at this address showed without asking for sign-in (it may still ask at a later step).
    * failed: it did not load, or answered with an error. unclear: it loaded, but what it shows does not settle it.
    */
-  result: z.enum(["opened", "sign_in", "bot_check", "failed", "unclear", "not_checked"]),
+  result: z.enum(["opened", "sign_in", "bot_check", "blocked", "failed", "unclear", "not_checked"]),
   /** What decided the result, in one sentence written by code. */
   why: z.string(),
   /** The page's own words that decided it, shortened. Null when something else decided it. */

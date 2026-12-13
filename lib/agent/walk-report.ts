@@ -39,7 +39,7 @@ export const WalkReportSchema = z.object({
   methods: z
     .array(
       z.object({
-        name: z.string().describe("The method's name: primary, an alternate method's name as listed, or the name you gave a method you found."),
+        method: z.number().int().describe('The number of the method, as numbered in "The methods".'),
         reason: z.string().describe("What happened, in one or two plain sentences, naming what you saw."),
         status: z.enum(Object.keys(WALK_METHOD_STATUSES) as [keyof typeof WALK_METHOD_STATUSES, ...(keyof typeof WALK_METHOD_STATUSES)[]]).describe(`${describe(WALK_METHOD_STATUSES)}.`),
         extras: z.array(ExtraSchema).describe("What you found by trying the method that a developer would weigh: what it really gave, what it really needed, how long it took. Empty when you found nothing more."),
@@ -49,6 +49,3 @@ export const WalkReportSchema = z.object({
     .describe("One entry for each method, in the order you tried them."),
 });
 export type WalkReport = z.infer<typeof WalkReportSchema>;
-
-/** Is this method name the primary method ("primary", or "main" from runs before 13 December 2026)? */
-export const isPrimaryName = (name: string) => /^(?:primary|main)(?: method)?$/i.test(name.trim());

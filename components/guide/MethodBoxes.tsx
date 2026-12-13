@@ -52,7 +52,7 @@ export function codeText(c: CreateByCode): string {
 const chip = (r: MethodResult) => ({ status: r.status === "worked" || r.status === "blocked" ? r.status : ("neutral" as const), label: r.label });
 
 /** The small tag beside the name of a method the guide's sources do not list. */
-const FOUND_BY: Record<MethodView["listedBy"], string | null> = { docs: null, agent: "Found by our agent", code: "Found by our code" };
+const FOUND_BY: Record<MethodView["listedBy"], string | null> = { docs: null, code: "Found by our code" };
 
 /** An address as a link, or as code when it is not a web address. */
 function Address({ value }: { value: string }) {

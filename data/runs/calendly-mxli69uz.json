@@ -1,0 +1,3994 @@
+{
+  "runId": "calendly-mxli69uz",
+  "slug": "calendly",
+  "input": "Calendly",
+  "providerName": "Calendly",
+  "status": "done",
+  "startedAt": "2026-12-13T07:09:02.703Z",
+  "finishedAt": "2026-12-13T07:13:59.192Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T07:09:02.706Z",
+      "elapsedMs": 3,
+      "kind": "status",
+      "message": "Writing a guide for Calendly",
+      "data": {
+        "providerName": "Calendly",
+        "slug": "calendly",
+        "triage": {
+          "reason": "Calendly is a real scheduling product that people sign in to, and it offers OAuth apps through its developer portal. Sources: https://developer.calendly.com/creating-an-oauth-app and https://developer.calendly.com/authentication.",
+          "searches": [
+            "Calendly developer documentation OAuth app"
+          ],
+          "site": null,
+          "website": "https://calendly.com",
+          "docsUrl": "https://developer.calendly.com"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T07:09:02.706Z",
+      "elapsedMs": 3,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T07:09:04.969Z",
+      "elapsedMs": 2266,
+      "kind": "logo",
+      "message": "Logo found early at https://calendly.com/media/favicon/apple-touch-icon.png",
+      "data": {
+        "url": "/api/logos/calendly?v=mxli6bm1",
+        "sourceUrl": "https://calendly.com/media/favicon/apple-touch-icon.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T07:09:05.980Z",
+      "elapsedMs": 3277,
+      "kind": "early_answer",
+      "message": "Composio has a shared Calendly app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Calendly rate limits are shared with other Composio customers. Use this guide when you want your own Calendly app. Composio also has: Calendly MCP. Developer console: https://developer.calendly.com/. Developer docs: https://developer.calendly.com/docs/getting-started/overview.",
+      "data": {
+        "providerName": "Calendly",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/calendly",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Calendly",
+          "url": "https://docs.composio.dev/toolkits/calendly",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": "https://developer.calendly.com/",
+        "consoleUrlChecked": true,
+        "developerDocsUrl": "https://developer.calendly.com/docs/getting-started/overview"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T07:09:05.981Z",
+      "elapsedMs": 3278,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T07:09:05.983Z",
+      "elapsedMs": 3280,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T07:09:05.983Z",
+      "elapsedMs": 3280,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T07:09:06.005Z",
+      "elapsedMs": 3302,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T07:09:06.024Z",
+      "elapsedMs": 3321,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T07:09:06.044Z",
+      "elapsedMs": 3341,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T07:09:09.993Z",
+      "elapsedMs": 7290,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/getting-started/overview",
+      "url": "https://developer.calendly.com/docs/getting-started/overview",
+      "agent": "review"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T07:09:10.148Z",
+      "elapsedMs": 7445,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/getting-started/overview",
+      "url": "https://developer.calendly.com/docs/getting-started/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T07:09:10.238Z",
+      "elapsedMs": 7535,
+      "kind": "search",
+      "message": "Searching: Calendly developer OAuth create app sandbox production scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T07:09:10.270Z",
+      "elapsedMs": 7567,
+      "kind": "search",
+      "message": "Searching: Calendly OAuth app production approval how long developer community",
+      "agent": "reports"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T07:09:10.339Z",
+      "elapsedMs": 7636,
+      "kind": "search",
+      "message": "Searching: Calendly developer API pricing plan required OAuth app sandbox production",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T07:09:10.446Z",
+      "elapsedMs": 7743,
+      "kind": "search",
+      "message": "Searching: Calendly developer OAuth app production approval review time",
+      "agent": "review"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T07:09:10.700Z",
+      "elapsedMs": 7997,
+      "kind": "search",
+      "message": "Searching: Calendly developer community support contact developer help",
+      "agent": "review"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T07:09:10.747Z",
+      "elapsedMs": 8044,
+      "kind": "search",
+      "message": "Searching: Calendly MCP server official dynamic client registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T07:09:15.569Z",
+      "elapsedMs": 12866,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/getting-started/overview",
+      "url": "https://developer.calendly.com/docs/getting-started/overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T07:09:15.588Z",
+      "elapsedMs": 12885,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://auth.calendly.com/.well-known/oauth-authorization-server",
+      "url": "https://auth.calendly.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T07:09:15.913Z",
+      "elapsedMs": 13210,
+      "kind": "endpoint",
+      "message": "Endpoint answered 404: https://auth.calendly.com/.well-known/oauth-authorization-server",
+      "url": "https://auth.calendly.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 404
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T07:09:15.942Z",
+      "elapsedMs": 13239,
+      "kind": "search",
+      "message": "Searching https://community.calendly.com for: OAuth app production approval",
+      "url": "https://community.calendly.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T07:09:18.732Z",
+      "elapsedMs": 16029,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+      "url": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T07:09:18.801Z",
+      "elapsedMs": 16098,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "review"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T07:09:18.846Z",
+      "elapsedMs": 16143,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T07:09:19.576Z",
+      "elapsedMs": 16873,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/scopes",
+      "url": "https://developer.calendly.com/docs/authentication/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T07:09:19.580Z",
+      "elapsedMs": 16877,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "url": "https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "agent": "review"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T07:09:19.632Z",
+      "elapsedMs": 16929,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "url": "https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T07:09:20.167Z",
+      "elapsedMs": 17464,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/overview",
+      "url": "https://developer.calendly.com/docs/authentication/overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T07:09:20.354Z",
+      "elapsedMs": 17651,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/get-help",
+      "url": "https://developer.calendly.com/get-help",
+      "agent": "review"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T07:09:20.373Z",
+      "elapsedMs": 17670,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "url": "https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "agent": "app"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T07:09:20.875Z",
+      "elapsedMs": 18172,
+      "kind": "read",
+      "message": "Reading: https://community.calendly.com/developer-faq-62/scheduling-api-post-invitees-and-webhooks-now-available-on-the-free-plan-6162",
+      "url": "https://community.calendly.com/developer-faq-62/scheduling-api-post-invitees-and-webhooks-now-available-on-the-free-plan-6162",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T07:09:21.648Z",
+      "elapsedMs": 18945,
+      "kind": "read",
+      "message": "Reading: https://community.calendly.com/how-do-i-40/how-to-implement-add-integration-my-app-oauth-sign-in-redirect-back-to-calendly-flow-for-partner-marketplace-4819",
+      "url": "https://community.calendly.com/how-do-i-40/how-to-implement-add-integration-my-app-oauth-sign-in-redirect-back-to-calendly-flow-for-partner-marketplace-4819",
+      "agent": "reports"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T07:09:22.053Z",
+      "elapsedMs": 19350,
+      "kind": "search",
+      "message": "Searching: site:community.calendly.com marketplace listing submitted review weeks integration approval",
+      "agent": "reports"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T07:09:22.414Z",
+      "elapsedMs": 19711,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/overview (looking for \"production\")",
+      "url": "https://developer.calendly.com/docs/authentication/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T07:09:22.802Z",
+      "elapsedMs": 20099,
+      "kind": "search",
+      "message": "Searching: Calendly OAuth app production environment approval review limit users sandbox",
+      "agent": "app"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T07:09:23.849Z",
+      "elapsedMs": 21146,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/get-help",
+      "url": "https://developer.calendly.com/get-help",
+      "agent": "review"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T07:09:24.212Z",
+      "elapsedMs": 21509,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens (looking for \"personal access token\")",
+      "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T07:09:24.316Z",
+      "elapsedMs": 21613,
+      "kind": "search",
+      "message": "Searching: Calendly integration partner program apply marketplace listing requirements",
+      "agent": "review"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T07:09:24.871Z",
+      "elapsedMs": 22168,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://calendly.com/.well-known/oauth-authorization-server",
+      "url": "https://calendly.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T07:09:25.131Z",
+      "elapsedMs": 22428,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://calendly.com/.well-known/oauth-authorization-server",
+      "url": "https://calendly.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T07:09:29.184Z",
+      "elapsedMs": 26481,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/overview",
+      "url": "https://developer.calendly.com/docs/authentication/overview",
+      "agent": "review"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T07:09:29.488Z",
+      "elapsedMs": 26785,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/overview",
+      "url": "https://developer.calendly.com/docs/authentication/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T07:09:29.805Z",
+      "elapsedMs": 27102,
+      "kind": "read",
+      "message": "Reading: https://community.n8n.io/t/calendly-oauth2-credential-please-upgrade-to-standard-error-despite-having-standard-plan/297191",
+      "url": "https://community.n8n.io/t/calendly-oauth2-credential-please-upgrade-to-standard-error-despite-having-standard-plan/297191",
+      "agent": "app"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T07:09:30.536Z",
+      "elapsedMs": 27833,
+      "kind": "status",
+      "message": "Read https://community.n8n.io/t/calendly-oauth2-credential-please-upgrade-to-standard-error-despite-having-standard-plan/297191 through the site's plain-data form",
+      "url": "https://community.n8n.io/t/calendly-oauth2-credential-please-upgrade-to-standard-error-despite-having-standard-plan/297191",
+      "agent": "app"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T07:09:30.540Z",
+      "elapsedMs": 27837,
+      "kind": "search",
+      "message": "Searching: Calendly partner program integration review \"Calendly\" app marketplace listing approval took days developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T07:09:31.016Z",
+      "elapsedMs": 28313,
+      "kind": "read",
+      "message": "Reading: https://community.calendly.com/how-do-i-40/how-to-implement-add-integration-my-app-oauth-sign-in-redirect-back-to-calendly-flow-for-partner-marketplace-4819",
+      "url": "https://community.calendly.com/how-do-i-40/how-to-implement-add-integration-my-app-oauth-sign-in-redirect-back-to-calendly-flow-for-partner-marketplace-4819",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T07:09:31.187Z",
+      "elapsedMs": 28484,
+      "kind": "read",
+      "message": "Reading: https://calendly.com/partners",
+      "url": "https://calendly.com/partners",
+      "agent": "review"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T07:09:34.027Z",
+      "elapsedMs": 31324,
+      "kind": "status",
+      "message": "Found (cost): API works on any plan including Free, except a few Enterprise-only endpoints; webhooks on all plans.",
+      "url": "https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T07:09:34.030Z",
+      "elapsedMs": 31327,
+      "kind": "status",
+      "message": "Found (cost): Staff post says Scheduling API and webhooks need no paid plan now (Nov 6, 2026).",
+      "url": "https://community.calendly.com/developer-faq-62/scheduling-api-post-invitees-and-webhooks-now-available-on-the-free-plan-6162",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T07:09:34.036Z",
+      "elapsedMs": 31333,
+      "kind": "status",
+      "message": "Found (alternate_methods): Calendly hosted MCP server uses DCR; no pre-registered app, no secret; console-issued credentials and PATs not supported by MCP.",
+      "url": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T07:09:34.042Z",
+      "elapsedMs": 31339,
+      "kind": "status",
+      "message": "Found (alternate_methods): DCR endpoint needs no registration token, is rate limited, public clients only.",
+      "url": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T07:09:34.049Z",
+      "elapsedMs": 31346,
+      "kind": "status",
+      "message": "Found (alternate_methods): MCP docs say PATs and console-issued static credentials do not work with MCP.",
+      "url": "https://developer.calendly.com/docs/mcp/calendly-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T07:09:37.427Z",
+      "elapsedMs": 34724,
+      "kind": "status",
+      "message": "Found (cost): Free plan and trial rate limits for the API: 5 bookings per user per day; 50 requests per user per minute for other endpoints.",
+      "url": "https://community.calendly.com/developer-faq-62/scheduling-api-post-invitees-and-webhooks-now-available-on-the-free-plan-6162",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T07:09:37.429Z",
+      "elapsedMs": 34726,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal access tokens are created in Calendly Developer tools for a single account.",
+      "url": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T07:09:37.463Z",
+      "elapsedMs": 34760,
+      "kind": "status",
+      "message": "Closed review_time_reports as not found",
+      "agent": "reports"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T07:09:38.705Z",
+      "elapsedMs": 36002,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T07:09:38.705Z",
+      "elapsedMs": 36002,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T07:09:40.315Z",
+      "elapsedMs": 37613,
+      "kind": "status",
+      "message": "Found (review_rules): Docs describe creating a Production app directly with no review step; the only distinction is Sandbox vs Production environment type and https redirect URIs.",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "review"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T07:09:40.318Z",
+      "elapsedMs": 37615,
+      "kind": "status",
+      "message": "Found (review_rules): Production apps need https redirect URIs only; docs recommend a separate Production app for real customer data.",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "review"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T07:09:40.320Z",
+      "elapsedMs": 37617,
+      "kind": "status",
+      "message": "Found (review_rules): Calendly partner page: strategic or reseller partnership is by contacting Calendly; no formal listing requirements published.",
+      "url": "https://calendly.com/partners",
+      "agent": "review"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T07:09:40.322Z",
+      "elapsedMs": 37619,
+      "kind": "status",
+      "message": "Found (customer_admin): OAuth is the method for apps used by multiple accounts; docs state no per-customer admin approval. Individual Calendly members share their own data via OAuth.",
+      "url": "https://developer.calendly.com/docs/authentication/overview",
+      "agent": "review"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T07:09:40.325Z",
+      "elapsedMs": 37623,
+      "kind": "status",
+      "message": "Found (contacts): Developer docs front page lists a developer community and developer support contact.",
+      "url": "https://developer.calendly.com/docs/getting-started/overview",
+      "agent": "review"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T07:09:41.521Z",
+      "elapsedMs": 38818,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 35497,
+        "searches": 4,
+        "pages": 1,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T07:09:43.046Z",
+      "elapsedMs": 40343,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 37002,
+        "searches": 2,
+        "pages": 6,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T07:09:43.725Z",
+      "elapsedMs": 41022,
+      "kind": "status",
+      "message": "Found (create_app): Anyone with a Calendly account can create an OAuth app via Developer tools in the Profile menu; fields are app name, one redirect URI, environment type, then sc",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T07:09:43.728Z",
+      "elapsedMs": 41025,
+      "kind": "status",
+      "message": "Found (create_app): Accounts not yet migrated manage OAuth apps at developer.calendly.com.",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T07:09:43.732Z",
+      "elapsedMs": 41029,
+      "kind": "status",
+      "message": "Found (create_app): Form fields: app name, redirect URI (exactly one), environment type Sandbox or Production; at least one scope required.",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T07:09:43.736Z",
+      "elapsedMs": 41033,
+      "kind": "status",
+      "message": "Found (create_app): Redirect URI rules: sandbox allows https and http localhost; production https only. Calendly recommends a separate sandbox app then a production app.",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T07:09:43.740Z",
+      "elapsedMs": 41037,
+      "kind": "status",
+      "message": "Found (create_app): Client ID, client secret and webhook signing key are shown once; cannot be viewed again. PKCE S256 is mandatory.",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T07:09:43.744Z",
+      "elapsedMs": 41041,
+      "kind": "status",
+      "message": "Found (create_app): Every OAuth app must use PKCE with S256, or the request fails.",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T07:09:43.800Z",
+      "elapsedMs": 41097,
+      "kind": "status",
+      "message": "Found (create_app): Composio's own steps for the Calendly app: developer portal, My Apps, Create New App, Web kind, Sandbox or Production, redirect URI.",
+      "url": "https://docs.composio.dev/toolkits/calendly",
+      "agent": "app"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T07:09:43.813Z",
+      "elapsedMs": 41110,
+      "kind": "status",
+      "message": "Found (scopes): Write scopes include read scopes; webhooks need related read scopes granted.",
+      "url": "https://developer.calendly.com/docs/authentication/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T07:09:43.818Z",
+      "elapsedMs": 41115,
+      "kind": "status",
+      "message": "Found (scopes): New OAuth apps get no API access until scopes are chosen; legacy apps keep full access. Users can decline scopes.",
+      "url": "https://developer.calendly.com/docs/authentication/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T07:09:43.823Z",
+      "elapsedMs": 41120,
+      "kind": "status",
+      "message": "Found (scopes): Scopes tied to Enterprise-only endpoints (activity log, data deletion) exist; those endpoints need Enterprise plan. Docs list no scope as requiring review.",
+      "url": "https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T07:09:43.830Z",
+      "elapsedMs": 41127,
+      "kind": "status",
+      "message": "Found (own_account): Created apps are usable by any Calendly user including the Free plan, with no stated approval step; API works on any plan except a few Enterprise endpoints.",
+      "url": "https://developer.calendly.com/docs/getting-started/frequently-asked-questions",
+      "agent": "app"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T07:09:43.833Z",
+      "elapsedMs": 41130,
+      "kind": "status",
+      "message": "Found (user_limits): Docs say OAuth is required for multiple accounts; no user cap or review gate is documented for production OAuth apps.",
+      "url": "https://developer.calendly.com/docs/authentication/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T07:09:43.835Z",
+      "elapsedMs": 41132,
+      "kind": "status",
+      "message": "Found (user_limits): Sandbox is meant for development and production for real users; a developer on a paid Standard plan with a Production app hit a plan-related Forbidden error for",
+      "url": "https://community.n8n.io/t/calendly-oauth2-credential-please-upgrade-to-standard-error-despite-having-standard-plan/297191",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T07:09:43.954Z",
+      "elapsedMs": 41251,
+      "kind": "status",
+      "message": "Found (contacts): Calendly community has Developer Community, Developer FAQ and API + Webhook Help forums.",
+      "url": "https://community.calendly.com/how-do-i-40/how-to-implement-add-integration-my-app-oauth-sign-in-redirect-back-to-calendly-flow-for-partner-marketplace-4819",
+      "agent": "review"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T07:09:43.957Z",
+      "elapsedMs": 41254,
+      "kind": "status",
+      "message": "Found (contacts): Partner contact form 'Let's talk' on Calendly partners page.",
+      "url": "https://calendly.com/partners",
+      "agent": "review"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T07:09:43.959Z",
+      "elapsedMs": 41256,
+      "kind": "status",
+      "message": "Found (review_rules): A developer on Oct 16, 2025 asked what extra requirements apply to Partner Marketplace submission; thread has no official answer.",
+      "url": "https://community.calendly.com/how-do-i-40/how-to-implement-add-integration-my-app-oauth-sign-in-redirect-back-to-calendly-flow-for-partner-marketplace-4819",
+      "agent": "review"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T07:09:46.941Z",
+      "elapsedMs": 44238,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio redirect URI for Calendly must be https, no trailing slash, and match oauth_redirect_uri in the Composio auth config.",
+      "url": "https://docs.composio.dev/toolkits/calendly",
+      "agent": "app"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T07:09:46.946Z",
+      "elapsedMs": 44243,
+      "kind": "status",
+      "message": "Found (scopes): Scope catalog lists scheduled_events:read for reading scheduled events and invitees, and webhooks:write for creating webhook subscriptions.",
+      "url": "https://developer.calendly.com/docs/authentication/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T07:09:47.621Z",
+      "elapsedMs": 44918,
+      "kind": "status",
+      "message": "Closed review_rules as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T07:09:47.621Z",
+      "elapsedMs": 44918,
+      "kind": "status",
+      "message": "Closed review_time_official as not found",
+      "agent": "review"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T07:09:47.622Z",
+      "elapsedMs": 44919,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T07:09:49.080Z",
+      "elapsedMs": 46377,
+      "kind": "search",
+      "message": "Searching: Calendly OAuth app admin approval organization users authorize third-party app",
+      "agent": "review"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T07:09:50.682Z",
+      "elapsedMs": 47979,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T07:09:50.683Z",
+      "elapsedMs": 47980,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T07:09:50.683Z",
+      "elapsedMs": 47980,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T07:09:52.763Z",
+      "elapsedMs": 50060,
+      "kind": "search",
+      "message": "Searching: Calendly API OAuth app Production sandbox difference who can install",
+      "agent": "app"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T07:09:59.907Z",
+      "elapsedMs": 57204,
+      "kind": "status",
+      "message": "Closed customer_admin as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T07:10:00.441Z",
+      "elapsedMs": 57738,
+      "kind": "status",
+      "message": "Closed own_account as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T07:10:00.441Z",
+      "elapsedMs": 57738,
+      "kind": "status",
+      "message": "Closed user_limits as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T07:10:03.884Z",
+      "elapsedMs": 61181,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 57879,
+        "searches": 4,
+        "pages": 7,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T07:10:05.395Z",
+      "elapsedMs": 62692,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 59412,
+        "searches": 3,
+        "pages": 6,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T07:10:05.398Z",
+      "elapsedMs": 62695,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T07:10:09.247Z",
+      "elapsedMs": 66544,
+      "kind": "read",
+      "message": "Reading: https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "url": "https://developer.calendly.com/docs/authentication/creating-an-oauth-app",
+      "agent": "writer"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T07:10:27.196Z",
+      "elapsedMs": 84493,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T07:10:27.277Z",
+      "elapsedMs": 84574,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T07:10:27.521Z",
+      "elapsedMs": 84818,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T07:10:27.522Z",
+      "elapsedMs": 84819,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T07:10:27.993Z",
+      "elapsedMs": 85290,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T07:10:27.993Z",
+      "elapsedMs": 85290,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T07:10:28.293Z",
+      "elapsedMs": 85590,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T07:10:28.293Z",
+      "elapsedMs": 85590,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T07:10:30.332Z",
+      "elapsedMs": 87629,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the OAuth app yourself in Calendly's Developer tools and choose Sandbox or Production; the docs describe no review step.[[1]]",
+          "surprises": "Every OAuth app must use PKCE with S256, and the client secret is shown only once.[[2]][[3]]",
+          "decideFirst": "Decide whether to start with a Sandbox app, because Calendly recommends a separate Production app for real customer data.[[4]]",
+          "claims": [
+            {
+              "text": "Environment type lets you select Sandbox for development and testing, or Production when the app is ready for real users.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            },
+            {
+              "text": "Every OAuth app must use PKCE with the S256 method.",
+              "sourceUrl": null,
+              "quote": "F18",
+              "endpointUrl": null
+            },
+            {
+              "text": "The client secret and webhook signing key cannot be viewed again after creation.",
+              "sourceUrl": null,
+              "quote": "F17",
+              "endpointUrl": null
+            },
+            {
+              "text": "Calendly recommends a Sandbox app for development and a second app for Production.",
+              "sourceUrl": null,
+              "quote": "F9",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T07:10:30.332Z",
+      "elapsedMs": 87629,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T07:10:31.196Z",
+      "elapsedMs": 88493,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T07:10:31.196Z",
+      "elapsedMs": 88493,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T07:10:36.203Z",
+      "elapsedMs": 93500,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T07:10:36.203Z",
+      "elapsedMs": 93500,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T07:10:37.803Z",
+      "elapsedMs": 95100,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T07:10:37.803Z",
+      "elapsedMs": 95100,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T07:10:39.804Z",
+      "elapsedMs": 97101,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T07:10:39.805Z",
+      "elapsedMs": 97102,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T07:10:40.404Z",
+      "elapsedMs": 97701,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T07:10:40.405Z",
+      "elapsedMs": 97702,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T07:10:41.528Z",
+      "elapsedMs": 98825,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T07:10:41.528Z",
+      "elapsedMs": 98825,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T07:10:42.229Z",
+      "elapsedMs": 99526,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T07:10:42.230Z",
+      "elapsedMs": 99527,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T07:10:43.768Z",
+      "elapsedMs": 101065,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T07:10:43.768Z",
+      "elapsedMs": 101065,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T07:10:43.973Z",
+      "elapsedMs": 101270,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T07:10:43.973Z",
+      "elapsedMs": 101270,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T07:10:45.662Z",
+      "elapsedMs": 102959,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T07:10:45.662Z",
+      "elapsedMs": 102959,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T07:10:48.411Z",
+      "elapsedMs": 105708,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Calendly MCP server",
+            "description": "Calendly hosts an MCP server that uses Dynamic Client Registration, so no pre-registered OAuth app or secret is needed.[[1]] The registration endpoint needs no registration token but is rate limited.[[2]] Console-issued credentials and personal access tokens do not work with it.[[3]] Composio lists a Calendly MCP toolkit.[[4]]",
+            "where": "https://mcp.calendly.com",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Calendly MCP uses Dynamic Client Registration, with no pre-registered OAuth app.",
+                "sourceUrl": null,
+                "quote": "F3",
+                "endpointUrl": null
+              },
+              {
+                "text": "The registration token is not required for MCP, but the endpoint is rate limited.",
+                "sourceUrl": null,
+                "quote": "F4",
+                "endpointUrl": null
+              },
+              {
+                "text": "Console-issued credentials and personal access tokens are not supported with MCP.",
+                "sourceUrl": null,
+                "quote": "F5",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio has a Calendly MCP toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Personal access token",
+            "description": "A personal access token authenticates an internal or private application with the Calendly API v2, for one account.[[1]]",
+            "where": "Developer tools in Calendly",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Use a personal access token to authenticate an internal or private application with the Calendly API v2.",
+                "sourceUrl": null,
+                "quote": "F7",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T07:10:48.411Z",
+      "elapsedMs": 105708,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T07:10:48.908Z",
+      "elapsedMs": 106205,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Calendly account",
+            "An https redirect URI for Production (Composio's address works)"
+          ],
+          "claims": [
+            {
+              "text": "Production redirect URIs must be https.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T07:10:48.908Z",
+      "elapsedMs": 106205,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T07:10:49.408Z",
+      "elapsedMs": 106705,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T07:10:49.408Z",
+      "elapsedMs": 106705,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T07:10:52.392Z",
+      "elapsedMs": 109689,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "The authorization request fails.[[1]]",
+            "why": "Every OAuth app must use PKCE with S256 and the request has no code challenge.[[2]]",
+            "fix": "Make sure the flow sends a code challenge with the S256 method; Composio runs the flow for you.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "If the authorization request does not include a code challenge, the request fails.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              },
+              {
+                "text": "Every OAuth app must use PKCE with the S256 method.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "You cannot see the client secret again.[[1]]",
+            "why": "Calendly shows the secret and webhook signing key once.[[1]]",
+            "fix": "Edit the app to change settings, and recreate the app if the secret is lost.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "You cannot view the client secret or the webhook signing key again.",
+                "sourceUrl": null,
+                "quote": "F17",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A plan-related Forbidden error for webhooks on a Production app.[[1]]",
+            "why": "One developer reported it on a paid plan; replies suggested the app lacked the webhooks:write scope.[[1]]",
+            "fix": "Recreate or edit the app with the webhooks:write scope and reconnect.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "On 2026-05-27 a reply recommended recreating the app with the webhooks:write scope.",
+                "sourceUrl": null,
+                "quote": "F25",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T07:10:52.392Z",
+      "elapsedMs": 109689,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T07:10:53.610Z",
+      "elapsedMs": 110907,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T07:10:53.610Z",
+      "elapsedMs": 110907,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T07:10:55.278Z",
+      "elapsedMs": 112575,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "What does the Partner Marketplace listing require and how long does it take?",
+            "whoToAsk": "Calendly developer support or the partner team",
+            "whereToLook": "https://calendly.com/partners and the Calendly developer community"
+          },
+          {
+            "question": "Must a customer's Calendly admin approve the app?",
+            "whoToAsk": "Calendly developer support",
+            "whereToLook": "https://developer.calendly.com/docs/authentication/overview"
+          },
+          {
+            "question": "Is there any cap on users for Production or Sandbox apps?",
+            "whoToAsk": "Calendly developer support",
+            "whereToLook": "Calendly developer community, API + Webhook Help forum"
+          },
+          {
+            "question": "What is the address of the developer support form?",
+            "whoToAsk": "Calendly",
+            "whereToLook": "The Contact developer support link on https://developer.calendly.com/docs/getting-started/overview"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T07:10:55.278Z",
+      "elapsedMs": 112575,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T07:10:57.116Z",
+      "elapsedMs": 114413,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T07:10:57.116Z",
+      "elapsedMs": 114413,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T07:10:57.116Z",
+      "elapsedMs": 114413,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to Calendly",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to Calendly"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T07:10:58.143Z",
+      "elapsedMs": 115440,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to Calendly",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to Calendly",
+        "value": {
+          "title": "Sign in to Calendly",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [calendly.com](https://calendly.com) and log in, or sign up for a Calendly account.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you are logged in to Calendly.",
+          "role": "account",
+          "url": "https://calendly.com",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the Calendly account that will own the OAuth app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T07:10:58.246Z",
+      "elapsedMs": 115543,
+      "kind": "draft",
+      "message": "Writing step 2: Create a Sandbox OAuth app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create a Sandbox OAuth app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T07:11:01.949Z",
+      "elapsedMs": 119246,
+      "kind": "draft",
+      "message": "Wrote step 2: Create a Sandbox OAuth app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create a Sandbox OAuth app",
+        "value": {
+          "title": "Create a Sandbox OAuth app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Calendly, open the **Profile** menu and select **Developer**. If **Developer** is missing, open [developer.calendly.com](https://developer.calendly.com/).",
+              "paste": null
+            },
+            {
+              "text": "On the **OAuth apps** tab, click **Create OAuth app**.",
+              "paste": null
+            },
+            {
+              "text": "In **App name**, enter your app name, using letters, numbers, hyphens and spaces only.",
+              "paste": null
+            },
+            {
+              "text": "In **Redirect URI**, enter exactly one URI.",
+              "paste": null
+            },
+            {
+              "text": "Paste this redirect URI:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Under **Environment type**, select **Sandbox**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Next**.",
+              "paste": null
+            },
+            {
+              "text": "Select at least one scope your app needs, for example `scheduled_events:read`, then click **Create**.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client ID**, **Client secret** and **Webhook signing key** and store them securely; you paste the first two into your Composio auth config in the next step.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match the redirect URI shown in your Composio auth config, character for character.",
+          "finishedWhen": "Calendly shows the Client ID, Client secret and Webhook signing key.",
+          "role": "create_app",
+          "url": "https://developer.calendly.com/",
+          "commonMistake": "Leaving the screen before copying the values: the client secret cannot be viewed again.[[1]]",
+          "actions": [
+            {
+              "text": "Create the app with a name, one redirect URI, the Sandbox environment type and at least one scope."
+            },
+            {
+              "text": "Copy the credentials before leaving the screen."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/calendly/client-credentials.webp",
+              "caption": "The created app page showing the Client ID and Client secret.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You cannot view the client secret or the webhook signing key again.",
+              "sourceUrl": null,
+              "quote": "F17",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T07:11:02.010Z",
+      "elapsedMs": 119307,
+      "kind": "draft",
+      "message": "Writing step 3: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T07:11:04.618Z",
+      "elapsedMs": 121915,
+      "kind": "draft",
+      "message": "Wrote step 3: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Composio dashboard, go to **Auth Configs** and click **Create Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Select **Calendly**.",
+              "paste": null
+            },
+            {
+              "text": "Set the authentication type to **OAuth2** and choose **Use your own developer authentication**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the **Client ID** and **Client Secret** from Calendly.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI in the auth config matches the one you entered in Calendly, then click **Create Calendly Auth Config**.",
+              "paste": null
+            }
+          ],
+          "why": "Composio redirect URI must use https, have no trailing slash and match the auth config.[[1]]",
+          "finishedWhen": "the new Calendly auth config appears under **Auth Configs**.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config with your Calendly credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/calendly/auth-config-oauth2.webp",
+              "caption": "Calendly auth config form with OAuth2 selected and own credentials turned on.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The redirect URI must use https, have no trailing slash and match oauth_redirect_uri in the auth config.",
+              "sourceUrl": null,
+              "quote": "F29",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T07:11:04.677Z",
+      "elapsedMs": 121974,
+      "kind": "draft",
+      "message": "Writing step 4: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T07:11:05.635Z",
+      "elapsedMs": 122932,
+      "kind": "draft",
+      "message": "Wrote step 4: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click **Connect Account**.",
+              "paste": null
+            },
+            {
+              "text": "Sign in to Calendly and approve access.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows **Active**.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Calendly account through the auth config."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T07:11:05.745Z",
+      "elapsedMs": 123042,
+      "kind": "draft",
+      "message": "Writing step 5: Create a Production OAuth app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Create a Production OAuth app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T07:11:07.994Z",
+      "elapsedMs": 125291,
+      "kind": "draft",
+      "message": "Wrote step 5: Create a Production OAuth app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Create a Production OAuth app",
+        "value": {
+          "title": "Create a Production OAuth app",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Calendly, open the **Profile** menu, select **Developer**, then on the **OAuth apps** tab click **Create OAuth app**.",
+              "paste": null
+            },
+            {
+              "text": "Enter an **App name** and, in **Redirect URI**, paste the same Composio redirect URI:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Under **Environment type**, select **Production**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Next**, select the scopes your app needs, then click **Create**.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client ID**, **Client secret** and **Webhook signing key**.",
+              "paste": null
+            }
+          ],
+          "why": "Calendly recommends a second app for Production when you are ready to use real customer data.[[1]]",
+          "finishedWhen": "Calendly shows the Production app's Client ID and Client secret.",
+          "role": null,
+          "url": "https://developer.calendly.com/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a separate Production app with an https redirect URI."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Calendly recommends creating a second app for Production when ready to use real customer data.",
+              "sourceUrl": null,
+              "quote": "F9",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T07:11:08.111Z",
+      "elapsedMs": 125408,
+      "kind": "draft",
+      "message": "Writing step 6: Create the production auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Create the production auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T07:11:09.513Z",
+      "elapsedMs": 126810,
+      "kind": "draft",
+      "message": "Wrote step 6: Create the production auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Create the production auth config",
+        "value": {
+          "title": "Create the production auth config",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, go to **Auth Configs** and click **Create Auth Config**, select **Calendly**, choose **OAuth2** and **Use your own developer authentication**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the Production **Client ID** and **Client Secret**, then click **Create Calendly Auth Config**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the production Calendly auth config appears under **Auth Configs**.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create an auth config with the Production credentials and use it for real users."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T07:11:09.580Z",
+      "elapsedMs": 126877,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T07:11:10.110Z",
+      "elapsedMs": 127407,
+      "kind": "verify",
+      "message": "Checking 44 quotes against the pages"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T07:11:10.196Z",
+      "elapsedMs": 127493,
+      "kind": "verify",
+      "message": "Quote check: 44 of 44 found",
+      "data": {
+        "found": 44,
+        "total": 44,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T07:11:10.199Z",
+      "elapsedMs": 127496,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to Calendly\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T07:11:10.199Z",
+      "elapsedMs": 127496,
+      "kind": "warning",
+      "message": "Proof number check: Step 6 (\"Create the production auth config\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T07:11:10.201Z",
+      "elapsedMs": 127498,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 42 claims follow from their quotes (14 behind the difficulty facts and time estimates, 28 others)"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T07:11:30.249Z",
+      "elapsedMs": 147546,
+      "kind": "verify",
+      "message": "Second check: 35 supported, 7 partly supported, 2 not supported",
+      "data": {
+        "supported": 35,
+        "partlySupported": 7,
+        "notSupported": 2
+      }
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T07:12:13.396Z",
+      "elapsedMs": 190693,
+      "kind": "verify",
+      "message": "Repaired 9 claims: 0 got a better quote, 8 were split, 1 were marked unverified or unknown",
+      "data": {
+        "corrected": 9
+      }
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T07:12:29.560Z",
+      "elapsedMs": 206857,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 0 kept as probable"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T07:12:34.415Z",
+      "elapsedMs": 211712,
+      "kind": "verify",
+      "message": "Text check: 27 statements checked against the claims their numbers point to; 5 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T07:12:46.012Z",
+      "elapsedMs": 223309,
+      "kind": "verify",
+      "message": "Proof search: of 5 unproven statements, 1 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T07:12:47.358Z",
+      "elapsedMs": 224655,
+      "kind": "status",
+      "message": "Logo saved from https://calendly.com/media/favicon/apple-touch-icon.png"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T07:12:47.358Z",
+      "elapsedMs": 224655,
+      "kind": "logo",
+      "message": "Logo saved from https://calendly.com/media/favicon/apple-touch-icon.png",
+      "data": {
+        "url": "/api/logos/calendly?v=mxlib37i",
+        "sourceUrl": "https://calendly.com/media/favicon/apple-touch-icon.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T07:12:47.360Z",
+      "elapsedMs": 224657,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: opened. The page opened and does not ask for sign-in.",
+      "url": "https://developer.calendly.com/"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T07:12:47.363Z",
+      "elapsedMs": 224660,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T07:13:00.170Z",
+      "elapsedMs": 237467,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/calendly-mxli69uz"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T07:13:00.171Z",
+      "elapsedMs": 237468,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T07:12:59.557Z",
+          "at": "2026-12-13T07:13:00.169Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://developer.calendly.com/docs/getting-started/overview",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T07:13:09.092Z",
+      "elapsedMs": 246389,
+      "kind": "walkthrough",
+      "message": "Sign-up: opened https://calendly.com/signup",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T07:13:01.750Z",
+          "at": "2026-12-13T07:13:09.091Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://calendly.com/signup",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Navigated to https://calendly.com/signup\nCode's verdict on this page: unclear.",
+          "screenshot": "s2.jpg",
+          "verdict": "unclear",
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T07:13:10.270Z",
+      "elapsedMs": 247567,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T07:13:10.253Z",
+          "at": "2026-12-13T07:13:10.270Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Calendly\"\nref_2 a(button) \"Talk to sales\"\nref_3 a(button) \"Log In\"\nref_4 input(email) \"Enter your email\"\nref_5 button(submit) \"Continue with email\"\nref_6 button(button) \"Continue with Google\"\nref_7 button(button) \"Continue with Microsoft\"\nref_8 a(button) \"Log In\"\nref_9 button(button) \"English\"\nref_10 a \"Privacy Policy\"\nref_11 a \"Legal\"\nref_12 a \"Status\"\nref_13 button(button) \"Cookie Settings\"\nref_14 button(button) \"Your Privacy Choices\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T07:13:13.586Z",
+      "elapsedMs": 250883,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T07:13:11.939Z",
+          "at": "2026-12-13T07:13:13.579Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_4"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 416,
+            "y": 346
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T07:13:16.647Z",
+      "elapsedMs": 253945,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T07:13:13.614Z",
+          "at": "2026-12-13T07:13:16.642Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_5"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s5.jpg",
+          "after": "s5-after.jpg",
+          "point": {
+            "x": 416,
+            "y": 420
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T07:13:18.428Z",
+      "elapsedMs": 255725,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T07:13:17.910Z",
+          "at": "2026-12-13T07:13:18.427Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://calendly.com/app/signup",
+          "screenshot": "s6.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T07:13:19.754Z",
+      "elapsedMs": 257051,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T07:13:19.727Z",
+          "at": "2026-12-13T07:13:19.754Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Return to the Calendly homepage\"\nref_2 input(email) \"Email\"\nref_3 input(text) \"Full name\"\nref_4 input(password) \"Set a password\"\nref_5 button(button) \"toggle-password-visibility\"\nref_6 button(submit) \"Continue\"\nref_7 a \"Calendly's Terms\"\nref_8 a \"Privacy Policy\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T07:13:22.256Z",
+      "elapsedMs": 259553,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T07:13:21.440Z",
+          "at": "2026-12-13T07:13:22.254Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_3"
+            },
+            "value": "Test Developer",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 377
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T07:13:23.075Z",
+      "elapsedMs": 260372,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T07:13:22.272Z",
+          "at": "2026-12-13T07:13:23.073Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_4"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s9.jpg",
+          "after": "s9-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 477
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T07:13:24.106Z",
+      "elapsedMs": 261403,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T07:13:23.103Z",
+          "at": "2026-12-13T07:13:24.103Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_6"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s10.jpg",
+          "after": "s10-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 572
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T07:13:25.321Z",
+      "elapsedMs": 262618,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T07:13:25.146Z",
+          "at": "2026-12-13T07:13:25.319Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://calendly.com/app/signup",
+          "screenshot": "s11.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T07:13:29.575Z",
+      "elapsedMs": 266872,
+      "kind": "walkthrough",
+      "message": "Sign-up: waited",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T07:13:26.542Z",
+          "at": "2026-12-13T07:13:29.575Z",
+          "tool": "wait",
+          "input": {
+            "duration": 3,
+            "method": 1
+          },
+          "output": "Waited."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T07:13:29.805Z",
+      "elapsedMs": 267102,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T07:13:29.593Z",
+          "at": "2026-12-13T07:13:29.804Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://calendly.com/app/signup\nSTOPPED BY RULE: a bot check is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s13.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T07:13:31.253Z",
+      "elapsedMs": 268550,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T07:13:31.238Z",
+          "at": "2026-12-13T07:13:31.253Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T07:13:33.280Z",
+      "elapsedMs": 270577,
+      "kind": "walkthrough",
+      "message": "Calendly MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Calendly MCP server",
+        "url": "/api/walkthrough-live/calendly-mxli69uz"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T07:13:33.281Z",
+      "elapsedMs": 270578,
+      "kind": "walkthrough",
+      "message": "Calendly MCP server: fetched https://mcp.calendly.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Calendly MCP server",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T07:13:32.790Z",
+          "at": "2026-12-13T07:13:33.280Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.calendly.com/.well-known/oauth-authorization-server",
+            "method": 2
+          },
+          "output": "Method \"Calendly MCP server\" starts now.\nAsked for: https://mcp.calendly.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.calendly.com/.well-known/oauth-authorization-server\nHTTP status: 404\nContent type: text/plain; charset=utf-8\nStart of the answer:\nNot Found",
+          "method": "Calendly MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T07:13:34.973Z",
+      "elapsedMs": 272270,
+      "kind": "walkthrough",
+      "message": "Calendly MCP server: fetched https://calendly.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Calendly MCP server",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T07:13:34.697Z",
+          "at": "2026-12-13T07:13:34.973Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://calendly.com/.well-known/oauth-authorization-server",
+            "method": 2
+          },
+          "output": "Asked for: https://calendly.com/.well-known/oauth-authorization-server\nEnded at: https://calendly.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://calendly.com/\",\"authorization_endpoint\":\"https://calendly.com/oauth/authorize\",\"token_endpoint\":\"https://calendly.com/oauth/token\",\"registration_endpoint\":\"https://calendly.com/oauth/register\",\"response_types_supported\":[\"code\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"code_challenge_methods_supported\":[\"S256\"]}",
+          "method": "Calendly MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T07:13:35.269Z",
+      "elapsedMs": 272566,
+      "kind": "walkthrough",
+      "message": "Calendly MCP server: fetched https://mcp.calendly.com/.well-known/oauth-protected-resource",
+      "data": {
+        "type": "call",
+        "player": "Calendly MCP server",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T07:13:35.033Z",
+          "at": "2026-12-13T07:13:35.269Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.calendly.com/.well-known/oauth-protected-resource",
+            "method": 2
+          },
+          "output": "Asked for: https://mcp.calendly.com/.well-known/oauth-protected-resource\nEnded at: https://mcp.calendly.com/.well-known/oauth-protected-resource\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"resource\":\"https://mcp.calendly.com/\",\"authorization_servers\":[\"https://calendly.com/\"],\"scopes_supported\":[\"mcp:contacts:read\",\"mcp:contacts:write\",\"mcp:notetaker:read\",\"mcp:scheduling:read\",\"mcp:scheduling:write\"],\"bearer_methods_supported\":[\"header\"]}",
+          "method": "Calendly MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T07:13:36.417Z",
+      "elapsedMs": 273714,
+      "kind": "walkthrough",
+      "message": "2: asked our code to register an app at https://calendly.com/oauth/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T07:13:36.399Z",
+          "at": "2026-12-13T07:13:36.417Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://calendly.com/oauth/register",
+            "method": 2
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+          "method": "Calendly MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T07:13:37.573Z",
+      "elapsedMs": 274870,
+      "kind": "walkthrough",
+      "message": "Calendly MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Calendly MCP server",
+        "call": {
+          "id": "s19",
+          "startedAt": "2026-12-13T07:13:37.560Z",
+          "at": "2026-12-13T07:13:37.573Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Calendly MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T07:13:48.849Z",
+      "elapsedMs": 286146,
+      "kind": "walkthrough",
+      "message": "Personal access token: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Personal access token",
+        "url": "/api/walkthrough-live/calendly-mxli69uz"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T07:13:48.849Z",
+      "elapsedMs": 286146,
+      "kind": "walkthrough",
+      "message": "Personal access token: read https://developer.calendly.com/personal-access-tokens",
+      "data": {
+        "type": "call",
+        "player": "Personal access token",
+        "call": {
+          "id": "s20",
+          "startedAt": "2026-12-13T07:13:40.972Z",
+          "at": "2026-12-13T07:13:48.847Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developer.calendly.com/personal-access-tokens",
+            "method": 3
+          },
+          "output": "Method \"Personal access token\" starts now.\nAsked for: https://developer.calendly.com/personal-access-tokens\nEnded at: https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens\nHTTP status: 200\nTitle: Personal Access Tokens | Calendly | Developer Documentation\nFor AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.\n\nSearch /\nAsk AI\n\nLog in / Sign up Resources\n\nDocs API reference Changelog\n\nSkip to navigation\nOn this page\n\n- Create a personal access token\n\n- Scopes\n\n- Revoke a personal access token\n\n- What’s next\n\nScroll to top\n\nAuthentication\nPersonal Access Tokens\n\nCopy page\n\nHow to authenticate with personal access tokens\n\nUse a personal access token to authenticate an internal or private application with the Calendly API v2. Do not share your personal access token with public sources. Do not reuse a token across applications.\n\nCreate a personal access token\n\n-\nOpen the Personal access tokens tab in Developer tools. In Calendly, open the Profile menu , select Developer , and then select Personal access tokens .\n\nDon’t see Developer in your Profile menu? Your account is still being moved. Until then, manage personal access tokens from the Integrations page .\n\n-\nSelect Create personal access token .\n\n-\nEnter a name for your token, and then select Next .\n\n-\nSelect the scopes that your application needs. Select at least one scope.\n\n-\nSelect Create .\n\n-\nEnter the verification code that Calendly sends to your email.\n\n-\nCopy your token and store it securely.\n\nCalendly shows your token only once. To keep your token secure, Calendly does not display or store it after you leave this screen.\n\nYou can have up to 10 personal access tokens. If you are an organization admin, the tokens that you create give access to Calendly data for everyone in your organization.\n\nNote: To authenticate a public application that other Calendly users connect to, see Creating an OAuth app .\n\nScopes\n\nBased on the Calendly data and functionality that your application needs, you select a list of scopes when you create a personal access token. To see the scopes of a token, select the eye icon next to the token.\n\nLearn more about scopes .\n\nRevoke a personal access token\n\n- Open the Personal access tokens tab in Developer tools.\n\n- Select the trash icon next to the token.\n\n- Confirm. You cannot undo this action.\n\nWhat’s next\n\nLearn what else you can accomplish with the Calendly API .\n\nFor the conditions that cause an access token to be revoked, see the Frequently Asked Questions .\n\nWas this page helpful? Yes No\n\nPrevious Creating an OAuth app\n\nNext Authorization Scopes\n\nDocs API reference Changelog\n\n- Getting started\n\n- Overview\n\n- Intro to the API\n\n- Frequently asked questions\n\n- Migrate from API v1 to v2\n\n- Authentication\n\n- Overview\n\n- Creating an OAuth app\n\n- Personal access tokens\n\n- Scopes\n\n- Refresh token rotation guide\n\n- MCP\n\n- Calendly MCP server\n\n- Supported tools\n\n- Webhooks\n\n- Overview\n\n- Handling reschedules\n\n-\n- API Guides\n\n- Overview\n\n- Intro to the API\n\n- Frequently asked questions\n\n- Migrate from API v1 to v2\n\n- Overview\n\n- Creating an OAuth app\n\n- Personal access tokens\n\n- Scopes\n\n- Refresh token rotation guide\n\n- Calendly MCP server\n\n- Supported tools\n\n- Overview\n\n- Handling reschedules\n\n- API use cases\n\n- Embed Calendly\n\n- Report on scheduled events\n\n- Share meeting links\n\n- View availability data\n\n- Schedule Events with AI Agents\n\n- Displaying the Availability of Your Users\n\nPrivacy Policy Legal Status Cookie Settings Developer Policy Your Privacy Choices\nCopyright Calendly 2026\nCode's verdict on this page: opened.",
+          "screenshot": "s20.jpg",
+          "verdict": "opened",
+          "method": "Personal access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T07:13:49.780Z",
+      "elapsedMs": 287077,
+      "kind": "walkthrough",
+      "message": "Personal access token: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Personal access token",
+        "call": {
+          "id": "s21",
+          "startedAt": "2026-12-13T07:13:49.775Z",
+          "at": "2026-12-13T07:13:49.780Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Personal access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T07:13:57.954Z",
+      "elapsedMs": 295251,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T07:13:57.955Z",
+      "elapsedMs": 295252,
+      "kind": "walkthrough",
+      "message": "Calendly MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Calendly MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T07:13:57.955Z",
+      "elapsedMs": 295252,
+      "kind": "walkthrough",
+      "message": "Personal access token: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Personal access token"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T07:13:58.071Z",
+      "elapsedMs": 295368,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/calendly/video-signup.mp4",
+        "durationMs": 63250,
+        "bytes": 253803
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T07:13:58.274Z",
+      "elapsedMs": 295571,
+      "kind": "walkthrough",
+      "message": "Personal access token: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Personal access token",
+        "url": "/api/walkthrough/calendly/video-personalaccesstoken.mp4",
+        "durationMs": 3000,
+        "bytes": 51005
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T07:13:58.710Z",
+      "elapsedMs": 296007,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/calendly/video-signup.mp4",
+        "durationMs": 31250,
+        "bytes": 110245
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T07:13:58.730Z",
+      "elapsedMs": 296027,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "calendly",
+          "provider": "Calendly",
+          "startedAt": "2026-12-13T07:12:47.364Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 70594,
+          "costUsd": 0.1235793,
+          "failure": null,
+          "summary": "I opened Calendly sign-up with the test email, entered a name and password, and was stopped by a reCAPTCHA, so no account was made. That closed the primary method at step 1. For the MCP method I fetched the metadata and registered a client with no account. For the personal access token method I only read the docs, because it needs a signed-in account.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to Calendly",
+              "reached": "bot_check",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "After I submitted the sign-up form, Calendly showed a reCAPTCHA ('I'm not a robot'), so I could not create the account.",
+              "difference": "The guide should say Calendly sign-up shows a reCAPTCHA after the email, name and password form, so a person must create the account.",
+              "proof": [
+                "s6",
+                "s11",
+                "s13"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://calendly.com/oauth/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": "An app can be created by code, with no account, for the MCP server only.",
+              "proof": [
+                "s18"
+              ],
+              "reached": "opened",
+              "guide": "adds",
+              "whatHappened": "The provider created an app and returned a client ID. It is for the provider's MCP server only, not its normal API."
+            },
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "The guide should say the MCP server's own address has no /.well-known/oauth-authorization-server (it returns 404). Use https://mcp.calendly.com/.well-known/oauth-protected-resource, which points to calendly.com as the authorization server. Registration is at https://calendly.com/oauth/register, and the supported scopes are the mcp:* ones.",
+              "proof": [
+                "s15",
+                "s16",
+                "s17"
+              ]
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://developer.calendly.com/",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "human_check",
+              "text": "a bot check is on the page"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "human_check",
+                "text": "a bot check is on the page"
+              }
+            },
+            "label": null,
+            "summary": "I opened Calendly sign-up with the test email, entered a name and password, and was stopped by a reCAPTCHA, so no account was made. That closed the primary method at step 1. For the MCP method I fetched the metadata and registered a client with no account. For the personal access token method I only read the docs, because it needs a signed-in account.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens",
+            "costUsd": 0.1235793,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T07:12:59.557Z",
+                "at": "2026-12-13T07:13:00.169Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://developer.calendly.com/docs/getting-started/overview",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T07:13:01.750Z",
+                "at": "2026-12-13T07:13:09.091Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://calendly.com/signup",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Navigated to https://calendly.com/signup\nCode's verdict on this page: unclear.",
+                "screenshot": "s2.jpg",
+                "verdict": "unclear",
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T07:13:10.253Z",
+                "at": "2026-12-13T07:13:10.270Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Calendly\"\nref_2 a(button) \"Talk to sales\"\nref_3 a(button) \"Log In\"\nref_4 input(email) \"Enter your email\"\nref_5 button(submit) \"Continue with email\"\nref_6 button(button) \"Continue with Google\"\nref_7 button(button) \"Continue with Microsoft\"\nref_8 a(button) \"Log In\"\nref_9 button(button) \"English\"\nref_10 a \"Privacy Policy\"\nref_11 a \"Legal\"\nref_12 a \"Status\"\nref_13 button(button) \"Cookie Settings\"\nref_14 button(button) \"Your Privacy Choices\""
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T07:13:11.939Z",
+                "at": "2026-12-13T07:13:13.579Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_4"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 416,
+                  "y": 346
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T07:13:13.614Z",
+                "at": "2026-12-13T07:13:16.642Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_5"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s5.jpg",
+                "after": "s5-after.jpg",
+                "point": {
+                  "x": 416,
+                  "y": 420
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T07:13:17.910Z",
+                "at": "2026-12-13T07:13:18.427Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://calendly.com/app/signup",
+                "screenshot": "s6.jpg"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T07:13:19.727Z",
+                "at": "2026-12-13T07:13:19.754Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Return to the Calendly homepage\"\nref_2 input(email) \"Email\"\nref_3 input(text) \"Full name\"\nref_4 input(password) \"Set a password\"\nref_5 button(button) \"toggle-password-visibility\"\nref_6 button(submit) \"Continue\"\nref_7 a \"Calendly's Terms\"\nref_8 a \"Privacy Policy\""
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T07:13:21.440Z",
+                "at": "2026-12-13T07:13:22.254Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_3"
+                  },
+                  "value": "Test Developer",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s8.jpg",
+                "after": "s8-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 377
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T07:13:22.272Z",
+                "at": "2026-12-13T07:13:23.073Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_4"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s9.jpg",
+                "after": "s9-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 477
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T07:13:23.103Z",
+                "at": "2026-12-13T07:13:24.103Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_6"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s10.jpg",
+                "after": "s10-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 572
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T07:13:25.146Z",
+                "at": "2026-12-13T07:13:25.319Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://calendly.com/app/signup",
+                "screenshot": "s11.jpg"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T07:13:26.542Z",
+                "at": "2026-12-13T07:13:29.575Z",
+                "tool": "wait",
+                "input": {
+                  "duration": 3,
+                  "method": 1
+                },
+                "output": "Waited."
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T07:13:29.593Z",
+                "at": "2026-12-13T07:13:29.804Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://calendly.com/app/signup\nSTOPPED BY RULE: a bot check is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s13.jpg"
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T07:13:31.238Z",
+                "at": "2026-12-13T07:13:31.253Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T07:13:32.790Z",
+                "at": "2026-12-13T07:13:33.280Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.calendly.com/.well-known/oauth-authorization-server",
+                  "method": 2
+                },
+                "output": "Method \"Calendly MCP server\" starts now.\nAsked for: https://mcp.calendly.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.calendly.com/.well-known/oauth-authorization-server\nHTTP status: 404\nContent type: text/plain; charset=utf-8\nStart of the answer:\nNot Found",
+                "method": "Calendly MCP server"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T07:13:34.697Z",
+                "at": "2026-12-13T07:13:34.973Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://calendly.com/.well-known/oauth-authorization-server",
+                  "method": 2
+                },
+                "output": "Asked for: https://calendly.com/.well-known/oauth-authorization-server\nEnded at: https://calendly.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://calendly.com/\",\"authorization_endpoint\":\"https://calendly.com/oauth/authorize\",\"token_endpoint\":\"https://calendly.com/oauth/token\",\"registration_endpoint\":\"https://calendly.com/oauth/register\",\"response_types_supported\":[\"code\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"code_challenge_methods_supported\":[\"S256\"]}",
+                "method": "Calendly MCP server"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T07:13:35.033Z",
+                "at": "2026-12-13T07:13:35.269Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.calendly.com/.well-known/oauth-protected-resource",
+                  "method": 2
+                },
+                "output": "Asked for: https://mcp.calendly.com/.well-known/oauth-protected-resource\nEnded at: https://mcp.calendly.com/.well-known/oauth-protected-resource\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"resource\":\"https://mcp.calendly.com/\",\"authorization_servers\":[\"https://calendly.com/\"],\"scopes_supported\":[\"mcp:contacts:read\",\"mcp:contacts:write\",\"mcp:notetaker:read\",\"mcp:scheduling:read\",\"mcp:scheduling:write\"],\"bearer_methods_supported\":[\"header\"]}",
+                "method": "Calendly MCP server"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T07:13:36.399Z",
+                "at": "2026-12-13T07:13:36.417Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://calendly.com/oauth/register",
+                  "method": 2
+                },
+                "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+                "method": "Calendly MCP server"
+              },
+              {
+                "id": "s19",
+                "startedAt": "2026-12-13T07:13:37.560Z",
+                "at": "2026-12-13T07:13:37.573Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Calendly MCP server"
+              },
+              {
+                "id": "s20",
+                "startedAt": "2026-12-13T07:13:40.972Z",
+                "at": "2026-12-13T07:13:48.847Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developer.calendly.com/personal-access-tokens",
+                  "method": 3
+                },
+                "output": "Method \"Personal access token\" starts now.\nAsked for: https://developer.calendly.com/personal-access-tokens\nEnded at: https://developer.calendly.com/docs/authentication/how-to-authenticate-with-personal-access-tokens\nHTTP status: 200\nTitle: Personal Access Tokens | Calendly | Developer Documentation\nFor AI agents: a documentation index is available at the root level at /llms.txt. Append /llms.txt to any URL for a page-level index, or .md for the markdown version of any page.\n\nSearch /\nAsk AI\n\nLog in / Sign up Resources\n\nDocs API reference Changelog\n\nSkip to navigation\nOn this page\n\n- Create a personal access token\n\n- Scopes\n\n- Revoke a personal access token\n\n- What’s next\n\nScroll to top\n\nAuthentication\nPersonal Access Tokens\n\nCopy page\n\nHow to authenticate with personal access tokens\n\nUse a personal access token to authenticate an internal or private application with the Calendly API v2. Do not share your personal access token with public sources. Do not reuse a token across applications.\n\nCreate a personal access token\n\n-\nOpen the Personal access tokens tab in Developer tools. In Calendly, open the Profile menu , select Developer , and then select Personal access tokens .\n\nDon’t see Developer in your Profile menu? Your account is still being moved. Until then, manage personal access tokens from the Integrations page .\n\n-\nSelect Create personal access token .\n\n-\nEnter a name for your token, and then select Next .\n\n-\nSelect the scopes that your application needs. Select at least one scope.\n\n-\nSelect Create .\n\n-\nEnter the verification code that Calendly sends to your email.\n\n-\nCopy your token and store it securely.\n\nCalendly shows your token only once. To keep your token secure, Calendly does not display or store it after you leave this screen.\n\nYou can have up to 10 personal access tokens. If you are an organization admin, the tokens that you create give access to Calendly data for everyone in your organization.\n\nNote: To authenticate a public application that other Calendly users connect to, see Creating an OAuth app .\n\nScopes\n\nBased on the Calendly data and functionality that your application needs, you select a list of scopes when you create a personal access token. To see the scopes of a token, select the eye icon next to the token.\n\nLearn more about scopes .\n\nRevoke a personal access token\n\n- Open the Personal access tokens tab in Developer tools.\n\n- Select the trash icon next to the token.\n\n- Confirm. You cannot undo this action.\n\nWhat’s next\n\nLearn what else you can accomplish with the Calendly API .\n\nFor the conditions that cause an access token to be revoked, see the Frequently Asked Questions .\n\nWas this page helpful? Yes No\n\nPrevious Creating an OAuth app\n\nNext Authorization Scopes\n\nDocs API reference Changelog\n\n- Getting started\n\n- Overview\n\n- Intro to the API\n\n- Frequently asked questions\n\n- Migrate from API v1 to v2\n\n- Authentication\n\n- Overview\n\n- Creating an OAuth app\n\n- Personal access tokens\n\n- Scopes\n\n- Refresh token rotation guide\n\n- MCP\n\n- Calendly MCP server\n\n- Supported tools\n\n- Webhooks\n\n- Overview\n\n- Handling reschedules\n\n-\n- API Guides\n\n- Overview\n\n- Intro to the API\n\n- Frequently asked questions\n\n- Migrate from API v1 to v2\n\n- Overview\n\n- Creating an OAuth app\n\n- Personal access tokens\n\n- Scopes\n\n- Refresh token rotation guide\n\n- Calendly MCP server\n\n- Supported tools\n\n- Overview\n\n- Handling reschedules\n\n- API use cases\n\n- Embed Calendly\n\n- Report on scheduled events\n\n- Share meeting links\n\n- View availability data\n\n- Schedule Events with AI Agents\n\n- Displaying the Availability of Your Users\n\nPrivacy Policy Legal Status Cookie Settings Developer Policy Your Privacy Choices\nCopyright Calendly 2026\nCode's verdict on this page: opened.",
+                "screenshot": "s20.jpg",
+                "verdict": "opened",
+                "method": "Personal access token"
+              },
+              {
+                "id": "s21",
+                "startedAt": "2026-12-13T07:13:49.775Z",
+                "at": "2026-12-13T07:13:49.780Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Personal access token"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Sign-up at calendly.com took an email, full name and password, then showed a reCAPTCHA, and code closed the method. I never reached the Developer page or the OAuth app steps.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s2",
+                "s6",
+                "s11",
+                "s13"
+              ]
+            },
+            {
+              "name": "Calendly MCP server",
+              "reason": "The authorization server metadata lists a registration endpoint, and registering there with no account returned a client ID (hidden) for the MCP server only. The metadata allows only PKCE S256 and no client secret.",
+              "status": "worked",
+              "extras": [
+                {
+                  "label": "Registration endpoint",
+                  "type": "link",
+                  "value": "https://calendly.com/oauth/register"
+                },
+                {
+                  "label": "MCP scopes",
+                  "type": "list",
+                  "value": "mcp:contacts:read\nmcp:contacts:write\nmcp:notetaker:read\nmcp:scheduling:read\nmcp:scheduling:write"
+                },
+                {
+                  "label": "Needs account",
+                  "type": "yes_no",
+                  "value": "no"
+                }
+              ],
+              "proof": [
+                "s16",
+                "s17",
+                "s18"
+              ]
+            },
+            {
+              "name": "Personal access token",
+              "reason": "I only read the docs. Creating a token needs a signed-in account, and sign-up was blocked by a reCAPTCHA. The docs also say Calendly emails a verification code and shows the token only once.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Token limit",
+                  "type": "text",
+                  "value": "Up to 10 tokens per account"
+                }
+              ],
+              "proof": [
+                "s20",
+                "s13"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "After I submitted the sign-up form, Calendly showed a reCAPTCHA ('I'm not a robot'), so I could not create the account.",
+            "pageAsked": "bot_check",
+            "proof": [
+              "s6",
+              "s11",
+              "s13"
+            ]
+          },
+          "differences": [
+            {
+              "method": 2,
+              "step": null,
+              "difference": "The guide should say the MCP server's own address has no /.well-known/oauth-authorization-server (it returns 404). Use https://mcp.calendly.com/.well-known/oauth-protected-resource, which points to calendly.com as the authorization server. Registration is at https://calendly.com/oauth/register, and the supported scopes are the mcp:* ones.",
+              "proof": [
+                "s15",
+                "s16",
+                "s17"
+              ]
+            },
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "The guide should say Calendly sign-up shows a reCAPTCHA after the email, name and password form, so a person must create the account.",
+              "proof": [
+                "s13"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 31250,
+              "bytes": 110245,
+              "moments": []
+            },
+            {
+              "method": "Personal access token",
+              "file": "video-personalaccesstoken.mp4",
+              "durationMs": 3000,
+              "bytes": 51005,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s10",
+              "screenshot": "s10-after.jpg",
+              "method": "Sign up",
+              "atMs": 23000
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s4",
+                "s5",
+                "s8",
+                "s9",
+                "s10"
+              ],
+              "screenshot": "s10-after.jpg",
+              "method": "Sign up",
+              "atMs": 23000
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T07:13:59.188Z",
+      "elapsedMs": 296485,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: allowed, for the MCP server only (the provider returned a client ID)",
+      "url": "https://calendly.com/oauth/register"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T07:13:59.191Z",
+      "elapsedMs": 296488,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "calendly",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.4975,
+        "durationMs": 296488
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.4975,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T07:08:51.532Z",
+        "endedAt": "2026-12-13T07:09:02.130Z",
+        "durationMs": 10598,
+        "costUsd": 0.01308264,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 15024,
+            "outputTokens": 1437,
+            "cacheReadTokens": 6454,
+            "cacheWriteTokens": 3986,
+            "webSearches": 1,
+            "costUsd": 0.01308264
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T07:09:06.029Z",
+        "endedAt": "2026-12-13T07:09:40.956Z",
+        "durationMs": 34927,
+        "costUsd": 0.11758810000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 49174,
+            "outputTokens": 2452,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0361434
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 10,
+            "outputTokens": 1214,
+            "cacheReadTokens": 63687,
+            "cacheWriteTokens": 15729,
+            "webSearches": 0,
+            "costUsd": 0.08144470000000001
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T07:09:06.048Z",
+        "endedAt": "2026-12-13T07:09:42.474Z",
+        "durationMs": 36426,
+        "costUsd": 0.1989012,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 34994,
+            "outputTokens": 1555,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.024276899999999997
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 12,
+            "outputTokens": 3595,
+            "cacheReadTokens": 128503,
+            "cacheWriteTokens": 31450,
+            "webSearches": 0,
+            "costUsd": 0.17462429999999998
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T07:09:06.010Z",
+        "endedAt": "2026-12-13T07:10:03.426Z",
+        "durationMs": 57416,
+        "costUsd": 0.2709943,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 58580,
+            "outputTokens": 3188,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.047451999999999994
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 4009,
+            "cacheReadTokens": 287603,
+            "cacheWriteTokens": 38663,
+            "webSearches": 0,
+            "costUsd": 0.2235423
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T07:09:05.989Z",
+        "endedAt": "2026-12-13T07:10:04.830Z",
+        "durationMs": 58841,
+        "costUsd": 0.258967,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 49914,
+            "outputTokens": 2871,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0364269
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 5127,
+            "cacheReadTokens": 270821,
+            "cacheWriteTokens": 36037,
+            "webSearches": 0,
+            "costUsd": 0.2225401
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T07:10:05.400Z",
+        "endedAt": "2026-12-13T07:11:09.616Z",
+        "durationMs": 64216,
+        "costUsd": 0.2512308,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 30075,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0030175
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 10978,
+            "cacheReadTokens": 56453,
+            "cacheWriteTokens": 33195,
+            "webSearches": 0,
+            "costUsd": 0.24821329999999997
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:11:10.323Z",
+        "endedAt": "2026-12-13T07:11:17.478Z",
+        "durationMs": 7155,
+        "costUsd": 0.030512099999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4974,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0005079
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 373,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 6552,
+            "webSearches": 0,
+            "costUsd": 0.030004199999999998
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:11:10.269Z",
+        "endedAt": "2026-12-13T07:11:19.244Z",
+        "durationMs": 8975,
+        "costUsd": 0.052464899999999995,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9502,
+            "outputTokens": 177,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0010387
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 704,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 11080,
+            "webSearches": 0,
+            "costUsd": 0.0514262
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:11:10.302Z",
+        "endedAt": "2026-12-13T07:11:19.731Z",
+        "durationMs": 9429,
+        "costUsd": 0.057206,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 10543,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0010658
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 759,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 12121,
+            "webSearches": 0,
+            "costUsd": 0.0561402
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:11:10.217Z",
+        "endedAt": "2026-12-13T07:11:29.712Z",
+        "durationMs": 19495,
+        "costUsd": 0.0679584,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9507,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009622000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 2259,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 11085,
+            "webSearches": 0,
+            "costUsd": 0.0669962
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:11:30.705Z",
+        "endedAt": "2026-12-13T07:11:34.930Z",
+        "durationMs": 4225,
+        "costUsd": 0.0011709600000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2416,
+            "outputTokens": 535,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 3269,
+            "webSearches": 0,
+            "costUsd": 0.0011709600000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:11:35.803Z",
+        "endedAt": "2026-12-13T07:11:46.401Z",
+        "durationMs": 10598,
+        "costUsd": 0.00197312,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2330,
+            "outputTokens": 2193,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 3183,
+            "webSearches": 0,
+            "costUsd": 0.00197312
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:11:46.986Z",
+        "endedAt": "2026-12-13T07:12:01.849Z",
+        "durationMs": 14863,
+        "costUsd": 0.00377703,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6694,
+            "outputTokens": 3177,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 7547,
+            "webSearches": 0,
+            "costUsd": 0.00377703
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:12:02.410Z",
+        "endedAt": "2026-12-13T07:12:07.913Z",
+        "durationMs": 5503,
+        "costUsd": 0.0372871,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6675,
+            "outputTokens": 186,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0007605000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 635,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 7509,
+            "webSearches": 0,
+            "costUsd": 0.0365266
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:12:09.460Z",
+        "endedAt": "2026-12-13T07:12:12.476Z",
+        "durationMs": 3016,
+        "costUsd": 0.0009277300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2183,
+            "outputTokens": 188,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3036,
+            "webSearches": 0,
+            "costUsd": 0.0009277300000000001
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:12:13.437Z",
+        "endedAt": "2026-12-13T07:12:29.005Z",
+        "durationMs": 15568,
+        "costUsd": 0.00247373,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3358,
+            "outputTokens": 2575,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4211,
+            "webSearches": 0,
+            "costUsd": 0.00247373
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:12:13.402Z",
+        "endedAt": "2026-12-13T07:12:33.663Z",
+        "durationMs": 20261,
+        "costUsd": 0.0039095200000000005,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5613,
+            "outputTokens": 4084,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6466,
+            "webSearches": 0,
+            "costUsd": 0.0039095200000000005
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:12:13.419Z",
+        "endedAt": "2026-12-13T07:12:33.863Z",
+        "durationMs": 20444,
+        "costUsd": 0.00329832,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3929,
+            "outputTokens": 3872,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 4782,
+            "webSearches": 0,
+            "costUsd": 0.00329832
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:12:35.560Z",
+        "endedAt": "2026-12-13T07:12:41.896Z",
+        "durationMs": 6336,
+        "costUsd": 0.0011552300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1973,
+            "outputTokens": 769,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2826,
+            "webSearches": 0,
+            "costUsd": 0.0011552300000000001
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T07:12:42.450Z",
+        "endedAt": "2026-12-13T07:12:45.197Z",
+        "durationMs": 2747,
+        "costUsd": 0.0120924,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1793,
+            "outputTokens": 29,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00019380000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 125,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 2627,
+            "webSearches": 0,
+            "costUsd": 0.0118986
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T07:12:56.761Z",
+        "endedAt": "2026-12-13T07:13:56.703Z",
+        "durationMs": 59942,
+        "costUsd": 0.1235793,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3324,
+            "outputTokens": 229,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0004469000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 34,
+            "outputTokens": 3040,
+            "cacheReadTokens": 310404,
+            "cacheWriteTokens": 15406,
+            "webSearches": 0,
+            "costUsd": 0.1231324
+          }
+        ]
+      }
+    ]
+  }
+}

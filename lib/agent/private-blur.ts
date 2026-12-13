@@ -28,6 +28,10 @@ const LABEL = new RegExp(LABEL_SRC, "i");
 const CLIENT_ID = new RegExp(CLIENT_ID_SRC, "i");
 const ACTION = new RegExp(ACTION_SRC, "i");
 const ID_VALUE = /^[A-Za-z0-9._\-]{8,}$/;
+/** Text between a label and its value: only spaces, a colon, "=" or "*". */
+const SEPARATOR_ONLY_SRC = String.raw`^[\s:=*]*$`;
+/** A value that looks like an ID or a key by itself: 8 or more letters, digits, ".", "_" or "-", with at least one digit. */
+const ID_LIKE_SRC = String.raw`^(?=[^\s]*[0-9])[A-Za-z0-9._\-]{8,}$`;
 /** A value beside a label has at most this many words; more is a description of the value, which stays readable. */
 const MAX_WORDS = 5;
 
@@ -121,6 +125,8 @@ export const BLUR_SCRIPT = (known: string[]) => `(() => {
   const FIELD_NAME = /e-?mail|user[_-]?name|^user$|login|otp|passcode|one-time-code|token|secret|api[_-]?key|client[_-]?(?:id|secret)/i;
   const BLUR = "blur(6px) brightness(0.72)";
   const MAX_WORDS = ${MAX_WORDS};
+  const SEPARATOR_ONLY = new RegExp(${JSON.stringify(SEPARATOR_ONLY_SRC)});
+  const ID_LIKE = new RegExp(${JSON.stringify(ID_LIKE_SRC)});
   const ranges = new Map();
   const pairs = new Map();
   const isLabel = (s) => { const t = (s || "").replace(/\\s+/g, " ").trim(); return t.length > 0 && t.length <= 40 && LABEL.test(t); };
@@ -155,6 +161,8 @@ export const BLUR_SCRIPT = (known: string[]) => `(() => {
     if (type === "password" || type === "email" || named || isLabel(label) || (value && matchesIn(value).length)) blurEl(el);
     if (value && isLabel(label)) pairs.set(el, { label, value });
   };
+  // The text between two siblings: words there mean the second one is not the first one's value.
+  const textBetween = (a, b) => { let t = ""; for (let n = a.nextSibling; n && n !== b; n = n.nextSibling) t += n.textContent || ""; return t; };
   const valueBeside = (labelEl) => {
     // A label that holds its own field, or names it with "for", belongs to that field only.
     const own = labelEl.closest("label");
@@ -165,7 +173,14 @@ export const BLUR_SCRIPT = (known: string[]) => `(() => {
     for (let up = 0; up < 3 && cur; up++) {
       let sib = cur.nextElementSibling;
       while (sib && !(sib.textContent || "").trim() && !sib.querySelector("input,textarea")) sib = sib.nextElementSibling;
-      if (sib) return sib.tagName === "LABEL" ? null : sib;
+      if (sib) {
+        if (sib.tagName === "LABEL") return null;
+        // Beside the label means nothing but spaces, a colon, "=" or "*" between them, as for page text
+        // (labelPairsInText). With words between (a sentence in documentation: "client_id is your app's ID. scope is a
+        // list..."), the element is the value only when it looks like an ID itself (Discord, 13 December 2026).
+        if (SEPARATOR_ONLY.test(textBetween(cur, sib))) return sib;
+        return ID_LIKE.test((sib.innerText || sib.textContent || "").trim()) ? sib : null;
+      }
       const parent = cur.parentElement;
       if (!parent || parent.textContent.trim() !== text) return null;
       cur = parent;

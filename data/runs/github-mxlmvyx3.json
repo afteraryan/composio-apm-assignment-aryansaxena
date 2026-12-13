@@ -1,0 +1,5408 @@
+{
+  "runId": "github-mxlmvyx3",
+  "slug": "github",
+  "input": "GitHub",
+  "providerName": "GitHub",
+  "status": "done",
+  "startedAt": "2026-12-13T09:21:00.044Z",
+  "finishedAt": "2026-12-13T09:28:05.899Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:21:00.050Z",
+      "elapsedMs": 6,
+      "kind": "status",
+      "message": "Writing a guide for GitHub",
+      "data": {
+        "providerName": "GitHub",
+        "slug": "github",
+        "triage": {
+          "reason": "GitHub is a well-known code hosting platform at github.com where developers and users sign in to accounts. Search confirmed its OAuth apps documentation at docs.github.com, so a third-party app can request user access with permission.",
+          "searches": [
+            "GitHub OAuth apps developer documentation"
+          ],
+          "site": null,
+          "website": "https://github.com",
+          "docsUrl": "https://docs.github.com/en/apps/oauth-apps"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:21:00.050Z",
+      "elapsedMs": 6,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:21:00.352Z",
+      "elapsedMs": 308,
+      "kind": "logo",
+      "message": "Logo found early at https://github.githubassets.com/favicons/favicon.svg",
+      "data": {
+        "url": "/api/logos/github?v=mxlmvz5s",
+        "sourceUrl": "https://github.githubassets.com/favicons/favicon.svg",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:21:04.011Z",
+      "elapsedMs": 3967,
+      "kind": "early_answer",
+      "message": "Composio has a shared GitHub app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some GitHub rate limits are shared with other Composio customers. Use this guide when you want your own GitHub app. Composio also has: GitHub MCP. Developer console: https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app. Developer docs: https://docs.github.com/en/apps/oauth-apps.",
+      "data": {
+        "providerName": "GitHub",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/github",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "GitHub",
+          "url": "https://docs.composio.dev/toolkits/github",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": "https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app",
+        "consoleUrlChecked": true,
+        "developerDocsUrl": "https://docs.github.com/en/apps/oauth-apps"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:21:04.015Z",
+      "elapsedMs": 3971,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:21:04.016Z",
+      "elapsedMs": 3972,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:21:04.016Z",
+      "elapsedMs": 3972,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:21:04.029Z",
+      "elapsedMs": 3985,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:21:04.042Z",
+      "elapsedMs": 3998,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:21:04.060Z",
+      "elapsedMs": 4016,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:21:07.426Z",
+      "elapsedMs": 7382,
+      "kind": "search",
+      "message": "Searching: GitHub OAuth app approval organization how long did it take",
+      "agent": "reports"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:21:07.536Z",
+      "elapsedMs": 7492,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+      "agent": "review"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:21:07.576Z",
+      "elapsedMs": 7532,
+      "kind": "search",
+      "message": "Searching: GitHub remote MCP server OAuth dynamic client registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:21:07.647Z",
+      "elapsedMs": 7603,
+      "kind": "search",
+      "message": "Searching: GitHub Marketplace app listing review took weeks",
+      "agent": "reports"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:21:07.737Z",
+      "elapsedMs": 7693,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:21:07.829Z",
+      "elapsedMs": 7785,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:21:07.835Z",
+      "elapsedMs": 7791,
+      "kind": "search",
+      "message": "Searching: GitHub organization owner approve OAuth app third-party access restrictions",
+      "agent": "review"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:21:07.980Z",
+      "elapsedMs": 7936,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/github (looking for \"callback URL\")",
+      "url": "https://docs.composio.dev/toolkits/github",
+      "agent": "app"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:21:08.156Z",
+      "elapsedMs": 8112,
+      "kind": "search",
+      "message": "Searching: GitHub Marketplace app listing requirements verification publisher review",
+      "agent": "review"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:21:11.062Z",
+      "elapsedMs": 11018,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps (looking for \"10 \")",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:21:11.450Z",
+      "elapsedMs": 11406,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps (looking for \"organization\")",
+      "url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:21:13.702Z",
+      "elapsedMs": 13658,
+      "kind": "read",
+      "message": "Reading: https://devactivity.com/insights/navigating-github-marketplace-app-submissions-understanding-review-timelines-and-support-a-devactivity-insight",
+      "url": "https://devactivity.com/insights/navigating-github-marketplace-app-submissions-understanding-review-timelines-and-support-a-devactivity-insight",
+      "agent": "reports"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:21:13.727Z",
+      "elapsedMs": 13683,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps (looking for \"third-party application restrictions\")",
+      "url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:21:14.060Z",
+      "elapsedMs": 14016,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps",
+      "url": "https://docs.github.com/en/apps/oauth-apps",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:21:14.492Z",
+      "elapsedMs": 14448,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://github.com/.well-known/openid-configuration",
+      "url": "https://github.com/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:21:15.002Z",
+      "elapsedMs": 14958,
+      "kind": "endpoint",
+      "message": "Endpoint answered 404: https://github.com/.well-known/openid-configuration",
+      "url": "https://github.com/.well-known/openid-configuration",
+      "data": {
+        "status": 404
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:21:15.022Z",
+      "elapsedMs": 14978,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps (looking for \"free\")",
+      "url": "https://docs.github.com/en/apps/creating-github-apps/about-creating-github-apps/about-creating-github-apps",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:21:15.034Z",
+      "elapsedMs": 14990,
+      "kind": "search",
+      "message": "Searching github.com/orgs/community for: marketplace listing review waiting",
+      "url": "github.com/orgs/community",
+      "agent": "reports"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:21:15.234Z",
+      "elapsedMs": 15191,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps",
+      "url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:21:16.982Z",
+      "elapsedMs": 16938,
+      "kind": "search",
+      "message": "Searching: github.com community discussions marketplace listing \"pending review\" how long app approval",
+      "agent": "reports"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:21:17.382Z",
+      "elapsedMs": 17338,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-from-a-manifest (looking for \"manifest flow\")",
+      "url": "https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-from-a-manifest",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:21:17.918Z",
+      "elapsedMs": 17874,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-using-url-parameters (looking for \"URL parameters\")",
+      "url": "https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-using-url-parameters",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:21:18.066Z",
+      "elapsedMs": 18022,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/organizations/managing-oauth-access-to-your-organizations-data/about-oauth-app-access-restrictions",
+      "url": "https://docs.github.com/en/organizations/managing-oauth-access-to-your-organizations-data/about-oauth-app-access-restrictions",
+      "agent": "review"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:21:18.333Z",
+      "elapsedMs": 18289,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/applying-for-publisher-verification-for-your-organization",
+      "url": "https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/applying-for-publisher-verification-for-your-organization",
+      "agent": "review"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:21:18.448Z",
+      "elapsedMs": 18404,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps (looking for \"device flow\")",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:21:18.882Z",
+      "elapsedMs": 18838,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app (looking for \"verified\")",
+      "url": "https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:21:18.930Z",
+      "elapsedMs": 18886,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app (looking for \"verified\")",
+      "url": "https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app",
+      "agent": "review"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:21:19.338Z",
+      "elapsedMs": 19294,
+      "kind": "search",
+      "message": "Searching: github-mcp-server remote server OAuth setup docs api.githubcopilot.com/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:21:19.432Z",
+      "elapsedMs": 19388,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-marketplace/listing-an-app-on-github-marketplace/submitting-your-listing-for-publication (looking for \"onboarding\")",
+      "url": "https://docs.github.com/en/apps/github-marketplace/listing-an-app-on-github-marketplace/submitting-your-listing-for-publication",
+      "agent": "review"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:21:19.874Z",
+      "elapsedMs": 19830,
+      "kind": "search",
+      "message": "Searching: GitHub community discussions developer support OAuth app help GitHub Support contact",
+      "agent": "review"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:21:23.552Z",
+      "elapsedMs": 23508,
+      "kind": "status",
+      "message": "Found (create_app): Anyone can create an OAuth app under a personal account or an organization they administer; steps via Settings > Developer settings > OAuth apps > New OAuth App",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:21:23.556Z",
+      "elapsedMs": 23512,
+      "kind": "status",
+      "message": "Found (create_app): Form fields: name, homepage URL, description, up to 10 callback URLs, device flow option",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:21:23.559Z",
+      "elapsedMs": 23515,
+      "kind": "status",
+      "message": "Found (create_app): From Jan 5, 2027 new OAuth apps only support expiring user tokens; a user or org can own up to 100 OAuth apps",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/creating-an-oauth-app",
+      "agent": "app"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:21:23.570Z",
+      "elapsedMs": 23526,
+      "kind": "status",
+      "message": "Found (scopes): Scopes limit access and do not grant more than the user has; users can grant less than requested",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:21:23.580Z",
+      "elapsedMs": 23536,
+      "kind": "status",
+      "message": "Found (user_limits): Orgs with OAuth app access restrictions must have an owner approve the app; otherwise app only sees public org resources",
+      "url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:21:23.589Z",
+      "elapsedMs": 23545,
+      "kind": "status",
+      "message": "Found (own_account): Orgs without restrictions automatically authorize the app; no GitHub-side approval mentioned for personal use",
+      "url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:21:24.704Z",
+      "elapsedMs": 24660,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio callback URL for GitHub OAuth app",
+      "url": "https://docs.composio.dev/toolkits/github",
+      "agent": "app"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:21:26.560Z",
+      "elapsedMs": 26516,
+      "kind": "read",
+      "message": "Reading: https://raw.githubusercontent.com/github/github-mcp-server/main/docs/oauth-login.md",
+      "url": "https://raw.githubusercontent.com/github/github-mcp-server/main/docs/oauth-login.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:21:26.976Z",
+      "elapsedMs": 26932,
+      "kind": "read",
+      "message": "Reading: https://www.scalekit.com/blog/github-mcp-server-per-user-oauth (looking for \"CIMD\")",
+      "url": "https://www.scalekit.com/blog/github-mcp-server-per-user-oauth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:21:27.395Z",
+      "elapsedMs": 27351,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/get-started/learning-about-github/githubs-plans (looking for \"Free\")",
+      "url": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:21:27.994Z",
+      "elapsedMs": 27950,
+      "kind": "status",
+      "message": "Found (scopes): repo scope grants full access to private repositories",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:21:28.000Z",
+      "elapsedMs": 27956,
+      "kind": "status",
+      "message": "Found (scopes): admin:org fully manages the organization; delete_repo can delete repos",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/scopes-for-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:21:28.004Z",
+      "elapsedMs": 27960,
+      "kind": "status",
+      "message": "Found (user_limits): Limit of ten tokens per user, application and scope combination, and ten tokens created per hour",
+      "url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:21:28.213Z",
+      "elapsedMs": 28169,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps (looking for \"organization\")",
+      "url": "https://docs.github.com/en/apps/oauth-apps/using-oauth-apps/authorizing-oauth-apps",
+      "agent": "review"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:21:28.598Z",
+      "elapsedMs": 28554,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/about-github-marketplace-for-apps (looking for \"review\")",
+      "url": "https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/about-github-marketplace-for-apps",
+      "agent": "review"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:21:29.412Z",
+      "elapsedMs": 29368,
+      "kind": "search",
+      "message": "Searching stackoverflow.com for: GitHub Marketplace listing review how long",
+      "url": "stackoverflow.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:21:30.217Z",
+      "elapsedMs": 30173,
+      "kind": "read",
+      "message": "Reading: https://raw.githubusercontent.com/github/github-mcp-server/main/docs/remote-server.md (looking for \"OAuth\")",
+      "url": "https://raw.githubusercontent.com/github/github-mcp-server/main/docs/remote-server.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:21:30.715Z",
+      "elapsedMs": 30671,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-marketplace/selling-your-app-on-github-marketplace/receiving-payment-for-app-purchases (looking for \"percent\")",
+      "url": "https://docs.github.com/en/apps/github-marketplace/selling-your-app-on-github-marketplace/receiving-payment-for-app-purchases",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:21:31.210Z",
+      "elapsedMs": 31166,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-authentication-discovery-endpoints (looking for \"registration\")",
+      "url": "https://docs.github.com/en/apps/github-authentication-discovery-endpoints",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:21:31.368Z",
+      "elapsedMs": 31324,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:21:31.368Z",
+      "elapsedMs": 31324,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:21:31.368Z",
+      "elapsedMs": 31324,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:21:31.369Z",
+      "elapsedMs": 31325,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:21:31.369Z",
+      "elapsedMs": 31325,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:21:31.530Z",
+      "elapsedMs": 31486,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/github (looking for \"GitHub Apps\")",
+      "url": "https://docs.composio.dev/toolkits/github",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:21:31.929Z",
+      "elapsedMs": 31885,
+      "kind": "search",
+      "message": "Searching: GitHub Marketplace listing review how long onboarding expert days publisher verification takes",
+      "agent": "review"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:21:34.048Z",
+      "elapsedMs": 34004,
+      "kind": "read",
+      "message": "Reading: https://raw.githubusercontent.com/github/github-mcp-server/main/docs/remote-server.md (looking for \"Personal Access Token\")",
+      "url": "https://raw.githubusercontent.com/github/github-mcp-server/main/docs/remote-server.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:21:34.598Z",
+      "elapsedMs": 34554,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-marketplace/selling-your-app-on-github-marketplace/receiving-payment-for-app-purchases (looking for \"%\")",
+      "url": "https://docs.github.com/en/apps/github-marketplace/selling-your-app-on-github-marketplace/receiving-payment-for-app-purchases",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:21:34.867Z",
+      "elapsedMs": 34823,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/github_mcp",
+      "url": "https://docs.composio.dev/toolkits/github_mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:21:35.275Z",
+      "elapsedMs": 35231,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 31258,
+        "searches": 0,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:21:36.207Z",
+      "elapsedMs": 36163,
+      "kind": "status",
+      "message": "Found (review_time_reports): The same blog says community reports are roughly 2 to 6 weeks.",
+      "url": "https://devactivity.com/insights/navigating-github-marketplace-app-submissions-understanding-review-timelines-and-support-a-devactivity-insight",
+      "agent": "reports"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:21:36.524Z",
+      "elapsedMs": 36480,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app (looking for \"Requirements for all\")",
+      "url": "https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app",
+      "agent": "review"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:21:37.576Z",
+      "elapsedMs": 37532,
+      "kind": "read",
+      "message": "Reading: https://raw.githubusercontent.com/github/github-mcp-server/main/docs/remote-server.md (looking for \"authenticat\")",
+      "url": "https://raw.githubusercontent.com/github/github-mcp-server/main/docs/remote-server.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:21:38.207Z",
+      "elapsedMs": 38163,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens (looking for \"fine-grained personal access token\")",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:21:38.642Z",
+      "elapsedMs": 38598,
+      "kind": "read",
+      "message": "Reading: https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps (looking for \"Non-web application flow\")",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:21:39.940Z",
+      "elapsedMs": 39896,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:21:44.333Z",
+      "elapsedMs": 44289,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 40291,
+        "searches": 5,
+        "pages": 1,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:21:45.741Z",
+      "elapsedMs": 45697,
+      "kind": "status",
+      "message": "Found (review_rules): Plain OAuth app registration needs no GitHub review for login; only Marketplace listing is reviewed (onboarding expert).",
+      "url": "https://docs.github.com/en/apps/github-marketplace/listing-an-app-on-github-marketplace/submitting-your-listing-for-publication",
+      "agent": "review"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:21:45.745Z",
+      "elapsedMs": 45701,
+      "kind": "status",
+      "message": "Found (review_rules): Marketplace listing requirements list: contact info, privacy policy link, support link, webhooks for plan changes, etc.",
+      "url": "https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app",
+      "agent": "review"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:21:45.759Z",
+      "elapsedMs": 45715,
+      "kind": "status",
+      "message": "Found (review_time_official): GitHub gives no duration for publisher verification review.",
+      "url": "https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/applying-for-publisher-verification-for-your-organization",
+      "agent": "review"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:21:45.763Z",
+      "elapsedMs": 45719,
+      "kind": "status",
+      "message": "Found (customer_admin): If an org has OAuth app access restrictions (default for new orgs), members cannot authorize the app for org resources until an owner approves.",
+      "url": "https://docs.github.com/en/organizations/managing-oauth-access-to-your-organizations-data/about-oauth-app-access-restrictions",
+      "agent": "review"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:21:45.767Z",
+      "elapsedMs": 45723,
+      "kind": "status",
+      "message": "Found (customer_admin): Without restrictions, any member-authorized OAuth app can reach org private resources; restrictions are on by default for new orgs.",
+      "url": "https://docs.github.com/en/organizations/managing-oauth-access-to-your-organizations-data/about-oauth-app-access-restrictions",
+      "agent": "review"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:21:50.100Z",
+      "elapsedMs": 50056,
+      "kind": "status",
+      "message": "Found (review_rules): A paid Marketplace plan needs an organization that is a verified publisher, and the page sets minimum installations for GitHub Apps and minimum users for OAuth ",
+      "url": "https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app",
+      "agent": "review"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:21:50.103Z",
+      "elapsedMs": 50059,
+      "kind": "status",
+      "message": "Found (review_rules): Publisher verification checklist: profile and support email, two-factor authentication on the organization, and a verified domain.",
+      "url": "https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/applying-for-publisher-verification-for-your-organization",
+      "agent": "review"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:21:50.106Z",
+      "elapsedMs": 50062,
+      "kind": "status",
+      "message": "Found (contacts): The GitHub Docs footer names the community, a contact support link, and a Status page as help channels.",
+      "url": "https://docs.github.com/en/apps/github-marketplace/github-marketplace-overview/applying-for-publisher-verification-for-your-organization",
+      "agent": "review"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:21:54.552Z",
+      "elapsedMs": 54508,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:21:54.552Z",
+      "elapsedMs": 54508,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:21:55.296Z",
+      "elapsedMs": 55252,
+      "kind": "status",
+      "message": "Found (alternate_methods): GitHub Apps can be registered through a manifest flow: a redirect to GitHub, the person names the app, and a code is exchanged for the app's keys and secrets. N",
+      "url": "https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-from-a-manifest",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:21:55.301Z",
+      "elapsedMs": 55257,
+      "kind": "status",
+      "message": "Found (alternate_methods): GitHub App registration can be prefilled with a link using URL parameters on github.com/settings/apps/new, so a person only confirms in the browser.",
+      "url": "https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-using-url-parameters",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:21:55.314Z",
+      "elapsedMs": 55270,
+      "kind": "status",
+      "message": "Found (alternate_methods): OAuth apps support the device flow for headless apps, but it must first be enabled in the app settings.",
+      "url": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:21:55.332Z",
+      "elapsedMs": 55288,
+      "kind": "status",
+      "message": "Found (alternate_methods): The GitHub MCP server (local stdio) can log in with OAuth using an app baked into official builds, or your own OAuth App or GitHub App client ID. The remote ser",
+      "url": "https://raw.githubusercontent.com/github/github-mcp-server/main/docs/oauth-login.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:21:56.321Z",
+      "elapsedMs": 56277,
+      "kind": "status",
+      "message": "Found (cost): Free apps are allowed on GitHub Marketplace; paid plans need a verified publisher, at least 100 installations (GitHub Apps) or 200 users (OAuth apps).",
+      "url": "https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:21:56.330Z",
+      "elapsedMs": 56286,
+      "kind": "status",
+      "message": "Found (cost): A GitHub Free account exists, and the OAuth app is registered from an account, so testing needs no paid plan.",
+      "url": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:21:56.332Z",
+      "elapsedMs": 56288,
+      "kind": "search",
+      "message": "Searching: GitHub Marketplace publisher verification how long does it take response time",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:21:56.550Z",
+      "elapsedMs": 56506,
+      "kind": "search",
+      "message": "Searching: GitHub Support contact developer API OAuth apps support.github.com githubstatus.com",
+      "agent": "review"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:21:58.066Z",
+      "elapsedMs": 58022,
+      "kind": "read",
+      "message": "Reading: https://docs.arcade.dev/operate/governance/remote-mcp-servers/github (looking for \"Dynamic Client\")",
+      "url": "https://docs.arcade.dev/operate/governance/remote-mcp-servers/github",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:22:05.827Z",
+      "elapsedMs": 65783,
+      "kind": "status",
+      "message": "Closed review_time_official as not found",
+      "agent": "review"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:22:05.827Z",
+      "elapsedMs": 65783,
+      "kind": "status",
+      "message": "Closed contacts as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:22:06.871Z",
+      "elapsedMs": 66827,
+      "kind": "status",
+      "message": "Found (alternate_methods): Composio's GitHub MCP toolkit uses API key auth, not OAuth.",
+      "url": "https://docs.composio.dev/toolkits/github_mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:22:07.972Z",
+      "elapsedMs": 67928,
+      "kind": "status",
+      "message": "Found (alternate_methods): Composio supports a bring-your-own GitHub App; the user installs it separately and Composio gives no install link.",
+      "url": "https://docs.composio.dev/toolkits/github",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:22:07.993Z",
+      "elapsedMs": 67949,
+      "kind": "status",
+      "message": "Found (alternate_methods): Marketplace listing is another distribution route; paid plans need a verified publisher organization.",
+      "url": "https://docs.github.com/en/apps/github-marketplace/creating-apps-for-github-marketplace/requirements-for-listing-an-app",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:22:08.007Z",
+      "elapsedMs": 67963,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal access tokens are an alternative to OAuth for the API.",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:22:10.409Z",
+      "elapsedMs": 70365,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 66380,
+        "searches": 6,
+        "pages": 7,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:22:11.255Z",
+      "elapsedMs": 71211,
+      "kind": "status",
+      "message": "Found (alternate_methods): GitHub does not offer dynamic client registration for its remote MCP server, so OAuth client fields must be filled in manually.",
+      "url": "https://docs.arcade.dev/operate/governance/remote-mcp-servers/github",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:22:13.299Z",
+      "elapsedMs": 73255,
+      "kind": "status",
+      "message": "Found (cost): GitHub keeps only 5 percent of Marketplace sales after the cutoff date in the docs.",
+      "url": "https://docs.github.com/en/apps/github-marketplace/selling-your-app-on-github-marketplace/receiving-payment-for-app-purchases",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:22:16.027Z",
+      "elapsedMs": 75983,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:22:16.028Z",
+      "elapsedMs": 75984,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:22:21.756Z",
+      "elapsedMs": 81712,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 77696,
+        "searches": 2,
+        "pages": 16,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:22:21.760Z",
+      "elapsedMs": 81716,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:22:45.043Z",
+      "elapsedMs": 104999,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/github (looking for \"shows it only once\")",
+      "url": "https://docs.composio.dev/toolkits/github",
+      "agent": "writer"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:23:10.517Z",
+      "elapsedMs": 130473,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:23:10.530Z",
+      "elapsedMs": 130486,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:23:10.893Z",
+      "elapsedMs": 130849,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:23:10.893Z",
+      "elapsedMs": 130849,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:23:11.328Z",
+      "elapsedMs": 131284,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:23:11.329Z",
+      "elapsedMs": 131285,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:23:11.694Z",
+      "elapsedMs": 131650,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:23:11.695Z",
+      "elapsedMs": 131651,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:23:14.096Z",
+      "elapsedMs": 134052,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You register the OAuth app yourself in GitHub Developer settings, and no GitHub review sits in front of it.[[1]] Owners of organizations that restrict OAuth apps decide whether the app can reach org resources.[[2]]",
+          "surprises": "New organizations restrict OAuth apps by default, so until an owner approves, your app sees only that organization's public resources.[[3]][[2]]",
+          "decideFirst": "Decide whether the app is owned by a personal account or an organization, because that owner holds the app, and each owner can have up to 100 OAuth apps.[[1]][[4]]",
+          "claims": [
+            {
+              "text": "Anyone can create and register an OAuth app under a personal account or an organization they administer.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "If an organization with OAuth app access restrictions does not approve the app, it can only access the organization's public resources.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "New organizations have OAuth app access restrictions enabled by default.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            },
+            {
+              "text": "A user or organization can own up to 100 OAuth apps.",
+              "sourceUrl": null,
+              "quote": "F3",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:23:14.096Z",
+      "elapsedMs": 134052,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:23:15.136Z",
+      "elapsedMs": 135092,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:23:15.137Z",
+      "elapsedMs": 135093,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:23:20.970Z",
+      "elapsedMs": 140926,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:23:20.971Z",
+      "elapsedMs": 140927,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:23:23.060Z",
+      "elapsedMs": 143016,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:23:23.060Z",
+      "elapsedMs": 143016,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:23:25.031Z",
+      "elapsedMs": 144987,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:23:25.032Z",
+      "elapsedMs": 144988,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:23:26.297Z",
+      "elapsedMs": 146253,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:23:26.297Z",
+      "elapsedMs": 146253,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:23:27.547Z",
+      "elapsedMs": 147503,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:23:27.548Z",
+      "elapsedMs": 147504,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:23:28.898Z",
+      "elapsedMs": 148854,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:23:28.898Z",
+      "elapsedMs": 148854,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:23:31.913Z",
+      "elapsedMs": 151869,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:23:31.913Z",
+      "elapsedMs": 151869,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:23:32.115Z",
+      "elapsedMs": 152071,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:23:32.116Z",
+      "elapsedMs": 152072,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:23:34.567Z",
+      "elapsedMs": 154523,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:23:34.567Z",
+      "elapsedMs": 154523,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:23:40.199Z",
+      "elapsedMs": 160155,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "GitHub App manifest flow",
+            "description": "You can register a GitHub App by a redirect to GitHub: the person names the app and a code is exchanged for the app's keys and secrets.[[1]] Composio supports a bring-your-own GitHub App, but the user installs it separately and Composio gives no install link.[[2]] Choose it when you need installation-based permissions instead of OAuth app scopes.",
+            "where": "https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-from-a-manifest",
+            "extras": [],
+            "claims": [
+              {
+                "text": "The manifest flow creates the GitHub App registration and generates the webhook secret, private key, client secret and App ID.",
+                "sourceUrl": null,
+                "quote": "F20",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio supports bringing your own GitHub App by configuring its client ID and client secret.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "GitHub App setup link",
+            "description": "GitHub App registration can be prefilled with URL parameters on the new-app page, so a person only confirms in the browser.[[1]]",
+            "where": "https://github.com/settings/apps/new",
+            "extras": [],
+            "claims": [
+              {
+                "text": "To register an app on a personal account, add URL parameters to https://github.com/settings/apps/new.",
+                "sourceUrl": null,
+                "quote": "F21",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Device flow",
+            "description": "OAuth apps support the device flow for headless apps, but you must first enable it in the app's settings.[[1]]",
+            "where": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Before using the device flow you must enable it in your app's settings.",
+                "sourceUrl": null,
+                "quote": "F22",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Personal access tokens",
+            "description": "Personal access tokens are an alternative to passwords for the GitHub API or the command line.[[1]]",
+            "where": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Personal access tokens are an alternative to passwords for the API or command line.",
+                "sourceUrl": null,
+                "quote": "F29",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "GitHub MCP server",
+            "description": "The local GitHub MCP server can log in with OAuth using an app baked into official builds, or your own client ID.[[1]] GitHub does not offer Dynamic Client Registration for the remote server, so OAuth client fields are filled in manually, per a third-party source.[[2]] Composio's GitHub MCP toolkit uses API key auth.[[3]]",
+            "where": "https://github.com/github/github-mcp-server",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Official binaries ship with a registered GitHub OAuth application baked in.",
+                "sourceUrl": null,
+                "quote": "F23",
+                "endpointUrl": null
+              },
+              {
+                "text": "A third-party source says GitHub does not offer Dynamic Client Registration for its remote MCP server.",
+                "sourceUrl": null,
+                "quote": "F30",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio's GitHub MCP toolkit uses API key auth.",
+                "sourceUrl": null,
+                "quote": "F26",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:23:40.199Z",
+      "elapsedMs": 160155,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:23:41.365Z",
+      "elapsedMs": 161321,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A GitHub account (or an organization you administer) to own the app",
+            "A public homepage URL for your app"
+          ],
+          "claims": [
+            {
+              "text": "You can register an OAuth app under your personal account or any organization you administer.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "The registration form asks for a Homepage URL, which should be the public site for your product.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "**Homepage URL**: the public site for your product.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:23:41.366Z",
+      "elapsedMs": 161322,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:23:42.101Z",
+      "elapsedMs": 162057,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:23:42.101Z",
+      "elapsedMs": 162057,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:23:46.069Z",
+      "elapsedMs": 166025,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "The consent screen shows an organization with a Request button, or the app can only see an organization's public resources.[[1]][[2]]",
+            "why": "The organization has OAuth app access restrictions, which new organizations get by default.[[3]]",
+            "fix": "Ask an organization owner to approve the app for the organization.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Where restrictions are enabled, members cannot authorize OAuth app access to org resources; they can request owner approval.",
+                "sourceUrl": null,
+                "quote": "F15",
+                "endpointUrl": null
+              },
+              {
+                "text": "Without approval the app can only access the organization's public resources.",
+                "sourceUrl": null,
+                "quote": "F5",
+                "endpointUrl": null
+              },
+              {
+                "text": "New organizations have OAuth app access restrictions enabled by default.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A user's new authorization fails or older tokens stop working.[[1]]",
+            "why": "There is a limit of ten tokens per user, application and scope combination, and ten tokens created per hour.[[1]]",
+            "fix": "Reuse the stored token for each user instead of authorizing again.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "There is a limit of ten tokens per user/application/scope combination, and ten tokens created per hour.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "You cannot publish a paid Marketplace plan.",
+            "why": "A paid plan needs a verified publisher organization, and OAuth apps should have a minimum of 200 users.[[1]]",
+            "fix": "Verify the organization (two-factor authentication and a verified domain), or publish a free plan.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Paid plans need a verified publisher organization; OAuth apps should have a minimum of 200 users.",
+                "sourceUrl": null,
+                "quote": "F17",
+                "endpointUrl": null
+              },
+              {
+                "text": "Publisher verification needs two-factor authentication for the organization and a verified domain.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:23:46.070Z",
+      "elapsedMs": 166026,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:23:48.098Z",
+      "elapsedMs": 168054,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:23:48.099Z",
+      "elapsedMs": 168055,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:23:49.509Z",
+      "elapsedMs": 169465,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Is there any cap on users before review, and any activation delay after creating the app?",
+            "whoToAsk": "GitHub Support",
+            "whereToLook": "GitHub Docs page on creating an OAuth app, or the GitHub Community discussions"
+          },
+          {
+            "question": "How long does Marketplace listing review or publisher verification take?",
+            "whoToAsk": "The onboarding expert who contacts you after Request publish",
+            "whereToLook": "GitHub Marketplace support page in the GitHub Docs"
+          },
+          {
+            "question": "Are there first-hand dated reports of Marketplace review times?",
+            "whoToAsk": "GitHub Community members",
+            "whereToLook": "GitHub Community discussions, API and webhooks category"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:23:49.510Z",
+      "elapsedMs": 169466,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:23:51.260Z",
+      "elapsedMs": 171216,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:23:51.261Z",
+      "elapsedMs": 171217,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:23:51.299Z",
+      "elapsedMs": 171255,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to GitHub",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to GitHub"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:23:52.836Z",
+      "elapsedMs": 172792,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to GitHub",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to GitHub",
+        "value": {
+          "title": "Sign in to GitHub",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [github.com](https://github.com/) and sign in with the account that should own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you see your GitHub dashboard.",
+          "role": "account",
+          "url": "https://github.com/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide whether a personal account or an organization you administer will own the app.[[1]]"
+            },
+            {
+              "text": "Sign in with that account."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 minutes",
+          "time": {
+            "min": 1,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You can register an OAuth app under your personal account or any organization you have administrative access to.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:23:52.906Z",
+      "elapsedMs": 172862,
+      "kind": "draft",
+      "message": "Writing step 2: Create the OAuth app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:23:57.936Z",
+      "elapsedMs": 177892,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the OAuth app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth app",
+        "value": {
+          "title": "Create the OAuth app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click your avatar, then click **Settings**.",
+              "paste": null
+            },
+            {
+              "text": "In the sidebar, click **Developer settings**.",
+              "paste": null
+            },
+            {
+              "text": "Click **OAuth Apps**.",
+              "paste": null
+            },
+            {
+              "text": "Click **New OAuth App** (or **Register a new application** if it is your first).",
+              "paste": null
+            },
+            {
+              "text": "In **Application name**, enter the name users will recognize on the consent screen.",
+              "paste": null
+            },
+            {
+              "text": "In **Homepage URL**, enter the public site for your product.",
+              "paste": null
+            },
+            {
+              "text": "In **Application description**, optionally describe what the app does.",
+              "paste": null
+            },
+            {
+              "text": "In **Authorization callback URL**, paste this callback URL:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Leave **Enable Device Flow** off.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": "The callback URL must match the redirect URI shown in your Composio auth config exactly.[[1]]",
+          "finishedWhen": "the registration form is filled in and ready to submit.",
+          "role": "create_app",
+          "url": "https://github.com/settings/developers",
+          "commonMistake": "Putting secrets or internal URLs in the form; its fields are public.[[3]]",
+          "actions": [
+            {
+              "text": "Open Developer settings and start a new OAuth app."
+            },
+            {
+              "text": "Enter the name, homepage URL and description that users will see."
+            },
+            {
+              "text": "Add Composio's callback URL and check it matches the redirect URI in your Composio auth config."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/github/oauth-apps-sidebar.webp",
+              "caption": "The GitHub Developer settings sidebar with OAuth Apps.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://docs.composio.dev/images/toolkits/github/register-oauth-app.webp",
+              "caption": "The GitHub Register a new OAuth app form.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://docs.composio.dev/images/toolkits/github/callback-url.webp",
+              "caption": "The OAuth app form with the Composio authorization callback URL.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The authorization callback URL for Composio is https://backend.composio.dev/api/v1/auth-apps/add.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            },
+            {
+              "text": "Leave Enable Device Flow off; the browser flow does not need it.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "Leave **Enable Device Flow** off; the browser flow doesn't need it.",
+              "endpointUrl": null
+            },
+            {
+              "text": "The form fields are public, so secrets and internal URLs should not go in them.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "These fields are public, so don't put secrets or internal URLs in them.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:23:58.032Z",
+      "elapsedMs": 177988,
+      "kind": "draft",
+      "message": "Writing step 3: Register the app and copy the client ID and secret",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Register the app and copy the client ID and secret"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:24:00.213Z",
+      "elapsedMs": 180169,
+      "kind": "draft",
+      "message": "Wrote step 3: Register the app and copy the client ID and secret",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Register the app and copy the client ID and secret",
+        "value": {
+          "title": "Register the app and copy the client ID and secret",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **Register application**.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client ID**; you paste it into the Composio auth config in the next step.",
+              "paste": null
+            },
+            {
+              "text": "Click **Generate a new client secret** and copy it right away.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you have a Client ID and a client secret copied.",
+          "role": null,
+          "url": "https://github.com/settings/developers",
+          "commonMistake": "Leaving the page before copying the secret; GitHub shows it only once.[[1]]",
+          "actions": [
+            {
+              "text": "Register the app, then copy the Client ID and the one-time client secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 minutes",
+          "time": {
+            "min": 1,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "After registering, copy the Client ID, generate a client secret and copy it right away; GitHub shows it only once.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "Click **Register application**, copy the **Client ID**, then click **Generate a new client secret** and copy it right away. GitHub shows it only once.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:24:00.268Z",
+      "elapsedMs": 180224,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:24:02.401Z",
+      "elapsedMs": 182357,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Composio dashboard, go to **Auth Configs** and click **Create Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Select **GitHub** and confirm the authentication method is **OAuth2**.",
+              "paste": null
+            },
+            {
+              "text": "Turn on **Use your own developer credentials**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the **Client ID** and **Client Secret** you copied from GitHub into their fields.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the callback URL you entered in GitHub, then create the auth config.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is created.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a GitHub auth config in Composio with your own client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 minutes",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/github/own-credentials.webp",
+              "caption": "The Composio GitHub auth config form with own credentials and the Client id and Client secret fields.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:24:02.467Z",
+      "elapsedMs": 182423,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:24:03.535Z",
+      "elapsedMs": 183491,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click **Connect Account** and enter a user ID.",
+              "paste": null
+            },
+            {
+              "text": "On the GitHub consent screen, click **Authorize**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows as **Active** in Composio.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own GitHub account through Composio and authorize the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 minutes",
+          "time": {
+            "min": 1,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:24:03.640Z",
+      "elapsedMs": 183596,
+      "kind": "draft",
+      "message": "Writing step 6: Get an organization owner's approval",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Get an organization owner's approval"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:24:07.099Z",
+      "elapsedMs": 187055,
+      "kind": "draft",
+      "message": "Wrote step 6: Get an organization owner's approval",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Get an organization owner's approval",
+        "value": {
+          "title": "Get an organization owner's approval",
+          "stage": "beta",
+          "owner": "customer_admin",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Ask the user to open the consent screen and, next to the organization, click **Request**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "The organization owner reviews and approves the app in the organization's OAuth app settings.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": "Without approval the app only sees the organization's public resources.[[3]]",
+          "finishedWhen": "the owner approves the app and the organization's private resources are reachable.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Expecting members to approve the app themselves; with restrictions enabled they cannot authorize it for organization resources.[[2]]",
+          "actions": [
+            {
+              "text": "Have each user whose organization restricts OAuth apps request owner approval, and have the owner approve it."
+            }
+          ],
+          "condition": "Only if a user's organization restricts OAuth apps",
+          "costText": null,
+          "timeText": "Up to 10 minutes of work; owner wait has no published time",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "If the consent screen shows an organization with a Request button, an owner may need to approve the app before it can reach the organization's private resources.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "If the consent screen shows an organization with a **Request** button, the user can still authorize for their personal account, but an organization owner may need to approve the app",
+              "endpointUrl": null
+            },
+            {
+              "text": "Where restrictions are enabled, members cannot authorize OAuth app access to organization resources; they can request owner approval.",
+              "sourceUrl": null,
+              "quote": "F15",
+              "endpointUrl": null
+            },
+            {
+              "text": "If the organization does not approve the application, it can only access the organization's public resources.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:24:07.199Z",
+      "elapsedMs": 187155,
+      "kind": "draft",
+      "message": "Writing step 7: Submit a Marketplace listing",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Submit a Marketplace listing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:24:09.233Z",
+      "elapsedMs": 189189,
+      "kind": "draft",
+      "message": "Wrote step 7: Submit a Marketplace listing",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Submit a Marketplace listing",
+        "value": {
+          "title": "Submit a Marketplace listing",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Complete the listing with valid publisher contact information, a link to a privacy policy and a support link or email.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Request publish**.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "an onboarding expert contacts you with more information.",
+          "role": null,
+          "url": "https://github.com/marketplace/manage",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Prepare the listing details and submit them for publication."
+            }
+          ],
+          "condition": "Only if you list on the GitHub Marketplace",
+          "costText": null,
+          "timeText": "30 to 60 minutes",
+          "time": {
+            "min": 30,
+            "max": 60,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Listings must include publisher contact information, a valid privacy policy link and a support link and/or email.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "To submit your completed listing, click Request publish; an onboarding expert reaches out.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:24:09.333Z",
+      "elapsedMs": 189289,
+      "kind": "draft",
+      "message": "Writing step 8: Wait for the Marketplace onboarding",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for the Marketplace onboarding"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:24:10.300Z",
+      "elapsedMs": 190256,
+      "kind": "draft",
+      "message": "Wrote step 8: Wait for the Marketplace onboarding",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for the Marketplace onboarding",
+        "value": {
+          "title": "Wait for the Marketplace onboarding",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "GitHub contacts you about the listing.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "GitHub's onboarding expert follows up on the listing."
+            }
+          ],
+          "condition": "Only if you list on the GitHub Marketplace",
+          "costText": null,
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "GitHub gives no duration for the review.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:24:10.401Z",
+      "elapsedMs": 190357,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:24:10.420Z",
+      "elapsedMs": 190376,
+      "kind": "status",
+      "message": "The guide broke 1 writing rules; the agent was sent back to fix them."
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:24:11.796Z",
+      "elapsedMs": 191752,
+      "kind": "draft",
+      "message": "The writer started its answer again",
+      "data": {
+        "phase": "restart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:24:11.857Z",
+      "elapsedMs": 191813,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:24:12.101Z",
+      "elapsedMs": 192057,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:24:12.101Z",
+      "elapsedMs": 192057,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:24:12.532Z",
+      "elapsedMs": 192488,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:24:12.533Z",
+      "elapsedMs": 192489,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:24:12.797Z",
+      "elapsedMs": 192753,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:24:12.797Z",
+      "elapsedMs": 192753,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:24:14.766Z",
+      "elapsedMs": 194722,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You register the OAuth app yourself in GitHub Developer settings, and no GitHub review sits in front of it.[[1]] Owners of organizations that restrict OAuth apps decide whether the app can reach org resources.[[2]]",
+          "surprises": "New organizations restrict OAuth apps by default, so until an owner approves, your app sees only that organization's public resources.[[3]][[2]]",
+          "decideFirst": "Decide whether the app is owned by a personal account or an organization, because that owner holds the app, and each owner can have up to 100 OAuth apps.[[1]][[4]]",
+          "claims": [
+            {
+              "text": "Anyone can create and register an OAuth app under a personal account or an organization they administer.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "If an organization with OAuth app access restrictions does not approve the app, it can only access the organization's public resources.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "New organizations have OAuth app access restrictions enabled by default.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            },
+            {
+              "text": "A user or organization can own up to 100 OAuth apps.",
+              "sourceUrl": null,
+              "quote": "F3",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:24:14.767Z",
+      "elapsedMs": 194723,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:24:15.633Z",
+      "elapsedMs": 195589,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:24:15.634Z",
+      "elapsedMs": 195590,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:24:20.981Z",
+      "elapsedMs": 200937,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:24:20.981Z",
+      "elapsedMs": 200937,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:24:22.801Z",
+      "elapsedMs": 202757,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:24:22.802Z",
+      "elapsedMs": 202758,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:24:24.733Z",
+      "elapsedMs": 204689,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:24:24.734Z",
+      "elapsedMs": 204690,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:24:25.700Z",
+      "elapsedMs": 205656,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:24:25.700Z",
+      "elapsedMs": 205656,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:24:26.604Z",
+      "elapsedMs": 206560,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:24:26.604Z",
+      "elapsedMs": 206560,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:24:28.002Z",
+      "elapsedMs": 207958,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:24:28.003Z",
+      "elapsedMs": 207959,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:24:30.220Z",
+      "elapsedMs": 210176,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:24:30.221Z",
+      "elapsedMs": 210177,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:24:30.505Z",
+      "elapsedMs": 210461,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:24:30.505Z",
+      "elapsedMs": 210461,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:24:32.344Z",
+      "elapsedMs": 212300,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:24:32.344Z",
+      "elapsedMs": 212300,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:24:37.701Z",
+      "elapsedMs": 217657,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "GitHub App manifest flow",
+            "description": "You can register a GitHub App by a redirect to GitHub: the person names the app and a code is exchanged for the app's keys and secrets.[[1]] Composio supports a bring-your-own GitHub App, but the user installs it separately and Composio gives no install link.[[2]] Choose it when you need installation-based permissions instead of OAuth app scopes.",
+            "where": "https://docs.github.com/en/apps/sharing-github-apps/registering-a-github-app-from-a-manifest",
+            "extras": [],
+            "claims": [
+              {
+                "text": "The manifest flow creates the GitHub App registration and generates the webhook secret, private key, client secret and App ID.",
+                "sourceUrl": null,
+                "quote": "F20",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio supports bringing your own GitHub App by configuring its client ID and client secret.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "GitHub App setup link",
+            "description": "GitHub App registration can be prefilled with URL parameters on the new-app page, so a person only confirms in the browser.[[1]]",
+            "where": "https://github.com/settings/apps/new",
+            "extras": [],
+            "claims": [
+              {
+                "text": "To register an app on a personal account, add URL parameters to https://github.com/settings/apps/new.",
+                "sourceUrl": null,
+                "quote": "F21",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Device flow",
+            "description": "OAuth apps support the device flow for headless apps, but you must first enable it in the app's settings.[[1]]",
+            "where": "https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Before using the device flow you must enable it in your app's settings.",
+                "sourceUrl": null,
+                "quote": "F22",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Personal access tokens",
+            "description": "Personal access tokens are an alternative to passwords for the GitHub API or the command line.[[1]]",
+            "where": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Personal access tokens are an alternative to passwords for the API or command line.",
+                "sourceUrl": null,
+                "quote": "F29",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "GitHub MCP server",
+            "description": "The local GitHub MCP server can log in with OAuth using an app baked into official builds, or your own client ID.[[1]] GitHub does not offer Dynamic Client Registration for the remote server, so OAuth client fields are filled in manually, per a third-party source.[[2]] Composio's GitHub MCP toolkit uses API key auth.[[3]]",
+            "where": "https://github.com/github/github-mcp-server",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Official binaries ship with a registered GitHub OAuth application baked in.",
+                "sourceUrl": null,
+                "quote": "F23",
+                "endpointUrl": null
+              },
+              {
+                "text": "A third-party source says GitHub does not offer Dynamic Client Registration for its remote MCP server.",
+                "sourceUrl": null,
+                "quote": "F30",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio's GitHub MCP toolkit uses API key auth.",
+                "sourceUrl": null,
+                "quote": "F26",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:24:37.701Z",
+      "elapsedMs": 217657,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:24:38.567Z",
+      "elapsedMs": 218523,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A GitHub account (or an organization you administer) to own the app",
+            "A public homepage URL for your app"
+          ],
+          "claims": [
+            {
+              "text": "You can register an OAuth app under your personal account or any organization you administer.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "The registration form asks for a Homepage URL, which should be the public site for your product.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "**Homepage URL**: the public site for your product.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:24:38.567Z",
+      "elapsedMs": 218523,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:24:39.273Z",
+      "elapsedMs": 219229,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:24:39.274Z",
+      "elapsedMs": 219230,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:24:42.433Z",
+      "elapsedMs": 222389,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "The consent screen shows an organization with a Request button, or the app can only see an organization's public resources.[[1]][[2]]",
+            "why": "The organization has OAuth app access restrictions, which new organizations get by default.[[3]]",
+            "fix": "Ask an organization owner to approve the app for the organization.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Where restrictions are enabled, members cannot authorize OAuth app access to org resources; they can request owner approval.",
+                "sourceUrl": null,
+                "quote": "F15",
+                "endpointUrl": null
+              },
+              {
+                "text": "Without approval the app can only access the organization's public resources.",
+                "sourceUrl": null,
+                "quote": "F5",
+                "endpointUrl": null
+              },
+              {
+                "text": "New organizations have OAuth app access restrictions enabled by default.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A user's new authorization fails or older tokens stop working.[[1]]",
+            "why": "There is a limit of ten tokens per user, application and scope combination, and ten tokens created per hour.[[1]]",
+            "fix": "Reuse the stored token for each user instead of authorizing again.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "There is a limit of ten tokens per user/application/scope combination, and ten tokens created per hour.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "You cannot publish a paid Marketplace plan.",
+            "why": "A paid plan needs a verified publisher organization, and OAuth apps should have a minimum of 200 users.[[1]]",
+            "fix": "Verify the organization (two-factor authentication and a verified domain), or publish a free plan.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Paid plans need a verified publisher organization; OAuth apps should have a minimum of 200 users.",
+                "sourceUrl": null,
+                "quote": "F17",
+                "endpointUrl": null
+              },
+              {
+                "text": "Publisher verification needs two-factor authentication for the organization and a verified domain.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:24:42.434Z",
+      "elapsedMs": 222390,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:24:44.312Z",
+      "elapsedMs": 224268,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:24:44.313Z",
+      "elapsedMs": 224269,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:24:45.370Z",
+      "elapsedMs": 225326,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Is there any cap on users before review, and any activation delay after creating the app?",
+            "whoToAsk": "GitHub Support",
+            "whereToLook": "GitHub Docs page on creating an OAuth app, or the GitHub Community discussions"
+          },
+          {
+            "question": "How long does Marketplace listing review or publisher verification take?",
+            "whoToAsk": "The onboarding expert who contacts you after Request publish",
+            "whereToLook": "GitHub Marketplace support page in the GitHub Docs"
+          },
+          {
+            "question": "Are there first-hand dated reports of Marketplace review times?",
+            "whoToAsk": "GitHub Community members",
+            "whereToLook": "GitHub Community discussions, API and webhooks category"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:24:45.370Z",
+      "elapsedMs": 225326,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:24:47.009Z",
+      "elapsedMs": 226965,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:24:47.009Z",
+      "elapsedMs": 226965,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:24:47.033Z",
+      "elapsedMs": 226989,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to GitHub",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to GitHub"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T09:24:48.334Z",
+      "elapsedMs": 228290,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to GitHub",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to GitHub",
+        "value": {
+          "title": "Sign in to GitHub",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [github.com](https://github.com/) and sign in with the account that should own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you see your GitHub dashboard.",
+          "role": "account",
+          "url": "https://github.com/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide whether a personal account or an organization you administer will own the app.[[1]]"
+            },
+            {
+              "text": "Sign in with that account."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 minutes",
+          "time": {
+            "min": 1,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You can register an OAuth app under your personal account or any organization you have administrative access to.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T09:24:48.403Z",
+      "elapsedMs": 228359,
+      "kind": "draft",
+      "message": "Writing step 2: Create the OAuth app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T09:24:53.035Z",
+      "elapsedMs": 232991,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the OAuth app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth app",
+        "value": {
+          "title": "Create the OAuth app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click your avatar, then click **Settings**.",
+              "paste": null
+            },
+            {
+              "text": "In the sidebar, click **Developer settings**.",
+              "paste": null
+            },
+            {
+              "text": "Click **OAuth Apps**.",
+              "paste": null
+            },
+            {
+              "text": "Click **New OAuth App** (or **Register a new application** if it is your first).",
+              "paste": null
+            },
+            {
+              "text": "In **Application name**, enter the name users will recognize on the consent screen.",
+              "paste": null
+            },
+            {
+              "text": "In **Homepage URL**, enter the public site for your product.",
+              "paste": null
+            },
+            {
+              "text": "In **Application description**, optionally describe what the app does.",
+              "paste": null
+            },
+            {
+              "text": "In **Authorization callback URL**, paste this callback URL:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Leave **Enable Device Flow** off.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": "The callback URL must match the redirect URI shown in your Composio auth config exactly.[[1]]",
+          "finishedWhen": "the registration form is filled in and ready to submit.",
+          "role": "create_app",
+          "url": "https://github.com/settings/developers",
+          "commonMistake": "Putting secrets or internal URLs in the form; its fields are public.[[3]]",
+          "actions": [
+            {
+              "text": "Open Developer settings and start a new OAuth app."
+            },
+            {
+              "text": "Enter the name, homepage URL and description that users will see."
+            },
+            {
+              "text": "Add Composio's callback URL and check it matches the redirect URI in your Composio auth config."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/github/oauth-apps-sidebar.webp",
+              "caption": "The GitHub Developer settings sidebar with OAuth Apps.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://docs.composio.dev/images/toolkits/github/register-oauth-app.webp",
+              "caption": "The GitHub Register a new OAuth app form.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://docs.composio.dev/images/toolkits/github/callback-url.webp",
+              "caption": "The OAuth app form with the Composio authorization callback URL.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The authorization callback URL for Composio is https://backend.composio.dev/api/v1/auth-apps/add.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            },
+            {
+              "text": "Leave Enable Device Flow off; the browser flow does not need it.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "Leave **Enable Device Flow** off; the browser flow doesn't need it.",
+              "endpointUrl": null
+            },
+            {
+              "text": "The form fields are public, so secrets and internal URLs should not go in them.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "These fields are public, so don't put secrets or internal URLs in them.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T09:24:53.099Z",
+      "elapsedMs": 233055,
+      "kind": "draft",
+      "message": "Writing step 3: Register the app and copy the client ID and secret",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Register the app and copy the client ID and secret"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T09:24:55.033Z",
+      "elapsedMs": 234989,
+      "kind": "draft",
+      "message": "Wrote step 3: Register the app and copy the client ID and secret",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Register the app and copy the client ID and secret",
+        "value": {
+          "title": "Register the app and copy the client ID and secret",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **Register application**.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client ID**; you paste it into the Composio auth config in the next step.",
+              "paste": null
+            },
+            {
+              "text": "Click **Generate a new client secret** and copy it right away.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you have a Client ID and a client secret copied.",
+          "role": null,
+          "url": "https://github.com/settings/developers",
+          "commonMistake": "Leaving the page before copying the secret; GitHub shows it only once.[[1]]",
+          "actions": [
+            {
+              "text": "Register the app, then copy the Client ID and the one-time client secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 minutes",
+          "time": {
+            "min": 1,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "After registering, copy the Client ID, generate a client secret and copy it right away; GitHub shows it only once.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "Click **Register application**, copy the **Client ID**, then click **Generate a new client secret** and copy it right away. GitHub shows it only once.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T09:24:55.069Z",
+      "elapsedMs": 235025,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T09:24:57.001Z",
+      "elapsedMs": 236957,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Composio dashboard, go to **Auth Configs** and click **Create Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Select **GitHub** and confirm the authentication method is **OAuth2**.",
+              "paste": null
+            },
+            {
+              "text": "Turn on **Use your own developer credentials**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the **Client ID** and **Client Secret** you copied from GitHub into their fields.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the callback URL you entered in GitHub, then create the auth config.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is created.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a GitHub auth config in Composio with your own client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 minutes",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/github/own-credentials.webp",
+              "caption": "The Composio GitHub auth config form with own credentials and the Client id and Client secret fields.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T09:24:57.066Z",
+      "elapsedMs": 237022,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T09:24:58.101Z",
+      "elapsedMs": 238057,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click **Connect Account** and enter a user ID.",
+              "paste": null
+            },
+            {
+              "text": "On the GitHub consent screen, click **Authorize**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows as **Active** in Composio.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own GitHub account through Composio and authorize the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 minutes",
+          "time": {
+            "min": 1,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T09:24:58.167Z",
+      "elapsedMs": 238123,
+      "kind": "draft",
+      "message": "Writing step 6: Get an organization owner's approval",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Get an organization owner's approval"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 228,
+      "at": "2026-12-13T09:25:00.834Z",
+      "elapsedMs": 240790,
+      "kind": "draft",
+      "message": "Wrote step 6: Get an organization owner's approval",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Get an organization owner's approval",
+        "value": {
+          "title": "Get an organization owner's approval",
+          "stage": "beta",
+          "owner": "customer_admin",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Ask the user to open the consent screen and, next to the organization, click **Request**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "The organization owner reviews and approves the app in the organization's OAuth app settings.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": "Without approval the app only sees the organization's public resources.[[3]]",
+          "finishedWhen": "the owner approves the app and the organization's private resources are reachable.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Expecting members to approve the app themselves; with restrictions enabled they cannot authorize it for organization resources.[[2]]",
+          "actions": [
+            {
+              "text": "Have each user whose organization restricts OAuth apps request owner approval, and have the owner approve it."
+            }
+          ],
+          "condition": "Only if a user's organization restricts OAuth apps",
+          "costText": null,
+          "timeText": "Up to 10 minutes of work; owner wait has no published time",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "If the consent screen shows an organization with a Request button, an owner may need to approve the app before it can reach the organization's private resources.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/github",
+              "quote": "If the consent screen shows an organization with a **Request** button, the user can still authorize for their personal account, but an organization owner may need to approve the app",
+              "endpointUrl": null
+            },
+            {
+              "text": "Where restrictions are enabled, members cannot authorize OAuth app access to organization resources; they can request owner approval.",
+              "sourceUrl": null,
+              "quote": "F15",
+              "endpointUrl": null
+            },
+            {
+              "text": "If the organization does not approve the application, it can only access the organization's public resources.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 229,
+      "at": "2026-12-13T09:25:00.933Z",
+      "elapsedMs": 240889,
+      "kind": "draft",
+      "message": "Writing step 7: Submit a Marketplace listing",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Submit a Marketplace listing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 230,
+      "at": "2026-12-13T09:25:02.634Z",
+      "elapsedMs": 242590,
+      "kind": "draft",
+      "message": "Wrote step 7: Submit a Marketplace listing",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Submit a Marketplace listing",
+        "value": {
+          "title": "Submit a Marketplace listing",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Complete the listing with valid publisher contact information, a link to a privacy policy and a support link or email.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Request publish**.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "an onboarding expert contacts you with more information.",
+          "role": null,
+          "url": "https://github.com/marketplace/manage",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Prepare the listing details and submit them for publication."
+            }
+          ],
+          "condition": "Only if you list on the GitHub Marketplace",
+          "costText": null,
+          "timeText": "30 to 60 minutes",
+          "time": {
+            "min": 30,
+            "max": 60,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Listings must include publisher contact information, a valid privacy policy link and a support link and/or email.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "To submit your completed listing, click Request publish; an onboarding expert reaches out.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 231,
+      "at": "2026-12-13T09:25:02.703Z",
+      "elapsedMs": 242659,
+      "kind": "draft",
+      "message": "Writing step 8: Wait for the Marketplace onboarding",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for the Marketplace onboarding"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 232,
+      "at": "2026-12-13T09:25:03.601Z",
+      "elapsedMs": 243557,
+      "kind": "draft",
+      "message": "Wrote step 8: Wait for the Marketplace onboarding",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for the Marketplace onboarding",
+        "value": {
+          "title": "Wait for the Marketplace onboarding",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "GitHub contacts you about the listing.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "GitHub's onboarding expert follows up on the listing."
+            }
+          ],
+          "condition": "Only if you list on the GitHub Marketplace",
+          "costText": null,
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "GitHub gives no duration for the review.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 233,
+      "at": "2026-12-13T09:25:03.701Z",
+      "elapsedMs": 243657,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 234,
+      "at": "2026-12-13T09:25:04.270Z",
+      "elapsedMs": 244226,
+      "kind": "verify",
+      "message": "Checking 64 quotes against the pages"
+    },
+    {
+      "seq": 235,
+      "at": "2026-12-13T09:25:08.416Z",
+      "elapsedMs": 248372,
+      "kind": "verify",
+      "message": "Quote check: 64 of 64 found",
+      "data": {
+        "found": 64,
+        "total": 64,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 236,
+      "at": "2026-12-13T09:25:08.418Z",
+      "elapsedMs": 248374,
+      "kind": "warning",
+      "message": "Dropped 1 step images that were not found on any page read in this run"
+    },
+    {
+      "seq": 237,
+      "at": "2026-12-13T09:25:08.420Z",
+      "elapsedMs": 248376,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to GitHub\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 238,
+      "at": "2026-12-13T09:25:08.422Z",
+      "elapsedMs": 248378,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 62 claims follow from their quotes (13 behind the difficulty facts and time estimates, 49 others)"
+    },
+    {
+      "seq": 239,
+      "at": "2026-12-13T09:25:25.449Z",
+      "elapsedMs": 265405,
+      "kind": "verify",
+      "message": "Second check: 53 supported, 5 partly supported, 6 not supported",
+      "data": {
+        "supported": 53,
+        "partlySupported": 5,
+        "notSupported": 6
+      }
+    },
+    {
+      "seq": 240,
+      "at": "2026-12-13T09:26:19.768Z",
+      "elapsedMs": 319724,
+      "kind": "verify",
+      "message": "Repaired 11 claims: 0 got a better quote, 9 were split, 2 were marked unverified or unknown",
+      "data": {
+        "corrected": 11
+      }
+    },
+    {
+      "seq": 241,
+      "at": "2026-12-13T09:26:34.056Z",
+      "elapsedMs": 334012,
+      "kind": "verify",
+      "message": "Answer check: 1 answers set to unknown because their claim does not support them (privacyPolicyRequired); 1 kept as probable"
+    },
+    {
+      "seq": 242,
+      "at": "2026-12-13T09:26:46.178Z",
+      "elapsedMs": 346134,
+      "kind": "verify",
+      "message": "Text check: 44 statements checked against the claims their numbers point to; 13 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 243,
+      "at": "2026-12-13T09:27:31.304Z",
+      "elapsedMs": 391260,
+      "kind": "verify",
+      "message": "Proof search: of 13 unproven statements, 3 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 244,
+      "at": "2026-12-13T09:27:31.593Z",
+      "elapsedMs": 391549,
+      "kind": "status",
+      "message": "Logo saved from https://github.githubassets.com/favicons/favicon.svg"
+    },
+    {
+      "seq": 245,
+      "at": "2026-12-13T09:27:31.594Z",
+      "elapsedMs": 391550,
+      "kind": "logo",
+      "message": "Logo saved from https://github.githubassets.com/favicons/favicon.svg",
+      "data": {
+        "url": "/api/logos/github?v=mxln4d1m",
+        "sourceUrl": "https://github.githubassets.com/favicons/favicon.svg",
+        "early": false
+      }
+    },
+    {
+      "seq": 246,
+      "at": "2026-12-13T09:27:31.595Z",
+      "elapsedMs": 391551,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a password field.",
+      "url": "https://github.com/settings/developers"
+    },
+    {
+      "seq": 247,
+      "at": "2026-12-13T09:27:31.599Z",
+      "elapsedMs": 391555,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 248,
+      "at": "2026-12-13T09:27:43.521Z",
+      "elapsedMs": 403477,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/github-mxlmvyx3"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 249,
+      "at": "2026-12-13T09:27:43.522Z",
+      "elapsedMs": 403478,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:27:43.236Z",
+          "at": "2026-12-13T09:27:43.520Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://github.com/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 250,
+      "at": "2026-12-13T09:27:46.158Z",
+      "elapsedMs": 406114,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:27:45.029Z",
+          "at": "2026-12-13T09:27:46.156Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                690,
+                544
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 690,
+            "y": 544
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 251,
+      "at": "2026-12-13T09:27:47.189Z",
+      "elapsedMs": 407145,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:27:47.163Z",
+          "at": "2026-12-13T09:27:47.189Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "Nothing interactive."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 252,
+      "at": "2026-12-13T09:27:48.392Z",
+      "elapsedMs": 408348,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:27:48.215Z",
+          "at": "2026-12-13T09:27:48.391Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://github.com/signup\nSTOPPED BY RULE: a bot check is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s4.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 253,
+      "at": "2026-12-13T09:27:50.259Z",
+      "elapsedMs": 410215,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:27:50.256Z",
+          "at": "2026-12-13T09:27:50.259Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 254,
+      "at": "2026-12-13T09:27:56.077Z",
+      "elapsedMs": 416033,
+      "kind": "walkthrough",
+      "message": "GitHub App manifest flow: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "GitHub App manifest flow",
+        "url": "/api/walkthrough-live/github-mxlmvyx3"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 255,
+      "at": "2026-12-13T09:27:56.077Z",
+      "elapsedMs": 416033,
+      "kind": "walkthrough",
+      "message": "GitHub App manifest flow: fetched https://github.com/settings/apps/new",
+      "data": {
+        "type": "call",
+        "player": "GitHub App manifest flow",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:27:51.445Z",
+          "at": "2026-12-13T09:27:56.075Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://github.com/settings/apps/new",
+            "method": 2
+          },
+          "output": "Method \"GitHub App manifest flow\" starts now.\nAsked for: https://github.com/settings/apps/new\nEnded at: https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsettings%2Fapps%2Fnew\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n\n\n\n\n\n\n<!DOCTYPE html>\n<html\n  lang=\"en\"\n    class=\"html-auth\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  [hidden]=\"system\" [hidden]=\"true\"\n  data-css-features=\"site_disable_smooth_scrolling\"\n  >\n\n\n\n\n  <head>\n    <meta charset=\"utf-8\">\n  <link rel=\"dns-prefetch\" href=\"https://github.githubassets.com\">\n  <link rel=\"dns-prefetch\" href=\"https://avatars.githubusercontent.com\">\n  <link rel=\"dns-prefetch\" href=\"https://github-cloud.s3.amazonaws.com\">\n  <link rel=\"dns-prefetch\" href=\"https://user-images.githubusercontent.com/\">\n  <link rel=\"preconnect\" href=\"https://github.githubassets.com\" crossorigin>\n  <link rel=\"preconnect\" href=\"https://avatars.githubusercontent.com\">\n\n<script type=\"importmap\">{\"imports\":{\"react\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-dom\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-dom/client\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-is\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/compiler-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/jsx-dev-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/jsx-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"scheduler\":\"https://github.githubassets.com/assets/[hidden].js\"}}</script>\n<meta name=\"react-profiling\" content=\"0\" data-turbo-transient=\"true\" />\n<meta name=\"react-import-map\" content=\"react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@7ea103372597\" data-turbo-track=\"reload\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n\n  \n  \n\n  <link crossorigin=\"anonymous\" media=\"all\" rel=\"stylesheet\" href=\"https://github.githubassets.com/assets/[hidden].css\" /><link crossorigin=\"anonymous\" media=\"all\" rel=\"stylesheet\" href=\"https://github.githubassets.com/assets/light_high_\nCode's verdict on this page: sign in.",
+          "screenshot": "s6.jpg",
+          "verdict": "sign_in",
+          "method": "GitHub App manifest flow"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 256,
+      "at": "2026-12-13T09:27:57.671Z",
+      "elapsedMs": 417627,
+      "kind": "walkthrough",
+      "message": "GitHub App manifest flow: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "GitHub App manifest flow",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:27:57.618Z",
+          "at": "2026-12-13T09:27:57.671Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "GitHub App manifest flow"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 257,
+      "at": "2026-12-13T09:27:57.896Z",
+      "elapsedMs": 417852,
+      "kind": "walkthrough",
+      "message": "GitHub App setup link: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "GitHub App setup link",
+        "url": "/api/walkthrough-live/github-mxlmvyx3"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 258,
+      "at": "2026-12-13T09:27:57.897Z",
+      "elapsedMs": 417853,
+      "kind": "walkthrough",
+      "message": "GitHub App setup link: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "GitHub App setup link",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:27:57.855Z",
+          "at": "2026-12-13T09:27:57.896Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Method \"GitHub App setup link\" starts now.\nRecorded: this method is finished.",
+          "method": "GitHub App setup link"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 259,
+      "at": "2026-12-13T09:27:58.058Z",
+      "elapsedMs": 418014,
+      "kind": "walkthrough",
+      "message": "Device flow: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Device flow",
+        "url": "/api/walkthrough-live/github-mxlmvyx3"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 260,
+      "at": "2026-12-13T09:27:58.058Z",
+      "elapsedMs": 418014,
+      "kind": "walkthrough",
+      "message": "Device flow: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Device flow",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:27:58.050Z",
+          "at": "2026-12-13T09:27:58.057Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 4
+          },
+          "output": "Method \"Device flow\" starts now.\nRecorded: this method is finished.",
+          "method": "Device flow"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 261,
+      "at": "2026-12-13T09:27:58.299Z",
+      "elapsedMs": 418255,
+      "kind": "walkthrough",
+      "message": "Personal access tokens: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Personal access tokens",
+        "url": "/api/walkthrough-live/github-mxlmvyx3"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 262,
+      "at": "2026-12-13T09:27:58.300Z",
+      "elapsedMs": 418256,
+      "kind": "walkthrough",
+      "message": "Personal access tokens: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Personal access tokens",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:27:58.286Z",
+          "at": "2026-12-13T09:27:58.298Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 5
+          },
+          "output": "Method \"Personal access tokens\" starts now.\nRecorded: this method is finished.",
+          "method": "Personal access tokens"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 263,
+      "at": "2026-12-13T09:27:58.432Z",
+      "elapsedMs": 418388,
+      "kind": "walkthrough",
+      "message": "GitHub MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "GitHub MCP server",
+        "url": "/api/walkthrough-live/github-mxlmvyx3"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 264,
+      "at": "2026-12-13T09:27:58.433Z",
+      "elapsedMs": 418389,
+      "kind": "walkthrough",
+      "message": "GitHub MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "GitHub MCP server",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T09:27:58.423Z",
+          "at": "2026-12-13T09:27:58.432Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 6
+          },
+          "output": "Method \"GitHub MCP server\" starts now.\nRecorded: this method is finished.",
+          "method": "GitHub MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 265,
+      "at": "2026-12-13T09:28:05.462Z",
+      "elapsedMs": 425418,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 266,
+      "at": "2026-12-13T09:28:05.462Z",
+      "elapsedMs": 425418,
+      "kind": "walkthrough",
+      "message": "GitHub App manifest flow: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "GitHub App manifest flow"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 267,
+      "at": "2026-12-13T09:28:05.463Z",
+      "elapsedMs": 425419,
+      "kind": "walkthrough",
+      "message": "GitHub App setup link: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "GitHub App setup link"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 268,
+      "at": "2026-12-13T09:28:05.463Z",
+      "elapsedMs": 425419,
+      "kind": "walkthrough",
+      "message": "Device flow: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Device flow"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 269,
+      "at": "2026-12-13T09:28:05.463Z",
+      "elapsedMs": 425419,
+      "kind": "walkthrough",
+      "message": "Personal access tokens: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Personal access tokens"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 270,
+      "at": "2026-12-13T09:28:05.463Z",
+      "elapsedMs": 425419,
+      "kind": "walkthrough",
+      "message": "GitHub MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "GitHub MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 271,
+      "at": "2026-12-13T09:28:05.529Z",
+      "elapsedMs": 425485,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/github/video-signup.mp4",
+        "durationMs": 25250,
+        "bytes": 44760
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 272,
+      "at": "2026-12-13T09:28:05.676Z",
+      "elapsedMs": 425632,
+      "kind": "walkthrough",
+      "message": "GitHub App manifest flow: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "GitHub App manifest flow",
+        "url": "/api/walkthrough/github/video-githubappmanifestflow.mp4",
+        "durationMs": 1500,
+        "bytes": 10260
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 273,
+      "at": "2026-12-13T09:28:05.887Z",
+      "elapsedMs": 425843,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/github/video-signup.mp4",
+        "durationMs": 7750,
+        "bytes": 28238
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 274,
+      "at": "2026-12-13T09:28:05.893Z",
+      "elapsedMs": 425849,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "github",
+          "provider": "GitHub",
+          "startedAt": "2026-12-13T09:27:31.599Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 33865,
+          "costUsd": 0.070021,
+          "failure": null,
+          "summary": "I opened the GitHub developer settings page and was sent to the sign-in page. I clicked Create an account and GitHub showed an \"Access is temporarily restricted\" page that cited unusual or automated activity, so code closed the primary method. I then fetched the new GitHub App page with no account and it redirected to the login. I did not try methods 3 to 6 in any depth: I recorded them as finished without opening their pages, because each needs a signed-in account.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to GitHub",
+              "reached": "bot_check",
+              "guide": "cannot_tell",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The sign-in page needed an account, and the sign-up page showed 'Access is temporarily restricted' for unusual or automated activity.",
+              "difference": null,
+              "proof": [
+                "s1",
+                "s4"
+              ]
+            }
+          ],
+          "tries": [],
+          "signUp": {
+            "startUrl": "https://github.com/settings/developers",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "human_check",
+              "text": "a bot check is on the page"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "human_check",
+                "text": "a bot check is on the page"
+              }
+            },
+            "label": null,
+            "summary": "I opened the GitHub developer settings page and was sent to the sign-in page. I clicked Create an account and GitHub showed an \"Access is temporarily restricted\" page that cited unusual or automated activity, so code closed the primary method. I then fetched the new GitHub App page with no account and it redirected to the login. I did not try methods 3 to 6 in any depth: I recorded them as finished without opening their pages, because each needs a signed-in account.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsettings%2Fapps%2Fnew",
+            "costUsd": 0.070021,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:27:43.236Z",
+                "at": "2026-12-13T09:27:43.520Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://github.com/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:27:45.029Z",
+                "at": "2026-12-13T09:27:46.156Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      690,
+                      544
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 690,
+                  "y": 544
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:27:47.163Z",
+                "at": "2026-12-13T09:27:47.189Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "Nothing interactive."
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:27:48.215Z",
+                "at": "2026-12-13T09:27:48.391Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://github.com/signup\nSTOPPED BY RULE: a bot check is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s4.jpg"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:27:50.256Z",
+                "at": "2026-12-13T09:27:50.259Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:27:51.445Z",
+                "at": "2026-12-13T09:27:56.075Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://github.com/settings/apps/new",
+                  "method": 2
+                },
+                "output": "Method \"GitHub App manifest flow\" starts now.\nAsked for: https://github.com/settings/apps/new\nEnded at: https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fsettings%2Fapps%2Fnew\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n\n\n\n\n\n\n<!DOCTYPE html>\n<html\n  lang=\"en\"\n    class=\"html-auth\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  [hidden]=\"system\" [hidden]=\"true\"\n  data-css-features=\"site_disable_smooth_scrolling\"\n  >\n\n\n\n\n  <head>\n    <meta charset=\"utf-8\">\n  <link rel=\"dns-prefetch\" href=\"https://github.githubassets.com\">\n  <link rel=\"dns-prefetch\" href=\"https://avatars.githubusercontent.com\">\n  <link rel=\"dns-prefetch\" href=\"https://github-cloud.s3.amazonaws.com\">\n  <link rel=\"dns-prefetch\" href=\"https://user-images.githubusercontent.com/\">\n  <link rel=\"preconnect\" href=\"https://github.githubassets.com\" crossorigin>\n  <link rel=\"preconnect\" href=\"https://avatars.githubusercontent.com\">\n\n<script type=\"importmap\">{\"imports\":{\"react\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-dom\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-dom/client\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-is\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/compiler-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/jsx-dev-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/jsx-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"scheduler\":\"https://github.githubassets.com/assets/[hidden].js\"}}</script>\n<meta name=\"react-profiling\" content=\"0\" data-turbo-transient=\"true\" />\n<meta name=\"react-import-map\" content=\"react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@7ea103372597\" data-turbo-track=\"reload\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n\n  \n  \n\n  <link crossorigin=\"anonymous\" media=\"all\" rel=\"stylesheet\" href=\"https://github.githubassets.com/assets/[hidden].css\" /><link crossorigin=\"anonymous\" media=\"all\" rel=\"stylesheet\" href=\"https://github.githubassets.com/assets/light_high_\nCode's verdict on this page: sign in.",
+                "screenshot": "s6.jpg",
+                "verdict": "sign_in",
+                "method": "GitHub App manifest flow"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:27:57.618Z",
+                "at": "2026-12-13T09:27:57.671Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "GitHub App manifest flow"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:27:57.855Z",
+                "at": "2026-12-13T09:27:57.896Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Method \"GitHub App setup link\" starts now.\nRecorded: this method is finished.",
+                "method": "GitHub App setup link"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:27:58.050Z",
+                "at": "2026-12-13T09:27:58.057Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 4
+                },
+                "output": "Method \"Device flow\" starts now.\nRecorded: this method is finished.",
+                "method": "Device flow"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:27:58.286Z",
+                "at": "2026-12-13T09:27:58.298Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 5
+                },
+                "output": "Method \"Personal access tokens\" starts now.\nRecorded: this method is finished.",
+                "method": "Personal access tokens"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T09:27:58.423Z",
+                "at": "2026-12-13T09:27:58.432Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 6
+                },
+                "output": "Method \"GitHub MCP server\" starts now.\nRecorded: this method is finished.",
+                "method": "GitHub MCP server"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Developer settings redirected to the login page. Create an account led to a GitHub page saying access was temporarily restricted because of unusual activity, and code closed the method.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s4"
+              ]
+            },
+            {
+              "name": "GitHub App manifest flow",
+              "reason": "The new GitHub App page, where the manifest flow starts, redirected to the login page, so it needs a signed-in account that I could not make.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s6"
+              ]
+            },
+            {
+              "name": "GitHub App setup link",
+              "reason": "The new-app page needs sign-in, as method 2 showed. I did not open it separately or try any URL parameters.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s6"
+              ]
+            },
+            {
+              "name": "Device flow",
+              "reason": "Device flow needs an OAuth app that has been registered, which needs an account. I could not sign up, and I did not open the docs.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s4"
+              ]
+            },
+            {
+              "name": "Personal access tokens",
+              "reason": "Creating a token needs a signed-in account. I could not sign up, and I did not open the docs.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s4"
+              ]
+            },
+            {
+              "name": "GitHub MCP server",
+              "reason": "I did not open the MCP server page or try it. Its OAuth login needs a GitHub account, which I could not make.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s4"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The sign-in page needed an account, and the sign-up page showed 'Access is temporarily restricted' for unusual or automated activity.",
+            "pageAsked": "bot_check",
+            "proof": [
+              "s1",
+              "s4"
+            ]
+          },
+          "differences": [],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 7750,
+              "bytes": 28238,
+              "moments": []
+            },
+            {
+              "method": "GitHub App manifest flow",
+              "file": "video-githubappmanifestflow.mp4",
+              "durationMs": 1500,
+              "bytes": 10260,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s2",
+              "screenshot": "s2-after.jpg",
+              "method": "Sign up",
+              "atMs": 2500
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s2"
+              ],
+              "screenshot": "s2-after.jpg",
+              "method": "Sign up",
+              "atMs": 2500
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 275,
+      "at": "2026-12-13T09:28:05.894Z",
+      "elapsedMs": 425850,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: not checked (our walkthrough agent found no registration address in what it read)"
+    },
+    {
+      "seq": 276,
+      "at": "2026-12-13T09:28:05.898Z",
+      "elapsedMs": 425854,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "github",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 2.1036,
+        "durationMs": 425854
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 2.1036,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:20:46.325Z",
+        "endedAt": "2026-12-13T09:20:59.437Z",
+        "durationMs": 13112,
+        "costUsd": 0.013351440000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 16015,
+            "outputTokens": 1818,
+            "cacheReadTokens": 6454,
+            "cacheWriteTokens": 3882,
+            "webSearches": 1,
+            "costUsd": 0.013351440000000001
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:21:04.020Z",
+        "endedAt": "2026-12-13T09:21:34.710Z",
+        "durationMs": 30690,
+        "costUsd": 0.1942001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6647,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0006767
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 3784,
+            "cacheReadTokens": 217034,
+            "cacheWriteTokens": 33487,
+            "webSearches": 0,
+            "costUsd": 0.1935234
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:21:04.046Z",
+        "endedAt": "2026-12-13T09:21:43.847Z",
+        "durationMs": 39801,
+        "costUsd": 0.1578473,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 45445,
+            "outputTokens": 2240,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0356645
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 18,
+            "outputTokens": 2859,
+            "cacheReadTokens": 155128,
+            "cacheWriteTokens": 19511,
+            "webSearches": 0,
+            "costUsd": 0.12218280000000001
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:21:04.032Z",
+        "endedAt": "2026-12-13T09:22:09.728Z",
+        "durationMs": 65696,
+        "costUsd": 0.4258051,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 93134,
+            "outputTokens": 5588,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 7,
+            "costUsd": 0.0821074
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 5468,
+            "cacheReadTokens": 445177,
+            "cacheWriteTokens": 61115,
+            "webSearches": 0,
+            "costUsd": 0.3436977
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:21:04.064Z",
+        "endedAt": "2026-12-13T09:22:21.230Z",
+        "durationMs": 77166,
+        "costUsd": 0.38345000000000007,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 35209,
+            "outputTokens": 2128,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0245849
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 8980,
+            "cacheReadTokens": 468251,
+            "cacheWriteTokens": 55548,
+            "webSearches": 0,
+            "costUsd": 0.35886510000000005
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:22:21.761Z",
+        "endedAt": "2026-12-13T09:25:03.743Z",
+        "durationMs": 161982,
+        "costUsd": 0.5232847,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 31812,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0031912000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 6,
+            "outputTokens": 30274,
+            "cacheReadTokens": 106895,
+            "cacheWriteTokens": 51663,
+            "webSearches": 0,
+            "costUsd": 0.5200935
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:13.330Z",
+        "endedAt": "2026-12-13T09:25:17.196Z",
+        "durationMs": 3866,
+        "costUsd": 0.0152649,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2463,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00025630000000000005
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 168,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 3297,
+            "webSearches": 0,
+            "costUsd": 0.0150086
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:09.855Z",
+        "endedAt": "2026-12-13T09:25:19.172Z",
+        "durationMs": 9317,
+        "costUsd": 0.0500037,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8920,
+            "outputTokens": 27,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009055000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 704,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10498,
+            "webSearches": 0,
+            "costUsd": 0.0490982
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:09.813Z",
+        "endedAt": "2026-12-13T09:25:19.259Z",
+        "durationMs": 9446,
+        "costUsd": 0.0516902,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9190,
+            "outputTokens": 26,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009320000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 762,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10768,
+            "webSearches": 0,
+            "costUsd": 0.050758199999999996
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:08.446Z",
+        "endedAt": "2026-12-13T09:25:19.404Z",
+        "durationMs": 10958,
+        "costUsd": 0.0519064,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9287,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009402000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 744,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10865,
+            "webSearches": 0,
+            "costUsd": 0.050966199999999996
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:12.644Z",
+        "endedAt": "2026-12-13T09:25:19.430Z",
+        "durationMs": 6786,
+        "costUsd": 0.0475763,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8431,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008541
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 662,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10009,
+            "webSearches": 0,
+            "costUsd": 0.046722200000000005
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:11.826Z",
+        "endedAt": "2026-12-13T09:25:19.748Z",
+        "durationMs": 7922,
+        "costUsd": 0.0504256,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8894,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009014000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 757,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10472,
+            "webSearches": 0,
+            "costUsd": 0.049524200000000004
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:33.831Z",
+        "endedAt": "2026-12-13T09:25:37.792Z",
+        "durationMs": 3961,
+        "costUsd": 0.0013268600000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2774,
+            "outputTokens": 632,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 3627,
+            "webSearches": 0,
+            "costUsd": 0.0013268600000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:38.637Z",
+        "endedAt": "2026-12-13T09:25:49.404Z",
+        "durationMs": 10767,
+        "costUsd": 0.0019966199999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2270,
+            "outputTokens": 2276,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 3123,
+            "webSearches": 0,
+            "costUsd": 0.0019966199999999997
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:49.975Z",
+        "endedAt": "2026-12-13T09:26:04.129Z",
+        "durationMs": 14154,
+        "costUsd": 0.0038886299999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6766,
+            "outputTokens": 3357,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 7619,
+            "webSearches": 0,
+            "costUsd": 0.0038886299999999997
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:26:04.719Z",
+        "endedAt": "2026-12-13T09:26:09.857Z",
+        "durationMs": 5138,
+        "costUsd": 0.0371104,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6873,
+            "outputTokens": 29,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0007018
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 544,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 7707,
+            "webSearches": 0,
+            "costUsd": 0.0364086
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:26:16.109Z",
+        "endedAt": "2026-12-13T09:26:18.862Z",
+        "durationMs": 2753,
+        "costUsd": 0.0008947299999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1923,
+            "outputTokens": 278,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2776,
+            "webSearches": 0,
+            "costUsd": 0.0008947299999999999
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:26:19.811Z",
+        "endedAt": "2026-12-13T09:26:33.466Z",
+        "durationMs": 13655,
+        "costUsd": 0.00271303,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4369,
+            "outputTokens": 2447,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 5222,
+            "webSearches": 0,
+            "costUsd": 0.00271303
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:26:19.797Z",
+        "endedAt": "2026-12-13T09:26:37.160Z",
+        "durationMs": 17363,
+        "costUsd": 0.00354622,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5247,
+            "outputTokens": 3577,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6100,
+            "webSearches": 0,
+            "costUsd": 0.00354622
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:26:19.785Z",
+        "endedAt": "2026-12-13T09:26:39.899Z",
+        "durationMs": 20114,
+        "costUsd": 0.00412102,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5993,
+            "outputTokens": 4279,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6846,
+            "webSearches": 0,
+            "costUsd": 0.00412102
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:26:19.771Z",
+        "endedAt": "2026-12-13T09:26:45.458Z",
+        "durationMs": 25687,
+        "costUsd": 0.005065620000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6930,
+            "outputTokens": 5606,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7783,
+            "webSearches": 0,
+            "costUsd": 0.005065620000000001
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:11.544Z",
+        "endedAt": "2026-12-13T09:27:19.622Z",
+        "durationMs": 8078,
+        "costUsd": 0.00199063,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3406,
+            "outputTokens": 1580,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4259,
+            "webSearches": 0,
+            "costUsd": 0.00199063
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:27:22.118Z",
+        "endedAt": "2026-12-13T09:27:30.414Z",
+        "durationMs": 8296,
+        "costUsd": 0.0195124,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3078,
+            "outputTokens": 352,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0004838
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 324,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 3912,
+            "webSearches": 0,
+            "costUsd": 0.0190286
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:27:40.004Z",
+        "endedAt": "2026-12-13T09:28:04.552Z",
+        "durationMs": 24548,
+        "costUsd": 0.070021,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3706,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00038260000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 1668,
+            "cacheReadTokens": 120064,
+            "cacheWriteTokens": 10230,
+            "webSearches": 0,
+            "costUsd": 0.0696384
+          }
+        ]
+      }
+    ]
+  }
+}

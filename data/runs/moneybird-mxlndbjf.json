@@ -1,0 +1,4397 @@
+{
+  "runId": "moneybird-mxlndbjf",
+  "slug": "moneybird",
+  "input": "Moneybird",
+  "providerName": "Moneybird",
+  "status": "done",
+  "startedAt": "2026-12-13T09:34:29.551Z",
+  "finishedAt": "2026-12-13T09:39:28.159Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:34:29.554Z",
+      "elapsedMs": 3,
+      "kind": "status",
+      "message": "Writing a guide for Moneybird",
+      "data": {
+        "providerName": "Moneybird",
+        "slug": "moneybird",
+        "triage": {
+          "reason": "Moneybird is a real Dutch online accounting platform for small businesses with user sign-in (moneybird.com), and it offers OAuth 2.0 for external apps, per its official developer docs at developer.moneybird.com.",
+          "searches": [
+            "Moneybird accounting software",
+            "Moneybird API OAuth developer documentation"
+          ],
+          "site": null,
+          "website": "https://www.moneybird.com",
+          "docsUrl": "https://developer.moneybird.com"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:34:29.554Z",
+      "elapsedMs": 3,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:34:30.730Z",
+      "elapsedMs": 1179,
+      "kind": "logo",
+      "message": "Logo found early at https://www.moneybird.com/favicons/favicon-180.png",
+      "data": {
+        "url": "/api/logos/moneybird?v=mxlndcga",
+        "sourceUrl": "https://www.moneybird.com/favicons/favicon-180.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:34:31.067Z",
+      "elapsedMs": 1516,
+      "kind": "early_answer",
+      "message": "Composio has a shared Moneybird app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Moneybird rate limits are shared with other Composio customers. Use this guide when you want your own Moneybird app. Developer docs: https://developer.moneybird.com/.",
+      "data": {
+        "providerName": "Moneybird",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/moneybird",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Moneybird",
+          "url": "https://docs.composio.dev/toolkits/moneybird",
+          "auth": [
+            "OAUTH2",
+            "API_KEY"
+          ]
+        },
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://developer.moneybird.com/"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:34:31.067Z",
+      "elapsedMs": 1516,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:34:31.067Z",
+      "elapsedMs": 1516,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:34:31.071Z",
+      "elapsedMs": 1520,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:34:31.082Z",
+      "elapsedMs": 1531,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:34:31.093Z",
+      "elapsedMs": 1542,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:34:31.109Z",
+      "elapsedMs": 1558,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:34:35.435Z",
+      "elapsedMs": 5884,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/",
+      "url": "https://developer.moneybird.com/",
+      "agent": "reports"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:34:35.530Z",
+      "elapsedMs": 5979,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/authentication/",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:34:35.593Z",
+      "elapsedMs": 6042,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/",
+      "url": "https://developer.moneybird.com/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:34:35.832Z",
+      "elapsedMs": 6281,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/",
+      "url": "https://developer.moneybird.com/",
+      "agent": "review"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:34:35.834Z",
+      "elapsedMs": 6283,
+      "kind": "search",
+      "message": "Searching: Moneybird developer API OAuth app approval review marketplace partner",
+      "agent": "review"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:34:35.892Z",
+      "elapsedMs": 6341,
+      "kind": "search",
+      "message": "Searching: Moneybird app approval review how long developer marketplace",
+      "agent": "reports"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:34:36.033Z",
+      "elapsedMs": 6482,
+      "kind": "search",
+      "message": "Searching: Moneybird API personal API token MCP server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:34:36.106Z",
+      "elapsedMs": 6555,
+      "kind": "search",
+      "message": "Searching: Moneybird API OAuth app review took days developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:34:36.238Z",
+      "elapsedMs": 6687,
+      "kind": "search",
+      "message": "Searching: Moneybird pricing developer API cost",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:34:36.249Z",
+      "elapsedMs": 6698,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/moneybird (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/moneybird",
+      "agent": "app"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:34:37.786Z",
+      "elapsedMs": 8235,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/moneybird (looking for \"callback\")",
+      "url": "https://docs.composio.dev/toolkits/moneybird",
+      "agent": "app"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:34:37.976Z",
+      "elapsedMs": 8425,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/introduction",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "app"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:34:39.919Z",
+      "elapsedMs": 10368,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/moneybird.md (looking for \"oauth\")",
+      "url": "https://docs.composio.dev/toolkits/moneybird.md",
+      "agent": "app"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:34:40.251Z",
+      "elapsedMs": 10700,
+      "kind": "search",
+      "message": "Searching: Composio Moneybird OAuth redirect URI backend.composio.dev",
+      "agent": "app"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:34:42.266Z",
+      "elapsedMs": 12715,
+      "kind": "status",
+      "message": "Read https://developer.moneybird.com/ with a headless browser",
+      "url": "https://developer.moneybird.com/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:34:42.298Z",
+      "elapsedMs": 12747,
+      "kind": "status",
+      "message": "Read https://developer.moneybird.com/ with a headless browser",
+      "url": "https://developer.moneybird.com/",
+      "agent": "review"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:34:42.360Z",
+      "elapsedMs": 12809,
+      "kind": "status",
+      "message": "Read https://developer.moneybird.com/ with a headless browser",
+      "url": "https://developer.moneybird.com/",
+      "agent": "reports"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:34:47.972Z",
+      "elapsedMs": 18421,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/docs/authentication/white-labeling-authentication.md (looking for \"callback\")",
+      "url": "https://docs.composio.dev/docs/authentication/white-labeling-authentication.md",
+      "agent": "app"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:34:48.618Z",
+      "elapsedMs": 19067,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/integration/getting-started",
+      "url": "https://developer.moneybird.com/integration/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:34:48.622Z",
+      "elapsedMs": 19071,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/authentication",
+      "url": "https://developer.moneybird.com/authentication",
+      "agent": "review"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:34:48.834Z",
+      "elapsedMs": 19283,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/integration/getting-started",
+      "url": "https://developer.moneybird.com/integration/getting-started",
+      "agent": "review"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:34:48.858Z",
+      "elapsedMs": 19307,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/authentication (looking for \"review\")",
+      "url": "https://developer.moneybird.com/authentication",
+      "agent": "reports"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:34:49.156Z",
+      "elapsedMs": 19605,
+      "kind": "read",
+      "message": "Reading: https://apideck.com/blog/moneybird-api-integration (looking for \"review\")",
+      "url": "https://apideck.com/blog/moneybird-api-integration",
+      "agent": "reports"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:34:49.898Z",
+      "elapsedMs": 20347,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/authentication",
+      "url": "https://developer.moneybird.com/authentication",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:34:50.175Z",
+      "elapsedMs": 20624,
+      "kind": "read",
+      "message": "Reading: https://www.moneybird.com/pricing/",
+      "url": "https://www.moneybird.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:34:50.866Z",
+      "elapsedMs": 21315,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://moneybird.com/.well-known/oauth-authorization-server",
+      "url": "https://moneybird.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:34:51.103Z",
+      "elapsedMs": 21552,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/docs/authentication/white-labeling-authentication.md (looking for \"auth/callback\")",
+      "url": "https://docs.composio.dev/docs/authentication/white-labeling-authentication.md",
+      "agent": "app"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:34:51.356Z",
+      "elapsedMs": 21805,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://moneybird.com/.well-known/oauth-authorization-server",
+      "url": "https://moneybird.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:34:51.676Z",
+      "elapsedMs": 22125,
+      "kind": "read",
+      "message": "Reading: https://developers.apideck.com/apis/accounting/moneybird/configuration (looking for \"approval\")",
+      "url": "https://developers.apideck.com/apis/accounting/moneybird/configuration",
+      "agent": "reports"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:34:52.454Z",
+      "elapsedMs": 22903,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/authentication (looking for \"register\")",
+      "url": "https://developer.moneybird.com/authentication",
+      "agent": "reports"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:34:53.327Z",
+      "elapsedMs": 23776,
+      "kind": "search",
+      "message": "Searching: Moneybird MCP server CLI developer.moneybird.com",
+      "agent": "app"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:34:53.517Z",
+      "elapsedMs": 23966,
+      "kind": "search",
+      "message": "Searching: Moneybird MCP & CLI developer.moneybird.com official MCP server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:34:53.837Z",
+      "elapsedMs": 24286,
+      "kind": "status",
+      "message": "Found (review_rules): Registration is self-service by logging in; docs describe no review or approval gate, only registration so Moneybird knows the app and owner.",
+      "url": "https://developer.moneybird.com/authentication",
+      "agent": "review"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:34:53.846Z",
+      "elapsedMs": 24295,
+      "kind": "status",
+      "message": "Found (customer_admin): The authorizing user must be the owner of the administration; no per-customer admin install step is described beyond that.",
+      "url": "https://developer.moneybird.com/authentication",
+      "agent": "review"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:34:53.856Z",
+      "elapsedMs": 24305,
+      "kind": "status",
+      "message": "Found (contacts): Moneybird API support is by email, in Dutch and English.",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "review"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:34:53.865Z",
+      "elapsedMs": 24314,
+      "kind": "status",
+      "message": "Found (review_rules): Partners with an OAuth app used by many administrations can ask for a per-administration rate limit instead of per-IP limits; volume price deals exist.",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "review"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:34:54.426Z",
+      "elapsedMs": 24875,
+      "kind": "read",
+      "message": "Reading: https://developers.apideck.com/apis/accounting/moneybird/configuration",
+      "url": "https://developers.apideck.com/apis/accounting/moneybird/configuration",
+      "agent": "reports"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:34:56.970Z",
+      "elapsedMs": 27419,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:34:56.971Z",
+      "elapsedMs": 27420,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:34:57.838Z",
+      "elapsedMs": 28287,
+      "kind": "status",
+      "message": "Found (review_time_reports): Third-party Apideck guide describes registering a Moneybird app as self-service steps with no review or waiting step; client ID and secret are copied right afte",
+      "url": "https://developers.apideck.com/apis/accounting/moneybird/configuration",
+      "agent": "reports"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:34:57.842Z",
+      "elapsedMs": 28291,
+      "kind": "status",
+      "message": "Found (review_time_reports): Moneybird docs describe registration as a one-time step done by logging in, with no review mentioned; credentials are received after registering.",
+      "url": "https://developer.moneybird.com/authentication",
+      "agent": "reports"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:34:58.482Z",
+      "elapsedMs": 28931,
+      "kind": "search",
+      "message": "Searching: Moneybird API OAuth application how long approval take developer",
+      "agent": "review"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:34:58.705Z",
+      "elapsedMs": 29154,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/tools/mcp",
+      "url": "https://developer.moneybird.com/tools/mcp",
+      "agent": "app"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:34:58.834Z",
+      "elapsedMs": 29283,
+      "kind": "search",
+      "message": "Searching: Moneybird developer community forum API support status page github",
+      "agent": "review"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:34:59.331Z",
+      "elapsedMs": 29780,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/tools/mcp",
+      "url": "https://developer.moneybird.com/tools/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:34:59.348Z",
+      "elapsedMs": 29797,
+      "kind": "read",
+      "message": "Reading: https://www.moneybird.com/agents/",
+      "url": "https://www.moneybird.com/agents/",
+      "agent": "app"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:34:59.572Z",
+      "elapsedMs": 30021,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/tools/cli",
+      "url": "https://developer.moneybird.com/tools/cli",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:35:01.061Z",
+      "elapsedMs": 31510,
+      "kind": "search",
+      "message": "Searching stackoverflow.com for: moneybird oauth application",
+      "url": "stackoverflow.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:35:01.455Z",
+      "elapsedMs": 31904,
+      "kind": "search",
+      "message": "Searching github.com/moneybird for: oauth approval",
+      "url": "github.com/moneybird",
+      "agent": "reports"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:35:04.249Z",
+      "elapsedMs": 34698,
+      "kind": "search",
+      "message": "Searching github.com/moneybird/moneybird-api-docs for: application",
+      "url": "github.com/moneybird/moneybird-api-docs",
+      "agent": "reports"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:35:04.586Z",
+      "elapsedMs": 35035,
+      "kind": "search",
+      "message": "Searching https://support.moneybird.com for: API application",
+      "url": "https://support.moneybird.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:35:06.302Z",
+      "elapsedMs": 36752,
+      "kind": "status",
+      "message": "Closed review_time_official as not found",
+      "agent": "review"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:35:06.303Z",
+      "elapsedMs": 36752,
+      "kind": "status",
+      "message": "Closed contacts as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:35:09.845Z",
+      "elapsedMs": 40294,
+      "kind": "search",
+      "message": "Searching github.com/moneybird/moneybird-api-docs for: oauth application",
+      "url": "github.com/moneybird/moneybird-api-docs",
+      "agent": "reports"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:35:09.891Z",
+      "elapsedMs": 40340,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 38809,
+        "searches": 3,
+        "pages": 3,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:35:10.791Z",
+      "elapsedMs": 41240,
+      "kind": "status",
+      "message": "Found (create_app): Any Moneybird user can register an app at moneybird.com/user/applications/new after logging in; you can create a personal API token or an external OAuth app, gi",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:35:10.795Z",
+      "elapsedMs": 41244,
+      "kind": "status",
+      "message": "Found (create_app): Registration yields either a Bearer token or a Client ID and Secret.",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:35:10.799Z",
+      "elapsedMs": 41248,
+      "kind": "status",
+      "message": "Found (scopes): Moneybird scopes list and default; contacts need one of several scopes.",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:35:10.804Z",
+      "elapsedMs": 41253,
+      "kind": "status",
+      "message": "Found (scopes): Default scope and contacts requirement.",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:35:10.808Z",
+      "elapsedMs": 41257,
+      "kind": "status",
+      "message": "Found (own_account): Developer registers with their own account, and the user authorizing must be the administration owner; sandbox administrations are available for testing without",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:35:10.813Z",
+      "elapsedMs": 41262,
+      "kind": "status",
+      "message": "Found (own_account): Sandbox administrations exist for testing.",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:35:10.817Z",
+      "elapsedMs": 41266,
+      "kind": "status",
+      "message": "Found (user_limits): No user cap or review stated; rate limits are per IP, and partners with an OAuth app used by many administrations can request per-administration limits.",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "app"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:35:10.823Z",
+      "elapsedMs": 41272,
+      "kind": "status",
+      "message": "Found (user_limits): Throttle numbers per IP.",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "app"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:35:10.845Z",
+      "elapsedMs": 41294,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's documented redirect URI to register with a provider for custom OAuth apps (generic, not Moneybird-specific; some toolkit defaults use legacy v1 path)",
+      "url": "https://docs.composio.dev/docs/authentication/white-labeling-authentication.md",
+      "agent": "app"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:35:10.852Z",
+      "elapsedMs": 41301,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal API token created in Moneybird, usable as Bearer token, no OAuth app needed.",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:35:10.855Z",
+      "elapsedMs": 41304,
+      "kind": "status",
+      "message": "Found (alternate_methods): Official Moneybird MCP server with OAuth, read-only and read-write endpoints.",
+      "url": "https://developer.moneybird.com/tools/mcp",
+      "agent": "app"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:35:10.858Z",
+      "elapsedMs": 41307,
+      "kind": "status",
+      "message": "Found (alternate_methods): Official Moneybird CLI exists using an API token.",
+      "url": "https://www.moneybird.com/agents/",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:35:10.863Z",
+      "elapsedMs": 41312,
+      "kind": "status",
+      "message": "Found (contacts): Support email for API questions.",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:35:11.559Z",
+      "elapsedMs": 42008,
+      "kind": "search",
+      "message": "Searching: site:github.com moneybird oauth application registration approved issue",
+      "agent": "reports"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:35:12.371Z",
+      "elapsedMs": 42820,
+      "kind": "status",
+      "message": "Found (cost): Free sandbox administrations for testing the API, with full features and no subscription; watermarks on invoices",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:35:12.381Z",
+      "elapsedMs": 42830,
+      "kind": "status",
+      "message": "Found (cost): Partners with a widely used OAuth app can request per-administration rate limits",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:35:12.386Z",
+      "elapsedMs": 42835,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal API token created at the same registration page; gives access to whole company account, selectable scopes",
+      "url": "https://developer.moneybird.com/authentication",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:35:12.388Z",
+      "elapsedMs": 42837,
+      "kind": "status",
+      "message": "Found (alternate_methods): Official Moneybird MCP server with read-only and read-write endpoints, using OAuth; user picks the administration",
+      "url": "https://developer.moneybird.com/tools/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:35:14.838Z",
+      "elapsedMs": 45287,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:35:14.838Z",
+      "elapsedMs": 45287,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:35:14.839Z",
+      "elapsedMs": 45288,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:35:14.839Z",
+      "elapsedMs": 45288,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:35:16.357Z",
+      "elapsedMs": 46806,
+      "kind": "search",
+      "message": "Searching: Moneybird Composio custom auth config redirect URL callback",
+      "agent": "app"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:35:19.774Z",
+      "elapsedMs": 50223,
+      "kind": "status",
+      "message": "Closed review_time_reports as not found",
+      "agent": "reports"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:35:19.782Z",
+      "elapsedMs": 50231,
+      "kind": "status",
+      "message": "Found (cost): Compact plan costs 3 euro per month",
+      "url": "https://www.moneybird.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:35:19.796Z",
+      "elapsedMs": 50245,
+      "kind": "status",
+      "message": "Found (cost): API is included in the plan comparison for every plan",
+      "url": "https://www.moneybird.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:35:19.803Z",
+      "elapsedMs": 50252,
+      "kind": "status",
+      "message": "Found (cost): Throttling is per IP: 150 requests per 5 minutes, 50 for reports endpoints; no mention of per-call fee",
+      "url": "https://developer.moneybird.com/introduction",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:35:19.806Z",
+      "elapsedMs": 50255,
+      "kind": "status",
+      "message": "Found (alternate_methods): Official CLI moneybird-cli logs in with a personal API token created in Moneybird settings",
+      "url": "https://developer.moneybird.com/tools/cli",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:35:19.810Z",
+      "elapsedMs": 50259,
+      "kind": "status",
+      "message": "Found (alternate_methods): Community MCP server wraps token access and can be self-hosted",
+      "url": "https://developer.moneybird.com/tools/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:35:21.825Z",
+      "elapsedMs": 52274,
+      "kind": "read",
+      "message": "Reading: https://composio.dev/toolkits/moneybird (looking for \"redirect\")",
+      "url": "https://composio.dev/toolkits/moneybird",
+      "agent": "app"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:35:22.506Z",
+      "elapsedMs": 52955,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:35:22.507Z",
+      "elapsedMs": 52956,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:35:23.433Z",
+      "elapsedMs": 53882,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 52340,
+        "searches": 8,
+        "pages": 4,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:35:26.761Z",
+      "elapsedMs": 57210,
+      "kind": "status",
+      "message": "Closed composio_redirect as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:35:26.904Z",
+      "elapsedMs": 57353,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 55795,
+        "searches": 3,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:35:32.238Z",
+      "elapsedMs": 62687,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 61167,
+        "searches": 3,
+        "pages": 9,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:35:32.244Z",
+      "elapsedMs": 62693,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:35:37.706Z",
+      "elapsedMs": 68155,
+      "kind": "read",
+      "message": "Reading: https://developer.moneybird.com/authentication/",
+      "url": "https://developer.moneybird.com/authentication/",
+      "agent": "writer"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:35:59.673Z",
+      "elapsedMs": 90122,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:35:59.698Z",
+      "elapsedMs": 90147,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:36:00.132Z",
+      "elapsedMs": 90581,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:36:00.132Z",
+      "elapsedMs": 90581,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:36:00.634Z",
+      "elapsedMs": 91083,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:36:00.634Z",
+      "elapsedMs": 91083,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:36:01.038Z",
+      "elapsedMs": 91487,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:36:01.038Z",
+      "elapsedMs": 91487,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:36:02.800Z",
+      "elapsedMs": 93249,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You register the OAuth app yourself on your Moneybird account page and receive a Client ID and Client Secret right away.[[1]]",
+          "surprises": "The user who authorizes the app must be the owner of the administration, so a bookkeeper or staff login cannot connect it.[[2]]",
+          "decideFirst": "Decide which scopes you need, because if you ask for none Moneybird uses only sales_invoices.[[3]]",
+          "claims": [
+            {
+              "text": "Any user can register an app after logging in at moneybird.com/user/applications/new.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            },
+            {
+              "text": "The user authorizing must be the owner of the administration.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            },
+            {
+              "text": "If no scope is provided, the sales_invoices scope is used by default.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:36:02.800Z",
+      "elapsedMs": 93249,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:36:03.734Z",
+      "elapsedMs": 94183,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:36:03.734Z",
+      "elapsedMs": 94183,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:36:08.520Z",
+      "elapsedMs": 98969,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:36:08.520Z",
+      "elapsedMs": 98969,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:36:10.338Z",
+      "elapsedMs": 100787,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:36:10.338Z",
+      "elapsedMs": 100787,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:36:12.308Z",
+      "elapsedMs": 102757,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:36:12.309Z",
+      "elapsedMs": 102758,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:36:12.939Z",
+      "elapsedMs": 103388,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:36:12.940Z",
+      "elapsedMs": 103389,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:36:13.871Z",
+      "elapsedMs": 104320,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:36:13.871Z",
+      "elapsedMs": 104320,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:36:14.572Z",
+      "elapsedMs": 105021,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:36:14.572Z",
+      "elapsedMs": 105021,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:36:15.439Z",
+      "elapsedMs": 105888,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:36:15.439Z",
+      "elapsedMs": 105888,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:36:15.646Z",
+      "elapsedMs": 106095,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:36:15.646Z",
+      "elapsedMs": 106095,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:36:17.439Z",
+      "elapsedMs": 107888,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:36:17.439Z",
+      "elapsedMs": 107888,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:36:22.047Z",
+      "elapsedMs": 112496,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Personal API token",
+            "description": "You create a personal API token on the same registration page and use it as a Bearer token, with no OAuth app.[[1]] It gives access to your own company account, and you pick scopes with checkboxes.[[2]] No one approves it. Composio lists API_KEY auth for Moneybird.[[3]] Choose it only for your own account, not for connecting customers.",
+            "where": "https://moneybird.com/user/applications/new",
+            "extras": [],
+            "claims": [
+              {
+                "text": "A personal API token simplifies setup at a cost of security.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              },
+              {
+                "text": "At registration you can create a personal API token or register an external OAuth application.",
+                "sourceUrl": null,
+                "quote": "F22",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio lists API_KEY auth for Moneybird.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Official Moneybird MCP server",
+            "description": "Moneybird runs an MCP server with read-only and read-write endpoints.[[1]] Both use OAuth, and the user chooses which administration to expose.[[2]] Choose it for AI assistants that support MCP.",
+            "where": "https://moneybird.com/mcp/v1/read_write",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Official MCP endpoints, read-only and read-write.",
+                "sourceUrl": null,
+                "quote": "F17",
+                "endpointUrl": null
+              },
+              {
+                "text": "Both endpoints use OAuth and the user picks the administration.",
+                "sourceUrl": null,
+                "quote": "F23",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Moneybird CLI",
+            "description": "The official CLI logs in with a personal API token created in Moneybird settings.[[1]]",
+            "where": "https://developer.moneybird.com/tools/cli",
+            "extras": [],
+            "claims": [
+              {
+                "text": "The CLI uses an API token created under Settings.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Community MCP server",
+            "description": "A community-maintained moneybird-mcp-server wraps token-based access and can be self-hosted.[[1]]",
+            "where": "https://developer.moneybird.com/tools/mcp",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Community MCP server wraps token access and can be self-hosted.",
+                "sourceUrl": null,
+                "quote": "F28",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:36:22.048Z",
+      "elapsedMs": 112497,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:36:22.548Z",
+      "elapsedMs": 112997,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Moneybird account that owns the administration you will connect[[1]]"
+          ],
+          "claims": [
+            {
+              "text": "Registration is done by logging in to your Moneybird account.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:36:22.549Z",
+      "elapsedMs": 112998,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:36:23.039Z",
+      "elapsedMs": 113488,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:36:23.040Z",
+      "elapsedMs": 113489,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:36:26.039Z",
+      "elapsedMs": 116488,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "A user cannot authorize the app on the Moneybird authorization screen.[[1]]",
+            "why": "The user must be the owner of the administration.[[1]]",
+            "fix": "Ask the administration owner to sign in and authorize.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Moneybird checks that the user is the owner of the administration.",
+                "sourceUrl": null,
+                "quote": "F2",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Contact requests are refused.[[1]]",
+            "why": "Contacts need the sales_invoices, documents, estimates, bank or settings scope; time_entries alone is not enough.[[1]]",
+            "fix": "Add one of those scopes to your auth config.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Having access to only time_entries will not allow you to access contacts.",
+                "sourceUrl": "https://developer.moneybird.com/authentication/",
+                "quote": "Having access to only time_entries will not allow you to access contacts.",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Requests are throttled.[[1]]",
+            "why": "Limits are per IP address: 150 requests each 5 minutes, 50 for /reports/ endpoints.[[1]]",
+            "fix": "Slow down requests, or email Moneybird support about per-administration limits.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Per-IP throttling numbers.",
+                "sourceUrl": null,
+                "quote": "F14",
+                "endpointUrl": null
+              },
+              {
+                "text": "Partners with an OAuth app used by many administrations can request a per-administration limit.",
+                "sourceUrl": null,
+                "quote": "F13",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:36:26.040Z",
+      "elapsedMs": 116489,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:36:29.662Z",
+      "elapsedMs": 120111,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:36:29.663Z",
+      "elapsedMs": 120112,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:36:30.200Z",
+      "elapsedMs": 120649,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Exact field names on the app registration form",
+            "whoToAsk": "support@moneybird.com",
+            "whereToLook": "https://moneybird.com/user/applications/new while logged in"
+          },
+          {
+            "question": "Whether Moneybird has an optional app directory or partner listing",
+            "whoToAsk": "support@moneybird.com",
+            "whereToLook": "https://developer.moneybird.com/introduction"
+          },
+          {
+            "question": "The redirect URI Composio uses for Moneybird",
+            "whoToAsk": "Composio support",
+            "whereToLook": "The auth config page in your Composio dashboard"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:36:30.200Z",
+      "elapsedMs": 120649,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:36:30.775Z",
+      "elapsedMs": 121224,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:36:30.775Z",
+      "elapsedMs": 121224,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:36:30.875Z",
+      "elapsedMs": 121324,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to your Moneybird account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Moneybird account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:36:32.053Z",
+      "elapsedMs": 122502,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to your Moneybird account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Moneybird account",
+        "value": {
+          "title": "Sign in to your Moneybird account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [moneybird.com](https://www.moneybird.com) and log in with the account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you are logged in to Moneybird.",
+          "role": "account",
+          "url": "https://www.moneybird.com",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the Moneybird account that owns the administration you want to connect."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:36:32.054Z",
+      "elapsedMs": 122503,
+      "kind": "draft",
+      "message": "Writing step 2: Register the OAuth app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Register the OAuth app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:36:34.475Z",
+      "elapsedMs": 124924,
+      "kind": "draft",
+      "message": "Wrote step 2: Register the OAuth app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Register the OAuth app",
+        "value": {
+          "title": "Register the OAuth app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [app registration page](https://moneybird.com/user/applications/new).",
+              "paste": null
+            },
+            {
+              "text": "Choose to register an external OAuth application, not a personal API token.",
+              "paste": null
+            },
+            {
+              "text": "Fill in the form fields shown, and when it asks for a redirect URI, copy the one shown in your Composio auth config.",
+              "paste": null
+            },
+            {
+              "text": "Submit the form and copy the **Client ID** and **Client Secret** shown.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match the one in your Composio auth config exactly.",
+          "finishedWhen": "Moneybird shows your Client ID and Client Secret.",
+          "role": "create_app",
+          "url": "https://moneybird.com/user/applications/new",
+          "commonMistake": "Creating a personal API token instead of an external OAuth application.[[1]]",
+          "actions": [
+            {
+              "text": "Decide the app name your users will see, then register an external OAuth application."
+            },
+            {
+              "text": "Copy the Client ID and Client Secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Registration gives a Bearer token for a personal API token, or a Client ID and Client Secret for an external OAuth application.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:36:34.540Z",
+      "elapsedMs": 124989,
+      "kind": "draft",
+      "message": "Writing step 3: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:36:36.080Z",
+      "elapsedMs": 126529,
+      "kind": "draft",
+      "message": "Wrote step 3: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, create an auth config for Moneybird using your own credentials.",
+              "paste": null
+            },
+            {
+              "text": "Paste the Client ID in the client ID field and the Client Secret in the client secret field.",
+              "paste": null
+            },
+            {
+              "text": "Choose the scopes your app needs, for example `sales_invoices`.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the one you entered in Moneybird.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is saved.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config with your Client ID and Secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:36:36.179Z",
+      "elapsedMs": 126628,
+      "kind": "draft",
+      "message": "Writing step 4: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:36:38.242Z",
+      "elapsedMs": 128691,
+      "kind": "draft",
+      "message": "Wrote step 4: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click Connect for this auth config.",
+              "paste": null
+            },
+            {
+              "text": "Log in to Moneybird as the owner of the administration.",
+              "paste": null
+            },
+            {
+              "text": "Click the button that authorizes the app on the authorization screen.",
+              "paste": null
+            }
+          ],
+          "why": "Moneybird checks that the user is the owner of the administration.[[1]]",
+          "finishedWhen": "Composio shows the connected account as active.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Authorize the app with your own Moneybird account."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://app-media-cdn.moneybird.com/style_checker/o_auth_authorizations/new_light_desktop_public_image.png",
+              "caption": "Moneybird's authorization screen shown to the user.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The user should be owner of the administration.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:36:38.307Z",
+      "elapsedMs": 128756,
+      "kind": "draft",
+      "message": "Writing step 5: Let other administration owners connect",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Let other administration owners connect"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:36:39.542Z",
+      "elapsedMs": 129991,
+      "kind": "draft",
+      "message": "Wrote step 5: Let other administration owners connect",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Let other administration owners connect",
+        "value": {
+          "title": "Let other administration owners connect",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Ask each customer who owns a Moneybird administration to connect through your app.",
+              "paste": null
+            },
+            {
+              "text": "They log in to Moneybird and authorize the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "a customer's account shows as connected.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Have customers who own their administration authorize the app; no review is described."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "No extra time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:36:39.610Z",
+      "elapsedMs": 130059,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:36:40.211Z",
+      "elapsedMs": 130660,
+      "kind": "verify",
+      "message": "Checking 46 quotes against the pages"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:36:40.332Z",
+      "elapsedMs": 130781,
+      "kind": "verify",
+      "message": "Quote check: 46 of 46 found",
+      "data": {
+        "found": 46,
+        "total": 46,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:36:40.333Z",
+      "elapsedMs": 130782,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to your Moneybird account\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:36:40.334Z",
+      "elapsedMs": 130783,
+      "kind": "warning",
+      "message": "Proof number check: Step 5 (\"Let other administration owners connect\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:36:40.334Z",
+      "elapsedMs": 130783,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 45 claims follow from their quotes (13 behind the difficulty facts and time estimates, 32 others)"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:36:50.555Z",
+      "elapsedMs": 141004,
+      "kind": "verify",
+      "message": "Second check: 40 supported, 6 partly supported, 0 not supported",
+      "data": {
+        "supported": 40,
+        "partlySupported": 6,
+        "notSupported": 0
+      }
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:37:29.874Z",
+      "elapsedMs": 180323,
+      "kind": "verify",
+      "message": "Repaired 6 claims: 0 got a better quote, 5 were split, 1 were marked unverified or unknown",
+      "data": {
+        "corrected": 6
+      }
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:37:45.899Z",
+      "elapsedMs": 196348,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 0 kept as probable"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:37:50.338Z",
+      "elapsedMs": 200787,
+      "kind": "verify",
+      "message": "Text check: 29 statements checked against the claims their numbers point to; 3 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:37:55.622Z",
+      "elapsedMs": 206071,
+      "kind": "verify",
+      "message": "Proof search: of 3 unproven statements, 0 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:37:56.646Z",
+      "elapsedMs": 207095,
+      "kind": "status",
+      "message": "Logo saved from https://www.moneybird.com/favicons/favicon-180.png"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:37:56.647Z",
+      "elapsedMs": 207096,
+      "kind": "logo",
+      "message": "Logo saved from https://www.moneybird.com/favicons/favicon-180.png",
+      "data": {
+        "url": "/api/logos/moneybird?v=mxlnhrc7",
+        "sourceUrl": "https://www.moneybird.com/favicons/favicon-180.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:37:56.648Z",
+      "elapsedMs": 207097,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a password field.",
+      "url": "https://moneybird.com/user/applications/new"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:37:56.656Z",
+      "elapsedMs": 207105,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:38:07.822Z",
+      "elapsedMs": 218271,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/moneybird-mxlndbjf"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:38:07.822Z",
+      "elapsedMs": 218271,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:38:07.463Z",
+          "at": "2026-12-13T09:38:07.819Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://moneybird.com/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:38:14.261Z",
+      "elapsedMs": 224710,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:38:09.408Z",
+          "at": "2026-12-13T09:38:14.259Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                579
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 579
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:38:16.595Z",
+      "elapsedMs": 227044,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:38:16.482Z",
+          "at": "2026-12-13T09:38:16.595Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Kennisbank\"\nref_2 a \"Changelog\"\nref_3 a \"Werken bij\"\nref_4 a \"Moneybird | Home\"\nref_5 button(button) \"Product\"\nref_6 button(button) \"Voor wie\"\nref_7 a \"Prijzen\"\nref_8 button(button) \"Ondersteuning\"\nref_9 button(button) \"Accountants\"\nref_10 button \"zoeken\"\nref_11 a \"Inloggen\"\nref_12 a \"Registreren\"\nref_13 input(text) \"Naam\"\nref_14 input(email) \"E-mailadres\"\nref_15 button(button) \"Eisen voor het wachtwoord\"\nref_16 input(password) \"Wachtwoord\"\nref_17 button(submit) \"Gratis aanmelden\"\nref_18 a \"voorwaarden\"\nref_19 a \"privacy (opent in nieuw tabblad)\"\nref_20 a \"voorwaarden (opent in nieuw tabblad)\"\nref_21 button \"Help\"\nref_22 a \"cookieverklaring\"\nref_23 button(button) \"Akkoord\"\nref_24 button(button) \"Voorkeuren instellen\"\nref_25 a \"We scoren een 8 uit 957 beoordelingen\"\nref_26 a \"Aanmelden\"\nref_27 a \"Prijzen\"\nref_28 a \"Moneybird | Home\"\nref_29 a \"instagram\"\nref_30 a \"facebook\"\nref_31 a \"linkedin\"\nref_32 a \"x\"\nref_33 a \"youtube\"\nref_34 a \"Over ons\"\nref_35 a \"Werken bij\"\nref_36 a \"Vacatures4\"\nref_37 a \"Duurzaamheid\"\nref_38 a \"Blog\"\nref_39 a \"Blogarchief\"\nref_40 a \"Moneybird voor mij?\"\nref_41 a \"Video's\"\nref_42 a \"Mogelijkheden\"\nref_43 a \"Artikelen\"\nref_44 a \"Moneybird API\"\nref_45 a \"Toegankelijkheid\"\nref_46 a \"Vertel een vriend\"\nref_47 a \"Ervaringen van ondernemers\"\nref_48 a \"Ondernemen\"\nref_49 a \"AI Agents\"\nref_50 a \"Kennisbank\"\nref_51 a \"Helpcentrum\"\nref_52 a \"Status\"\nref_53 a \"Voorwaarden\"\nref_54 a \"Privacy\"\nref_55 a \"Security\"\nref_56 a \"Word Expert\"\nref_57 a \"Ervaringen\"\nref_58 a \"Cookies\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:38:20.479Z",
+      "elapsedMs": 230928,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:38:18.183Z",
+          "at": "2026-12-13T09:38:20.475Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_13"
+            },
+            "value": "Test User",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 621
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:38:22.270Z",
+      "elapsedMs": 232719,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:38:20.511Z",
+          "at": "2026-12-13T09:38:22.260Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_14"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s5.jpg",
+          "after": "s5-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 709
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:38:23.285Z",
+      "elapsedMs": 233734,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:38:22.327Z",
+          "at": "2026-12-13T09:38:23.282Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_16"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 797
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:38:25.954Z",
+      "elapsedMs": 236403,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:38:24.714Z",
+          "at": "2026-12-13T09:38:25.935Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_17"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s7.jpg",
+          "after": "s7-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 840
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:38:27.510Z",
+      "elapsedMs": 237959,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:38:27.136Z",
+          "at": "2026-12-13T09:38:27.508Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.moneybird.nl/aanmelden/"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:38:30.462Z",
+      "elapsedMs": 240911,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:38:29.442Z",
+          "at": "2026-12-13T09:38:30.454Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                737,
+                606
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s9.jpg",
+          "after": "s9-after.jpg",
+          "point": {
+            "x": 737,
+            "y": 606
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:38:31.750Z",
+      "elapsedMs": 242199,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:38:31.644Z",
+          "at": "2026-12-13T09:38:31.750Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.moneybird.nl/aanmelden/"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:38:34.400Z",
+      "elapsedMs": 244849,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T09:38:33.322Z",
+          "at": "2026-12-13T09:38:34.396Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                737,
+                712
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s11.jpg",
+          "after": "s11-after.jpg",
+          "point": {
+            "x": 737,
+            "y": 712
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:38:34.482Z",
+      "elapsedMs": 244931,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T09:38:34.430Z",
+          "at": "2026-12-13T09:38:34.482Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Kennisbank\"\nref_2 a \"Changelog\"\nref_3 a \"Werken bij\"\nref_4 a \"Moneybird | Home\"\nref_5 button(button) \"Product\"\nref_6 button(button) \"Voor wie\"\nref_7 a \"Prijzen\"\nref_8 button(button) \"Ondersteuning\"\nref_9 button(button) \"Accountants\"\nref_10 button \"zoeken\"\nref_11 a \"Inloggen\"\nref_12 a \"Registreren\"\nref_13 input(text) \"Naam\"\nref_14 input(email) \"E-mailadres\"\nref_15 button(button) \"Eisen voor het wachtwoord\"\nref_16 input(password) \"Wachtwoord\"\nref_17 button(submit) \"Gratis aanmelden\"\nref_18 a \"voorwaarden\"\nref_19 a \"privacy (opent in nieuw tabblad)\"\nref_20 a \"voorwaarden (opent in nieuw tabblad)\"\nref_21 button \"Help\"\nref_22 a \"We scoren een 8 uit 957 beoordelingen\"\nref_23 a \"Aanmelden\"\nref_24 a \"Prijzen\"\nref_25 a \"Moneybird | Home\"\nref_26 a \"instagram\"\nref_27 a \"facebook\"\nref_28 a \"linkedin\"\nref_29 a \"x\"\nref_30 a \"youtube\"\nref_31 a \"Over ons\"\nref_32 a \"Werken bij\"\nref_33 a \"Vacatures4\"\nref_34 a \"Duurzaamheid\"\nref_35 a \"Blog\"\nref_36 a \"Blogarchief\"\nref_37 a \"Moneybird voor mij?\"\nref_38 a \"Video's\"\nref_39 a \"Mogelijkheden\"\nref_40 a \"Artikelen\"\nref_41 a \"Moneybird API\"\nref_42 a \"Toegankelijkheid\"\nref_43 a \"Vertel een vriend\"\nref_44 a \"Ervaringen van ondernemers\"\nref_45 a \"Ondernemen\"\nref_46 a \"AI Agents\"\nref_47 a \"Kennisbank\"\nref_48 a \"Helpcentrum\"\nref_49 a \"Status\"\nref_50 a \"Voorwaarden\"\nref_51 a \"Privacy\"\nref_52 a \"Security\"\nref_53 a \"Word Expert\"\nref_54 a \"Ervaringen\"\nref_55 a \"Cookies\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:38:38.797Z",
+      "elapsedMs": 249246,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T09:38:36.126Z",
+          "at": "2026-12-13T09:38:38.790Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_13"
+            },
+            "value": "Test User",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s13.jpg",
+          "after": "s13-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 590
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:38:43.246Z",
+      "elapsedMs": 253695,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T09:38:38.932Z",
+          "at": "2026-12-13T09:38:43.239Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_14"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s14.jpg",
+          "after": "s14-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 678
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:38:45.125Z",
+      "elapsedMs": 255574,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T09:38:43.296Z",
+          "at": "2026-12-13T09:38:45.120Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_16"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s15.jpg",
+          "after": "s15-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 766
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:38:48.084Z",
+      "elapsedMs": 258533,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T09:38:46.803Z",
+          "at": "2026-12-13T09:38:48.076Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_17"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s16.jpg",
+          "after": "s16-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 840
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:38:48.334Z",
+      "elapsedMs": 258783,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T09:38:48.159Z",
+          "at": "2026-12-13T09:38:48.334Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.moneybird.nl/aanmelden/"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:38:52.883Z",
+      "elapsedMs": 263332,
+      "kind": "walkthrough",
+      "message": "Sign-up: waited",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T09:38:49.682Z",
+          "at": "2026-12-13T09:38:52.883Z",
+          "tool": "wait",
+          "input": {
+            "duration": 3,
+            "method": 1
+          },
+          "output": "Waited."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:38:53.627Z",
+      "elapsedMs": 264076,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s19",
+          "startedAt": "2026-12-13T09:38:52.985Z",
+          "at": "2026-12-13T09:38:53.621Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.moneybird.nl/aanmelden/\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s19.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:38:55.510Z",
+      "elapsedMs": 265959,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s20",
+          "startedAt": "2026-12-13T09:38:55.428Z",
+          "at": "2026-12-13T09:38:55.510Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:39:00.683Z",
+      "elapsedMs": 271132,
+      "kind": "walkthrough",
+      "message": "Personal API token: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Personal API token",
+        "url": "/api/walkthrough-live/moneybird-mxlndbjf"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:39:00.683Z",
+      "elapsedMs": 271132,
+      "kind": "walkthrough",
+      "message": "Personal API token: fetched https://moneybird.com/user/applications/new",
+      "data": {
+        "type": "call",
+        "player": "Personal API token",
+        "call": {
+          "id": "s21",
+          "startedAt": "2026-12-13T09:38:57.048Z",
+          "at": "2026-12-13T09:39:00.682Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://moneybird.com/user/applications/new",
+            "method": 2
+          },
+          "output": "Method \"Personal API token\" starts now.\nAsked for: https://moneybird.com/user/applications/new\nEnded at: https://moneybird.com/login?redirect_to=%2Fuser%2Fapplications%2Fnew\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n\n<!DOCTYPE html>\n<html class=\"moneybird moneybird-app moneybird-desktop-app\" lang=\"en\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n<meta name=\"robots\" content=\"noindex, noarchive\"/>\n<meta content='width=device-width, initial-scale=1.0, maximum-scale=2.0' name='viewport' />\n<meta name=\"mobile-web-app-capable\" content=\"yes\">\n<meta name=\"turbo-cache-control\" content=\"no-cache\">\n<meta name=\"turbo-prefetch\" content=\"false\">\n<meta name=\"format-detection\" content=\"telephone=no\">\n  <meta name=\"view-transition\" content=\"same-origin\" />\n\n\n<link rel=\"shortcut icon\" href=\"https://assets-app-cdn.moneybird.com/assets/[hidden].ico\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"196x196\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"180x180\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"152x152\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"144x144\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"120x120\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"76x76\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"57x57\">\n<link href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"96x96\">\n<link href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"32x32\">\n<link href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"16x16\">\n<link rel=\"mask-icon\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].svg\" type=\"images/svg\" color=\"#3291f0\">\n\n\n<meta name=\"msapplication-TileColor\" content=\"#0073\nCode's verdict on this page: sign in.",
+          "screenshot": "s21.jpg",
+          "verdict": "sign_in",
+          "method": "Personal API token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:39:01.894Z",
+      "elapsedMs": 272343,
+      "kind": "walkthrough",
+      "message": "Personal API token: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Personal API token",
+        "call": {
+          "id": "s22",
+          "startedAt": "2026-12-13T09:39:01.887Z",
+          "at": "2026-12-13T09:39:01.893Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Personal API token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:39:03.739Z",
+      "elapsedMs": 274188,
+      "kind": "walkthrough",
+      "message": "Official Moneybird MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Official Moneybird MCP server",
+        "url": "/api/walkthrough-live/moneybird-mxlndbjf"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:39:03.739Z",
+      "elapsedMs": 274188,
+      "kind": "walkthrough",
+      "message": "Official Moneybird MCP server: fetched https://moneybird.com/mcp/v1/read_write",
+      "data": {
+        "type": "call",
+        "player": "Official Moneybird MCP server",
+        "call": {
+          "id": "s23",
+          "startedAt": "2026-12-13T09:39:03.221Z",
+          "at": "2026-12-13T09:39:03.739Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://moneybird.com/mcp/v1/read_write",
+            "method": 3
+          },
+          "output": "Method \"Official Moneybird MCP server\" starts now.\nAsked for: https://moneybird.com/mcp/v1/read_write\nEnded at: https://moneybird.com/mcp/v1/read_write\nHTTP status: 401\nContent type: application/json\nStart of the answer:\n{\"error\":\"no applicable policies\"}",
+          "method": "Official Moneybird MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:39:03.911Z",
+      "elapsedMs": 274360,
+      "kind": "walkthrough",
+      "message": "Official Moneybird MCP server: fetched https://moneybird.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Official Moneybird MCP server",
+        "call": {
+          "id": "s24",
+          "startedAt": "2026-12-13T09:39:03.756Z",
+          "at": "2026-12-13T09:39:03.910Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://moneybird.com/.well-known/oauth-authorization-server",
+            "method": 3
+          },
+          "output": "Asked for: https://moneybird.com/.well-known/oauth-authorization-server\nEnded at: https://moneybird.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://moneybird.com\",\"authorization_endpoint\":\"https://moneybird.com/oauth/authorize\",\"token_endpoint\":\"https://moneybird.com/oauth/token\",\"revocation_endpoint\":\"https://moneybird.com/oauth/revoke\",\"scopes_supported\":[\"sales_invoices\",\"documents\",\"estimates\",\"bank\",\"time_entries\",\"settings\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"],\"code_challenge_methods_supported\":[\"S256\"],\"client_id_metadata_document_supported\":true}",
+          "method": "Official Moneybird MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:39:05.118Z",
+      "elapsedMs": 275567,
+      "kind": "walkthrough",
+      "message": "Official Moneybird MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Official Moneybird MCP server",
+        "call": {
+          "id": "s25",
+          "startedAt": "2026-12-13T09:39:05.113Z",
+          "at": "2026-12-13T09:39:05.118Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Official Moneybird MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:39:11.560Z",
+      "elapsedMs": 282010,
+      "kind": "walkthrough",
+      "message": "Moneybird CLI: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Moneybird CLI",
+        "url": "/api/walkthrough-live/moneybird-mxlndbjf"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:39:11.561Z",
+      "elapsedMs": 282010,
+      "kind": "walkthrough",
+      "message": "Moneybird CLI: read https://developer.moneybird.com/tools/cli",
+      "data": {
+        "type": "call",
+        "player": "Moneybird CLI",
+        "call": {
+          "id": "s26",
+          "startedAt": "2026-12-13T09:39:06.395Z",
+          "at": "2026-12-13T09:39:11.559Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developer.moneybird.com/tools/cli",
+            "method": 4
+          },
+          "output": "Method \"Moneybird CLI\" starts now.\nAsked for: https://developer.moneybird.com/tools/cli\nEnded at: https://developer.moneybird.com/tools/cli\nHTTP status: 200\nTitle: Moneybird API Documentation\nSearch\n\n- Documentation\n\n- API Reference\n\n- Changelog\n\nIntroduction API Integration guides\n\nAuthentication Webhooks\n\nMCP & CLI\n\nModel Context Protocol (MCP) Command-line interface (CLI)\n\npowered by Zudoku\n\nMenu\n\nCopy page\n\nMCP & CLI\nCommand-line interface (CLI)\n\nThe Moneybird CLI is an official command-line interface for the Moneybird API. It reads the OpenAPI specification at runtime to resolve commands, generate help, and map parameters, so the CLI stays in sync with the API automatically.\n\nWhen to use the CLI\n\nUse the CLI to explore the API interactively, script ad-hoc automations, pipe Moneybird data into tools like jq , or prototype a request before wiring it into an application. For production integrations inside an application, call the API directly. The CLI is optimized for humans and agents working in a terminal.\n\nQuick start\n\nCode\n\ncurl -fsSL https://raw.githubusercontent.com/moneybird/moneybird-cli/main/install.sh | bash\nmoneybird-cli login < your-toke n >\nmoneybird-cli contacts list\n\nCreate the API token under Settings > External applications and AI connections > New API token in Moneybird. See Authentication for background on tokens and scopes.\n\nFull reference\n\nInstall options, shell completion, flag reference, config paths, and the full command catalog live in the upstream README:\n\nmoneybird/moneybird-cli on GitHub\n\nNext steps\n\n- Browse the full API Reference to discover resources the CLI exposes\n\n- Pair the CLI with Webhooks for end-to-end automations\n\n- Prefer conversation over scripting? Use MCP to reach the same surface from an AI assistant\n\nLast modified on December 11, 2026\n\nModel Context Protocol (MCP)\n\nOn this page\n\n- When to use the CLI\n\n- Quick start\n\n- Full reference\n\n- Next steps\n\nNeed help?\nQuestions about the Moneybird API? We are more than willing to help! E-mail us at [hidden] (support available in Dutch and English).\nCode's verdict on this page: opened.",
+          "screenshot": "s26.jpg",
+          "verdict": "opened",
+          "key": "Account created",
+          "method": "Moneybird CLI"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:39:12.823Z",
+      "elapsedMs": 283272,
+      "kind": "walkthrough",
+      "message": "Moneybird CLI: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Moneybird CLI",
+        "call": {
+          "id": "s27",
+          "startedAt": "2026-12-13T09:39:12.783Z",
+          "at": "2026-12-13T09:39:12.823Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 4
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Moneybird CLI"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:39:17.590Z",
+      "elapsedMs": 288039,
+      "kind": "walkthrough",
+      "message": "Community MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Community MCP server",
+        "url": "/api/walkthrough-live/moneybird-mxlndbjf"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:39:17.590Z",
+      "elapsedMs": 288039,
+      "kind": "walkthrough",
+      "message": "Community MCP server: read https://developer.moneybird.com/tools/mcp",
+      "data": {
+        "type": "call",
+        "player": "Community MCP server",
+        "call": {
+          "id": "s28",
+          "startedAt": "2026-12-13T09:39:14.082Z",
+          "at": "2026-12-13T09:39:17.588Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developer.moneybird.com/tools/mcp",
+            "method": 5
+          },
+          "output": "Method \"Community MCP server\" starts now.\nAsked for: https://developer.moneybird.com/tools/mcp\nEnded at: https://developer.moneybird.com/tools/mcp\nHTTP status: 200\nTitle: Moneybird API Documentation\nSearch\n\n- Documentation\n\n- API Reference\n\n- Changelog\n\nIntroduction API Integration guides\n\nAuthentication Webhooks\n\nMCP & CLI\n\nModel Context Protocol (MCP) Command-line interface (CLI)\n\npowered by Zudoku\n\nMenu\n\nCopy page\n\nMCP & CLI\nModel Context Protocol (MCP)\n\nThe Model Context Protocol (MCP) is an open standard that lets AI assistants like Claude, ChatGPT, and Cursor call external tools and read data from your systems. Moneybird ships an official MCP server so an assistant can work directly with contacts, invoices, financial accounts, time entries, and the rest of your administration, authorized through OAuth.\n\nWhen to use MCP\n\nReach for MCP when you want an AI assistant to answer natural-language questions about your books, draft invoices or contacts from a conversation, or reconcile data across tools the assistant is connected to. For deterministic, always-on automations, call the API directly or use the CLI . MCP shines where a human is in the loop with an assistant.\n\nEndpoints\n\nMoneybird exposes two MCP endpoints. Pick the one that matches the level of access you want to grant the assistant:\n\n| Mode | URL | Access\n| Read-only | https://moneybird.com/mcp/v1/read_only | Retrieve data; no modifications\n| Read-write | https://moneybird.com/mcp/v1/read_write | Retrieve, create, and update data (deletion is not supported)\n\nBoth endpoints use OAuth. When the assistant first connects, you authorize the connection in Moneybird and choose which administration to expose.\n\nSetup\n\nSetup happens inside your assistant: Claude Desktop, ChatGPT, Cursor, or any other client that speaks remote MCP. Moneybird's end-user documentation has step-by-step instructions with screenshots and copy-paste snippets for each supported client:\n\nAI-koppeling (helpcenter.moneybird.nl)\n\nCustom clients\n\nIf you're building your own client or agent that can't use OAuth, call the Moneybird API directly with a personal API token. See Authentication for details. The community-maintained moneybird-mcp-server wraps token-based access in an MCP server you can self-host.\n\nSecurity considerations\n\n- Start with read_only and move to read_write only when the assistant actually needs to make changes.\n\n- Review assistant-drafted changes before confirming them, since MCP tools can write as well as read.\n\n- Revoke the connection from Moneybird if the machine running the client is lost or compromised.\n\nNext steps\n\n- Browse the full API Reference to see what the assistant has access to\n\n- Prefer scripting over conversation? Use the CLI for the same access surface from a terminal\n\nLast modified on December 11, 2026\n\nPayload Command-line interface (CLI)\n\nOn this page\n\n- When to use MCP\n\n- Endpoints\n\n- Setup\n\n- Custom clients\n\n- Security considerations\n\n- Next steps\n\nNeed help?\nQuestions about the Moneybird API? We are more than willing to help! E-mail us at [hidden] (support available in Dutch and English).\nCode's verdict on this page: opened.",
+          "screenshot": "s28.jpg",
+          "verdict": "opened",
+          "method": "Community MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:39:18.712Z",
+      "elapsedMs": 289161,
+      "kind": "walkthrough",
+      "message": "Community MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Community MCP server",
+        "call": {
+          "id": "s29",
+          "startedAt": "2026-12-13T09:39:18.708Z",
+          "at": "2026-12-13T09:39:18.711Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 5
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Community MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:39:26.721Z",
+      "elapsedMs": 297170,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:39:26.722Z",
+      "elapsedMs": 297171,
+      "kind": "walkthrough",
+      "message": "Personal API token: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Personal API token"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:39:26.722Z",
+      "elapsedMs": 297171,
+      "kind": "walkthrough",
+      "message": "Official Moneybird MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Official Moneybird MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:39:26.722Z",
+      "elapsedMs": 297171,
+      "kind": "walkthrough",
+      "message": "Moneybird CLI: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Moneybird CLI"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:39:26.722Z",
+      "elapsedMs": 297171,
+      "kind": "walkthrough",
+      "message": "Community MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Community MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:39:26.789Z",
+      "elapsedMs": 297238,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/moneybird/video-signup.mp4",
+        "durationMs": 83000,
+        "bytes": 303604
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:39:26.954Z",
+      "elapsedMs": 297403,
+      "kind": "walkthrough",
+      "message": "Personal API token: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Personal API token",
+        "url": "/api/walkthrough/moneybird/video-personalapitoken.mp4",
+        "durationMs": 2500,
+        "bytes": 10794
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:39:27.145Z",
+      "elapsedMs": 297594,
+      "kind": "walkthrough",
+      "message": "Moneybird CLI: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Moneybird CLI",
+        "url": "/api/walkthrough/moneybird/video-moneybirdcli.mp4",
+        "durationMs": 2250,
+        "bytes": 37301
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:39:27.424Z",
+      "elapsedMs": 297873,
+      "kind": "walkthrough",
+      "message": "Community MCP server: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Community MCP server",
+        "url": "/api/walkthrough/moneybird/video-communitymcpserver.mp4",
+        "durationMs": 3250,
+        "bytes": 35373
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:39:28.113Z",
+      "elapsedMs": 298562,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/moneybird/video-signup.mp4",
+        "durationMs": 46500,
+        "bytes": 181607
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:39:28.153Z",
+      "elapsedMs": 298602,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "moneybird",
+          "provider": "Moneybird",
+          "startedAt": "2026-12-13T09:37:56.657Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 90066,
+          "costUsd": 0.1684654,
+          "failure": null,
+          "summary": "I tried to sign up for Moneybird with the given email to reach the app registration page. Submitting the sign-up form brought up an image CAPTCHA, so code closed the sign-up and every method that needs an account stopped there. Without an account I checked what I could. The registration page redirects to login, and the MCP endpoint answers 401 without OAuth. The OAuth metadata is public and lists no registration address. The CLI and community MCP docs both need a personal API token.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to your Moneybird account",
+              "reached": "bot_check",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "Moneybird needs an account to open the app registration page, and the sign-up form showed an image CAPTCHA that closed the method.",
+              "difference": "The guide should say that a new Moneybird account needs a sign-up with a CAPTCHA, so a person must create the account first.",
+              "proof": [
+                "s8",
+                "s19",
+                "s21"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "The guide should say that Moneybird's OAuth metadata lists no dynamic client registration address, so the MCP server cannot register an app automatically.",
+              "proof": [
+                "s24"
+              ]
+            },
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "The guide should say the CLI is installed with a curl script and then logged in with an API token created under Settings > External applications and AI connections > New API token.",
+              "proof": [
+                "s26"
+              ]
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://moneybird.com/user/applications/new",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "human_check",
+              "text": "a CAPTCHA is on the page"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "human_check",
+                "text": "a CAPTCHA is on the page"
+              }
+            },
+            "label": null,
+            "summary": "I tried to sign up for Moneybird with the given email to reach the app registration page. Submitting the sign-up form brought up an image CAPTCHA, so code closed the sign-up and every method that needs an account stopped there. Without an account I checked what I could. The registration page redirects to login, and the MCP endpoint answers 401 without OAuth. The OAuth metadata is public and lists no registration address. The CLI and community MCP docs both need a personal API token.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://developer.moneybird.com/tools/mcp",
+            "costUsd": 0.1684654,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:38:07.463Z",
+                "at": "2026-12-13T09:38:07.819Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://moneybird.com/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:38:09.408Z",
+                "at": "2026-12-13T09:38:14.259Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      579
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 579
+                }
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:38:16.482Z",
+                "at": "2026-12-13T09:38:16.595Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Kennisbank\"\nref_2 a \"Changelog\"\nref_3 a \"Werken bij\"\nref_4 a \"Moneybird | Home\"\nref_5 button(button) \"Product\"\nref_6 button(button) \"Voor wie\"\nref_7 a \"Prijzen\"\nref_8 button(button) \"Ondersteuning\"\nref_9 button(button) \"Accountants\"\nref_10 button \"zoeken\"\nref_11 a \"Inloggen\"\nref_12 a \"Registreren\"\nref_13 input(text) \"Naam\"\nref_14 input(email) \"E-mailadres\"\nref_15 button(button) \"Eisen voor het wachtwoord\"\nref_16 input(password) \"Wachtwoord\"\nref_17 button(submit) \"Gratis aanmelden\"\nref_18 a \"voorwaarden\"\nref_19 a \"privacy (opent in nieuw tabblad)\"\nref_20 a \"voorwaarden (opent in nieuw tabblad)\"\nref_21 button \"Help\"\nref_22 a \"cookieverklaring\"\nref_23 button(button) \"Akkoord\"\nref_24 button(button) \"Voorkeuren instellen\"\nref_25 a \"We scoren een 8 uit 957 beoordelingen\"\nref_26 a \"Aanmelden\"\nref_27 a \"Prijzen\"\nref_28 a \"Moneybird | Home\"\nref_29 a \"instagram\"\nref_30 a \"facebook\"\nref_31 a \"linkedin\"\nref_32 a \"x\"\nref_33 a \"youtube\"\nref_34 a \"Over ons\"\nref_35 a \"Werken bij\"\nref_36 a \"Vacatures4\"\nref_37 a \"Duurzaamheid\"\nref_38 a \"Blog\"\nref_39 a \"Blogarchief\"\nref_40 a \"Moneybird voor mij?\"\nref_41 a \"Video's\"\nref_42 a \"Mogelijkheden\"\nref_43 a \"Artikelen\"\nref_44 a \"Moneybird API\"\nref_45 a \"Toegankelijkheid\"\nref_46 a \"Vertel een vriend\"\nref_47 a \"Ervaringen van ondernemers\"\nref_48 a \"Ondernemen\"\nref_49 a \"AI Agents\"\nref_50 a \"Kennisbank\"\nref_51 a \"Helpcentrum\"\nref_52 a \"Status\"\nref_53 a \"Voorwaarden\"\nref_54 a \"Privacy\"\nref_55 a \"Security\"\nref_56 a \"Word Expert\"\nref_57 a \"Ervaringen\"\nref_58 a \"Cookies\""
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:38:18.183Z",
+                "at": "2026-12-13T09:38:20.475Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_13"
+                  },
+                  "value": "Test User",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 621
+                }
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:38:20.511Z",
+                "at": "2026-12-13T09:38:22.260Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_14"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s5.jpg",
+                "after": "s5-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 709
+                }
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:38:22.327Z",
+                "at": "2026-12-13T09:38:23.282Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_16"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s6.jpg",
+                "after": "s6-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 797
+                }
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:38:24.714Z",
+                "at": "2026-12-13T09:38:25.935Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_17"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s7.jpg",
+                "after": "s7-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 840
+                }
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:38:27.136Z",
+                "at": "2026-12-13T09:38:27.508Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.moneybird.nl/aanmelden/"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:38:29.442Z",
+                "at": "2026-12-13T09:38:30.454Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      737,
+                      606
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s9.jpg",
+                "after": "s9-after.jpg",
+                "point": {
+                  "x": 737,
+                  "y": 606
+                }
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:38:31.644Z",
+                "at": "2026-12-13T09:38:31.750Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.moneybird.nl/aanmelden/"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T09:38:33.322Z",
+                "at": "2026-12-13T09:38:34.396Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      737,
+                      712
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s11.jpg",
+                "after": "s11-after.jpg",
+                "point": {
+                  "x": 737,
+                  "y": 712
+                }
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T09:38:34.430Z",
+                "at": "2026-12-13T09:38:34.482Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Kennisbank\"\nref_2 a \"Changelog\"\nref_3 a \"Werken bij\"\nref_4 a \"Moneybird | Home\"\nref_5 button(button) \"Product\"\nref_6 button(button) \"Voor wie\"\nref_7 a \"Prijzen\"\nref_8 button(button) \"Ondersteuning\"\nref_9 button(button) \"Accountants\"\nref_10 button \"zoeken\"\nref_11 a \"Inloggen\"\nref_12 a \"Registreren\"\nref_13 input(text) \"Naam\"\nref_14 input(email) \"E-mailadres\"\nref_15 button(button) \"Eisen voor het wachtwoord\"\nref_16 input(password) \"Wachtwoord\"\nref_17 button(submit) \"Gratis aanmelden\"\nref_18 a \"voorwaarden\"\nref_19 a \"privacy (opent in nieuw tabblad)\"\nref_20 a \"voorwaarden (opent in nieuw tabblad)\"\nref_21 button \"Help\"\nref_22 a \"We scoren een 8 uit 957 beoordelingen\"\nref_23 a \"Aanmelden\"\nref_24 a \"Prijzen\"\nref_25 a \"Moneybird | Home\"\nref_26 a \"instagram\"\nref_27 a \"facebook\"\nref_28 a \"linkedin\"\nref_29 a \"x\"\nref_30 a \"youtube\"\nref_31 a \"Over ons\"\nref_32 a \"Werken bij\"\nref_33 a \"Vacatures4\"\nref_34 a \"Duurzaamheid\"\nref_35 a \"Blog\"\nref_36 a \"Blogarchief\"\nref_37 a \"Moneybird voor mij?\"\nref_38 a \"Video's\"\nref_39 a \"Mogelijkheden\"\nref_40 a \"Artikelen\"\nref_41 a \"Moneybird API\"\nref_42 a \"Toegankelijkheid\"\nref_43 a \"Vertel een vriend\"\nref_44 a \"Ervaringen van ondernemers\"\nref_45 a \"Ondernemen\"\nref_46 a \"AI Agents\"\nref_47 a \"Kennisbank\"\nref_48 a \"Helpcentrum\"\nref_49 a \"Status\"\nref_50 a \"Voorwaarden\"\nref_51 a \"Privacy\"\nref_52 a \"Security\"\nref_53 a \"Word Expert\"\nref_54 a \"Ervaringen\"\nref_55 a \"Cookies\""
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T09:38:36.126Z",
+                "at": "2026-12-13T09:38:38.790Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_13"
+                  },
+                  "value": "Test User",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s13.jpg",
+                "after": "s13-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 590
+                }
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T09:38:38.932Z",
+                "at": "2026-12-13T09:38:43.239Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_14"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s14.jpg",
+                "after": "s14-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 678
+                }
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T09:38:43.296Z",
+                "at": "2026-12-13T09:38:45.120Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_16"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s15.jpg",
+                "after": "s15-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 766
+                }
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T09:38:46.803Z",
+                "at": "2026-12-13T09:38:48.076Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_17"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s16.jpg",
+                "after": "s16-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 840
+                }
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T09:38:48.159Z",
+                "at": "2026-12-13T09:38:48.334Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.moneybird.nl/aanmelden/"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T09:38:49.682Z",
+                "at": "2026-12-13T09:38:52.883Z",
+                "tool": "wait",
+                "input": {
+                  "duration": 3,
+                  "method": 1
+                },
+                "output": "Waited."
+              },
+              {
+                "id": "s19",
+                "startedAt": "2026-12-13T09:38:52.985Z",
+                "at": "2026-12-13T09:38:53.621Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.moneybird.nl/aanmelden/\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s19.jpg"
+              },
+              {
+                "id": "s20",
+                "startedAt": "2026-12-13T09:38:55.428Z",
+                "at": "2026-12-13T09:38:55.510Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s21",
+                "startedAt": "2026-12-13T09:38:57.048Z",
+                "at": "2026-12-13T09:39:00.682Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://moneybird.com/user/applications/new",
+                  "method": 2
+                },
+                "output": "Method \"Personal API token\" starts now.\nAsked for: https://moneybird.com/user/applications/new\nEnded at: https://moneybird.com/login?redirect_to=%2Fuser%2Fapplications%2Fnew\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n\n<!DOCTYPE html>\n<html class=\"moneybird moneybird-app moneybird-desktop-app\" lang=\"en\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n<meta name=\"robots\" content=\"noindex, noarchive\"/>\n<meta content='width=device-width, initial-scale=1.0, maximum-scale=2.0' name='viewport' />\n<meta name=\"mobile-web-app-capable\" content=\"yes\">\n<meta name=\"turbo-cache-control\" content=\"no-cache\">\n<meta name=\"turbo-prefetch\" content=\"false\">\n<meta name=\"format-detection\" content=\"telephone=no\">\n  <meta name=\"view-transition\" content=\"same-origin\" />\n\n\n<link rel=\"shortcut icon\" href=\"https://assets-app-cdn.moneybird.com/assets/[hidden].ico\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"196x196\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"180x180\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"152x152\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"144x144\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"120x120\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"76x76\">\n<link rel=\"apple-touch-icon-precomposed\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"57x57\">\n<link href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"96x96\">\n<link href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"32x32\">\n<link href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].png\" type=\"images/png\" sizes=\"16x16\">\n<link rel=\"mask-icon\" href=\"https://assets-app-cdn.moneybird.com/assets/images/[hidden].svg\" type=\"images/svg\" color=\"#3291f0\">\n\n\n<meta name=\"msapplication-TileColor\" content=\"#0073\nCode's verdict on this page: sign in.",
+                "screenshot": "s21.jpg",
+                "verdict": "sign_in",
+                "method": "Personal API token"
+              },
+              {
+                "id": "s22",
+                "startedAt": "2026-12-13T09:39:01.887Z",
+                "at": "2026-12-13T09:39:01.893Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Personal API token"
+              },
+              {
+                "id": "s23",
+                "startedAt": "2026-12-13T09:39:03.221Z",
+                "at": "2026-12-13T09:39:03.739Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://moneybird.com/mcp/v1/read_write",
+                  "method": 3
+                },
+                "output": "Method \"Official Moneybird MCP server\" starts now.\nAsked for: https://moneybird.com/mcp/v1/read_write\nEnded at: https://moneybird.com/mcp/v1/read_write\nHTTP status: 401\nContent type: application/json\nStart of the answer:\n{\"error\":\"no applicable policies\"}",
+                "method": "Official Moneybird MCP server"
+              },
+              {
+                "id": "s24",
+                "startedAt": "2026-12-13T09:39:03.756Z",
+                "at": "2026-12-13T09:39:03.910Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://moneybird.com/.well-known/oauth-authorization-server",
+                  "method": 3
+                },
+                "output": "Asked for: https://moneybird.com/.well-known/oauth-authorization-server\nEnded at: https://moneybird.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://moneybird.com\",\"authorization_endpoint\":\"https://moneybird.com/oauth/authorize\",\"token_endpoint\":\"https://moneybird.com/oauth/token\",\"revocation_endpoint\":\"https://moneybird.com/oauth/revoke\",\"scopes_supported\":[\"sales_invoices\",\"documents\",\"estimates\",\"bank\",\"time_entries\",\"settings\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"],\"code_challenge_methods_supported\":[\"S256\"],\"client_id_metadata_document_supported\":true}",
+                "method": "Official Moneybird MCP server"
+              },
+              {
+                "id": "s25",
+                "startedAt": "2026-12-13T09:39:05.113Z",
+                "at": "2026-12-13T09:39:05.118Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Official Moneybird MCP server"
+              },
+              {
+                "id": "s26",
+                "startedAt": "2026-12-13T09:39:06.395Z",
+                "at": "2026-12-13T09:39:11.559Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developer.moneybird.com/tools/cli",
+                  "method": 4
+                },
+                "output": "Method \"Moneybird CLI\" starts now.\nAsked for: https://developer.moneybird.com/tools/cli\nEnded at: https://developer.moneybird.com/tools/cli\nHTTP status: 200\nTitle: Moneybird API Documentation\nSearch\n\n- Documentation\n\n- API Reference\n\n- Changelog\n\nIntroduction API Integration guides\n\nAuthentication Webhooks\n\nMCP & CLI\n\nModel Context Protocol (MCP) Command-line interface (CLI)\n\npowered by Zudoku\n\nMenu\n\nCopy page\n\nMCP & CLI\nCommand-line interface (CLI)\n\nThe Moneybird CLI is an official command-line interface for the Moneybird API. It reads the OpenAPI specification at runtime to resolve commands, generate help, and map parameters, so the CLI stays in sync with the API automatically.\n\nWhen to use the CLI\n\nUse the CLI to explore the API interactively, script ad-hoc automations, pipe Moneybird data into tools like jq , or prototype a request before wiring it into an application. For production integrations inside an application, call the API directly. The CLI is optimized for humans and agents working in a terminal.\n\nQuick start\n\nCode\n\ncurl -fsSL https://raw.githubusercontent.com/moneybird/moneybird-cli/main/install.sh | bash\nmoneybird-cli login < your-toke n >\nmoneybird-cli contacts list\n\nCreate the API token under Settings > External applications and AI connections > New API token in Moneybird. See Authentication for background on tokens and scopes.\n\nFull reference\n\nInstall options, shell completion, flag reference, config paths, and the full command catalog live in the upstream README:\n\nmoneybird/moneybird-cli on GitHub\n\nNext steps\n\n- Browse the full API Reference to discover resources the CLI exposes\n\n- Pair the CLI with Webhooks for end-to-end automations\n\n- Prefer conversation over scripting? Use MCP to reach the same surface from an AI assistant\n\nLast modified on December 11, 2026\n\nModel Context Protocol (MCP)\n\nOn this page\n\n- When to use the CLI\n\n- Quick start\n\n- Full reference\n\n- Next steps\n\nNeed help?\nQuestions about the Moneybird API? We are more than willing to help! E-mail us at [hidden] (support available in Dutch and English).\nCode's verdict on this page: opened.",
+                "screenshot": "s26.jpg",
+                "verdict": "opened",
+                "key": "Account created",
+                "method": "Moneybird CLI"
+              },
+              {
+                "id": "s27",
+                "startedAt": "2026-12-13T09:39:12.783Z",
+                "at": "2026-12-13T09:39:12.823Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 4
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Moneybird CLI"
+              },
+              {
+                "id": "s28",
+                "startedAt": "2026-12-13T09:39:14.082Z",
+                "at": "2026-12-13T09:39:17.588Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developer.moneybird.com/tools/mcp",
+                  "method": 5
+                },
+                "output": "Method \"Community MCP server\" starts now.\nAsked for: https://developer.moneybird.com/tools/mcp\nEnded at: https://developer.moneybird.com/tools/mcp\nHTTP status: 200\nTitle: Moneybird API Documentation\nSearch\n\n- Documentation\n\n- API Reference\n\n- Changelog\n\nIntroduction API Integration guides\n\nAuthentication Webhooks\n\nMCP & CLI\n\nModel Context Protocol (MCP) Command-line interface (CLI)\n\npowered by Zudoku\n\nMenu\n\nCopy page\n\nMCP & CLI\nModel Context Protocol (MCP)\n\nThe Model Context Protocol (MCP) is an open standard that lets AI assistants like Claude, ChatGPT, and Cursor call external tools and read data from your systems. Moneybird ships an official MCP server so an assistant can work directly with contacts, invoices, financial accounts, time entries, and the rest of your administration, authorized through OAuth.\n\nWhen to use MCP\n\nReach for MCP when you want an AI assistant to answer natural-language questions about your books, draft invoices or contacts from a conversation, or reconcile data across tools the assistant is connected to. For deterministic, always-on automations, call the API directly or use the CLI . MCP shines where a human is in the loop with an assistant.\n\nEndpoints\n\nMoneybird exposes two MCP endpoints. Pick the one that matches the level of access you want to grant the assistant:\n\n| Mode | URL | Access\n| Read-only | https://moneybird.com/mcp/v1/read_only | Retrieve data; no modifications\n| Read-write | https://moneybird.com/mcp/v1/read_write | Retrieve, create, and update data (deletion is not supported)\n\nBoth endpoints use OAuth. When the assistant first connects, you authorize the connection in Moneybird and choose which administration to expose.\n\nSetup\n\nSetup happens inside your assistant: Claude Desktop, ChatGPT, Cursor, or any other client that speaks remote MCP. Moneybird's end-user documentation has step-by-step instructions with screenshots and copy-paste snippets for each supported client:\n\nAI-koppeling (helpcenter.moneybird.nl)\n\nCustom clients\n\nIf you're building your own client or agent that can't use OAuth, call the Moneybird API directly with a personal API token. See Authentication for details. The community-maintained moneybird-mcp-server wraps token-based access in an MCP server you can self-host.\n\nSecurity considerations\n\n- Start with read_only and move to read_write only when the assistant actually needs to make changes.\n\n- Review assistant-drafted changes before confirming them, since MCP tools can write as well as read.\n\n- Revoke the connection from Moneybird if the machine running the client is lost or compromised.\n\nNext steps\n\n- Browse the full API Reference to see what the assistant has access to\n\n- Prefer scripting over conversation? Use the CLI for the same access surface from a terminal\n\nLast modified on December 11, 2026\n\nPayload Command-line interface (CLI)\n\nOn this page\n\n- When to use MCP\n\n- Endpoints\n\n- Setup\n\n- Custom clients\n\n- Security considerations\n\n- Next steps\n\nNeed help?\nQuestions about the Moneybird API? We are more than willing to help! E-mail us at [hidden] (support available in Dutch and English).\nCode's verdict on this page: opened.",
+                "screenshot": "s28.jpg",
+                "verdict": "opened",
+                "method": "Community MCP server"
+              },
+              {
+                "id": "s29",
+                "startedAt": "2026-12-13T09:39:18.708Z",
+                "at": "2026-12-13T09:39:18.711Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 5
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Community MCP server"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Sign-up at Moneybird showed an image CAPTCHA after I submitted the form, so code closed the method before I could log in or register the app. No Client ID or Secret was obtained.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s19"
+              ]
+            },
+            {
+              "name": "Personal API token",
+              "reason": "The token page at /user/applications/new redirects to the login page when fetched without an account. I had no account because sign-up was stopped by a CAPTCHA.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s21"
+              ]
+            },
+            {
+              "name": "Official Moneybird MCP server",
+              "reason": "The read_write endpoint returned 401 with no OAuth credentials. The OAuth metadata is public with authorization, token and revocation endpoints and scopes, but no registration address, so I did not register an app.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Scopes",
+                  "type": "list",
+                  "value": "sales_invoices\ndocuments\nestimates\nbank\ntime_entries\nsettings"
+                },
+                {
+                  "label": "PKCE",
+                  "type": "text",
+                  "value": "S256 supported"
+                }
+              ],
+              "proof": [
+                "s23",
+                "s24"
+              ]
+            },
+            {
+              "name": "Moneybird CLI",
+              "reason": "The docs say the CLI is installed with a curl script and logs in with a personal API token. It is a command line tool I cannot run here, and the token needs an account.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s26"
+              ]
+            },
+            {
+              "name": "Community MCP server",
+              "reason": "The docs say the community moneybird-mcp-server wraps token-based access and is self-hosted. It needs a personal API token, which needs an account I could not make.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s28"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "Moneybird needs an account to open the app registration page, and the sign-up form showed an image CAPTCHA that closed the method.",
+            "pageAsked": "bot_check",
+            "proof": [
+              "s8",
+              "s19",
+              "s21"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "The guide should say that a new Moneybird account needs a sign-up with a CAPTCHA, so a person must create the account first.",
+              "proof": [
+                "s19"
+              ]
+            },
+            {
+              "method": 3,
+              "step": null,
+              "difference": "The guide should say that Moneybird's OAuth metadata lists no dynamic client registration address, so the MCP server cannot register an app automatically.",
+              "proof": [
+                "s24"
+              ]
+            },
+            {
+              "method": 4,
+              "step": null,
+              "difference": "The guide should say the CLI is installed with a curl script and then logged in with an API token created under Settings > External applications and AI connections > New API token.",
+              "proof": [
+                "s26"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [
+            {
+              "where": "step 1",
+              "what": "Says \"bot_check\", but code saw s21: sign_in."
+            }
+          ],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 46500,
+              "bytes": 181607,
+              "moments": []
+            },
+            {
+              "method": "Personal API token",
+              "file": "video-personalapitoken.mp4",
+              "durationMs": 2500,
+              "bytes": 10794,
+              "moments": []
+            },
+            {
+              "method": "Moneybird CLI",
+              "file": "video-moneybirdcli.mp4",
+              "durationMs": 2250,
+              "bytes": 37301,
+              "moments": [
+                {
+                  "callId": "s26",
+                  "key": "Account created",
+                  "atMs": 0,
+                  "step": 1
+                }
+              ]
+            },
+            {
+              "method": "Community MCP server",
+              "file": "video-communitymcpserver.mp4",
+              "durationMs": 3250,
+              "bytes": 35373,
+              "moments": []
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T09:39:28.153Z",
+      "elapsedMs": 298603,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: not offered (the settings addresses answered, and none names a registration address)"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T09:39:28.158Z",
+      "elapsedMs": 298607,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "moneybird",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.4722,
+        "durationMs": 298607
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.4722,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:34:17.479Z",
+        "endedAt": "2026-12-13T09:34:28.972Z",
+        "durationMs": 11493,
+        "costUsd": 0.02525265,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 28788,
+            "outputTokens": 2527,
+            "cacheReadTokens": 6455,
+            "cacheWriteTokens": 5229,
+            "webSearches": 2,
+            "costUsd": 0.02525265
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:34:31.085Z",
+        "endedAt": "2026-12-13T09:35:09.414Z",
+        "durationMs": 38329,
+        "costUsd": 0.17137770000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 54787,
+            "outputTokens": 2138,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.0465477
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 14,
+            "outputTokens": 2288,
+            "cacheReadTokens": 119940,
+            "cacheWriteTokens": 22482,
+            "webSearches": 0,
+            "costUsd": 0.12483
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:34:31.096Z",
+        "endedAt": "2026-12-13T09:35:22.901Z",
+        "durationMs": 51805,
+        "costUsd": 0.179985,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 46460,
+            "outputTokens": 2291,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.035791500000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 2545,
+            "cacheReadTokens": 216675,
+            "cacheWriteTokens": 24258,
+            "webSearches": 0,
+            "costUsd": 0.1441935
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:34:31.113Z",
+        "endedAt": "2026-12-13T09:35:26.400Z",
+        "durationMs": 55287,
+        "costUsd": 0.2305188,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 49591,
+            "outputTokens": 2862,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0363901
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 4917,
+            "cacheReadTokens": 184907,
+            "cacheWriteTokens": 31609,
+            "webSearches": 0,
+            "costUsd": 0.19412870000000002
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:34:31.074Z",
+        "endedAt": "2026-12-13T09:35:30.947Z",
+        "durationMs": 59873,
+        "costUsd": 0.24495309999999998,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 50271,
+            "outputTokens": 2597,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0363256
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 26,
+            "outputTokens": 4956,
+            "cacheReadTokens": 308075,
+            "cacheWriteTokens": 32052,
+            "webSearches": 0,
+            "costUsd": 0.20862750000000002
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:35:32.248Z",
+        "endedAt": "2026-12-13T09:36:39.676Z",
+        "durationMs": 67428,
+        "costUsd": 0.2475063,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 29000,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0029105000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 10613,
+            "cacheReadTokens": 55378,
+            "cacheWriteTokens": 33230,
+            "webSearches": 0,
+            "costUsd": 0.2445958
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:36:40.467Z",
+        "endedAt": "2026-12-13T09:36:47.732Z",
+        "durationMs": 7265,
+        "costUsd": 0.0426151,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7419,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0007529000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 580,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 8999,
+            "webSearches": 0,
+            "costUsd": 0.0418622
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:36:40.507Z",
+        "endedAt": "2026-12-13T09:36:48.060Z",
+        "durationMs": 7553,
+        "costUsd": 0.0385607,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6425,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0006545
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 582,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 8005,
+            "webSearches": 0,
+            "costUsd": 0.0379062
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:36:40.412Z",
+        "endedAt": "2026-12-13T09:36:48.924Z",
+        "durationMs": 8512,
+        "costUsd": 0.0492161,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8639,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008739000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 740,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10219,
+            "webSearches": 0,
+            "costUsd": 0.0483422
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:36:40.368Z",
+        "endedAt": "2026-12-13T09:36:49.434Z",
+        "durationMs": 9066,
+        "costUsd": 0.047908599999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8164,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008264
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 804,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9744,
+            "webSearches": 0,
+            "costUsd": 0.0470822
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:36:51.101Z",
+        "endedAt": "2026-12-13T09:36:57.302Z",
+        "durationMs": 6201,
+        "costUsd": 0.00084296,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1521,
+            "outputTokens": 416,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 2374,
+            "webSearches": 0,
+            "costUsd": 0.00084296
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:36:58.185Z",
+        "endedAt": "2026-12-13T09:37:02.781Z",
+        "durationMs": 4596,
+        "costUsd": 0.0145618,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1945,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00020500000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 310,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 2779,
+            "webSearches": 0,
+            "costUsd": 0.0143568
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:03.769Z",
+        "endedAt": "2026-12-13T09:37:12.513Z",
+        "durationMs": 8744,
+        "costUsd": 0.0014004199999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1766,
+            "outputTokens": 1386,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2619,
+            "webSearches": 0,
+            "costUsd": 0.0014004199999999999
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:13.301Z",
+        "endedAt": "2026-12-13T09:37:23.831Z",
+        "durationMs": 10530,
+        "costUsd": 0.00235403,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3744,
+            "outputTokens": 2101,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 4597,
+            "webSearches": 0,
+            "costUsd": 0.00235403
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:24.507Z",
+        "endedAt": "2026-12-13T09:37:28.829Z",
+        "durationMs": 4322,
+        "costUsd": 0.0212518,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3635,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00037500000000000006
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 286,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 4469,
+            "webSearches": 0,
+            "costUsd": 0.0208768
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:29.909Z",
+        "endedAt": "2026-12-13T09:37:45.098Z",
+        "durationMs": 15189,
+        "costUsd": 0.00264323,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3303,
+            "outputTokens": 2947,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4156,
+            "webSearches": 0,
+            "costUsd": 0.00264323
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:29.893Z",
+        "endedAt": "2026-12-13T09:37:48.856Z",
+        "durationMs": 18963,
+        "costUsd": 0.00335622,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4182,
+            "outputTokens": 3836,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5035,
+            "webSearches": 0,
+            "costUsd": 0.00335622
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:29.876Z",
+        "endedAt": "2026-12-13T09:37:49.852Z",
+        "durationMs": 19976,
+        "costUsd": 0.0037598199999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5084,
+            "outputTokens": 4102,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5937,
+            "webSearches": 0,
+            "costUsd": 0.0037598199999999997
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:50.690Z",
+        "endedAt": "2026-12-13T09:37:54.614Z",
+        "durationMs": 3924,
+        "costUsd": 0.0009262300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1673,
+            "outputTokens": 491,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2526,
+            "webSearches": 0,
+            "costUsd": 0.0009262300000000001
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:38:04.352Z",
+        "endedAt": "2026-12-13T09:39:25.391Z",
+        "durationMs": 81039,
+        "costUsd": 0.1684654,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2915,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00030300000000000005
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 42,
+            "outputTokens": 4182,
+            "cacheReadTokens": 432304,
+            "cacheWriteTokens": 20757,
+            "webSearches": 0,
+            "costUsd": 0.1681624
+          }
+        ]
+      }
+    ]
+  }
+}

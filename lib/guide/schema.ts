@@ -761,7 +761,7 @@ export const PageReadSchema = z.object({
 });
 export type PageRead = z.infer<typeof PageReadSchema>;
 
-export const GUIDE_STATUSES = ["complete", "incomplete", "no_oauth"] as const;
+export const GUIDE_STATUSES = ["complete", "incomplete", "no_oauth", "oauth_unknown"] as const;
 export type GuideStatus = (typeof GUIDE_STATUSES)[number];
 
 /**
@@ -784,7 +784,8 @@ export const GuideSchema = z.object({
   /**
    * complete: the agent finished. incomplete: stopped by budget, turns or time; parts may be empty.
    * no_oauth: the provider offers no OAuth for third-party apps; the guide says so, and gives the steps for its best
-   * alternate method when it has one.
+   * alternate method when it has one. oauth_unknown: no page from the provider says how third-party apps get access,
+   * so there are no steps; the page says so plainly (Aryan, 13 December 2026). Use hasNoOauthSteps() for both.
    */
   status: z.enum(GUIDE_STATUSES),
   /** Plain reason when status is incomplete. */

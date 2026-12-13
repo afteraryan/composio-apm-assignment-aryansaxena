@@ -1,0 +1,4349 @@
+{
+  "runId": "atlassian-mxlfd888",
+  "slug": "atlassian",
+  "input": "Atlassian",
+  "providerName": "Atlassian",
+  "status": "done",
+  "startedAt": "2026-12-13T05:50:28.333Z",
+  "finishedAt": "2026-12-13T05:56:21.068Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T05:50:28.340Z",
+      "elapsedMs": 7,
+      "kind": "status",
+      "message": "Writing a guide for Atlassian",
+      "data": {
+        "providerName": "Atlassian",
+        "slug": "atlassian"
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T05:50:28.344Z",
+      "elapsedMs": 11,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T05:50:29.518Z",
+      "elapsedMs": 1185,
+      "kind": "logo",
+      "message": "Logo found early at https://www.atlassian.com/apple-touch-icon.png",
+      "data": {
+        "url": "/api/logos/atlassian?v=mxlfd95a",
+        "sourceUrl": "https://www.atlassian.com/apple-touch-icon.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T05:50:29.663Z",
+      "elapsedMs": 1330,
+      "kind": "early_answer",
+      "message": "Composio connects Atlassian through Atlassian MCP. It registers itself, so you do not need to make an app. Developer console: https://developer.atlassian.com/console/myapps/.",
+      "data": {
+        "providerName": "Atlassian",
+        "composioManagedOAuth": "no",
+        "composioToolkitUrl": null,
+        "composioSupport": "self_registers",
+        "composioToolkit": {
+          "name": "Atlassian MCP",
+          "url": "https://docs.composio.dev/toolkits/atlassian_mcp",
+          "auth": [
+            "DCR_OAUTH"
+          ]
+        },
+        "developerConsoleUrl": "https://developer.atlassian.com/console/myapps/",
+        "consoleUrlChecked": true
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T05:50:29.663Z",
+      "elapsedMs": 1330,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T05:50:29.664Z",
+      "elapsedMs": 1331,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T05:50:29.665Z",
+      "elapsedMs": 1332,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T05:50:29.742Z",
+      "elapsedMs": 1409,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T05:50:29.763Z",
+      "elapsedMs": 1430,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T05:50:29.781Z",
+      "elapsedMs": 1448,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T05:50:33.849Z",
+      "elapsedMs": 5516,
+      "kind": "search",
+      "message": "Searching: Atlassian developer OAuth 2.0 (3LO) apps create app console scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T05:50:33.897Z",
+      "elapsedMs": 5564,
+      "kind": "search",
+      "message": "Searching: Atlassian remote MCP server OAuth dynamic client registration supported",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T05:50:33.897Z",
+      "elapsedMs": 5564,
+      "kind": "search",
+      "message": "Searching: Atlassian OAuth 2.0 (3LO) app distribution sharing approval how long took developer community",
+      "agent": "reports"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T05:50:33.954Z",
+      "elapsedMs": 5621,
+      "kind": "search",
+      "message": "Searching: Atlassian OAuth 2.0 (3LO) app distribution sharing status review requirements developer.atlassian.com",
+      "agent": "review"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T05:50:34.046Z",
+      "elapsedMs": 5713,
+      "kind": "search",
+      "message": "Searching: Composio Atlassian toolkit redirect URI",
+      "agent": "app"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T05:50:34.163Z",
+      "elapsedMs": 5830,
+      "kind": "search",
+      "message": "Searching: Atlassian Marketplace app approval review took weeks developer report",
+      "agent": "reports"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T05:50:34.389Z",
+      "elapsedMs": 6056,
+      "kind": "search",
+      "message": "Searching: Atlassian developer support contact community forum developer.atlassian.com",
+      "agent": "review"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T05:50:34.438Z",
+      "elapsedMs": 6105,
+      "kind": "search",
+      "message": "Searching: Atlassian API token vs OAuth 2.0 3LO app developer console cost Marketplace",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T05:50:34.745Z",
+      "elapsedMs": 6412,
+      "kind": "search",
+      "message": "Searching: Atlassian remote MCP server admin approve OAuth app site admin consent",
+      "agent": "review"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T05:50:40.893Z",
+      "elapsedMs": 12560,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://auth.atlassian.com/.well-known/openid-configuration",
+      "url": "https://auth.atlassian.com/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T05:50:41.309Z",
+      "elapsedMs": 12976,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://auth.atlassian.com/.well-known/openid-configuration",
+      "url": "https://auth.atlassian.com/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T05:50:41.335Z",
+      "elapsedMs": 13002,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T05:50:41.638Z",
+      "elapsedMs": 13305,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T05:50:41.777Z",
+      "elapsedMs": 13444,
+      "kind": "read",
+      "message": "Reading: https://community.developer.atlassian.com/t/requirements-and-typical-timeline-for-3lo-app-approval-before-commercial-distribution/102659",
+      "url": "https://community.developer.atlassian.com/t/requirements-and-typical-timeline-for-3lo-app-approval-before-commercial-distribution/102659",
+      "agent": "reports"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T05:50:42.705Z",
+      "elapsedMs": 14372,
+      "kind": "status",
+      "message": "Read https://community.developer.atlassian.com/t/requirements-and-typical-timeline-for-3lo-app-approval-before-commercial-distribution/102659 through the site's plain-data form",
+      "url": "https://community.developer.atlassian.com/t/requirements-and-typical-timeline-for-3lo-app-approval-before-commercial-distribution/102659",
+      "agent": "reports"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T05:50:42.751Z",
+      "elapsedMs": 14418,
+      "kind": "read",
+      "message": "Reading: https://community.developer.atlassian.com/t/how-long-does-it-take-to-get-3lo-approval/32415?page=3",
+      "url": "https://community.developer.atlassian.com/t/how-long-does-it-take-to-get-3lo-approval/32415?page=3",
+      "agent": "reports"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T05:50:42.768Z",
+      "elapsedMs": 14435,
+      "kind": "read",
+      "message": "Reading: https://composio.dev/toolkits/atlassian_mcp.md",
+      "url": "https://composio.dev/toolkits/atlassian_mcp.md",
+      "agent": "app"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T05:50:42.941Z",
+      "elapsedMs": 14608,
+      "kind": "read",
+      "message": "Reading: https://community.developer.atlassian.com/t/requirements-and-typical-timeline-for-3lo-app-approval-before-commercial-distribution/102659",
+      "url": "https://community.developer.atlassian.com/t/requirements-and-typical-timeline-for-3lo-app-approval-before-commercial-distribution/102659",
+      "agent": "review"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T05:50:42.941Z",
+      "elapsedMs": 14608,
+      "kind": "status",
+      "message": "Read https://community.developer.atlassian.com/t/requirements-and-typical-timeline-for-3lo-app-approval-before-commercial-distribution/102659 through the site's plain-data form",
+      "url": "https://community.developer.atlassian.com/t/requirements-and-typical-timeline-for-3lo-app-approval-before-commercial-distribution/102659",
+      "agent": "review"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T05:50:43.175Z",
+      "elapsedMs": 14842,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/developer-guide/help-and-feedback/",
+      "url": "https://developer.atlassian.com/developer-guide/help-and-feedback/",
+      "agent": "review"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T05:50:43.497Z",
+      "elapsedMs": 15164,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/developer-guide/auth",
+      "url": "https://developer.atlassian.com/developer-guide/auth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T05:50:43.696Z",
+      "elapsedMs": 15363,
+      "kind": "status",
+      "message": "Read https://community.developer.atlassian.com/t/how-long-does-it-take-to-get-3lo-approval/32415?page=3 through the site's plain-data form",
+      "url": "https://community.developer.atlassian.com/t/how-long-does-it-take-to-get-3lo-approval/32415?page=3",
+      "agent": "reports"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T05:50:43.751Z",
+      "elapsedMs": 15418,
+      "kind": "read",
+      "message": "Reading: https://community.developer.atlassian.com/t/two-forge-apps-stuck-in-marketplace-review-for-months-no-feedback-provided/99096",
+      "url": "https://community.developer.atlassian.com/t/two-forge-apps-stuck-in-marketplace-review-for-months-no-feedback-provided/99096",
+      "agent": "reports"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T05:50:43.783Z",
+      "elapsedMs": 15450,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"private by default\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T05:50:44.082Z",
+      "elapsedMs": 15749,
+      "kind": "status",
+      "message": "Read https://community.developer.atlassian.com/t/two-forge-apps-stuck-in-marketplace-review-for-months-no-feedback-provided/99096 through the site's plain-data form",
+      "url": "https://community.developer.atlassian.com/t/two-forge-apps-stuck-in-marketplace-review-for-months-no-feedback-provided/99096",
+      "agent": "reports"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T05:50:44.325Z",
+      "elapsedMs": 15992,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/oauth/getting-started/managing-oauth-apps/",
+      "url": "https://developer.atlassian.com/cloud/oauth/getting-started/managing-oauth-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T05:50:44.449Z",
+      "elapsedMs": 16116,
+      "kind": "search",
+      "message": "Searching: Atlassian Rovo MCP server pricing free included plans API token authentication support.atlassian.com",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T05:50:44.691Z",
+      "elapsedMs": 16358,
+      "kind": "read",
+      "message": "Reading: https://community.atlassian.com/forums/Rovo-questions/Can-I-register-my-own-MCP-OAuth-client-for-Atlassian-Remote-MCP/qaa-p/3105908",
+      "url": "https://community.atlassian.com/forums/Rovo-questions/Can-I-register-my-own-MCP-OAuth-client-for-Atlassian-Remote-MCP/qaa-p/3105908",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T05:50:44.852Z",
+      "elapsedMs": 16519,
+      "kind": "read",
+      "message": "Reading: https://support.atlassian.com/atlassian-cloud/kb/your-site-admin-must-authorize-this-app-error-in-atlassian-cloud-apps/",
+      "url": "https://support.atlassian.com/atlassian-cloud/kb/your-site-admin-must-authorize-this-app-error-in-atlassian-cloud-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T05:50:46.271Z",
+      "elapsedMs": 17938,
+      "kind": "read",
+      "message": "Reading: https://community.developer.atlassian.com/t/ten-forge-apps-through-marketplace-review-as-a-solo-developer-the-checklist-i-wish-id-had/103220 (looking for \"week\")",
+      "url": "https://community.developer.atlassian.com/t/ten-forge-apps-through-marketplace-review-as-a-solo-developer-the-checklist-i-wish-id-had/103220",
+      "agent": "reports"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T05:50:46.328Z",
+      "elapsedMs": 17995,
+      "kind": "status",
+      "message": "Read https://community.atlassian.com/forums/Rovo-questions/Can-I-register-my-own-MCP-OAuth-client-for-Atlassian-Remote-MCP/qaa-p/3105908 from text hidden in the HTML",
+      "url": "https://community.atlassian.com/forums/Rovo-questions/Can-I-register-my-own-MCP-OAuth-client-for-Atlassian-Remote-MCP/qaa-p/3105908",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T05:50:46.569Z",
+      "elapsedMs": 18236,
+      "kind": "status",
+      "message": "Read https://community.developer.atlassian.com/t/ten-forge-apps-through-marketplace-review-as-a-solo-developer-the-checklist-i-wish-id-had/103220 through the site's plain-data form",
+      "url": "https://community.developer.atlassian.com/t/ten-forge-apps-through-marketplace-review-as-a-solo-developer-the-checklist-i-wish-id-had/103220",
+      "agent": "reports"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T05:50:46.660Z",
+      "elapsedMs": 18327,
+      "kind": "read",
+      "message": "Reading: https://community.developer.atlassian.com/t/do-i-really-need-to-list-my-oauth-2-0-3lo-app-on-marketplace-to-share-with-other-people/69937",
+      "url": "https://community.developer.atlassian.com/t/do-i-really-need-to-list-my-oauth-2-0-3lo-app-on-marketplace-to-share-with-other-people/69937",
+      "agent": "reports"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T05:50:46.995Z",
+      "elapsedMs": 18662,
+      "kind": "status",
+      "message": "Read https://community.developer.atlassian.com/t/do-i-really-need-to-list-my-oauth-2-0-3lo-app-on-marketplace-to-share-with-other-people/69937 through the site's plain-data form",
+      "url": "https://community.developer.atlassian.com/t/do-i-really-need-to-list-my-oauth-2-0-3lo-app-on-marketplace-to-share-with-other-people/69937",
+      "agent": "reports"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T05:50:47.012Z",
+      "elapsedMs": 18679,
+      "kind": "read",
+      "message": "Reading: https://composio.dev/toolkits/atlassian_mcp.md (looking for \"redirect\")",
+      "url": "https://composio.dev/toolkits/atlassian_mcp.md",
+      "agent": "app"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T05:50:47.579Z",
+      "elapsedMs": 19246,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"Create\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T05:50:47.861Z",
+      "elapsedMs": 19528,
+      "kind": "search",
+      "message": "Searching: Atlassian \"Listing a third party integration\" Marketplace OAuth 2.0 3LO approval review requirements privacy policy",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T05:50:47.946Z",
+      "elapsedMs": 19613,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"Distribution\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T05:50:49.909Z",
+      "elapsedMs": 21576,
+      "kind": "read",
+      "message": "Reading: https://composio.dev/toolkits/atlassian_mcp.md (looking for \"callback\")",
+      "url": "https://composio.dev/toolkits/atlassian_mcp.md",
+      "agent": "app"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T05:50:50.362Z",
+      "elapsedMs": 22029,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"Enter the Callback URL\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T05:50:52.874Z",
+      "elapsedMs": 24541,
+      "kind": "search",
+      "message": "Searching: docs.composio.dev redirect URI https://backend.composio.dev/api/v3/toolkits/auth/callback",
+      "agent": "app"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T05:50:53.909Z",
+      "elapsedMs": 25576,
+      "kind": "read",
+      "message": "Reading: https://community.developer.atlassian.com/t/oauth-2-0-3lo-public-distribution-how-to-get-approval-to-make-private-app-public/36168",
+      "url": "https://community.developer.atlassian.com/t/oauth-2-0-3lo-public-distribution-how-to-get-approval-to-make-private-app-public/36168",
+      "agent": "review"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T05:50:55.091Z",
+      "elapsedMs": 26758,
+      "kind": "status",
+      "message": "Read https://community.developer.atlassian.com/t/oauth-2-0-3lo-public-distribution-how-to-get-approval-to-make-private-app-public/36168 through the site's plain-data form",
+      "url": "https://community.developer.atlassian.com/t/oauth-2-0-3lo-public-distribution-how-to-get-approval-to-make-private-app-public/36168",
+      "agent": "review"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T05:50:55.130Z",
+      "elapsedMs": 26797,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/rovo-mcp/guides/authentication-and-authorization/",
+      "url": "https://developer.atlassian.com/cloud/rovo-mcp/guides/authentication-and-authorization/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T05:50:55.252Z",
+      "elapsedMs": 26919,
+      "kind": "read",
+      "message": "Reading: https://support.atlassian.com/atlassian-rovo-mcp-server/docs/configuring-oauth-2-1",
+      "url": "https://support.atlassian.com/atlassian-rovo-mcp-server/docs/configuring-oauth-2-1",
+      "agent": "review"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T05:50:56.547Z",
+      "elapsedMs": 28214,
+      "kind": "read",
+      "message": "Reading: https://atlassian.com/software/rovo/pricing (looking for \"MCP\")",
+      "url": "https://atlassian.com/software/rovo/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T05:50:57.632Z",
+      "elapsedMs": 29299,
+      "kind": "read",
+      "message": "Reading: https://jira.atlassian.com/browse/ROVO-870",
+      "url": "https://jira.atlassian.com/browse/ROVO-870",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T05:50:58.923Z",
+      "elapsedMs": 30590,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/scopes-for-oauth-2-3LO-and-forge-apps/ (looking for \"offline_access\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/scopes-for-oauth-2-3LO-and-forge-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T05:50:58.931Z",
+      "elapsedMs": 30598,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/platform/marketplace/knowledge-base/listing-a-third-party-integration-on-the-atlassian-marketplace",
+      "url": "https://developer.atlassian.com/platform/marketplace/knowledge-base/listing-a-third-party-integration-on-the-atlassian-marketplace",
+      "agent": "review"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T05:51:00.684Z",
+      "elapsedMs": 32351,
+      "kind": "search",
+      "message": "Searching: Composio Atlassian MCP toolkit authentication",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T05:51:02.092Z",
+      "elapsedMs": 33759,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"offline_access\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T05:51:02.383Z",
+      "elapsedMs": 34050,
+      "kind": "status",
+      "message": "Found (review_time_reports): Oct 2019: developer waited over 2 weeks for 3LO public approval; another says 2-3 weeks typical, sometimes longer",
+      "url": "https://community.developer.atlassian.com/t/how-long-does-it-take-to-get-3lo-approval/32415?page=3",
+      "agent": "reports"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T05:51:02.424Z",
+      "elapsedMs": 34091,
+      "kind": "status",
+      "message": "Found (review_time_reports): Feb 2026: Forge Marketplace app waited 3 weeks in review with no feedback",
+      "url": "https://community.developer.atlassian.com/t/two-forge-apps-stuck-in-marketplace-review-for-months-no-feedback-provided/99096",
+      "agent": "reports"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T05:51:02.426Z",
+      "elapsedMs": 34093,
+      "kind": "status",
+      "message": "Found (review_time_reports): Oct 2026: solo developer got ten Forge apps public in three weeks; reviews quick once complete",
+      "url": "https://community.developer.atlassian.com/t/ten-forge-apps-through-marketplace-review-as-a-solo-developer-the-checklist-i-wish-id-had/103220",
+      "agent": "reports"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T05:51:02.441Z",
+      "elapsedMs": 34108,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/kb/guide/toolkits-jira (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/kb/guide/toolkits-jira",
+      "agent": "app"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T05:51:02.979Z",
+      "elapsedMs": 34646,
+      "kind": "search",
+      "message": "Searching: Atlassian 3LO app approval \"Distribute apps using Cloud APIs\" how long review business days",
+      "agent": "review"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T05:51:05.191Z",
+      "elapsedMs": 36858,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T05:51:05.932Z",
+      "elapsedMs": 37599,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/jira (looking for \"Distribution\")",
+      "url": "https://docs.composio.dev/toolkits/jira",
+      "agent": "app"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T05:51:06.364Z",
+      "elapsedMs": 38031,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"approved\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T05:51:09.217Z",
+      "elapsedMs": 40884,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"Distribut\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T05:51:10.130Z",
+      "elapsedMs": 41797,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 40365,
+        "searches": 2,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T05:51:10.770Z",
+      "elapsedMs": 42437,
+      "kind": "read",
+      "message": "Reading: https://community.developer.atlassian.com/t/sharing-of-oauth-2-0-3lo-app-does-not-show-warning-that-the-app-has-not-yet-been-reviewed-by-atlassian/58967",
+      "url": "https://community.developer.atlassian.com/t/sharing-of-oauth-2-0-3lo-app-does-not-show-warning-that-the-app-has-not-yet-been-reviewed-by-atlassian/58967",
+      "agent": "review"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T05:51:11.550Z",
+      "elapsedMs": 43217,
+      "kind": "status",
+      "message": "Read https://community.developer.atlassian.com/t/sharing-of-oauth-2-0-3lo-app-does-not-show-warning-that-the-app-has-not-yet-been-reviewed-by-atlassian/58967 through the site's plain-data form",
+      "url": "https://community.developer.atlassian.com/t/sharing-of-oauth-2-0-3lo-app-does-not-show-warning-that-the-app-has-not-yet-been-reviewed-by-atlassian/58967",
+      "agent": "review"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T05:51:13.215Z",
+      "elapsedMs": 44882,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/platform/marketplace/app-approval-guidelines/ (looking for \"business days\")",
+      "url": "https://developer.atlassian.com/platform/marketplace/app-approval-guidelines/",
+      "agent": "review"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T05:51:14.168Z",
+      "elapsedMs": 45835,
+      "kind": "status",
+      "message": "Found (user_limits): Users installing an unreviewed shared app are warned; review is via Marketplace listing steps, no informative listing needed.",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T05:51:14.180Z",
+      "elapsedMs": 45848,
+      "kind": "status",
+      "message": "Found (own_account): A private app can be installed and used by its creator right away, no provider action stated.",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T05:51:14.193Z",
+      "elapsedMs": 45860,
+      "kind": "status",
+      "message": "Found (scopes): Add offline_access to the scope parameter to get a refresh token.",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T05:51:14.375Z",
+      "elapsedMs": 46042,
+      "kind": "status",
+      "message": "Found (create_app): Sharing in Distribution asks for vendor name, privacy policy URL and personal data declaration (per Composio guide).",
+      "url": "https://docs.composio.dev/toolkits/jira",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T05:51:19.289Z",
+      "elapsedMs": 50957,
+      "kind": "status",
+      "message": "Found (cost): Installing and connecting to the Atlassian MCP server is free, but enriched Teamwork Graph calls through it use Rovo credits",
+      "url": "https://www.atlassian.com/licensing/rovo",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T05:51:19.319Z",
+      "elapsedMs": 50986,
+      "kind": "status",
+      "message": "Found (cost): Enriched TWG API calls cost mostly 1-10 Rovo credits each; typical prompts 10-25 credits",
+      "url": "https://www.atlassian.com/licensing/rovo",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T05:51:19.380Z",
+      "elapsedMs": 51047,
+      "kind": "status",
+      "message": "Found (create_app): Anyone can create an OAuth app in the Developer console via the Create dropdown, choosing OAuth 2.0 integration.",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T05:51:19.404Z",
+      "elapsedMs": 51071,
+      "kind": "status",
+      "message": "Found (create_app): Callback URL is set under Authorization, Configure, and must match redirect_uri.",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T05:51:19.420Z",
+      "elapsedMs": 51087,
+      "kind": "status",
+      "message": "Found (user_limits): New apps are private to the creator until sharing is enabled in Distribution.",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T05:51:19.434Z",
+      "elapsedMs": 51101,
+      "kind": "status",
+      "message": "Found (user_limits): Users installing an unreviewed shared app get a warning; review is optional.",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T05:51:20.873Z",
+      "elapsedMs": 52540,
+      "kind": "read",
+      "message": "Reading: https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T05:51:21.142Z",
+      "elapsedMs": 52809,
+      "kind": "read",
+      "message": "Reading: https://composio.dev/toolkits/atlassian_mcp.md",
+      "url": "https://composio.dev/toolkits/atlassian_mcp.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T05:51:21.694Z",
+      "elapsedMs": 53361,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's Jira guide says to set the Atlassian callback URL to this Composio address.",
+      "url": "https://docs.composio.dev/toolkits/jira",
+      "agent": "app"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T05:51:24.349Z",
+      "elapsedMs": 56016,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T05:51:24.350Z",
+      "elapsedMs": 56017,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T05:51:24.350Z",
+      "elapsedMs": 56017,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T05:51:25.537Z",
+      "elapsedMs": 57204,
+      "kind": "status",
+      "message": "Found (review_rules): Marketplace team reviews the submission and needs a test instance of the integration.",
+      "url": "https://developer.atlassian.com/platform/marketplace/knowledge-base/listing-a-third-party-integration-on-the-atlassian-marketplace",
+      "agent": "review"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T05:51:25.547Z",
+      "elapsedMs": 57214,
+      "kind": "status",
+      "message": "Found (customer_admin): End users cannot self-approve; pre-approval is only a feature request.",
+      "url": "https://support.atlassian.com/atlassian-cloud/kb/your-site-admin-must-authorize-this-app-error-in-atlassian-cloud-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T05:51:25.550Z",
+      "elapsedMs": 57217,
+      "kind": "status",
+      "message": "Found (contacts): Developer Community forum, developer status page, and Developer and Marketplace support ticket desk.",
+      "url": "https://developer.atlassian.com/developer-guide/help-and-feedback/",
+      "agent": "review"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T05:51:25.559Z",
+      "elapsedMs": 57226,
+      "kind": "status",
+      "message": "Found (contacts): Bug Bounty program for security vulnerabilities.",
+      "url": "https://developer.atlassian.com/developer-guide/help-and-feedback/",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T05:51:26.092Z",
+      "elapsedMs": 57759,
+      "kind": "search",
+      "message": "Searching: Atlassian OAuth 2.0 3LO classic scopes granular scopes read:jira-work offline_access recommended",
+      "agent": "app"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T05:51:26.488Z",
+      "elapsedMs": 58155,
+      "kind": "search",
+      "message": "Searching: Composio Atlassian MCP toolkit auth config setup callback",
+      "agent": "app"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T05:51:29.073Z",
+      "elapsedMs": 60740,
+      "kind": "status",
+      "message": "Found (alternate_methods): Composio's Atlassian MCP toolkit lists one auth method, DCR OAuth",
+      "url": "https://composio.dev/toolkits/atlassian_mcp.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T05:51:29.091Z",
+      "elapsedMs": 60758,
+      "kind": "status",
+      "message": "Found (cost): Credits allowance example: Premium customer with 100 Jira and Confluence users gets 14,000 credits a month",
+      "url": "https://www.atlassian.com/licensing/rovo",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T05:51:32.807Z",
+      "elapsedMs": 64474,
+      "kind": "status",
+      "message": "Found (review_rules): Private by default; sharing via link needs no review, but users of unapproved apps see a warning.",
+      "url": "https://developer.atlassian.com/cloud/oauth/getting-started/managing-oauth-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T05:51:32.808Z",
+      "elapsedMs": 64475,
+      "kind": "status",
+      "message": "Found (review_rules): Staff say apps can be shared without approval; listing is informational only.",
+      "url": "https://community.developer.atlassian.com/t/sharing-of-oauth-2-0-3lo-app-does-not-show-warning-that-the-app-has-not-yet-been-reviewed-by-atlassian/58967",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T05:51:32.809Z",
+      "elapsedMs": 64476,
+      "kind": "status",
+      "message": "Found (review_rules): Staff list of what an approval request requires: privacy policy link on own domain and account ID.",
+      "url": "https://community.developer.atlassian.com/t/oauth-2-0-3lo-public-distribution-how-to-get-approval-to-make-private-app-public/36168",
+      "agent": "review"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T05:51:32.811Z",
+      "elapsedMs": 64478,
+      "kind": "status",
+      "message": "Found (review_time_official): Staff apologised for approval delays and said the backlog was cleared; no stated duration.",
+      "url": "https://community.developer.atlassian.com/t/oauth-2-0-3lo-public-distribution-how-to-get-approval-to-make-private-app-public/36168",
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T05:51:32.813Z",
+      "elapsedMs": 64480,
+      "kind": "status",
+      "message": "Found (customer_admin): A site admin must approve third-party or OAuth apps before they can access user data.",
+      "url": "https://support.atlassian.com/atlassian-cloud/kb/your-site-admin-must-authorize-this-app-error-in-atlassian-cloud-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T05:51:32.816Z",
+      "elapsedMs": 64484,
+      "kind": "status",
+      "message": "Found (contacts): Support desk handles OAuth and REST for cloud apps; no phone support.",
+      "url": "https://developer.atlassian.com/developer-guide/help-and-feedback/",
+      "agent": "review"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T05:51:32.820Z",
+      "elapsedMs": 64487,
+      "kind": "status",
+      "message": "Found (contacts): Support excludes OAuth configuration issues between Atlassian and other systems.",
+      "url": "https://developer.atlassian.com/developer-guide/help-and-feedback/",
+      "agent": "review"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T05:51:34.391Z",
+      "elapsedMs": 66058,
+      "kind": "status",
+      "message": "Closed cost as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T05:51:36.056Z",
+      "elapsedMs": 67723,
+      "kind": "search",
+      "message": "Searching: Atlassian service account API key Rovo MCP OAuth 3LO Forge Marketplace partner program alternatives",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T05:51:37.139Z",
+      "elapsedMs": 68806,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T05:51:37.140Z",
+      "elapsedMs": 68807,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T05:51:37.141Z",
+      "elapsedMs": 68808,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T05:51:38.592Z",
+      "elapsedMs": 70259,
+      "kind": "search",
+      "message": "Searching: Atlassian Marketplace FAQ how long does app approval take business days",
+      "agent": "review"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T05:51:39.169Z",
+      "elapsedMs": 70836,
+      "kind": "status",
+      "message": "Closed scopes as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T05:51:39.170Z",
+      "elapsedMs": 70837,
+      "kind": "status",
+      "message": "Closed composio_redirect as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T05:51:43.218Z",
+      "elapsedMs": 74885,
+      "kind": "status",
+      "message": "Closed alternate_methods as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T05:51:44.782Z",
+      "elapsedMs": 76449,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 75118,
+        "searches": 5,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T05:51:46.083Z",
+      "elapsedMs": 77750,
+      "kind": "status",
+      "message": "Closed review_time_official as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T05:51:48.167Z",
+      "elapsedMs": 79834,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 78386,
+        "searches": 5,
+        "pages": 8,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T05:51:51.082Z",
+      "elapsedMs": 82749,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 81340,
+        "searches": 6,
+        "pages": 9,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T05:51:54.946Z",
+      "elapsedMs": 86613,
+      "kind": "endpoint",
+      "message": "The provider publishes OAuth server settings: https://auth.atlassian.com/.well-known/openid-configuration",
+      "url": "https://auth.atlassian.com/.well-known/openid-configuration"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T05:51:54.947Z",
+      "elapsedMs": 86614,
+      "kind": "endpoint",
+      "message": "The provider publishes OAuth server settings: https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.atlassian.com/.well-known/oauth-authorization-server"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T05:51:54.949Z",
+      "elapsedMs": 86616,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T05:52:16.822Z",
+      "elapsedMs": 108489,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"Permissions\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T05:52:17.279Z",
+      "elapsedMs": 108946,
+      "kind": "read",
+      "message": "Reading: https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/ (looking for \"audience\")",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T05:52:39.063Z",
+      "elapsedMs": 130730,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T05:52:39.128Z",
+      "elapsedMs": 130795,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T05:52:39.512Z",
+      "elapsedMs": 131179,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T05:52:39.512Z",
+      "elapsedMs": 131179,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T05:52:40.049Z",
+      "elapsedMs": 131716,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T05:52:40.050Z",
+      "elapsedMs": 131717,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T05:52:40.562Z",
+      "elapsedMs": 132229,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T05:52:40.563Z",
+      "elapsedMs": 132230,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T05:52:43.190Z",
+      "elapsedMs": 134857,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the OAuth 2.0 (3LO) app yourself in the Atlassian developer console, and it stays private to you until you enable sharing.[[1]][[2]]",
+          "surprises": "Each customer's site admin must authorize the app before its users can connect, and users of an unapproved app see a warning.[[3]][[4]]",
+          "decideFirst": "Decide whether to ask Atlassian to approve the app, because approval needs a privacy policy on your own domain and your account ID.[[5]]",
+          "claims": [
+            {
+              "text": "Anyone can create an OAuth 2.0 (3LO) app from the Create dropdown in the Developer console.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            },
+            {
+              "text": "A new app is private by default until sharing is enabled.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            },
+            {
+              "text": "A site admin must approve third-party or OAuth apps before they can access user data.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            },
+            {
+              "text": "Users installing an unapproved OAuth 2.0 integration are warned that Atlassian has not reviewed it.",
+              "sourceUrl": null,
+              "quote": "F4",
+              "endpointUrl": null
+            },
+            {
+              "text": "A staff post lists a privacy policy link on your own domain and your account ID as what 3LO approval requests require.",
+              "sourceUrl": null,
+              "quote": "F22",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T05:52:43.191Z",
+      "elapsedMs": 134858,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T05:52:44.987Z",
+      "elapsedMs": 136654,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T05:52:44.988Z",
+      "elapsedMs": 136655,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T05:52:49.822Z",
+      "elapsedMs": 141489,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T05:52:49.822Z",
+      "elapsedMs": 141489,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T05:52:51.823Z",
+      "elapsedMs": 143490,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T05:52:51.823Z",
+      "elapsedMs": 143490,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T05:52:53.856Z",
+      "elapsedMs": 145523,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T05:52:53.856Z",
+      "elapsedMs": 145523,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T05:52:55.291Z",
+      "elapsedMs": 146958,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T05:52:55.291Z",
+      "elapsedMs": 146958,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T05:52:56.127Z",
+      "elapsedMs": 147794,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T05:52:56.127Z",
+      "elapsedMs": 147794,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T05:52:57.589Z",
+      "elapsedMs": 149256,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T05:52:57.590Z",
+      "elapsedMs": 149257,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T05:53:02.723Z",
+      "elapsedMs": 154390,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T05:53:02.723Z",
+      "elapsedMs": 154390,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T05:53:02.950Z",
+      "elapsedMs": 154617,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T05:53:02.951Z",
+      "elapsedMs": 154618,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T05:53:03.858Z",
+      "elapsedMs": 155525,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T05:53:03.858Z",
+      "elapsedMs": 155525,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T05:53:08.394Z",
+      "elapsedMs": 160061,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Atlassian MCP server with dynamic client registration",
+            "description": "Atlassian's MCP server publishes a dynamic client registration address, so a client can register itself instead of using the console.[[1]] Connecting is free, but some calls use Rovo credits.[[2]] Composio lists this as its only auth method for Atlassian MCP.[[3]] Choose it when you want MCP tool access and not the Jira or Confluence REST APIs. Redirects are reported to be limited to localhost and partner domains, and 3LO tokens are not accepted; this was not confirmed on a page.[[4]]",
+            "where": "https://mcp.atlassian.com/v1/register",
+            "extras": [
+              {
+                "label": "Composio support",
+                "type": "yes_no",
+                "value": "yes"
+              }
+            ],
+            "claims": [
+              {
+                "text": "The file https://mcp.atlassian.com/.well-known/oauth-authorization-server lists the registration address https://mcp.atlassian.com/v1/register.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": "https://mcp.atlassian.com/.well-known/oauth-authorization-server"
+              },
+              {
+                "text": "Installing and connecting to Atlassian MCP Server is free.",
+                "sourceUrl": null,
+                "quote": "F8",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio's Atlassian MCP toolkit lists one auth method, DCR OAuth.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              },
+              {
+                "text": "Redirects are limited to localhost and partner domains and 3LO tokens are not accepted.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": {
+              "value": "Free to connect; Rovo credits for some calls",
+              "claim": {
+                "text": "Installing and connecting is free; enriched calls use Rovo credits.",
+                "sourceUrl": null,
+                "quote": "F8",
+                "endpointUrl": null
+              }
+            }
+          },
+          {
+            "name": "MCP API token or service account key",
+            "description": "An admin can enable an API token or service account key for the MCP server instead of OAuth.[[1]] This was not verified on a page.",
+            "where": "https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/",
+            "extras": [],
+            "claims": [
+              {
+                "text": "An admin must enable API token or service account key access for the MCP server; not confirmed on a page.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T05:53:08.394Z",
+      "elapsedMs": 160061,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T05:53:09.665Z",
+      "elapsedMs": 161332,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A privacy policy URL on your own domain (needed for approval)[[1]]",
+            "Your Atlassian account ID (needed for approval)[[1]]",
+            "A vendor name, privacy policy URL and personal data declaration for the sharing form[[2]]"
+          ],
+          "claims": [
+            {
+              "text": "Atlassian staff list a privacy policy link on your own domain and your account ID as approval requirements.",
+              "sourceUrl": null,
+              "quote": "F22",
+              "endpointUrl": null
+            },
+            {
+              "text": "Atlassian asks for a vendor name, privacy policy URL and personal data declaration when sharing (per a Composio guide).",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T05:53:09.665Z",
+      "elapsedMs": 161332,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T05:53:10.364Z",
+      "elapsedMs": 162031,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T05:53:10.365Z",
+      "elapsedMs": 162032,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T05:53:12.868Z",
+      "elapsedMs": 164535,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "\"Your site admin must authorize this app\" when a user connects.[[1]]",
+            "why": "Atlassian Cloud requires site admin approval before third-party or OAuth apps can access user data.[[2]]",
+            "fix": "Ask a site admin of the customer's Atlassian site to authorize the app.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "End users cannot self-approve; a site admin must authorize the app.",
+                "sourceUrl": null,
+                "quote": "F15",
+                "endpointUrl": null
+              },
+              {
+                "text": "Atlassian Cloud apps require site admin approval before any third-party or OAuth apps can access user data.",
+                "sourceUrl": null,
+                "quote": "F24",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A warning that the app has not yet been reviewed by Atlassian.[[1]]",
+            "why": "The app is shared but Atlassian has not approved it.[[1]]",
+            "fix": "Ask Atlassian to approve the app through the Marketplace third-party integration listing steps; this is optional.[[2]]",
+            "workaround": "See Alternate methods.",
+            "claims": [
+              {
+                "text": "Users trying to install an unapproved OAuth 2.0 integration are warned that Atlassian has not reviewed it.",
+                "sourceUrl": null,
+                "quote": "F4",
+                "endpointUrl": null
+              },
+              {
+                "text": "Approval goes through the Marketplace listing and needs a test instance of your software.",
+                "sourceUrl": null,
+                "quote": "F14",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T05:53:12.868Z",
+      "elapsedMs": 164535,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T05:53:13.466Z",
+      "elapsedMs": 165133,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T05:53:13.466Z",
+      "elapsedMs": 165133,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T05:53:15.494Z",
+      "elapsedMs": 167161,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "How long does Atlassian take to approve a 3LO app?",
+            "whoToAsk": "Atlassian Developer Community",
+            "whereToLook": "https://community.developer.atlassian.com/"
+          },
+          {
+            "question": "Is any fee charged for 3LO apps or for a Marketplace listing?",
+            "whoToAsk": "Atlassian Marketplace support",
+            "whereToLook": "https://developer.atlassian.com/platform/marketplace/"
+          },
+          {
+            "question": "Are there sensitive or restricted scopes that change approval?",
+            "whoToAsk": "Atlassian Developer support",
+            "whereToLook": "https://developer.atlassian.com/cloud/jira/platform/scopes-for-oauth-2-3LO-and-forge-apps/"
+          },
+          {
+            "question": "Is a partner or sales contact needed for real customers?",
+            "whoToAsk": "Atlassian Developer support",
+            "whereToLook": "https://developer.atlassian.com/developer-guide/help-and-feedback/"
+          },
+          {
+            "question": "Does Atlassian itself require a vendor name and personal data declaration when sharing?",
+            "whoToAsk": "Atlassian Developer Community",
+            "whereToLook": "Distribution page of your app in the developer console"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T05:53:15.494Z",
+      "elapsedMs": 167161,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T05:53:17.427Z",
+      "elapsedMs": 169094,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T05:53:17.427Z",
+      "elapsedMs": 169094,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T05:53:17.526Z",
+      "elapsedMs": 169193,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to the Atlassian developer console",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Atlassian developer console"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T05:53:18.795Z",
+      "elapsedMs": 170462,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to the Atlassian developer console",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Atlassian developer console",
+        "value": {
+          "title": "Sign in to the Atlassian developer console",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [Atlassian developer console](https://developer.atlassian.com/console/myapps/).",
+              "paste": null
+            },
+            {
+              "text": "Sign in with the Atlassian account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the **My apps** page opens.",
+          "role": "account",
+          "url": "https://developer.atlassian.com/console/myapps/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in to the developer console with the account that will own the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T05:53:18.861Z",
+      "elapsedMs": 170528,
+      "kind": "draft",
+      "message": "Writing step 2: Create the OAuth 2.0 app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth 2.0 app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T05:53:20.494Z",
+      "elapsedMs": 172161,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the OAuth 2.0 app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth 2.0 app",
+        "value": {
+          "title": "Create the OAuth 2.0 app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click the **Create** dropdown.",
+              "paste": null
+            },
+            {
+              "text": "Click **OAuth 2.0 integration**.",
+              "paste": null
+            },
+            {
+              "text": "Enter the app name your users will see and accept the terms.",
+              "paste": null
+            },
+            {
+              "text": "Click **Create**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your new app opens in the console.",
+          "role": "create_app",
+          "url": "https://developer.atlassian.com/console/myapps/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the app name your users will see and create an OAuth 2.0 (3LO) app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "In the Developer console, select the Create dropdown and choose OAuth 2.0 integration.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T05:53:20.599Z",
+      "elapsedMs": 172266,
+      "kind": "draft",
+      "message": "Writing step 3: Set your app's callback URL",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Set your app's callback URL"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T05:53:22.449Z",
+      "elapsedMs": 174116,
+      "kind": "draft",
+      "message": "Wrote step 3: Set your app's callback URL",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Set your app's callback URL",
+        "value": {
+          "title": "Set your app's callback URL",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the left menu, click **Authorization**.",
+              "paste": null
+            },
+            {
+              "text": "Next to **OAuth 2.0 (3LO)**, click **Configure**.",
+              "paste": null
+            },
+            {
+              "text": "In **Callback URL**, enter your own app's callback URL, the address where your code receives the authorization code.",
+              "paste": null
+            },
+            {
+              "text": "Click **Save changes**.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect_uri in your authorization request must match this URL.",
+          "finishedWhen": "the callback URL is saved under **Authorization**.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Set the callback URL of your own app, not a Composio address, because your code runs the OAuth flow."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The Callback URL is set under Authorization and the redirect_uri must match it.",
+              "sourceUrl": null,
+              "quote": "F11",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T05:53:22.496Z",
+      "elapsedMs": 174163,
+      "kind": "draft",
+      "message": "Writing step 4: Add API scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Add API scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T05:53:24.528Z",
+      "elapsedMs": 176195,
+      "kind": "draft",
+      "message": "Wrote step 4: Add API scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Add API scopes",
+        "value": {
+          "title": "Add API scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the left menu, click **Permissions**.",
+              "paste": null
+            },
+            {
+              "text": "Next to the API you want, for example the Jira API, click **Add**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Configure** and add only the scopes your app needs, for example `read:jira-work`.",
+              "paste": null
+            }
+          ],
+          "why": "Your authorization request can only use scopes already added here.",
+          "finishedWhen": "the API shows under **Permissions** with your scopes.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Choose the least privilege scopes your app needs and add them to the API."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Permissions in the left menu lets you add an API.",
+              "sourceUrl": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+              "quote": "Select Permissions in the left menu. ... Next to the API you want to add, select Add .",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T05:53:24.660Z",
+      "elapsedMs": 176327,
+      "kind": "draft",
+      "message": "Writing step 5: Run the OAuth flow in your own code",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Run the OAuth flow in your own code"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T05:53:28.628Z",
+      "elapsedMs": 180295,
+      "kind": "draft",
+      "message": "Wrote step 5: Run the OAuth flow in your own code",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Run the OAuth flow in your own code",
+        "value": {
+          "title": "Run the OAuth flow in your own code",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In **Settings**, copy the **Client ID** and **Secret** into your code's configuration.",
+              "paste": null
+            },
+            {
+              "text": "Send the user to the authorization URL with a GET request, replacing the placeholders.",
+              "paste": null
+            },
+            {
+              "text": "Paste this authorization URL template:",
+              "paste": "https://auth.atlassian.com/authorize?audience=api.atlassian.com&client_id=YOUR_CLIENT_ID&scope=offline_access%20read:jira-work&redirect_uri=https://YOUR_APP_CALLBACK_URL&state=YOUR_USER_BOUND_VALUE&response_type=code&prompt=consent"
+            },
+            {
+              "text": "Send a POST request with a JSON body to the token URL to exchange the code.",
+              "paste": null
+            },
+            {
+              "text": "Paste this token URL:",
+              "paste": "https://auth.atlassian.com/oauth/token"
+            },
+            {
+              "text": "Send `grant_type` as `authorization_code` with your client ID, client secret, the code and the same redirect URI.",
+              "paste": null
+            },
+            {
+              "text": "Add this scope to get a refresh token:",
+              "paste": "offline_access"
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your code receives an access token for your own account.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Implement the authorization and token exchange with your own account, which also connects your own account."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "20 to 40 minutes",
+          "time": {
+            "min": 20,
+            "max": 40,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The file lists the authorize URL https://auth.atlassian.com/authorize and the token URL https://auth.atlassian.com/oauth/token.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": "https://auth.atlassian.com/.well-known/openid-configuration"
+            },
+            {
+              "text": "The authorization URL requires audience set to api.atlassian.com.",
+              "sourceUrl": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+              "quote": "audience : ( required ) Set this to api.atlassian.com",
+              "endpointUrl": null
+            },
+            {
+              "text": "Add offline_access to the scope parameter to get a refresh token.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T05:53:28.701Z",
+      "elapsedMs": 180368,
+      "kind": "draft",
+      "message": "Writing step 6: Enable sharing in Distribution",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Enable sharing in Distribution"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T05:53:30.994Z",
+      "elapsedMs": 182661,
+      "kind": "draft",
+      "message": "Wrote step 6: Enable sharing in Distribution",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Enable sharing in Distribution",
+        "value": {
+          "title": "Enable sharing in Distribution",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the left menu, click **Distribution**.",
+              "paste": null
+            },
+            {
+              "text": "Select the sharing option and fill in the vendor name, privacy policy URL and personal data declaration.",
+              "paste": null
+            },
+            {
+              "text": "Save, then copy the share link.",
+              "paste": null
+            }
+          ],
+          "why": "A new app is private until sharing is enabled.",
+          "finishedWhen": "the app shows **Sharing** under distribution status.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Enable sharing and send the link to the people who should try the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 20 minutes",
+          "time": {
+            "min": 10,
+            "max": 20,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "To distribute the app to other users you must enable sharing.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            },
+            {
+              "text": "Distribution status says whether your app can be used by others.",
+              "sourceUrl": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+              "quote": "Distribution status: whether your app can be used by others",
+              "endpointUrl": null
+            },
+            {
+              "text": "Atlassian asks for a vendor name, privacy policy URL and personal data declaration (per a Composio guide).",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T05:53:31.078Z",
+      "elapsedMs": 182745,
+      "kind": "draft",
+      "message": "Writing step 7: Have each customer's site admin authorize the app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Have each customer's site admin authorize the app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T05:53:32.927Z",
+      "elapsedMs": 184594,
+      "kind": "draft",
+      "message": "Wrote step 7: Have each customer's site admin authorize the app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Have each customer's site admin authorize the app",
+        "value": {
+          "title": "Have each customer's site admin authorize the app",
+          "stage": "launch",
+          "owner": "customer_admin",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Send the admin the authorization link from your app.",
+              "paste": null
+            },
+            {
+              "text": "Ask the admin to sign in and click the consent button for their site.",
+              "paste": null
+            }
+          ],
+          "why": "Users cannot self-approve.",
+          "finishedWhen": "the site admin sees the app under **Connected apps** at admin.atlassian.com.",
+          "role": null,
+          "url": "https://admin.atlassian.com",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Each customer's site admin authorizes the app before their users connect."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 20 minutes per customer",
+          "time": {
+            "min": 10,
+            "max": 20,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "End users cannot self-approve; a site admin must authorize the app.",
+              "sourceUrl": null,
+              "quote": "F15",
+              "endpointUrl": null
+            },
+            {
+              "text": "A site admin must approve third-party or OAuth apps.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T05:53:32.995Z",
+      "elapsedMs": 184662,
+      "kind": "draft",
+      "message": "Writing step 8: Ask Atlassian to approve the app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Ask Atlassian to approve the app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T05:53:35.161Z",
+      "elapsedMs": 186828,
+      "kind": "draft",
+      "message": "Wrote step 8: Ask Atlassian to approve the app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Ask Atlassian to approve the app",
+        "value": {
+          "title": "Ask Atlassian to approve the app",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Read [Listing a third-party integration on the Atlassian Marketplace](https://developer.atlassian.com/platform/marketplace/knowledge-base/listing-a-third-party-integration-on-the-atlassian-marketplace/).",
+              "paste": null
+            },
+            {
+              "text": "Submit the approval request with a privacy policy link on your own domain and your account ID.",
+              "paste": null
+            },
+            {
+              "text": "Give the Marketplace team access to a test instance of your software.",
+              "paste": null
+            }
+          ],
+          "why": "Approval removes the unreviewed warning users see.",
+          "finishedWhen": "Atlassian confirms the request was received.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Optionally request approval to remove the unreviewed warning."
+            }
+          ],
+          "condition": "Only if you want Atlassian to approve the app",
+          "costText": null,
+          "timeText": "30 to 60 minutes",
+          "time": {
+            "min": 30,
+            "max": 60,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Approval requests require a privacy policy link on your own domain and your account ID.",
+              "sourceUrl": null,
+              "quote": "F22",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Marketplace team needs a test instance of your software.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T05:53:35.230Z",
+      "elapsedMs": 186897,
+      "kind": "draft",
+      "message": "Writing step 9: Wait for Atlassian's approval",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for Atlassian's approval"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T05:53:36.270Z",
+      "elapsedMs": 187937,
+      "kind": "draft",
+      "message": "Wrote step 9: Wait for Atlassian's approval",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for Atlassian's approval",
+        "value": {
+          "title": "Wait for Atlassian's approval",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Atlassian tells you the app is approved.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Atlassian reviews the request; no official time is published."
+            }
+          ],
+          "condition": "Only if you want Atlassian to approve the app",
+          "costText": null,
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Staff apologised for approval delays and said the backlog was cleared, with no duration.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T05:53:36.329Z",
+      "elapsedMs": 187996,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T05:53:37.001Z",
+      "elapsedMs": 188668,
+      "kind": "verify",
+      "message": "Checking 58 quotes against the pages"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T05:53:37.533Z",
+      "elapsedMs": 189200,
+      "kind": "verify",
+      "message": "Quote check: 57 of 58 found",
+      "data": {
+        "found": 57,
+        "total": 58,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T05:53:37.543Z",
+      "elapsedMs": 189210,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to the Atlassian developer console\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T05:53:37.543Z",
+      "elapsedMs": 189210,
+      "kind": "warning",
+      "message": "Proof number check: Step 2 (\"Create the OAuth 2.0 app\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T05:53:37.543Z",
+      "elapsedMs": 189210,
+      "kind": "warning",
+      "message": "Proof number check: Step 3 (\"Set your app's callback URL\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T05:53:37.543Z",
+      "elapsedMs": 189210,
+      "kind": "warning",
+      "message": "Proof number check: Step 4 (\"Add API scopes\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T05:53:37.543Z",
+      "elapsedMs": 189210,
+      "kind": "warning",
+      "message": "Proof number check: Step 5 (\"Run the OAuth flow in your own code\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T05:53:37.543Z",
+      "elapsedMs": 189210,
+      "kind": "warning",
+      "message": "Proof number check: Step 6 (\"Enable sharing in Distribution\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T05:53:37.543Z",
+      "elapsedMs": 189210,
+      "kind": "warning",
+      "message": "Proof number check: Step 7 (\"Have each customer's site admin authorize the app\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T05:53:37.543Z",
+      "elapsedMs": 189210,
+      "kind": "warning",
+      "message": "Proof number check: Step 8 (\"Ask Atlassian to approve the app\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T05:53:37.546Z",
+      "elapsedMs": 189213,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 49 claims follow from their quotes (13 behind the difficulty facts and time estimates, 36 others)"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T05:53:49.604Z",
+      "elapsedMs": 201271,
+      "kind": "verify",
+      "message": "Second check: 52 supported, 4 partly supported, 1 not supported",
+      "data": {
+        "supported": 52,
+        "partlySupported": 4,
+        "notSupported": 1
+      }
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T05:54:34.249Z",
+      "elapsedMs": 245916,
+      "kind": "verify",
+      "message": "Repaired 5 claims: 0 got a better quote, 5 were split, 0 were marked unverified or unknown",
+      "data": {
+        "corrected": 5
+      }
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T05:54:44.691Z",
+      "elapsedMs": 256358,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 2 kept as probable"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T05:55:03.615Z",
+      "elapsedMs": 275282,
+      "kind": "verify",
+      "message": "Text check: 26 statements checked against the claims their numbers point to; 5 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T05:55:18.889Z",
+      "elapsedMs": 290556,
+      "kind": "verify",
+      "message": "Proof search: of 5 unproven statements, 0 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T05:55:22.105Z",
+      "elapsedMs": 293772,
+      "kind": "status",
+      "message": "Logo saved from https://www.atlassian.com/apple-touch-icon.png"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T05:55:22.106Z",
+      "elapsedMs": 293773,
+      "kind": "logo",
+      "message": "Logo saved from https://www.atlassian.com/apple-touch-icon.png",
+      "data": {
+        "url": "/api/logos/atlassian?v=mxlfjiwq",
+        "sourceUrl": "https://www.atlassian.com/apple-touch-icon.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T05:55:22.118Z",
+      "elapsedMs": 293785,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a sign-in form.",
+      "url": "https://developer.atlassian.com/console/myapps/"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T05:55:22.126Z",
+      "elapsedMs": 293793,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T05:55:34.250Z",
+      "elapsedMs": 305917,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/atlassian-mxlfd888"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T05:55:34.251Z",
+      "elapsedMs": 305918,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T05:55:33.797Z",
+          "at": "2026-12-13T05:55:34.246Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://id.atlassian.com/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T05:55:37.014Z",
+      "elapsedMs": 308681,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T05:55:35.882Z",
+          "at": "2026-12-13T05:55:37.011Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                341
+              ]
+            },
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 341
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T05:55:38.378Z",
+      "elapsedMs": 310045,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed a value",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T05:55:37.049Z",
+          "at": "2026-12-13T05:55:38.366Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s3.jpg",
+          "step": 1,
+          "stage": "Sign in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T05:55:38.754Z",
+      "elapsedMs": 310421,
+      "kind": "walkthrough",
+      "message": "Sign-up: pressed Enter",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T05:55:38.401Z",
+          "at": "2026-12-13T05:55:38.742Z",
+          "tool": "key",
+          "input": {
+            "text": "Enter",
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Pressed.",
+          "screenshot": "s4.jpg",
+          "step": 1,
+          "stage": "Sign in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T05:55:41.013Z",
+      "elapsedMs": 312680,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T05:55:40.107Z",
+          "at": "2026-12-13T05:55:41.011Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://id.atlassian.com/signup",
+          "screenshot": "s5.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T05:55:43.684Z",
+      "elapsedMs": 315351,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T05:55:42.611Z",
+          "at": "2026-12-13T05:55:43.681Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                338
+              ]
+            },
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 338
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T05:55:45.237Z",
+      "elapsedMs": 316904,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T05:55:44.953Z",
+          "at": "2026-12-13T05:55:45.235Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://id.atlassian.com/signup",
+          "screenshot": "s7.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T05:55:48.090Z",
+      "elapsedMs": 319757,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T05:55:47.030Z",
+          "at": "2026-12-13T05:55:48.086Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                420
+              ]
+            },
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 420
+          },
+          "step": 1,
+          "stage": "Sign in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T05:55:49.366Z",
+      "elapsedMs": 321033,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T05:55:49.148Z",
+          "at": "2026-12-13T05:55:49.354Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://id.atlassian.com/signup",
+          "screenshot": "s9.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T05:55:51.228Z",
+      "elapsedMs": 322895,
+      "kind": "walkthrough",
+      "message": "Sign-up: checked the inbox",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T05:55:50.763Z",
+          "at": "2026-12-13T05:55:51.228Z",
+          "tool": "check_inbox",
+          "input": {
+            "method": 1
+          },
+          "output": "No email yet."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T05:55:52.666Z",
+      "elapsedMs": 324333,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T05:55:52.650Z",
+          "at": "2026-12-13T05:55:52.666Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T05:55:54.378Z",
+      "elapsedMs": 326045,
+      "kind": "walkthrough",
+      "message": "Atlassian MCP server with dynamic client registration: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Atlassian MCP server with dynamic client registration",
+        "url": "/api/walkthrough-live/atlassian-mxlfd888"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T05:55:54.378Z",
+      "elapsedMs": 326045,
+      "kind": "walkthrough",
+      "message": "Atlassian MCP server with dynamic client registration: fetched https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Atlassian MCP server with dynamic client registration",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T05:55:54.082Z",
+          "at": "2026-12-13T05:55:54.378Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+            "method": 2
+          },
+          "output": "Method \"Atlassian MCP server with dynamic client registration\" starts now.\nAsked for: https://mcp.atlassian.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.atlassian.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://mcp.atlassian.com\",\"authorization_endpoint\":\"https://mcp.atlassian.com/v1/authorize\",\"token_endpoint\":\"https://mcp.atlassian.com/v1/token\",\"registration_endpoint\":\"https://mcp.atlassian.com/v1/register\",\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"],\"revocation_endpoint\":\"https://mcp.atlassian.com/v1/token\",\"code_challenge_methods_supported\":[\"plain\",\"S256\"]}",
+          "method": "Atlassian MCP server with dynamic client registration"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T05:55:55.863Z",
+      "elapsedMs": 327530,
+      "kind": "walkthrough",
+      "message": "2: asked our code to register an app at https://mcp.atlassian.com/v1/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T05:55:55.848Z",
+          "at": "2026-12-13T05:55:55.863Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://mcp.atlassian.com/v1/register",
+            "method": 2
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+          "method": "Atlassian MCP server with dynamic client registration"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T05:55:57.105Z",
+      "elapsedMs": 328772,
+      "kind": "walkthrough",
+      "message": "Atlassian MCP server with dynamic client registration: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Atlassian MCP server with dynamic client registration",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T05:55:57.089Z",
+          "at": "2026-12-13T05:55:57.105Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Atlassian MCP server with dynamic client registration"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T05:56:07.187Z",
+      "elapsedMs": 338854,
+      "kind": "walkthrough",
+      "message": "MCP API token or service account key: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "MCP API token or service account key",
+        "url": "/api/walkthrough-live/atlassian-mxlfd888"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T05:56:07.188Z",
+      "elapsedMs": 338855,
+      "kind": "walkthrough",
+      "message": "MCP API token or service account key: read https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/",
+      "data": {
+        "type": "call",
+        "player": "MCP API token or service account key",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T05:55:58.614Z",
+          "at": "2026-12-13T05:56:07.181Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/",
+            "method": 3
+          },
+          "output": "Method \"MCP API token or service account key\" starts now.\nAsked for: https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/\nEnded at: https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/\nHTTP status: 200\nTitle: Configuring authentication via API token\nDeveloper Documentation\n\nResources\n\nNews and Updates\n\nGet Support\n\nSign in\n\nDeveloper\n\nGet Support\n\nSign in\n\nDOCUMENTATION\n\nCloud\n\nData Center\n\nResources\n\nNews and Updates\n\nGet support\n\nSign in\n\nDeveloper\n\nSign in\n\nDOCUMENTATION\n\nCloud\n\nData Center\n\nResources\n\nNews and Updates\n\nGet support\n\nSign in\n\nAtlassian Rovo MCP\n\n- Guides\n\n- Changelog\n\nAtlassian Rovo MCP\n\n- Guides\n\n- Changelog\n\n- Atlassian Rovo MCP Overview\n\n- Guides\n\n- Getting started\n\n- Authentication and authorization\n\n- Supported tools\n\n- Configuring OAuth 2.1\n\n- Configuring authentication via API token\n\nLast updated Dec 9, 2026\n\nConfiguring authentication via API token\n\nIf enabled by your organization admin, authentication via API token lets MCP clients send credentials directly in the request header, without an interactive OAuth consent screen. Use this option for non-interactive or machine-to-machine scenarios. See Supported tools for the tools available across Atlassian apps and the scope each permission group requires.\n\nThere are two options: a personal API token using Basic auth, or a service account API key using a Bearer token.\n\nPersonal API token (Basic auth)\n\nUse this option when you want to authenticate MCP using a personal API token created by a user.\n\nStep 1. Create a personal API token\n\nCreate a personal API token with the required scopes, and note the email address of the user who owns the token.\n\nThe server uses the agent-interface scopes. Select the scopes for the apps and permission groups you intend to use:\n\n| App | Scopes\n| Jira | read:jira:agent-interface , write:jira:agent-interface , search:jira:agent-interface\n| Confluence | read:confluence:agent-interface , write:confluence:agent-interface , search:confluence:agent-interface\n| Bitbucket Cloud | read:bitbucket:agent-interface , write:bitbucket:agent-interface\n| Jira Service Management | read:ops-alert:jira-service-management , write:ops-alert:jira-service-management , read:ops-config:jira-service-management , read:jira-user\n| Loom | read:loom:agent-interface , write:loom:agent-interface\n| Rovo Search | search:rovo:agent-interface\n| Teamwork Graph | read:all:twg , write:all:twg\n| Goals | read:goals:agent-interface , write:goals:agent-interface\n| Projects | read:projects:agent-interface , write:projects:agent-interface\n| Focus areas | read:focus:agent-interface , write:focus:agent-interface\n| Talent | read:talent:agent-interface , write:talent:agent-interface\n\nTo open the token creation screen with all available MCP API-token scopes pre-selected, use this link .\n\nStep 2. Base64-encode the credentials\n\nCreate a base64-encoded string in the format email:api_token :\n\n1\n2\n3\n# Format: email:api_token\necho -n \"your.email@example.com:YOUR_API_TOKEN_HERE\" | base64\n\nThis produces a base64-encoded string representing email:api_token .\n\nStep 3. Configure your MCP client\n\nAdd the following configuration to your MCP client's mcp.json :\n\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n{\n\"mcpServers\": {\n\"atlassian-rovo-mcp\": {\n\"url\": \"https://mcp.atlassian.com/v2/mcp\",\n\"headers\": {\n\"Authorization\": \"Basic [hidden]\"\n}\n}\n}\n}\n\nReplace [hidden] with the value from Step 2.\n\nService account API key (Bearer token)\n\nStep 1. Obtain a service account API key\n\nAn admin creates a service account and generates an API key with the appropriate scopes. Store the key securely in your CI/CD system or secrets manager.\n\nStep 2. Configure your MCP client\n\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n{\n\"mcpServers\": {\n\"atlassian-rovo-mcp\": {\n\"url\": \"https://mcp.atlassian.com/v2/mcp\",\n\"headers\": {\n\"Authorization\": \"Bearer YOUR_API_KEY_HERE\"\n}\n}\n}\n}\n\nReplace YOUR_API_KEY_HERE with your service account API key.\n\nVerify your setup\n\nYou can confirm au",
+          "screenshot": "s15.jpg",
+          "verdict": "unclear",
+          "method": "MCP API token or service account key"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T05:56:09.046Z",
+      "elapsedMs": 340713,
+      "kind": "walkthrough",
+      "message": "MCP API token or service account key: fetched https://mcp.atlassian.com/v2/mcp",
+      "data": {
+        "type": "call",
+        "player": "MCP API token or service account key",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T05:56:08.798Z",
+          "at": "2026-12-13T05:56:09.046Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.atlassian.com/v2/mcp",
+            "method": 3
+          },
+          "output": "Asked for: https://mcp.atlassian.com/v2/mcp\nEnded at: https://mcp.atlassian.com/v2/mcp\nHTTP status: 401\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"error\":\"invalid_token\"}",
+          "method": "MCP API token or service account key"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T05:56:10.462Z",
+      "elapsedMs": 342129,
+      "kind": "walkthrough",
+      "message": "MCP API token or service account key: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "MCP API token or service account key",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T05:56:10.442Z",
+          "at": "2026-12-13T05:56:10.462Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "MCP API token or service account key"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T05:56:18.950Z",
+      "elapsedMs": 350617,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 228,
+      "at": "2026-12-13T05:56:18.950Z",
+      "elapsedMs": 350617,
+      "kind": "walkthrough",
+      "message": "Atlassian MCP server with dynamic client registration: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Atlassian MCP server with dynamic client registration"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 229,
+      "at": "2026-12-13T05:56:18.950Z",
+      "elapsedMs": 350617,
+      "kind": "walkthrough",
+      "message": "MCP API token or service account key: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "MCP API token or service account key"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 230,
+      "at": "2026-12-13T05:56:19.061Z",
+      "elapsedMs": 350728,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/atlassian/video-signup.mp4",
+        "durationMs": 49000,
+        "bytes": 128916
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 231,
+      "at": "2026-12-13T05:56:19.644Z",
+      "elapsedMs": 351311,
+      "kind": "walkthrough",
+      "message": "MCP API token or service account key: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "MCP API token or service account key",
+        "url": "/api/walkthrough/atlassian/video-mcpapitokenorserviceaccountkey.mp4",
+        "durationMs": 5000,
+        "bytes": 46021
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 232,
+      "at": "2026-12-13T05:56:20.252Z",
+      "elapsedMs": 351919,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/atlassian/video-signup.mp4",
+        "durationMs": 19250,
+        "bytes": 55447
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 233,
+      "at": "2026-12-13T05:56:20.298Z",
+      "elapsedMs": 351965,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "atlassian",
+          "provider": "Atlassian",
+          "startedAt": "2026-12-13T05:55:22.129Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 56825,
+          "costUsd": 0.15062880000000003,
+          "failure": null,
+          "summary": "I opened the Atlassian login and tried to sign up with the given email. Atlassian refused with \"We couldn't create your account\", twice, so I had no account. Method 2 worked with no account: the MCP metadata was served and dynamic registration returned a client ID. For method 3 I read the doc and the endpoint answered 401 without a token, but I could not create a token without an account.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to the Atlassian developer console",
+              "reached": "sign_in",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The console redirected to the Atlassian login. Sign-up for the test email failed with 'We couldn't create your account. Try again in a few minutes, or reach out to Atlassian Support.'",
+              "difference": "Say that Atlassian may refuse to create a new account with a generic error, and that no confirmation email arrived.",
+              "proof": [
+                "s1",
+                "s5",
+                "s7",
+                "s9",
+                "s10"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://mcp.atlassian.com/v1/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": "An app can be created by code, with no account, for the MCP server only.",
+              "proof": [
+                "s13"
+              ],
+              "reached": "opened",
+              "guide": "adds",
+              "whatHappened": "The provider created an app and returned a client ID. It is for the provider's MCP server only, not its normal API."
+            },
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "For the MCP API token method, say the MCP URL is https://mcp.atlassian.com/v2/mcp, that it uses Basic auth with a personal token or Bearer with a service account key, and that an org admin must enable it.",
+              "proof": [
+                "s15",
+                "s16"
+              ]
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://developer.atlassian.com/console/myapps/",
+            "outcome": "blocked",
+            "stop": null,
+            "label": null,
+            "summary": "I opened the Atlassian login and tried to sign up with the given email. Atlassian refused with \"We couldn't create your account\", twice, so I had no account. Method 2 worked with no account: the MCP metadata was served and dynamic registration returned a client ID. For method 3 I read the doc and the endpoint answered 401 without a token, but I could not create a token without an account.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/",
+            "costUsd": 0.15062880000000003,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T05:55:33.797Z",
+                "at": "2026-12-13T05:55:34.246Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://id.atlassian.com/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T05:55:35.882Z",
+                "at": "2026-12-13T05:55:37.011Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      341
+                    ]
+                  },
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 341
+                }
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T05:55:37.049Z",
+                "at": "2026-12-13T05:55:38.366Z",
+                "tool": "type",
+                "input": {
+                  "text": "[hidden]",
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s3.jpg",
+                "step": 1,
+                "stage": "Sign in"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T05:55:38.401Z",
+                "at": "2026-12-13T05:55:38.742Z",
+                "tool": "key",
+                "input": {
+                  "text": "Enter",
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Pressed.",
+                "screenshot": "s4.jpg",
+                "step": 1,
+                "stage": "Sign in"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T05:55:40.107Z",
+                "at": "2026-12-13T05:55:41.011Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://id.atlassian.com/signup",
+                "screenshot": "s5.jpg"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T05:55:42.611Z",
+                "at": "2026-12-13T05:55:43.681Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      338
+                    ]
+                  },
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s6.jpg",
+                "after": "s6-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 338
+                }
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T05:55:44.953Z",
+                "at": "2026-12-13T05:55:45.235Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://id.atlassian.com/signup",
+                "screenshot": "s7.jpg"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T05:55:47.030Z",
+                "at": "2026-12-13T05:55:48.086Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      420
+                    ]
+                  },
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s8.jpg",
+                "after": "s8-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 420
+                },
+                "step": 1,
+                "stage": "Sign in"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T05:55:49.148Z",
+                "at": "2026-12-13T05:55:49.354Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://id.atlassian.com/signup",
+                "screenshot": "s9.jpg"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T05:55:50.763Z",
+                "at": "2026-12-13T05:55:51.228Z",
+                "tool": "check_inbox",
+                "input": {
+                  "method": 1
+                },
+                "output": "No email yet."
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T05:55:52.650Z",
+                "at": "2026-12-13T05:55:52.666Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T05:55:54.082Z",
+                "at": "2026-12-13T05:55:54.378Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.atlassian.com/.well-known/oauth-authorization-server",
+                  "method": 2
+                },
+                "output": "Method \"Atlassian MCP server with dynamic client registration\" starts now.\nAsked for: https://mcp.atlassian.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.atlassian.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://mcp.atlassian.com\",\"authorization_endpoint\":\"https://mcp.atlassian.com/v1/authorize\",\"token_endpoint\":\"https://mcp.atlassian.com/v1/token\",\"registration_endpoint\":\"https://mcp.atlassian.com/v1/register\",\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"],\"revocation_endpoint\":\"https://mcp.atlassian.com/v1/token\",\"code_challenge_methods_supported\":[\"plain\",\"S256\"]}",
+                "method": "Atlassian MCP server with dynamic client registration"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T05:55:55.848Z",
+                "at": "2026-12-13T05:55:55.863Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://mcp.atlassian.com/v1/register",
+                  "method": 2
+                },
+                "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+                "method": "Atlassian MCP server with dynamic client registration"
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T05:55:57.089Z",
+                "at": "2026-12-13T05:55:57.105Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Atlassian MCP server with dynamic client registration"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T05:55:58.614Z",
+                "at": "2026-12-13T05:56:07.181Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/",
+                  "method": 3
+                },
+                "output": "Method \"MCP API token or service account key\" starts now.\nAsked for: https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/\nEnded at: https://developer.atlassian.com/cloud/rovo-mcp/guides/configuring-authentication-via-api-token/\nHTTP status: 200\nTitle: Configuring authentication via API token\nDeveloper Documentation\n\nResources\n\nNews and Updates\n\nGet Support\n\nSign in\n\nDeveloper\n\nGet Support\n\nSign in\n\nDOCUMENTATION\n\nCloud\n\nData Center\n\nResources\n\nNews and Updates\n\nGet support\n\nSign in\n\nDeveloper\n\nSign in\n\nDOCUMENTATION\n\nCloud\n\nData Center\n\nResources\n\nNews and Updates\n\nGet support\n\nSign in\n\nAtlassian Rovo MCP\n\n- Guides\n\n- Changelog\n\nAtlassian Rovo MCP\n\n- Guides\n\n- Changelog\n\n- Atlassian Rovo MCP Overview\n\n- Guides\n\n- Getting started\n\n- Authentication and authorization\n\n- Supported tools\n\n- Configuring OAuth 2.1\n\n- Configuring authentication via API token\n\nLast updated Dec 9, 2026\n\nConfiguring authentication via API token\n\nIf enabled by your organization admin, authentication via API token lets MCP clients send credentials directly in the request header, without an interactive OAuth consent screen. Use this option for non-interactive or machine-to-machine scenarios. See Supported tools for the tools available across Atlassian apps and the scope each permission group requires.\n\nThere are two options: a personal API token using Basic auth, or a service account API key using a Bearer token.\n\nPersonal API token (Basic auth)\n\nUse this option when you want to authenticate MCP using a personal API token created by a user.\n\nStep 1. Create a personal API token\n\nCreate a personal API token with the required scopes, and note the email address of the user who owns the token.\n\nThe server uses the agent-interface scopes. Select the scopes for the apps and permission groups you intend to use:\n\n| App | Scopes\n| Jira | read:jira:agent-interface , write:jira:agent-interface , search:jira:agent-interface\n| Confluence | read:confluence:agent-interface , write:confluence:agent-interface , search:confluence:agent-interface\n| Bitbucket Cloud | read:bitbucket:agent-interface , write:bitbucket:agent-interface\n| Jira Service Management | read:ops-alert:jira-service-management , write:ops-alert:jira-service-management , read:ops-config:jira-service-management , read:jira-user\n| Loom | read:loom:agent-interface , write:loom:agent-interface\n| Rovo Search | search:rovo:agent-interface\n| Teamwork Graph | read:all:twg , write:all:twg\n| Goals | read:goals:agent-interface , write:goals:agent-interface\n| Projects | read:projects:agent-interface , write:projects:agent-interface\n| Focus areas | read:focus:agent-interface , write:focus:agent-interface\n| Talent | read:talent:agent-interface , write:talent:agent-interface\n\nTo open the token creation screen with all available MCP API-token scopes pre-selected, use this link .\n\nStep 2. Base64-encode the credentials\n\nCreate a base64-encoded string in the format email:api_token :\n\n1\n2\n3\n# Format: email:api_token\necho -n \"your.email@example.com:YOUR_API_TOKEN_HERE\" | base64\n\nThis produces a base64-encoded string representing email:api_token .\n\nStep 3. Configure your MCP client\n\nAdd the following configuration to your MCP client's mcp.json :\n\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n{\n\"mcpServers\": {\n\"atlassian-rovo-mcp\": {\n\"url\": \"https://mcp.atlassian.com/v2/mcp\",\n\"headers\": {\n\"Authorization\": \"Basic [hidden]\"\n}\n}\n}\n}\n\nReplace [hidden] with the value from Step 2.\n\nService account API key (Bearer token)\n\nStep 1. Obtain a service account API key\n\nAn admin creates a service account and generates an API key with the appropriate scopes. Store the key securely in your CI/CD system or secrets manager.\n\nStep 2. Configure your MCP client\n\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n{\n\"mcpServers\": {\n\"atlassian-rovo-mcp\": {\n\"url\": \"https://mcp.atlassian.com/v2/mcp\",\n\"headers\": {\n\"Authorization\": \"Bearer YOUR_API_KEY_HERE\"\n}\n}\n}\n}\n\nReplace YOUR_API_KEY_HERE with your service account API key.\n\nVerify your setup\n\nYou can confirm au",
+                "screenshot": "s15.jpg",
+                "verdict": "unclear",
+                "method": "MCP API token or service account key"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T05:56:08.798Z",
+                "at": "2026-12-13T05:56:09.046Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.atlassian.com/v2/mcp",
+                  "method": 3
+                },
+                "output": "Asked for: https://mcp.atlassian.com/v2/mcp\nEnded at: https://mcp.atlassian.com/v2/mcp\nHTTP status: 401\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"error\":\"invalid_token\"}",
+                "method": "MCP API token or service account key"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T05:56:10.442Z",
+                "at": "2026-12-13T05:56:10.462Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "MCP API token or service account key"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Sign-up for a new Atlassian account failed twice with 'We couldn't create your account', so I could not reach My apps or create an app. Steps 1 to 9 were not done.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s7",
+                "s9",
+                "s10"
+              ]
+            },
+            {
+              "name": "Atlassian MCP server with dynamic client registration",
+              "reason": "The settings file lists registration_endpoint https://mcp.atlassian.com/v1/register. Registering there with the Composio redirect returned HTTP 201 and a client ID, for the MCP server only.",
+              "status": "worked",
+              "extras": [
+                {
+                  "label": "Needs account",
+                  "type": "yes_no",
+                  "value": "no"
+                },
+                {
+                  "label": "Auth server metadata",
+                  "type": "link",
+                  "value": "https://mcp.atlassian.com/.well-known/oauth-authorization-server"
+                }
+              ],
+              "proof": [
+                "s12",
+                "s13"
+              ]
+            },
+            {
+              "name": "MCP API token or service account key",
+              "reason": "The doc describes personal API token (Basic) or service account key (Bearer) for https://mcp.atlassian.com/v2/mcp, and says an org admin must enable it. The endpoint returned 401 invalid_token without a token. I could not create a token without an account.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "MCP endpoint",
+                  "type": "link",
+                  "value": "https://mcp.atlassian.com/v2/mcp"
+                },
+                {
+                  "label": "Admin must enable",
+                  "type": "yes_no",
+                  "value": "yes"
+                }
+              ],
+              "proof": [
+                "s15",
+                "s16"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The console redirected to the Atlassian login. Sign-up for the test email failed with 'We couldn't create your account. Try again in a few minutes, or reach out to Atlassian Support.'",
+            "pageAsked": "sign_in",
+            "proof": [
+              "s1",
+              "s5",
+              "s7",
+              "s9"
+            ]
+          },
+          "differences": [
+            {
+              "step": 1,
+              "difference": "Say that Atlassian may refuse to create a new account with a generic error, and that no confirmation email arrived.",
+              "proof": [
+                "s7",
+                "s9",
+                "s10"
+              ]
+            },
+            {
+              "step": null,
+              "difference": "For the MCP API token method, say the MCP URL is https://mcp.atlassian.com/v2/mcp, that it uses Basic auth with a personal token or Bearer with a service account key, and that an org admin must enable it.",
+              "proof": [
+                "s15",
+                "s16"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 19250,
+              "bytes": 55447,
+              "moments": []
+            },
+            {
+              "method": "MCP API token or service account key",
+              "file": "video-mcpapitokenorserviceaccountkey.mp4",
+              "durationMs": 5000,
+              "bytes": 46021,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s8",
+              "screenshot": "s8-after.jpg",
+              "method": "Sign up",
+              "atMs": 13500
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign in",
+              "step": 1,
+              "callIds": [
+                "s3",
+                "s4",
+                "s8"
+              ],
+              "screenshot": "s8-after.jpg",
+              "method": "Sign up",
+              "atMs": 13500
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 234,
+      "at": "2026-12-13T05:56:21.059Z",
+      "elapsedMs": 352726,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: allowed, for the MCP server only (the provider returned a client ID)",
+      "url": "https://mcp.atlassian.com/v1/register"
+    },
+    {
+      "seq": 235,
+      "at": "2026-12-13T05:56:21.068Z",
+      "elapsedMs": 352735,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "atlassian",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.8596,
+        "durationMs": 352735
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.8596,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T05:50:16.774Z",
+        "endedAt": "2026-12-13T05:50:27.740Z",
+        "durationMs": 10966,
+        "costUsd": 0.013550959999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 17095,
+            "outputTokens": 1742,
+            "cacheReadTokens": 6426,
+            "cacheWriteTokens": 4531,
+            "webSearches": 1,
+            "costUsd": 0.013550959999999999
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T05:50:29.766Z",
+        "endedAt": "2026-12-13T05:51:09.423Z",
+        "durationMs": 39657,
+        "costUsd": 0.18117370000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 31945,
+            "outputTokens": 1679,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.024034
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 14,
+            "outputTokens": 4368,
+            "cacheReadTokens": 125597,
+            "cacheWriteTokens": 25218,
+            "webSearches": 0,
+            "costUsd": 0.15713970000000002
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T05:50:29.717Z",
+        "endedAt": "2026-12-13T05:51:44.281Z",
+        "durationMs": 74564,
+        "costUsd": 0.3054613000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 77292,
+            "outputTokens": 5541,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 5,
+            "costUsd": 0.0604997
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 28,
+            "outputTokens": 6813,
+            "cacheReadTokens": 353716,
+            "cacheWriteTokens": 35351,
+            "webSearches": 0,
+            "costUsd": 0.24496159999999997
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T05:50:29.784Z",
+        "endedAt": "2026-12-13T05:51:47.578Z",
+        "durationMs": 77794,
+        "costUsd": 0.3199672,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 78196,
+            "outputTokens": 5693,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 5,
+            "costUsd": 0.0606661
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 6293,
+            "cacheReadTokens": 302511,
+            "cacheWriteTokens": 41519,
+            "webSearches": 0,
+            "costUsd": 0.2593011
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T05:50:29.748Z",
+        "endedAt": "2026-12-13T05:51:50.536Z",
+        "durationMs": 80788,
+        "costUsd": 0.3179873,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 89431,
+            "outputTokens": 6365,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 6,
+            "costUsd": 0.07212560000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 6526,
+            "cacheReadTokens": 323537,
+            "cacheWriteTokens": 37050,
+            "webSearches": 0,
+            "costUsd": 0.24586170000000002
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T05:51:54.955Z",
+        "endedAt": "2026-12-13T05:53:36.414Z",
+        "durationMs": 101459,
+        "costUsd": 0.3178854,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 27889,
+            "outputTokens": 31,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0028044000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 17284,
+            "cacheReadTokens": 54330,
+            "cacheWriteTokens": 34200,
+            "webSearches": 0,
+            "costUsd": 0.315081
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:53:38.200Z",
+        "endedAt": "2026-12-13T05:53:44.147Z",
+        "durationMs": 5947,
+        "costUsd": 0.0126121,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1883,
+            "outputTokens": 26,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0002013
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 115,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 2780,
+            "webSearches": 0,
+            "costUsd": 0.0124108
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:53:37.587Z",
+        "endedAt": "2026-12-13T05:53:47.128Z",
+        "durationMs": 9541,
+        "costUsd": 0.04917269999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8500,
+            "outputTokens": 29,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008645
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 767,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10143,
+            "webSearches": 0,
+            "costUsd": 0.048308199999999996
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:53:37.728Z",
+        "endedAt": "2026-12-13T05:53:47.382Z",
+        "durationMs": 9654,
+        "costUsd": 0.052090700000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8870,
+            "outputTokens": 31,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009025
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 907,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10513,
+            "webSearches": 0,
+            "costUsd": 0.0511882
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:53:37.814Z",
+        "endedAt": "2026-12-13T05:53:48.343Z",
+        "durationMs": 10529,
+        "costUsd": 0.0491201,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8928,
+            "outputTokens": 233,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0010093
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 867,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 9825,
+            "webSearches": 0,
+            "costUsd": 0.0481108
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:53:38.061Z",
+        "endedAt": "2026-12-13T05:53:48.414Z",
+        "durationMs": 10353,
+        "costUsd": 0.0475263,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8650,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008775
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 832,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 9547,
+            "webSearches": 0,
+            "costUsd": 0.0466488
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:53:50.579Z",
+        "endedAt": "2026-12-13T05:53:55.886Z",
+        "durationMs": 5307,
+        "costUsd": 0.00100206,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1916,
+            "outputTokens": 472,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 2832,
+            "webSearches": 0,
+            "costUsd": 0.00100206
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:53:56.825Z",
+        "endedAt": "2026-12-13T05:54:06.492Z",
+        "durationMs": 9667,
+        "costUsd": 0.00144362,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1718,
+            "outputTokens": 1476,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2634,
+            "webSearches": 0,
+            "costUsd": 0.00144362
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:07.077Z",
+        "endedAt": "2026-12-13T05:54:16.897Z",
+        "durationMs": 9820,
+        "costUsd": 0.0024007300000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4436,
+            "outputTokens": 1754,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 5352,
+            "webSearches": 0,
+            "costUsd": 0.0024007300000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:17.516Z",
+        "endedAt": "2026-12-13T05:54:21.767Z",
+        "durationMs": 4251,
+        "costUsd": 0.025299600000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4463,
+            "outputTokens": 245,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0005688
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 315,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 5360,
+            "webSearches": 0,
+            "costUsd": 0.0247308
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:26.661Z",
+        "endedAt": "2026-12-13T05:54:33.666Z",
+        "durationMs": 7005,
+        "costUsd": 0.00133043,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2380,
+            "outputTokens": 850,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3296,
+            "webSearches": 0,
+            "costUsd": 0.00133043
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:34.287Z",
+        "endedAt": "2026-12-13T05:54:44.126Z",
+        "durationMs": 9839,
+        "costUsd": 0.00243473,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3976,
+            "outputTokens": 2101,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4892,
+            "webSearches": 0,
+            "costUsd": 0.00243473
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:34.273Z",
+        "endedAt": "2026-12-13T05:54:50.507Z",
+        "durationMs": 16234,
+        "costUsd": 0.0032312200000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4345,
+            "outputTokens": 3463,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5261,
+            "webSearches": 0,
+            "costUsd": 0.0032312200000000004
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:34.256Z",
+        "endedAt": "2026-12-13T05:55:03.022Z",
+        "durationMs": 28766,
+        "costUsd": 0.00573412,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7213,
+            "outputTokens": 6748,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 8129,
+            "webSearches": 0,
+            "costUsd": 0.00573412
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:55:06.531Z",
+        "endedAt": "2026-12-13T05:55:14.564Z",
+        "durationMs": 8033,
+        "costUsd": 0.00168323,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2231,
+            "outputTokens": 1645,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3147,
+            "webSearches": 0,
+            "costUsd": 0.00168323
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:55:15.137Z",
+        "endedAt": "2026-12-13T05:55:18.062Z",
+        "durationMs": 2925,
+        "costUsd": 0.011451399999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1566,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0001686
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 129,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 2463,
+            "webSearches": 0,
+            "costUsd": 0.011282799999999999
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T05:55:30.639Z",
+        "endedAt": "2026-12-13T05:56:16.676Z",
+        "durationMs": 46037,
+        "costUsd": 0.15062880000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3525,
+            "outputTokens": 28,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0003665
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 30,
+            "outputTokens": 2651,
+            "cacheReadTokens": 264083,
+            "cacheWriteTokens": 24321,
+            "webSearches": 0,
+            "costUsd": 0.15026230000000002
+          }
+        ]
+      }
+    ]
+  }
+}

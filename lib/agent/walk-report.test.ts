@@ -1,9 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { linesFromReport, walkthroughData, WALKTHROUGH_SYSTEM } from "./walkthrough";
+import { linesFromReport, methodResultsOf, walkthroughData, WALKTHROUGH_SYSTEM } from "./walkthrough";
 import { reportOfPrimary } from "./browser-agent";
-import { isPrimaryName, type WalkReport } from "./walk-report";
-import { MAIN_WAY, wayOf } from "./signup-rules";
+import type { WalkReport } from "./walk-report";
+import { noSuchMethodText, numberOfWay, wayOf } from "./signup-rules";
+import { PLAYERS, isPrimary, primaryName, upgradeMethodNames } from "../guide/walkthrough";
 import type { Guide } from "../guide/schema";
 
 const report = (over: Partial<WalkReport> = {}): WalkReport => ({
@@ -13,7 +14,7 @@ const report = (over: Partial<WalkReport> = {}): WalkReport => ({
     { method: 1, step: 2, difference: "The console is at a new address.", proof: ["s4"] },
     { method: 1, step: null, difference: "The guide misses the free plan limit.", proof: ["s9"] },
   ],
-  methods: [{ name: "primary", reason: "Signed up and made the app.", status: "worked", extras: [], proof: ["s12"] }],
+  methods: [{ method: 1, reason: "Signed up and made the app.", status: "worked", extras: [], proof: ["s12"] }],
   ...over,
 });
 const guide = { steps: [{ title: "Sign up" }, { title: "Open the console" }, { title: "Make the app" }] } as unknown as Pick<Guide, "steps">;
@@ -32,16 +33,33 @@ test("a primary method finished without signing in has no account step line", ()
 
 test("code fills the sign-up report from the primary method's result and its own key moments", () => {
   assert.equal(reportOfPrimary(report(), [{ key: "Account created" }])!.outcome, "account_created");
-  assert.equal(reportOfPrimary(report({ methods: [{ name: "primary", reason: "", status: "blocked", extras: [], proof: [] }] }), [])!.outcome, "blocked_by_site");
+  assert.equal(reportOfPrimary(report({ methods: [{ method: 1, reason: "", status: "blocked", extras: [], proof: [] }] }), [])!.outcome, "blocked_by_site");
   assert.equal(reportOfPrimary(report(), [])!.outcome, "other");
   assert.deepEqual(reportOfPrimary(report(), [])!.proof, ["s12"]);
 });
 
-test("primary and main both name the primary method", () => {
-  for (const n of ["primary", "Primary method", "main"]) assert.ok(isPrimaryName(n));
-  assert.ok(!isPrimaryName("Primary key"));
-  assert.equal(wayOf("primary", []), MAIN_WAY);
-  assert.equal(wayOf("main", []), MAIN_WAY);
+test("the primary method's older saved names are read as today's one name", () => {
+  for (const n of ["primary", "Primary method", "main", "Sign up"]) assert.ok(isPrimary(n), n);
+  assert.ok(!isPrimary("Primary key"));
+  assert.equal(primaryName("Sign up"), PLAYERS.primary);
+  assert.equal(primaryName("API key"), "API key");
+  assert.equal(wayOf("primary", []), PLAYERS.primary);
+  assert.equal(wayOf("main", []), PLAYERS.primary);
+  const w = { methodResults: [{ name: "main" }, { name: "API key" }], videos: [{ method: "Sign up" }], signUp: { wayStops: { "Sign up": 1, "API key": 2 }, timeUp: ["Sign up"] } };
+  upgradeMethodNames(w);
+  assert.deepEqual(w, { methodResults: [{ name: "primary" }, { name: "API key" }], videos: [{ method: "primary" }], signUp: { wayStops: { primary: 1, "API key": 2 }, timeUp: ["primary"] } });
+});
+
+test("the report names methods by number, and code saves each under its name", () => {
+  const r = { methods: [1, 2, 5].map((method) => ({ method, reason: "", status: "blocked" as const, extras: [], proof: ["s1", "s99"] })) };
+  assert.deepEqual(methodResultsOf(r, ["API key", "MCP server"], new Set(["s1"]))!.map((m) => [m.name, m.proof]), [["primary", ["s1"]], ["API key", ["s1"]]]);
+});
+
+test("the agent is told no new methods exist", () => {
+  assert.doesNotMatch(WALKTHROUGH_SYSTEM, /find yourself|you found|methods you find/i);
+  assert.equal(noSuchMethodText(4, ["API key", "MCP server"]), "Refused: there is no method 4. The methods are numbered 1 to 3.");
+  assert.equal(numberOfWay(PLAYERS.primary, ["API key"]), 1);
+  assert.equal(numberOfWay("API key", ["API key"]), 2);
 });
 
 test("the instructions name no provider, and the data writes none for empty lists", () => {
@@ -51,13 +69,14 @@ test("the instructions name no provider, and the data writes none for empty list
   for (const line of ["Method 1, the primary method: none", "Alternate methods: none", "Prerequisites: none", "Addresses the research already fetched: none"]) assert.ok(data.includes(line), line);
 });
 
-test("a method number names the primary method, a listed alternate in order, or a method the agent found", async () => {
+test("a method number names the primary method or a listed alternate in order, and nothing else", async () => {
   const { wayOfNumber } = await import("./signup-rules");
   const listed = ["API key", "MCP server"];
-  assert.equal(wayOfNumber(1, listed), MAIN_WAY);
+  assert.equal(wayOfNumber(1, listed), PLAYERS.primary);
   assert.equal(wayOfNumber(2, listed), "API key");
   assert.equal(wayOfNumber(3, listed), "MCP server");
-  assert.equal(wayOfNumber(4, listed), "Method 4");
+  assert.equal(wayOfNumber(4, listed), null);
+  assert.equal(wayOfNumber(0, listed), null);
 });
 
 test("a report that lists only some steps is not asked for the others, and its step numbers are not called wrong", async () => {

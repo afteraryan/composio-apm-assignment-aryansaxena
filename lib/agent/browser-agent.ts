@@ -15,7 +15,7 @@
  * Code marks the screenshots that are evidence of a key moment (lib/agent/key-moments.ts).
  *
  * Walkthrough mode (opts.walk; Aryan, 12 December 2026): this agent is the one walkthrough agent. It checks the guide's
- * steps without an account, does the main method, then tries every alternate method, naming the method on every
+ * steps without an account, does the rest of the primary method, then tries every alternate method, naming the method on every
  * action. It also gets open_address and read_doc (fetches outside the browser) and register_app, which asks code to
  * register an app at an address the agent found (code checks the facts first; lib/agent/registration.ts). Code gives
  * each method a share of the time (lib/agent/signup-rules.ts).
@@ -29,7 +29,8 @@ import { z } from "zod";
 import { browserEnv, executablePath, extraBrowserArgs, IP_ADDRESS, READ_SIGNS, type PageSigns } from "./browser";
 import { withoutRequest, type RegistrationCheck } from "../guide/registration";
 import { addressKey, addressesIn, bare, isMcpOnly, readSettings, registerFor, registrationRefusal, savedRegistration, withoutOffer, type Looked, type Offer } from "./registration";
-import { WalkReportSchema, isPrimaryName, type WalkReport } from "./walk-report";
+import { WalkReportSchema, type WalkReport } from "./walk-report";
+import { PLAYERS } from "../guide/walkthrough";
 import { fetchPageText, safeGet } from "./web";
 import { judgeLook } from "./console-look";
 import { gmailInbox, readGmail } from "./gmail-inbox";
@@ -40,7 +41,7 @@ import { dropPlainPasswords, storePassword, storedPassword } from "./account-sto
 import { keyMoment, stageLabelOk, stepLabelOk, type GuideStepHint } from "./key-moments";
 import { BLUR_SCRIPT, hidePrivate, hidePrivateDeep, labelPairsInText, sawClientId, type LabelPair } from "./private-blur";
 import { JOB, PAGE_MESSAGES, PAGE_PRINT, READ_FIELDS, SignupReportSchema, hideInboxSecrets, type AppGoal, type SignupCall, type SignupRun } from "./signup";
-import { FETCH_TOOLS, WALK_TOOLS, MAIN_WAY, sameWay, PAID_BUTTON, TEST_APP, wayOfNumber, closedText, noWayStops, notTriedReason, readEmail, recordStop, routeOf, sameSite, stopReason, stopRefusal,  wayOf, waysNotTried, type Field } from "./signup-rules";
+import { FETCH_TOOLS, WALK_TOOLS, sameWay, PAID_BUTTON, TEST_APP, wayOfNumber, numberOfWay, noSuchMethodText, wayShown, closedText, noWayStops, notTriedReason, readEmail, recordStop, routeOf, sameSite, stopReason, stopRefusal,  wayOf, waysNotTried, type Field } from "./signup-rules";
 import { createInbox, readInbox, type Email } from "./throwaway-inbox";
 import { assertPublicUrl, errText } from "./web";
 
@@ -124,7 +125,7 @@ check_inbox reads the inbox of your email address; open_email_link opens a link 
 ${steps.length ? `Each action (${ACTIONS}) takes stage: the part of the setup it works on, in 1 to 4 words of your own, the same words each time for the same part. It also takes step: the number of the guide step whose instructions it carries out, or nothing when no guide step describes it.\n` : ""}${routes.length ? "Each action also takes route: the name of the other way it tries (from the list above, or a short name of 1 to 4 words for a way you found), or nothing when it follows the usual sign-up and app registration.\n" : ""}Private values on pages (email addresses, user names, codes, passwords, client IDs, secrets, tokens and keys) are blurred in screenshots and shown as [hidden] in page text, on purpose. Your own email address and codes come from these instructions and check_inbox. Code notices by itself when the page shows a client ID, so you do not need to read it.
 
 # Rules (code enforces them; you cannot get around them)
-- A bot check or CAPTCHA, a phone number field, a card or billing field, or a file upload closes the way you are on; code also closes it when it sees one. Then go on with another way, or write your report when none is left. Never try to solve a CAPTCHA.
+- A bot check or CAPTCHA, a page that blocks automated browsers or visitors from your country, a phone number field, a card or billing field, or a file upload closes the way you are on; code also closes it when it sees one. Then go on with another way, or write your report when none is left. Never try to solve a CAPTCHA.
 - Choose free plans only. Never buy, upgrade or subscribe; skip optional questions and offers where you can.
 - Cookie and consent banners: leave them alone unless one is in the way of an action. Then choose the option that allows the fewest cookies, or close the banner.
 - Tick or click the site's terms when sign-up needs it.
@@ -287,7 +288,7 @@ export async function runBrowserAgent(
     // The page reader skips text in headers, and a pop-up's title often sits in one (Discord's "Wait! Are you human?"):
     // the stop rules read the pop-ups' own text as well.
     const text = [signs?.text ?? "", ...(signs?.dialogs ?? []).map((d) => d.text)].join(" ");
-    return { stop: stopReason(fields, signs?.frames ?? [], text, verdict === "bot_check"), verdict };
+    return { stop: stopReason(fields, signs?.frames ?? [], text, verdict === "bot_check", verdict === "blocked"), verdict };
   };
   /** A screenshot to keep (private values are already blurred by the page). With a point, the pointer glides there first, so it shows where the agent acts. */
   const keepShot = async (point?: { x: number; y: number }) => {
@@ -348,7 +349,7 @@ export async function runBrowserAgent(
   /** Walkthrough mode: the method number the action being run names (every tool takes one; see withMethod). */
   let namedMethod: number | null = null;
   /** The way of the last action that named one (or the first way): actions with no route or method field are on it. */
-  let currentWay: string = MAIN_WAY;
+  let currentWay: string = PLAYERS.primary;
   // Walkthrough mode: the methods that have had an action. No method has a time limit of its own (Aryan, 13 December
   // 2026): only the whole walkthrough has one (maxMinutes and the spending limit).
   const started = new Set<string>();
@@ -373,16 +374,21 @@ export async function runBrowserAgent(
       let point: { x: number; y: number } | undefined;
       let key: string | null = null;
       const urlBefore = page.url();
-      // The way this action is on: the one its method or route names, else the way of the last action that named one.
-      const way = walk ? (namedMethod !== null ? wayOfNumber(namedMethod, listed) : currentWay) : "route" in input ? wayOf(input.route, listed) : currentWay;
+      // The way this action is on: the one its method number or route names, else the way of the last action that named
+      // one. Walkthrough mode: a number that names no method is refused; the agent tries only the methods it is given.
+      const numbered = walk && namedMethod !== null ? wayOfNumber(namedMethod, listed) : null;
+      const noSuchMethod = walk && namedMethod !== null && numbered === null ? noSuchMethodText(namedMethod, listed) : null;
+      const way = walk ? (numbered ?? currentWay) : "route" in input ? wayOf(input.route, listed) : currentWay;
       if (walk && namedMethod !== null) input = { ...input, method: namedMethod };
       currentWay = way;
+      // How code names this way to the agent: by its number in the walkthrough.
+      const wayText = wayShown(way, walk ? numberOfWay(way, listed) : null);
       const isFetch = FETCH_TOOLS.includes(name);
       // Walkthrough mode: say when a method gets its first action.
       let timeNote = "";
-      if (walk && !started.has(way)) {
+      if (walk && !noSuchMethod && !started.has(way)) {
         started.add(way);
-        timeNote = `Method "${way}" starts now.`;
+        timeNote = `Method ${numberOfWay(way, listed) ?? ""} starts now.`.replace("  ", " ");
       }
       let verdict: string | undefined;
       let stoppedNow = false;
@@ -393,7 +399,7 @@ export async function runBrowserAgent(
       let failed = false;
       try {
         const target = name === "navigate" || name === "open_address" || name === "read_doc" ? String(input.url ?? "") : name === "open_email_link" ? String(input.link ?? "") : undefined;
-        const refusal = stopRefusal({ tool: name, way, pageUrl: page.url(), target }, ways, otherWays);
+        const refusal = noSuchMethod ?? stopRefusal({ tool: name, way, ...(walk ? { shown: wayText } : {}), pageUrl: page.url(), target }, ways, otherWays);
         if (refusal) {
           text = refusal;
           failed = true;
@@ -418,10 +424,10 @@ export async function runBrowserAgent(
               newTab = null;
             }
             if (stop) {
-              // The stop closes this way only; the main way's stop is also the run's stoppedByRule.
+              // The stop closes this way only; the primary method's stop is also the run's stoppedByRule.
               stoppedNow = recordStop(ways, way, page.url(), stop);
-              if (stoppedNow && way === MAIN_WAY) run.stoppedByRule = stop;
-              text += `\n${closedText(way, stop, otherWays)}`;
+              if (stoppedNow && way === PLAYERS.primary) run.stoppedByRule = stop;
+              text += `\n${closedText(wayText, stop, otherWays)}`;
             }
             const settled = await keepShot();
             if (r.before) {
@@ -434,8 +440,8 @@ export async function runBrowserAgent(
             const { stop } = await checkStop();
             if (stop) {
               stoppedNow = recordStop(ways, way, page.url(), stop);
-              if (stoppedNow && way === MAIN_WAY) run.stoppedByRule = stop;
-              if (stoppedNow) text += `\n${closedText(way, stop, otherWays)}`;
+              if (stoppedNow && way === PLAYERS.primary) run.stoppedByRule = stop;
+              if (stoppedNow) text += `\n${closedText(wayText, stop, otherWays)}`;
             }
             const print = await printNow();
             if (stoppedNow || !lastShot || lastShot.way !== way || lastShot.url !== page.url() || lastShot.print !== print) {
@@ -496,7 +502,7 @@ export async function runBrowserAgent(
       if (timeNote) text = `${timeNote}\n${text}`;
       const shown = name === "check_inbox" ? hide(text).replace(/https?:\/\/\S+/g, "[link from the email]") : hide(text);
       const shownInput = Object.fromEntries(Object.entries(input).map(([k, v]) => [k, typeof v === "string" ? hide(v) : v]));
-      const call: SignupCall = { id, startedAt, at: new Date().toISOString(), tool: name, input: shownInput, output: shown.slice(0, 4000), ...(screenshot ? { screenshot } : {}), ...(after ? { after } : {}), ...(point ? { point } : {}), ...(verdict ? { verdict } : {}), ...(key ? { key } : {}), ...(acceptedStep !== undefined ? { step: acceptedStep } : {}), ...(acceptedStage ? { stage: acceptedStage } : {}), ...(way !== MAIN_WAY && (walk || !LOOKS.includes(name)) ? { method: way } : {}) };
+      const call: SignupCall = { id, startedAt, at: new Date().toISOString(), tool: name, input: shownInput, output: shown.slice(0, 4000), ...(screenshot ? { screenshot } : {}), ...(after ? { after } : {}), ...(point ? { point } : {}), ...(verdict ? { verdict } : {}), ...(key ? { key } : {}), ...(acceptedStep !== undefined ? { step: acceptedStep } : {}), ...(acceptedStage ? { stage: acceptedStage } : {}), ...(way !== PLAYERS.primary && (walk || !LOOKS.includes(name)) ? { method: way } : {}) };
       calls.push(call);
       try {
         await opts.onCall?.(call);
@@ -544,7 +550,7 @@ export async function runBrowserAgent(
   const WayField = (walk ? {} : { route: RouteName }) as unknown as { route: typeof RouteName };
   /**
    * Walkthrough mode (Aryan, 13 December 2026): every tool takes method, the number of the method the action is for.
-   * Code records it and restricts nothing by it. The handler notes the number, then runs the tool; run1 reads it
+   * Code records it, and refuses a number that names no method (14 December 2026). The handler notes the number, then runs the tool; run1 reads it
    * before its first wait, so actions run in parallel cannot mix their numbers.
    */
   const MethodNumber = z.number().int().describe(`The number of the method this action is for, ${as}`);
@@ -849,7 +855,7 @@ export async function runBrowserAgent(
   // Every listed way gets a result. A way the agent gave its own result for has only that: code writes no reason of
   // its own beside the agent's. Code's reason is for the ways the agent left out, as when the run was cut off.
   const subtype = (res as SDKResultMessage | null)?.subtype ?? null;
-  const reported = run.walkReport?.methods.map((m) => m.name) ?? [];
+  const reported = (run.walkReport?.methods ?? []).map((m) => wayOfNumber(m.method, listed)).filter((n): n is string => n !== null);
   run.notTried = waysNotTried(listed.filter((l) => !reported.some((r) => sameWay(r, l))), calls, notTriedReason({ appCreated: !!run.appCreatedAt, timedOut: abort.signal.aborted, subtype }));
   if (run.report && opts.goal) {
     const byCode = run.appCreatedAt ? "app_created" : run.report.outcome === "app_created" ? "account_created" : run.report.outcome;
@@ -879,7 +885,7 @@ export async function runBrowserAgent(
  * method's result and code's own key moments; code's finding of a client ID replaces it afterwards, as before.
  */
 export function reportOfPrimary(w: WalkReport, calls: Pick<SignupCall, "key">[]): SignupRun["report"] {
-  const primary = w.methods.find((m) => isPrimaryName(m.name));
+  const primary = w.methods.find((m) => m.method === 1);
   const account = calls.some((c) => c.key === "Account created" || c.key === "App registered");
   const outcome = account ? "account_created" : primary?.status === "blocked" ? "blocked_by_site" : primary?.status === "worked" ? "other" : "stuck";
   return { summary: w.summary, stoppedAt: null, label: "", outcome, proof: primary?.proof ?? [] };

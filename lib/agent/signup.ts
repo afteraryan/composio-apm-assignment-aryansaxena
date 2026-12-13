@@ -51,9 +51,9 @@ export type SignupRun = {
   model: string;
   costUsd: number | null;
   failure: string | null;
-  /** Set by code: the rule that stopped the agent on its main way ("Sign up"), if any. */
+  /** Set by code: the rule that stopped the agent on the primary method ("primary"), if any. */
   stoppedByRule: Stop | null;
-  /** Set by code (browser agent): the first stop on each way code closed, by the way's name; "Sign up" is the main way. */
+  /** Set by code (browser agent): the first stop on each way code closed, by the way's name; "primary" is the primary method. */
   wayStops?: Record<string, Stop>;
   /** Set by code (browser agent): the listed ways the agent never acted on, each with why. */
   notTried?: NotTried[];
@@ -336,8 +336,8 @@ export async function runSignup(
     }
     const signs = (await page.evaluate(READ_SIGNS).catch(() => null)) as PageSigns | null;
     fields = ((await page.evaluate(READ_FIELDS).catch(() => [])) as PageField[]) ?? [];
-    const bot = signs ? judgeLook(page.url(), { finalUrl: page.url(), status: 200, signs }).result === "bot_check" : false;
-    const stop = stopReason(fields, signs?.frames ?? [], signs?.text ?? "", bot);
+    const verdict = signs ? judgeLook(page.url(), { finalUrl: page.url(), status: 200, signs }).result : null;
+    const stop = stopReason(fields, signs?.frames ?? [], signs?.text ?? "", verdict === "bot_check", verdict === "blocked");
     if (stop && !run.stoppedByRule) run.stoppedByRule = stop;
     const shot = await page.screenshot({ type: "jpeg", quality: 85, timeout: 10_000, mask: [page.getByText(IP_ADDRESS)] }).catch(() => null);
     // The agent sees the page too: a smaller screenshot with each field's number drawn on it.

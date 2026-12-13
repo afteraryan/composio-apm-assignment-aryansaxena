@@ -3,6 +3,7 @@
  *  - data/guides/<slug>.json  one guide per provider (library guides are committed)
  *  - data/runs/<runId>.json   event log of one run, so progress can be replayed later (not committed)
  */
+import { primaryName, upgradeMethodNames } from "./walkthrough";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { outcomeOf } from "./outcome";
@@ -59,6 +60,12 @@ export function upgradeGuide(raw: unknown): unknown {
   if (g && typeof g === "object" && Array.isArray(g.steps)) rolesForOlderSteps(g.steps);
   if (g && typeof g === "object" && g.time) {
     for (const t of [g.time.ownAccount, g.time.outsideUsers]) if (t && !t.waitParts) t.waitParts = [];
+  }
+  // The primary method's older names ("Sign up", "main"), in today's words (lib/guide/walkthrough.ts).
+  if (g && typeof g === "object") {
+    const x = g as { walkthrough?: unknown; registration?: { method?: unknown } | null };
+    upgradeMethodNames(x.walkthrough);
+    if (x.registration && typeof x.registration.method === "string") x.registration.method = primaryName(x.registration.method);
   }
   if (!g || typeof g !== "object" || !g.facts || g.facts.optionalListingReview) return raw;
   g.facts.optionalListingReview = {

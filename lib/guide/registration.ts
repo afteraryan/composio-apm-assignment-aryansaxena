@@ -25,6 +25,7 @@ export const REGISTRATION_REASONS = {
   other_domain: "the registration address is not a secure address on the provider's own domain",
   no_provider_site: "the guide has no website of the provider's own",
   no_oauth: "the provider has no OAuth",
+  oauth_unknown: "no page from the provider says whether it offers OAuth",
   provider_not_found: "no such provider was found",
   research_unfinished: "the research did not finish",
   check_broke: "the check itself broke",
@@ -64,8 +65,8 @@ export const RegistrationCheckSchema = z.object({
   /** Composio's own toolkit that registers itself with this provider, so the developer needs no client ID or secret. */
   composioToolkit: z.object({ name: z.string(), url: z.string() }).optional(),
   /**
-   * The method the walkthrough agent named when it asked code to send the request: "Sign up" for the guide's own route,
-   * else an alternate method's name or a method it found itself. Missing for results from before 12 December 2026,
+   * The method the walkthrough agent named (by number) when it asked code to send the request: "primary" for the guide's
+   * own route ("Sign up" in older results, read as "primary" on load), else the alternate method's name. Missing for results from before 12 December 2026,
    * and for a result saved earlier for this provider and reused.
    */
   method: z.string().nullable().optional(),

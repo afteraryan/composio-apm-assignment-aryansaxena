@@ -1,0 +1,4549 @@
+{
+  "runId": "xero-mxlfdh7p",
+  "slug": "xero",
+  "input": "Xero",
+  "providerName": "Xero",
+  "status": "done",
+  "startedAt": "2026-12-13T05:50:39.977Z",
+  "finishedAt": "2026-12-13T05:58:26.897Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T05:50:39.983Z",
+      "elapsedMs": 6,
+      "kind": "status",
+      "message": "Writing a guide for Xero",
+      "data": {
+        "providerName": "Xero",
+        "slug": "xero"
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T05:50:39.983Z",
+      "elapsedMs": 6,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T05:50:40.651Z",
+      "elapsedMs": 674,
+      "kind": "logo",
+      "message": "Logo found early at https://www.xero.com/content/dam/xero/pilot-images/admin/icons/favicon/apple-touch-icon.png",
+      "data": {
+        "url": "/api/logos/xero?v=mxlfdhqj",
+        "sourceUrl": "https://www.xero.com/content/dam/xero/pilot-images/admin/icons/favicon/apple-touch-icon.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T05:50:42.323Z",
+      "elapsedMs": 2346,
+      "kind": "early_answer",
+      "message": "Composio connects Xero with your own OAuth app. This guide shows how to make one. Developer console: https://developer.xero.com/app/manage.",
+      "data": {
+        "providerName": "Xero",
+        "composioManagedOAuth": "no",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/xero",
+        "composioSupport": "own_app",
+        "composioToolkit": {
+          "name": "Xero",
+          "url": "https://docs.composio.dev/toolkits/xero",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": "https://developer.xero.com/app/manage",
+        "consoleUrlChecked": true
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T05:50:42.323Z",
+      "elapsedMs": 2346,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T05:50:42.324Z",
+      "elapsedMs": 2347,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T05:50:42.324Z",
+      "elapsedMs": 2347,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T05:50:42.339Z",
+      "elapsedMs": 2362,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T05:50:42.356Z",
+      "elapsedMs": 2379,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T05:50:42.371Z",
+      "elapsedMs": 2394,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T05:50:46.375Z",
+      "elapsedMs": 6398,
+      "kind": "search",
+      "message": "Searching: Xero app store certification review how long did it take developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T05:50:46.380Z",
+      "elapsedMs": 6404,
+      "kind": "search",
+      "message": "Searching: Xero developer pricing app store tiers connections limit 2026",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T05:50:46.457Z",
+      "elapsedMs": 6480,
+      "kind": "search",
+      "message": "Searching: Xero developer create app OAuth 2.0 scopes limit 25 connections uncertified app",
+      "agent": "app"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T05:50:46.462Z",
+      "elapsedMs": 6485,
+      "kind": "search",
+      "message": "Searching: Xero developer app store certification requirements uncertified app 25 connections",
+      "agent": "review"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T05:50:46.681Z",
+      "elapsedMs": 6704,
+      "kind": "search",
+      "message": "Searching: Xero developer support contact community forum developer.xero.com",
+      "agent": "review"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T05:50:46.798Z",
+      "elapsedMs": 6821,
+      "kind": "search",
+      "message": "Searching: Xero API custom connection client credentials M2M OAuth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T05:50:51.327Z",
+      "elapsedMs": 11350,
+      "kind": "search",
+      "message": "Searching https://devcommunity.xero.com for: app store approval weeks",
+      "url": "https://devcommunity.xero.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T05:50:52.376Z",
+      "elapsedMs": 12399,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/documentation/guides/oauth2/scopes",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T05:50:53.241Z",
+      "elapsedMs": 13264,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://identity.xero.com/.well-known/openid-configuration",
+      "url": "https://identity.xero.com/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T05:50:53.292Z",
+      "elapsedMs": 13315,
+      "kind": "search",
+      "message": "Searching: devcommunity.xero.com app certification submitted waiting weeks no response app store listing",
+      "agent": "reports"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T05:50:53.626Z",
+      "elapsedMs": 13649,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/community",
+      "url": "https://developer.xero.com/community",
+      "agent": "review"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T05:50:53.731Z",
+      "elapsedMs": 13754,
+      "kind": "search",
+      "message": "Searching: Xero uncertified app 25 connection limit how long to get certified experience",
+      "agent": "reports"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T05:50:53.768Z",
+      "elapsedMs": 13791,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://identity.xero.com/.well-known/openid-configuration",
+      "url": "https://identity.xero.com/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T05:50:55.282Z",
+      "elapsedMs": 15305,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/pricing",
+      "url": "https://developer.xero.com/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T05:50:55.334Z",
+      "elapsedMs": 15357,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/pricing",
+      "url": "https://developer.xero.com/pricing",
+      "agent": "review"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T05:50:55.775Z",
+      "elapsedMs": 15798,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/build-for-many-orgs",
+      "url": "https://developer.xero.com/build-for-many-orgs",
+      "agent": "review"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T05:50:55.979Z",
+      "elapsedMs": 16002,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/single-org-app-pricing",
+      "url": "https://developer.xero.com/single-org-app-pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T05:50:56.588Z",
+      "elapsedMs": 16611,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/faq/custom-integration",
+      "url": "https://developer.xero.com/faq/custom-integration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T05:50:57.996Z",
+      "elapsedMs": 18019,
+      "kind": "search",
+      "message": "Searching: developer.xero.com app certification checkpoints how long does certification take business days",
+      "agent": "review"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T05:50:58.998Z",
+      "elapsedMs": 19021,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/faq/remote-mcp",
+      "url": "https://developer.xero.com/faq/remote-mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T05:50:59.318Z",
+      "elapsedMs": 19341,
+      "kind": "search",
+      "message": "Searching: Xero remote MCP server developer docs authentication dynamic client registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T05:51:03.124Z",
+      "elapsedMs": 23147,
+      "kind": "read",
+      "message": "Reading: https://community.retool.com/t/xero-app-partner/58713",
+      "url": "https://community.retool.com/t/xero-app-partner/58713",
+      "agent": "reports"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T05:51:03.243Z",
+      "elapsedMs": 23266,
+      "kind": "status",
+      "message": "Read https://developer.xero.com/documentation/guides/oauth2/scopes with a headless browser",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T05:51:03.299Z",
+      "elapsedMs": 23322,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/xero (looking for \"Redirect URI\")",
+      "url": "https://docs.composio.dev/toolkits/xero",
+      "agent": "app"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T05:51:03.521Z",
+      "elapsedMs": 23544,
+      "kind": "search",
+      "message": "Searching: \"Xero\" app partner application approved took weeks months \"app partner\" developer blog",
+      "agent": "reports"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T05:51:04.277Z",
+      "elapsedMs": 24300,
+      "kind": "status",
+      "message": "Read https://community.retool.com/t/xero-app-partner/58713 through the site's plain-data form",
+      "url": "https://community.retool.com/t/xero-app-partner/58713",
+      "agent": "reports"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T05:51:05.016Z",
+      "elapsedMs": 25039,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/faq/pricing-and-policy-updates",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "review"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T05:51:05.164Z",
+      "elapsedMs": 25188,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/documentation/guides/oauth2/limits (looking for \"uncertified\")",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/limits",
+      "agent": "app"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T05:51:07.282Z",
+      "elapsedMs": 27305,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/faq/pricing-and-policy-updates (looking for \"uncertified\")",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T05:51:08.389Z",
+      "elapsedMs": 28412,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/faq/xero-ecosystem-security-requirements-update (looking for \"working days\")",
+      "url": "https://developer.xero.com/faq/xero-ecosystem-security-requirements-update",
+      "agent": "review"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T05:51:08.884Z",
+      "elapsedMs": 28907,
+      "kind": "search",
+      "message": "Searching: Xero app certification checkpoints developer.xero.com documentation app-store certification",
+      "agent": "review"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T05:51:08.898Z",
+      "elapsedMs": 28921,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/faq/pricing-and-policy-updates",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T05:51:12.469Z",
+      "elapsedMs": 32492,
+      "kind": "read",
+      "message": "Reading: https://docs.codat.io/integrations/accounting/xero/xero-app-partner-program (looking for \"months\")",
+      "url": "https://docs.codat.io/integrations/accounting/xero/xero-app-partner-program",
+      "agent": "reports"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T05:51:12.514Z",
+      "elapsedMs": 32537,
+      "kind": "status",
+      "message": "Read https://developer.xero.com/documentation/guides/oauth2/limits with a headless browser",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/limits",
+      "agent": "app"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T05:51:12.567Z",
+      "elapsedMs": 32591,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/faq/pricing-and-policy-updates",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "app"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T05:51:14.552Z",
+      "elapsedMs": 34575,
+      "kind": "search",
+      "message": "Searching: Xero developer \"New app\" create app developer portal demo company own organisation connect immediately development",
+      "agent": "app"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T05:51:15.358Z",
+      "elapsedMs": 35381,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints",
+      "url": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T05:51:19.784Z",
+      "elapsedMs": 39807,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/documentation/guides/oauth2/auth-flow (looking for \"app\")",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/auth-flow",
+      "agent": "app"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T05:51:20.896Z",
+      "elapsedMs": 40919,
+      "kind": "status",
+      "message": "Found (review_time_reports): Codat says becoming a Xero App Partner can take several months.",
+      "url": "https://docs.codat.io/integrations/accounting/xero/xero-app-partner-program",
+      "agent": "reports"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T05:51:20.899Z",
+      "elapsedMs": 40922,
+      "kind": "status",
+      "message": "Found (review_time_reports): A developer asking in June 2025 said they got no reply from Xero when seeking guidance.",
+      "url": "https://community.retool.com/t/xero-app-partner/58713",
+      "agent": "reports"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T05:51:21.807Z",
+      "elapsedMs": 41830,
+      "kind": "status",
+      "message": "Read https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints with a headless browser",
+      "url": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints",
+      "agent": "review"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T05:51:21.838Z",
+      "elapsedMs": 41861,
+      "kind": "status",
+      "message": "Found (cost): Plus and above require app certification; Advanced and Enterprise require an initial and annual security assessment; Enterprise requires an App Store listing. M",
+      "url": "https://developer.xero.com/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T05:51:21.842Z",
+      "elapsedMs": 41865,
+      "kind": "status",
+      "message": "Found (cost): Free single-org plan builds Web + PKCE apps only; Maker and Builder add Client Credentials.",
+      "url": "https://developer.xero.com/single-org-app-pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T05:51:21.849Z",
+      "elapsedMs": 41872,
+      "kind": "status",
+      "message": "Found (cost): Only credit card is accepted for billing.",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T05:51:21.855Z",
+      "elapsedMs": 41878,
+      "kind": "status",
+      "message": "Found (cost): Single-org Builder plan can use the Journals endpoint but must complete a security review within 30 days; multi-org Journals needs a security assessment and Adv",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T05:51:21.859Z",
+      "elapsedMs": 41882,
+      "kind": "status",
+      "message": "Found (cost): New apps default to a free plan; Custom Connections testing on the demo company has no charge.",
+      "url": "https://developer.xero.com/faq/custom-integration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T05:51:21.888Z",
+      "elapsedMs": 41911,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/grow-with-xero",
+      "url": "https://developer.xero.com/grow-with-xero",
+      "agent": "review"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T05:51:23.602Z",
+      "elapsedMs": 43625,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T05:51:24.739Z",
+      "elapsedMs": 44762,
+      "kind": "search",
+      "message": "Searching: Xero OAuth 2 authorise connection user role advisor standard user needs permission to connect app organisation",
+      "agent": "review"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T05:51:26.509Z",
+      "elapsedMs": 46532,
+      "kind": "status",
+      "message": "Read https://developer.xero.com/documentation/guides/oauth2/auth-flow with a headless browser",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/auth-flow",
+      "agent": "app"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T05:51:27.604Z",
+      "elapsedMs": 47627,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 45248,
+        "searches": 5,
+        "pages": 2,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T05:51:27.978Z",
+      "elapsedMs": 48001,
+      "kind": "status",
+      "message": "Found (cost): Multi-org overage egress price is $2.40 AUD per GB for Core, Plus, Advanced; Maker and Builder single-org overage is $2.60 AUD per GB.",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T05:51:27.984Z",
+      "elapsedMs": 48007,
+      "kind": "status",
+      "message": "Found (alternate_methods): Custom Connections existing ones must migrate to Single Organisation Apps from September 2027.",
+      "url": "https://developer.xero.com/faq/custom-integration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T05:51:27.987Z",
+      "elapsedMs": 48010,
+      "kind": "status",
+      "message": "Found (alternate_methods): Remote MCP is on paid plans; free plans only the demo organisation.",
+      "url": "https://developer.xero.com/faq/remote-mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T05:51:28.512Z",
+      "elapsedMs": 48535,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/documentation/guides/oauth2/auth-flow/ (looking for \"Create\")",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/auth-flow/",
+      "agent": "app"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T05:51:28.512Z",
+      "elapsedMs": 48535,
+      "kind": "status",
+      "message": "Read https://developer.xero.com/documentation/guides/oauth2/auth-flow/ with a headless browser",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/auth-flow/",
+      "agent": "app"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T05:51:28.772Z",
+      "elapsedMs": 48795,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/build-for-many-orgs",
+      "url": "https://developer.xero.com/build-for-many-orgs",
+      "agent": "app"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T05:51:30.388Z",
+      "elapsedMs": 50411,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/documentation/getting-started-guide/ (looking for \"New app\")",
+      "url": "https://developer.xero.com/documentation/getting-started-guide/",
+      "agent": "app"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T05:51:30.488Z",
+      "elapsedMs": 50511,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/support",
+      "url": "https://developer.xero.com/support",
+      "agent": "review"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T05:51:31.800Z",
+      "elapsedMs": 51823,
+      "kind": "status",
+      "message": "Found (alternate_methods): Single Organisation App with Client Credentials needs a paid plan, is the route for machine-to-machine on one organisation.",
+      "url": "https://developer.xero.com/faq/custom-integration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T05:51:35.273Z",
+      "elapsedMs": 55296,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T05:51:35.273Z",
+      "elapsedMs": 55296,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T05:51:37.649Z",
+      "elapsedMs": 57672,
+      "kind": "status",
+      "message": "Read https://developer.xero.com/documentation/getting-started-guide/ with a headless browser",
+      "url": "https://developer.xero.com/documentation/getting-started-guide/",
+      "agent": "app"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T05:51:39.337Z",
+      "elapsedMs": 59360,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/documentation/getting-started-guide/",
+      "url": "https://developer.xero.com/documentation/getting-started-guide/",
+      "agent": "app"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T05:51:39.338Z",
+      "elapsedMs": 59361,
+      "kind": "status",
+      "message": "Read https://developer.xero.com/documentation/getting-started-guide/ with a headless browser",
+      "url": "https://developer.xero.com/documentation/getting-started-guide/",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T05:51:40.190Z",
+      "elapsedMs": 60213,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 57819,
+        "searches": 3,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T05:51:49.290Z",
+      "elapsedMs": 69313,
+      "kind": "status",
+      "message": "Found (create_app): Getting started: sign up for free Xero account, enable demo company, add application; choose just my organisation or multiple organisations.",
+      "url": "https://developer.xero.com/documentation/getting-started-guide/",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T05:51:49.354Z",
+      "elapsedMs": 69377,
+      "kind": "status",
+      "message": "Found (create_app): Redirect URI must be https; http://localhost allowed for testing; added at app creation, more later on Configuration page.",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/auth-flow/",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T05:51:49.409Z",
+      "elapsedMs": 69432,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio redirect URI for Xero",
+      "url": "https://docs.composio.dev/toolkits/xero",
+      "agent": "app"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T05:51:49.423Z",
+      "elapsedMs": 69446,
+      "kind": "status",
+      "message": "Found (scopes): offline_access needed for refresh token.",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/scopes/",
+      "agent": "app"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T05:51:49.430Z",
+      "elapsedMs": 69453,
+      "kind": "status",
+      "message": "Found (scopes): Payment services and bank feeds scopes need additional certification and commercial agreements.",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/scopes/",
+      "agent": "app"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T05:51:49.438Z",
+      "elapsedMs": 69461,
+      "kind": "status",
+      "message": "Found (scopes): Practice Manager scopes need app partner registration and security questionnaire.",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/scopes/",
+      "agent": "app"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T05:51:49.443Z",
+      "elapsedMs": 69466,
+      "kind": "status",
+      "message": "Found (scopes): Journals endpoint and Practice Manager API need security assessment and use case approval, Advanced plan.",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T05:51:49.447Z",
+      "elapsedMs": 69470,
+      "kind": "status",
+      "message": "Found (user_limits): Each organisation can connect max five uncertified apps.",
+      "url": "https://developer.xero.com/documentation/guides/oauth2/limits/",
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T05:51:49.452Z",
+      "elapsedMs": 69475,
+      "kind": "status",
+      "message": "Found (user_limits): Multi-org plan connection caps: Starter 5, Core 50, Plus 1000, Advanced 10,000; Plus needs certification.",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "app"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T05:51:49.459Z",
+      "elapsedMs": 69482,
+      "kind": "status",
+      "message": "Found (user_limits): Connections are capped until plan requirements are met; moving up needs application.",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "app"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T05:51:49.462Z",
+      "elapsedMs": 69485,
+      "kind": "status",
+      "message": "Found (own_account): New apps start on free plan; demo company can be enabled; own-org app available immediately.",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "app"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T05:51:53.009Z",
+      "elapsedMs": 73033,
+      "kind": "status",
+      "message": "Found (review_rules): Certification is required from Plus tier up; security assessment (initial and annual) required for Advanced and Enterprise.",
+      "url": "https://developer.xero.com/pricing",
+      "agent": "review"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T05:51:53.015Z",
+      "elapsedMs": 73038,
+      "kind": "status",
+      "message": "Found (review_rules): Certification reviews the integration against checkpoints; certified apps are upgraded to Plus.",
+      "url": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+      "agent": "review"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T05:51:53.023Z",
+      "elapsedMs": 73046,
+      "kind": "status",
+      "message": "Found (review_rules): offline_access scope is required for certification.",
+      "url": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+      "agent": "review"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T05:51:53.026Z",
+      "elapsedMs": 73049,
+      "kind": "status",
+      "message": "Found (review_rules): Xero says you need ten customers to get certified.",
+      "url": "https://developer.xero.com/grow-with-xero",
+      "agent": "review"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T05:51:53.028Z",
+      "elapsedMs": 73051,
+      "kind": "status",
+      "message": "Found (review_rules): Connection caps by plan: Starter 5, Core 50, Plus 1000, so beyond 50 connections needs certification.",
+      "url": "https://developer.xero.com/pricing",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T05:51:53.036Z",
+      "elapsedMs": 73059,
+      "kind": "status",
+      "message": "Found (review_time_official): Security assessment takes about 5 working days to fill, then 5-10 working days for Xero to assess.",
+      "url": "https://developer.xero.com/faq/xero-ecosystem-security-requirements-update",
+      "agent": "review"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T05:51:53.045Z",
+      "elapsedMs": 73068,
+      "kind": "status",
+      "message": "Found (review_time_official): No published timeline for use case approval; asks to contact support.",
+      "url": "https://developer.xero.com/faq/pricing-and-policy-updates",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T05:51:53.047Z",
+      "elapsedMs": 73070,
+      "kind": "status",
+      "message": "Found (customer_admin): Each customer signs in to Xero and chooses what the app can access; no app-wide admin install is described. Users can disconnect from Connected Apps.",
+      "url": "https://developer.xero.com/build-for-many-orgs",
+      "agent": "review"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T05:51:53.052Z",
+      "elapsedMs": 73075,
+      "kind": "status",
+      "message": "Found (contacts): Stack Overflow is named as a developer community.",
+      "url": "https://developer.xero.com/community",
+      "agent": "review"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T05:51:53.054Z",
+      "elapsedMs": 73077,
+      "kind": "status",
+      "message": "Found (contacts): Support form for non-code questions; no email support for code issues; use Stack Overflow or GitHub.",
+      "url": "https://developer.xero.com/support",
+      "agent": "review"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T05:51:53.062Z",
+      "elapsedMs": 73085,
+      "kind": "status",
+      "message": "Found (contacts): Developer Day Discord server and product feedback board.",
+      "url": "https://developer.xero.com/community",
+      "agent": "review"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T05:51:54.210Z",
+      "elapsedMs": 74233,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T05:51:54.211Z",
+      "elapsedMs": 74234,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T05:51:54.212Z",
+      "elapsedMs": 74235,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T05:51:54.212Z",
+      "elapsedMs": 74235,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T05:51:55.733Z",
+      "elapsedMs": 75756,
+      "kind": "search",
+      "message": "Searching: Xero developer FAQ getting started demo company app connect own organisation Starter plan",
+      "agent": "app"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T05:51:57.016Z",
+      "elapsedMs": 77039,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T05:51:57.018Z",
+      "elapsedMs": 77041,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T05:51:58.666Z",
+      "elapsedMs": 78689,
+      "kind": "search",
+      "message": "Searching: Xero app certification review how long does it take developer submit for certification",
+      "agent": "review"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T05:51:59.043Z",
+      "elapsedMs": 79066,
+      "kind": "search",
+      "message": "Searching: Xero Central user roles who can connect third-party app Standard Advisor connected apps",
+      "agent": "review"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T05:52:03.875Z",
+      "elapsedMs": 83898,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/faq/getting-started (looking for \"organisation\")",
+      "url": "https://developer.xero.com/faq/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T05:52:07.578Z",
+      "elapsedMs": 87601,
+      "kind": "status",
+      "message": "Closed review_time_official as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T05:52:07.579Z",
+      "elapsedMs": 87602,
+      "kind": "status",
+      "message": "Closed customer_admin as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T05:52:07.727Z",
+      "elapsedMs": 87750,
+      "kind": "status",
+      "message": "Closed own_account as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T05:52:12.875Z",
+      "elapsedMs": 92898,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 90550,
+        "searches": 3,
+        "pages": 8,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T05:52:13.144Z",
+      "elapsedMs": 93167,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 90805,
+        "searches": 7,
+        "pages": 8,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T05:52:13.150Z",
+      "elapsedMs": 93173,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T05:52:29.633Z",
+      "elapsedMs": 109656,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/pricing",
+      "url": "https://developer.xero.com/pricing",
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T05:52:29.855Z",
+      "elapsedMs": 109878,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+      "url": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T05:52:29.855Z",
+      "elapsedMs": 109878,
+      "kind": "status",
+      "message": "Read https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/ with a headless browser",
+      "url": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T05:52:41.160Z",
+      "elapsedMs": 121183,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/xero (looking for \"Create the Xero app\")",
+      "url": "https://docs.composio.dev/toolkits/xero",
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T05:52:41.403Z",
+      "elapsedMs": 121426,
+      "kind": "read",
+      "message": "Reading: https://developer.xero.com/single-org-app-pricing",
+      "url": "https://developer.xero.com/single-org-app-pricing",
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T05:53:38.805Z",
+      "elapsedMs": 178828,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T05:53:38.818Z",
+      "elapsedMs": 178841,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T05:53:39.180Z",
+      "elapsedMs": 179203,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T05:53:39.180Z",
+      "elapsedMs": 179203,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T05:53:39.655Z",
+      "elapsedMs": 179678,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T05:53:39.655Z",
+      "elapsedMs": 179678,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T05:53:40.161Z",
+      "elapsedMs": 180184,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T05:53:40.162Z",
+      "elapsedMs": 180185,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T05:53:42.357Z",
+      "elapsedMs": 182380,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the app yourself in the Xero developer portal and choose whether it serves one organisation or many; Xero then caps connections by plan until you pay and get certified.[[1]][[2]]",
+          "surprises": "Each Xero organisation can connect at most five uncertified apps, and Xero says you need ten customers before an app can be certified.[[3]][[4]]",
+          "decideFirst": "Decide between a Just my organisation app and a Multiple organisations app, because only the second can serve your customers.[[1]]",
+          "claims": [
+            {
+              "text": "When you create a Xero app you choose Just my organisation or Multiple organisations.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            },
+            {
+              "text": "Connections are capped at the plan maximums until the plan's requirements are met.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            },
+            {
+              "text": "Each organisation can connect at most five uncertified apps.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            },
+            {
+              "text": "Xero says you need ten customers to get certified.",
+              "sourceUrl": null,
+              "quote": "F26",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T05:53:42.357Z",
+      "elapsedMs": 182380,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T05:53:43.359Z",
+      "elapsedMs": 183382,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T05:53:43.360Z",
+      "elapsedMs": 183383,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T05:53:50.925Z",
+      "elapsedMs": 190948,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T05:53:50.925Z",
+      "elapsedMs": 190948,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T05:53:53.289Z",
+      "elapsedMs": 193312,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T05:53:53.290Z",
+      "elapsedMs": 193313,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T05:53:55.276Z",
+      "elapsedMs": 195299,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T05:53:55.277Z",
+      "elapsedMs": 195300,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T05:53:56.190Z",
+      "elapsedMs": 196213,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T05:53:56.190Z",
+      "elapsedMs": 196213,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T05:53:57.528Z",
+      "elapsedMs": 197551,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T05:53:57.528Z",
+      "elapsedMs": 197551,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T05:53:59.025Z",
+      "elapsedMs": 199048,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T05:53:59.025Z",
+      "elapsedMs": 199048,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T05:54:02.395Z",
+      "elapsedMs": 202418,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T05:54:02.395Z",
+      "elapsedMs": 202418,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T05:54:05.259Z",
+      "elapsedMs": 205282,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T05:54:05.260Z",
+      "elapsedMs": 205283,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T05:54:08.860Z",
+      "elapsedMs": 208883,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T05:54:08.861Z",
+      "elapsedMs": 208884,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T05:54:13.109Z",
+      "elapsedMs": 213132,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Single-organisation app with Client Credentials",
+            "description": "You create a Single Organisation App that uses Client Credentials for machine-to-machine access to one organisation.[[1]] It needs a paid plan, chosen when you create it.[[1]] Maker is $25 AUD and Builder is $150 AUD a month.[[2]] It serves only your own organisation, so choose it for internal tools. Whether Composio supports it was not confirmed.",
+            "where": "https://developer.xero.com/app/manage",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Single Organisation App with Client Credentials needs a paid plan.",
+                "sourceUrl": null,
+                "quote": "F11",
+                "endpointUrl": null
+              },
+              {
+                "text": "Maker costs $25 AUD and Builder $150 AUD a month.",
+                "sourceUrl": "https://developer.xero.com/single-org-app-pricing",
+                "quote": "Monthly Plan Fee* | No charge | $25 AUD | $150 AUD",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": {
+              "value": "$25 or $150 AUD a month",
+              "claim": {
+                "text": "Maker costs $25 AUD and Builder $150 AUD a month.",
+                "sourceUrl": "https://developer.xero.com/single-org-app-pricing",
+                "quote": "Monthly Plan Fee* | No charge | $25 AUD | $150 AUD",
+                "endpointUrl": null
+              }
+            }
+          },
+          {
+            "name": "Xero Remote MCP",
+            "description": "Xero offers a Remote MCP server. It is included on paid plans, and free plans can use it with the demo organisation only.[[1]] Whether Composio supports it was not confirmed.",
+            "where": "https://api.xero.com/mcp/v1",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Remote MCP is included on paid plans; free plans use the demo organisation only.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Custom Connections (being retired)",
+            "description": "Existing Custom Connections must migrate to Single Organisation Apps from September 2027.[[1]] Choose a Single Organisation App instead for new work.",
+            "where": "https://developer.xero.com/faq/custom-integration",
+            "extras": [],
+            "claims": [
+              {
+                "text": "All Custom Connections must migrate to Single Organisation Apps from September 2027.",
+                "sourceUrl": null,
+                "quote": "F9",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T05:54:13.110Z",
+      "elapsedMs": 213133,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T05:54:15.127Z",
+      "elapsedMs": 215150,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Xero account to sign in to the developer portal",
+            "A card for billing, if you need more than 5 connections",
+            "A setup page in your app where users connect and disconnect Xero",
+            "About ten customers who use your app, for certification"
+          ],
+          "claims": [
+            {
+              "text": "Xero asks you to log in before you add an application.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            },
+            {
+              "text": "A card on file is needed to move from Starter to Core.",
+              "sourceUrl": "https://developer.xero.com/pricing",
+              "quote": "You need a card on file to move from Starter to core.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Certification checkpoint 1 requires a setup page where users connect to Xero and manage settings.",
+              "sourceUrl": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+              "quote": "Ensure you implement a setup page that allows users to connect to Xero and manage their settings for the integration.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Xero says you need ten customers to get certified.",
+              "sourceUrl": null,
+              "quote": "F26",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T05:54:15.128Z",
+      "elapsedMs": 215151,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T05:54:15.761Z",
+      "elapsedMs": 215784,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T05:54:15.761Z",
+      "elapsedMs": 215784,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T05:54:21.628Z",
+      "elapsedMs": 221651,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "A customer cannot connect because the app has reached its connection cap, or their organisation already has five uncertified apps.[[1]][[2]]",
+            "why": "Connections are capped at the plan maximum until the plan's requirements are met, and each organisation can hold at most five uncertified apps.[[3]][[1]]",
+            "fix": "Move to the Core plan for 50 connections, then get certified to reach Plus.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Each organisation can connect at most five uncertified apps.",
+                "sourceUrl": null,
+                "quote": "F19",
+                "endpointUrl": null
+              },
+              {
+                "text": "Starter allows 5 connections and Core 50.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              },
+              {
+                "text": "Connections are capped until plan requirements are met.",
+                "sourceUrl": null,
+                "quote": "F21",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "You cannot reach certification because you have too few customers.[[1]]",
+            "why": "Xero says you need ten customers to get certified.[[1]]",
+            "fix": "Grow customers on the Core plan first, then apply.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Xero says you need ten customers to get certified.",
+                "sourceUrl": null,
+                "quote": "F26",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Bank feed, payment services, Practice Manager or Journals access is not available to your app.[[1]][[2]]",
+            "why": "These need additional certification, a security questionnaire or use case approval.[[1]][[2]]",
+            "fix": "Ask Xero through the developer support form once you are registered as a partner; see Alternate methods for other routes.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Payment services and bank feeds scopes are only available after additional certification.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              },
+              {
+                "text": "The Journals endpoint and Practice Manager API need a security assessment and use case approval on the Advanced plan.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "No refresh token comes back, so connections stop working after the access token expires.[[1]]",
+            "why": "A refresh token is only issued when the offline_access scope is requested.[[1]]",
+            "fix": "Keep offline_access in your scopes; certification also requires it.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "To get a refresh token you must request the offline_access scope.",
+                "sourceUrl": null,
+                "quote": "F15",
+                "endpointUrl": null
+              },
+              {
+                "text": "Using the offline_access scope is a requirement for certification.",
+                "sourceUrl": null,
+                "quote": "F25",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Xero rejects the redirect URI when you save the app or sign in.[[1]]",
+            "why": "A redirect URI must be https, and http://localhost is allowed for testing only.[[1]]",
+            "fix": "Use the Composio redirect URI exactly as your Composio auth config shows it.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The redirect URI must be https; http://localhost works for testing but not http://127.0.0.1.",
+                "sourceUrl": null,
+                "quote": "F13",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T05:54:21.628Z",
+      "elapsedMs": 221651,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T05:54:26.680Z",
+      "elapsedMs": 226703,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T05:54:26.681Z",
+      "elapsedMs": 226704,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T05:54:26.828Z",
+      "elapsedMs": 226851,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Does a new app connect to the developer's own organisation at once, with any activation delay?",
+            "whoToAsk": "Xero developer support",
+            "whereToLook": "https://developer.xero.com/support"
+          },
+          {
+            "question": "How long does certification take, and how do you submit for it?",
+            "whoToAsk": "Xero API support team",
+            "whereToLook": "The Xero Developer portal or the developer support form"
+          },
+          {
+            "question": "How long does use case approval take?",
+            "whoToAsk": "Xero support",
+            "whereToLook": "https://developer.xero.com/faq/pricing-and-policy-updates"
+          },
+          {
+            "question": "What does the security assessment cost, if anything?",
+            "whoToAsk": "Xero API support team",
+            "whereToLook": "https://developer.xero.com/faq/xero-ecosystem-security-requirements-update"
+          },
+          {
+            "question": "Does certification require a partner agreement or sales contact?",
+            "whoToAsk": "Xero API support team",
+            "whereToLook": "https://developer.xero.com/grow-with-xero"
+          },
+          {
+            "question": "Does Composio support Single Organisation Client Credentials apps or Remote MCP?",
+            "whoToAsk": "Composio support",
+            "whereToLook": "Composio docs"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T05:54:26.828Z",
+      "elapsedMs": 226851,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T05:54:29.729Z",
+      "elapsedMs": 229752,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T05:54:29.729Z",
+      "elapsedMs": 229752,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T05:54:29.828Z",
+      "elapsedMs": 229851,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to the Xero developer portal",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Xero developer portal"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T05:54:31.598Z",
+      "elapsedMs": 231621,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to the Xero developer portal",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Xero developer portal",
+        "value": {
+          "title": "Sign in to the Xero developer portal",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [developer.xero.com/app/manage](https://developer.xero.com/app/manage).",
+              "paste": null
+            },
+            {
+              "text": "Log in to Xero with the account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the **My Apps** page opens.",
+          "role": "account",
+          "url": "https://developer.xero.com/app/manage",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the Xero account that should own the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/xero/my-apps.webp",
+              "caption": "The Xero Developer Portal My Apps page with the New app button.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Xero prompts you to log in first when you add an application.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T05:54:31.629Z",
+      "elapsedMs": 231652,
+      "kind": "draft",
+      "message": "Writing step 2: Create the Xero app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the Xero app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T05:54:37.448Z",
+      "elapsedMs": 237471,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the Xero app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the Xero app",
+        "value": {
+          "title": "Create the Xero app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **New app**.",
+              "paste": null
+            },
+            {
+              "text": "Enter your **App name**; it must not include the word Xero.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Enter the **Company or application URL**.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Choose **Multiple organisations** if your customers will connect their own organisations.[[3]]",
+              "paste": null
+            },
+            {
+              "text": "Select the **Auth code** flow for a web app.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "In **Redirect URI**, paste the Composio redirect URI:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Click **Create app**.",
+              "paste": null
+            },
+            {
+              "text": "Open the app's configuration and copy the **Client ID**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Generate a secret** and copy the **Client Secret**; you paste both into Composio in a later step.[[4]]",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match the one shown in your Composio auth config.[[5]]",
+          "finishedWhen": "the app's configuration shows a **Client ID** and a **Client Secret**.",
+          "role": "create_app",
+          "url": "https://developer.xero.com/app/manage",
+          "commonMistake": "Using http://127.0.0.1 or a non-https address as the redirect URI.[[5]]",
+          "actions": [
+            {
+              "text": "Decide the app name your customers will see on Xero's consent screen."
+            },
+            {
+              "text": "Create the app and add Composio's redirect URI."
+            },
+            {
+              "text": "Copy the client ID and generate the client secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 10,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/xero/new-app-form.webp",
+              "caption": "The Xero Add a new app form with Web app selected.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The app name cannot include the word Xero.",
+              "sourceUrl": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+              "quote": "cannot include the word Xero",
+              "endpointUrl": null
+            },
+            {
+              "text": "The form asks for an App name and Company or application URL and an Auth code flow for a web app.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/xero",
+              "quote": "Enter an **App name** and **Company or application URL**, and select the **Auth code** flow for a web app.",
+              "endpointUrl": null
+            },
+            {
+              "text": "You choose Just my organisation or Multiple organisations when you create the app.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            },
+            {
+              "text": "Click Generate a secret and copy the Client Secret.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/xero",
+              "quote": "Click **Generate a secret** and copy the **Client Secret**.",
+              "endpointUrl": null
+            },
+            {
+              "text": "The redirect URI must be https; http://localhost is allowed for testing, not http://127.0.0.1.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Composio redirect URI for Xero.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T05:54:37.528Z",
+      "elapsedMs": 237551,
+      "kind": "draft",
+      "message": "Writing step 3: Decide your scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Decide your scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T05:54:40.295Z",
+      "elapsedMs": 240318,
+      "kind": "draft",
+      "message": "Wrote step 3: Decide your scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Decide your scopes",
+        "value": {
+          "title": "Decide your scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "List the Xero data your tools need, for example invoices and contacts.",
+              "paste": null
+            },
+            {
+              "text": "Keep `offline_access` so connections can refresh.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Leave out accounting areas you do not use, and avoid bank feed, payment services, Practice Manager and Journals scopes unless you need them.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": "Certification only accepts minimal, explained scopes.[[3]]",
+          "finishedWhen": "you have a short list of scopes to enter in the Composio auth config.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Choose the smallest set of scopes your agent needs."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "To get a refresh token you must request the offline_access scope.",
+              "sourceUrl": null,
+              "quote": "F15",
+              "endpointUrl": null
+            },
+            {
+              "text": "Payment services and bank feed scopes are only available after additional certification.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            },
+            {
+              "text": "Unexplained or ambiguous use of scopes will not be allowed in certification.",
+              "sourceUrl": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+              "quote": "Unexplained or ambiguous use of scopes will not be allowed.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T05:54:40.362Z",
+      "elapsedMs": 240385,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T05:54:42.562Z",
+      "elapsedMs": 242585,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Composio dashboard, go to **Auth Configs** and click **Create**.",
+              "paste": null
+            },
+            {
+              "text": "Select **Xero**.",
+              "paste": null
+            },
+            {
+              "text": "Choose **Your Own Credentials**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the Xero Client ID in **Client id**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the Xero client secret in **Client secret**.",
+              "paste": null
+            },
+            {
+              "text": "Keep or adjust the default scopes, then click **Create Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the one you entered in Xero.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is saved and shows as **Enabled**.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config with your own Xero credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/xero/own-credentials.webp",
+              "caption": "The Xero auth config form with Your Own Credentials selected.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T05:54:42.641Z",
+      "elapsedMs": 242664,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own Xero account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own Xero account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T05:54:44.197Z",
+      "elapsedMs": 244220,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own Xero account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own Xero account",
+        "value": {
+          "title": "Connect your own Xero account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the saved auth config, click **Connect Account**.",
+              "paste": null
+            },
+            {
+              "text": "Sign in to Xero, check the app name, organisation and permissions.",
+              "paste": null
+            },
+            {
+              "text": "Click **Allow access**.",
+              "paste": null
+            },
+            {
+              "text": "Open **Accounts** and check the connected account shows **Active**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows **Active** under **Accounts**.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own organisation or the demo company."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/xero/consent.webp",
+              "caption": "The Xero consent screen with an Allow access button.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T05:54:44.302Z",
+      "elapsedMs": 244325,
+      "kind": "draft",
+      "message": "Writing step 6: Let up to 5 organisations connect",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Let up to 5 organisations connect"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T05:54:46.540Z",
+      "elapsedMs": 246563,
+      "kind": "draft",
+      "message": "Wrote step 6: Let up to 5 organisations connect",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Let up to 5 organisations connect",
+        "value": {
+          "title": "Let up to 5 organisations connect",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Ask each customer to connect from your app; they sign in to Xero and choose what the app can access.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Keep to 5 connections; Starter allows no more.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "customers' organisations show as connected in your app.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Forgetting that each organisation can connect only five uncertified apps.[[3]]",
+          "actions": [
+            {
+              "text": "Invite a small group of customers to connect their own organisations."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 10,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Each customer signs in to Xero and chooses what the app can access.",
+              "sourceUrl": null,
+              "quote": "F30",
+              "endpointUrl": null
+            },
+            {
+              "text": "Starter allows 5 connections.",
+              "sourceUrl": null,
+              "quote": "F27",
+              "endpointUrl": null
+            },
+            {
+              "text": "Each organisation can connect at most five uncertified apps.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T05:54:46.629Z",
+      "elapsedMs": 246653,
+      "kind": "draft",
+      "message": "Writing step 7: Move to the Core plan for up to 50 connections",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Move to the Core plan for up to 50 connections"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T05:54:48.597Z",
+      "elapsedMs": 248620,
+      "kind": "draft",
+      "message": "Wrote step 7: Move to the Core plan for up to 50 connections",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Move to the Core plan for up to 50 connections",
+        "value": {
+          "title": "Move to the Core plan for up to 50 connections",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open your app in [the developer portal](https://developer.xero.com/app/manage).",
+              "paste": null
+            },
+            {
+              "text": "Add a credit card and move the app from Starter to Core.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": "Core raises the cap from 5 to 50 connections without certification.[[2]]",
+          "finishedWhen": "the app shows the Core plan.",
+          "role": null,
+          "url": "https://developer.xero.com/app/manage",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Upgrade the plan with a card on file."
+            }
+          ],
+          "condition": "Only if you need more than 5 connections before certification",
+          "costText": "$35 AUD a month",
+          "timeText": "10 minutes",
+          "time": {
+            "min": 10,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You need a card on file to move from Starter to Core.",
+              "sourceUrl": "https://developer.xero.com/pricing",
+              "quote": "You need a card on file to move from Starter to core.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Core allows 50 connections.",
+              "sourceUrl": null,
+              "quote": "F27",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T05:54:48.669Z",
+      "elapsedMs": 248692,
+      "kind": "draft",
+      "message": "Writing step 8: Prepare your integration for certification",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Prepare your integration for certification"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T05:54:51.377Z",
+      "elapsedMs": 251400,
+      "kind": "draft",
+      "message": "Wrote step 8: Prepare your integration for certification",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Prepare your integration for certification",
+        "value": {
+          "title": "Prepare your integration for certification",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Read the [certification checkpoints](https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/).",
+              "paste": null
+            },
+            {
+              "text": "Build a setup page that shows the connected tenant and status, and has a disconnect button.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Keep `offline_access` in your scopes.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Find about ten customers who use your app.[[3]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your integration meets the checkpoints and you have your customers.",
+          "role": null,
+          "url": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Meet the certification checkpoints and gather customers."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 to 5 days",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "days"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Checkpoint 1 requires a setup page where users connect and manage settings.",
+              "sourceUrl": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+              "quote": "Ensure you implement a setup page that allows users to connect to Xero and manage their settings for the integration.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Using the offline_access scope is a requirement for certification.",
+              "sourceUrl": null,
+              "quote": "F25",
+              "endpointUrl": null
+            },
+            {
+              "text": "Xero says you need ten customers to get certified.",
+              "sourceUrl": null,
+              "quote": "F26",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T05:54:51.397Z",
+      "elapsedMs": 251420,
+      "kind": "draft",
+      "message": "Writing step 9: Submit for certification",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Submit for certification"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T05:54:52.566Z",
+      "elapsedMs": 252589,
+      "kind": "draft",
+      "message": "Wrote step 9: Submit for certification",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Submit for certification",
+        "value": {
+          "title": "Submit for certification",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Submit your integration for certification; the address of the submission form was not found, so ask through the [developer support form](https://developer.xero.com/support).",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "Xero confirms it has your submission.",
+          "role": null,
+          "url": "https://developer.xero.com/support",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Submit the integration for review."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "30 minutes",
+          "time": {
+            "min": 30,
+            "max": 30,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T05:54:52.631Z",
+      "elapsedMs": 252654,
+      "kind": "draft",
+      "message": "Writing step 10: Wait for certification",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 10,
+        "title": "Wait for certification"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T05:54:53.834Z",
+      "elapsedMs": 253857,
+      "kind": "draft",
+      "message": "Wrote step 10: Wait for certification",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 10,
+        "title": "Wait for certification",
+        "value": {
+          "title": "Wait for certification",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Xero tells you the app is certified and upgraded to the Plus tier.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Xero reviews your integration against its checkpoints."
+            }
+          ],
+          "condition": null,
+          "costText": "$245 AUD a month",
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Once certified you are upgraded to the Plus tier.",
+              "sourceUrl": "https://developer.xero.com/documentation/xero-app-store/app-partner-guides/certification-checkpoints/",
+              "quote": "Once certified you'll be upgraded to the Plus Tier",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T05:54:53.897Z",
+      "elapsedMs": 253920,
+      "kind": "draft",
+      "message": "Writing step 11: Complete the security assessment",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 11,
+        "title": "Complete the security assessment"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T05:54:55.297Z",
+      "elapsedMs": 255320,
+      "kind": "draft",
+      "message": "Wrote step 11: Complete the security assessment",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 11,
+        "title": "Complete the security assessment",
+        "value": {
+          "title": "Complete the security assessment",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Complete Xero's security assessment questionnaire.",
+              "paste": null
+            }
+          ],
+          "why": "Advanced and Enterprise require it initially and every year.[[1]]",
+          "finishedWhen": "you have submitted your answers to Xero.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Fill in the security assessment."
+            }
+          ],
+          "condition": "Only if you need more than 1000 connections or the Journals or Practice Manager endpoints",
+          "costText": "Paid, price unknown",
+          "timeText": "About 5 working days",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "days"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Security assessment is required (initial and annual) for Advanced and Enterprise.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T05:54:55.443Z",
+      "elapsedMs": 255466,
+      "kind": "draft",
+      "message": "Writing step 12: Wait for the security assessment review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 12,
+        "title": "Wait for the security assessment review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T05:54:56.497Z",
+      "elapsedMs": 256520,
+      "kind": "draft",
+      "message": "Wrote step 12: Wait for the security assessment review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 12,
+        "title": "Wait for the security assessment review",
+        "value": {
+          "title": "Wait for the security assessment review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Xero confirms the assessment result.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Xero assesses your answers."
+            }
+          ],
+          "condition": "Only if you need more than 1000 connections or the Journals or Practice Manager endpoints",
+          "costText": null,
+          "timeText": "5 to 10 working days",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "days"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Xero takes 5-10 working days to assess the answers.",
+              "sourceUrl": null,
+              "quote": "F28",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T05:54:56.613Z",
+      "elapsedMs": 256636,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T05:54:57.268Z",
+      "elapsedMs": 257291,
+      "kind": "verify",
+      "message": "Checking 81 quotes against the pages"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T05:54:57.596Z",
+      "elapsedMs": 257619,
+      "kind": "verify",
+      "message": "Quote check: 81 of 81 found",
+      "data": {
+        "found": 81,
+        "total": 81,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T05:54:57.600Z",
+      "elapsedMs": 257623,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to the Xero developer portal\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T05:54:57.600Z",
+      "elapsedMs": 257623,
+      "kind": "warning",
+      "message": "Proof number check: Step 9 (\"Submit for certification\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T05:54:57.602Z",
+      "elapsedMs": 257625,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 68 claims follow from their quotes (14 behind the difficulty facts and time estimates, 54 others)"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T05:55:20.633Z",
+      "elapsedMs": 280656,
+      "kind": "verify",
+      "message": "Second check: 69 supported, 7 partly supported, 3 not supported",
+      "data": {
+        "supported": 69,
+        "partlySupported": 7,
+        "notSupported": 3
+      }
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T05:56:33.015Z",
+      "elapsedMs": 353038,
+      "kind": "verify",
+      "message": "Correction step: 2 split-off details were found on a page read after all"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T05:56:33.015Z",
+      "elapsedMs": 353038,
+      "kind": "verify",
+      "message": "Repaired 10 claims: 0 got a better quote, 7 were split, 3 were marked unverified or unknown",
+      "data": {
+        "corrected": 10
+      }
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T05:56:46.155Z",
+      "elapsedMs": 366178,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 2 kept as probable"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T05:57:14.345Z",
+      "elapsedMs": 394368,
+      "kind": "verify",
+      "message": "Text check: 61 statements checked against the claims their numbers point to; 7 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T05:57:26.323Z",
+      "elapsedMs": 406346,
+      "kind": "verify",
+      "message": "Proof search: of 7 unproven statements, 1 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T05:57:27.029Z",
+      "elapsedMs": 407052,
+      "kind": "status",
+      "message": "Logo saved from https://www.xero.com/content/dam/xero/pilot-images/admin/icons/favicon/apple-touch-icon.png"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T05:57:27.030Z",
+      "elapsedMs": 407053,
+      "kind": "logo",
+      "message": "Logo saved from https://www.xero.com/content/dam/xero/pilot-images/admin/icons/favicon/apple-touch-icon.png",
+      "data": {
+        "url": "/api/logos/xero?v=mxlfm7at",
+        "sourceUrl": "https://www.xero.com/content/dam/xero/pilot-images/admin/icons/favicon/apple-touch-icon.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T05:57:27.032Z",
+      "elapsedMs": 407055,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a password field.",
+      "url": "https://developer.xero.com/app/manage"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T05:57:27.042Z",
+      "elapsedMs": 407065,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T05:57:39.443Z",
+      "elapsedMs": 419466,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/xero-mxlfdh7p"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T05:57:39.443Z",
+      "elapsedMs": 419466,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T05:57:39.044Z",
+          "at": "2026-12-13T05:57:39.439Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://login.xero.com/identity/user/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T05:57:47.632Z",
+      "elapsedMs": 427655,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T05:57:41.200Z",
+          "at": "2026-12-13T05:57:47.626Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                246,
+                520
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.\nA new tab opened, and you are now in it. Its address: https://www.xero.com/pricing-plans/",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 246,
+            "y": 520
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T05:57:49.080Z",
+      "elapsedMs": 429103,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T05:57:48.810Z",
+          "at": "2026-12-13T05:57:49.068Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.xero.com/pricing-plans/",
+          "screenshot": "s3.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T05:57:56.472Z",
+      "elapsedMs": 436495,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T05:57:50.659Z",
+          "at": "2026-12-13T05:57:56.467Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                1086,
+                30
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 1086,
+            "y": 30
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T05:57:58.365Z",
+      "elapsedMs": 438388,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T05:57:57.735Z",
+          "at": "2026-12-13T05:57:58.353Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.xero.com/signup/\nSTOPPED BY RULE: the page asks for a phone number (\"Phone\"). Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s5.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T05:58:00.038Z",
+      "elapsedMs": 440061,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T05:57:59.981Z",
+          "at": "2026-12-13T05:58:00.038Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T05:58:07.393Z",
+      "elapsedMs": 447416,
+      "kind": "walkthrough",
+      "message": "Single-organisation app with Client Credentials: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Single-organisation app with Client Credentials",
+        "url": "/api/walkthrough-live/xero-mxlfdh7p"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T05:58:07.393Z",
+      "elapsedMs": 447416,
+      "kind": "walkthrough",
+      "message": "Single-organisation app with Client Credentials: fetched https://developer.xero.com/app/manage",
+      "data": {
+        "type": "call",
+        "player": "Single-organisation app with Client Credentials",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T05:58:01.553Z",
+          "at": "2026-12-13T05:58:07.391Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://developer.xero.com/app/manage",
+            "method": 2
+          },
+          "output": "Method \"Single-organisation app with Client Credentials\" starts now.\nAsked for: https://developer.xero.com/app/manage\nEnded at: https://developer.xero.com/app/manage\nHTTP status: 200\nContent type: text/html\nStart of the answer:\n<!DOCTYPE html>\n<html class=\"xui-html\">\n\n<head>\n\t<meta charset=\"utf-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\" />\n\t<meta name=\"theme-color\" content=\"#0078c8\" />\n\t<script type=\"text/javascript\" src=\"https://edge.xero.com/developer/shell-config/1.x-beta/new-relic.js\"></script>\n\t<script defer src=\"https://edge.xero.com/xobs/xobs-banner.js\"></script>\n\t<link rel=\"shortcut icon\"  href=\"https://edge.xero.com/images/1.0.0/favicon/favicon.ico\" type=\"image/x-icon\"  />\n\t<link rel=\"apple-touch-icon\" sizes=\"180x180\"  href=\"https://edge.xero.com/images/1.0.0/logo/xero-logo-180.png\"  />\n\t<link rel=\"icon\" sizes=\"192x192\"  href=\"https://edge.xero.com/images/1.0.0/logo/xero-logo-192.png\" type=\"image/png\"  />\n\t<title>Xero</title>\n</head>\n\n<body class=\"xui-body\">\n\t<noscript>\n\t\tYou need to enable JavaScript to run this app.\n\t</noscript>\n\n\t<script type=\"application/json\" id=\"shell-config\">{\n  \"basePath\": \"/app\",\n  \"identity\": {\n    \"authority\": \"https://identity.xero.com\",\n    \"clientId\": \"xero_dxt_devportal_ui\",\n    \"enableDebugLogging\": false,\n    \"enableLogging\": false,\n    \"postLogoutRedirectUri\": \"https://developer.xero.com\",\n    \"redirectUri\": \"https://developer.xero.com/oidc/callback.html\",\n    \"userActivityEvents\": [\n      \"mousemove\",\n      \"keypress\"\n    ],\n    \"userInactivityDuration\": 20000,\n    \"scope\": \"openid profile email xero_frontend-apis xero_dxt_devportal_api xero_frontend-platform-apis xero_ecosystem_marketplace-api.reviews.readwrite\",\n    \"silentRedirectUri\": \"https://developer.xero.com/oidc/silent.html\",\n    \"modalRedirectUri\": \"https://developer.xero.com/oidc/modal.html\",\n    \"shouldSignInAutomatically\": true\n  },\n  \"nav\": {\n    \"appType\": \"developer\",\n    \"navigationServiceUrl\": \"/api/navigation/public/latest\"\n  },\n  \"internalRoutes\": [\n    {\n      \"appName\": \"Common Errors\",\n      \"path\": \"/errors\",\n      \"shouldMatchExactPathOnly\": false,\n      \"manifestUrl\": \"https://edge.xero.com/platform/common-errors/shell-manifest.json\"\n    }\n  ],\n  \"apps\": [\n    {\n      \"appName\": \"Common Errors\",\n      \"path\": \"/errors\",\n      \"shouldMatchExactPathOnly\": false,\n      \"manifestUrl\": \"https://edge.xero.com/platform/common-errors/shell-manifest.json\"\n    },\n    {\n      \"appName\": \"Ecosystem Billing\",\n      \"manifestUrl\": \"https://edge.xero.com/ecosystem/billing/shell-manifest.json\",\n      \"navigationTabName\": \"navigation-menu/myapps\",\n      \"path\": \"/billing\",\n      \"shouldMatchExactPathOnly\": false\n    },\n    {\n      \"appName\": \"App Store\",\n      \"path\": \"/appstore\",\n      \"isIsolationMode\": false,\n      \"shouldMatchExactPathOnly\": false,\n      \"manifestUrl\": \"https://edge.xero.com/ecosystem/partnerexperience/partner/shell-manifest.json\",\n      \"navigationTabName\": \"navigation-menu/myapps\"\n    },\n    {\n      \"appName\": \"Marketplace Reviews\",\n      \"path\": \"/reviews\",\n      \"shouldMatchExactPathOnly\": false,\n      \"manifestUrl\": \"https://edge.xero.com/ecosystem/marketplace/reviews/shell-manifest.json\",\n  \nCode's verdict on this page: sign in.",
+          "screenshot": "s7.jpg",
+          "verdict": "sign_in",
+          "method": "Single-organisation app with Client Credentials"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T05:58:09.013Z",
+      "elapsedMs": 449036,
+      "kind": "walkthrough",
+      "message": "Single-organisation app with Client Credentials: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Single-organisation app with Client Credentials",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T05:58:09.005Z",
+          "at": "2026-12-13T05:58:09.013Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Single-organisation app with Client Credentials"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T05:58:11.113Z",
+      "elapsedMs": 451136,
+      "kind": "walkthrough",
+      "message": "Xero Remote MCP: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Xero Remote MCP",
+        "url": "/api/walkthrough-live/xero-mxlfdh7p"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T05:58:11.113Z",
+      "elapsedMs": 451136,
+      "kind": "walkthrough",
+      "message": "Xero Remote MCP: fetched https://api.xero.com/mcp/v1",
+      "data": {
+        "type": "call",
+        "player": "Xero Remote MCP",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T05:58:10.284Z",
+          "at": "2026-12-13T05:58:11.113Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://api.xero.com/mcp/v1",
+            "method": 3
+          },
+          "output": "Method \"Xero Remote MCP\" starts now.\nAsked for: https://api.xero.com/mcp/v1\nEnded at: https://api.xero.com/mcp/v1\nHTTP status: 405\nContent type: \nStart of the answer:\n",
+          "method": "Xero Remote MCP"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T05:58:12.260Z",
+      "elapsedMs": 452283,
+      "kind": "walkthrough",
+      "message": "Xero Remote MCP: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Xero Remote MCP",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T05:58:12.250Z",
+          "at": "2026-12-13T05:58:12.260Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Xero Remote MCP"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T05:58:19.150Z",
+      "elapsedMs": 459173,
+      "kind": "walkthrough",
+      "message": "Custom Connections (being retired): you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Custom Connections (being retired)",
+        "url": "/api/walkthrough-live/xero-mxlfdh7p"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T05:58:19.150Z",
+      "elapsedMs": 459173,
+      "kind": "walkthrough",
+      "message": "Custom Connections (being retired): fetched https://developer.xero.com/faq/custom-integration",
+      "data": {
+        "type": "call",
+        "player": "Custom Connections (being retired)",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T05:58:12.551Z",
+          "at": "2026-12-13T05:58:19.149Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://developer.xero.com/faq/custom-integration",
+            "method": 4
+          },
+          "output": "Method \"Custom Connections (being retired)\" starts now.\nAsked for: https://developer.xero.com/faq/custom-integration\nEnded at: https://developer.xero.com/faq/custom-integration\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n<!DOCTYPE html><html lang=\"en\" class=\"__variable_d8ebd1 __variable_ae7f5d\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/58db1e27231b47ed-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/media/76ad85615b90d714-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/media/de6bfe0c0b489bbf-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/media/e4af272ccee01ff0-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"stylesheet\" href=\"/_next/static/css/f32d7adc0a30a5d3.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/css/6422c6fb1269bdb1.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/[hidden].js\"/><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/faq/%5B%5B...slug%5D%5D/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/faq/%5B%5B...slug%5D%5D/[hidden].js\" async=\"\"></script><link rel=\"preload\" href=\"https://cdn-au.onetrust.com/scripttemplates/otSDKStub.js\" as=\"script\"/><meta name=\"next-size-adjust\" content=\"\"/><title>Custom Integration FAQs — Xero Developer</title><meta name=\"description\" content=\"Get help with your most common Xero Developer questions\"/><meta name=\"google-site-verification\" content=\"[hidden]\"/><meta property=\"og:title\" content=\"Custom Integration FAQs — Xero Developer\"/><meta property=\"og:description\" co\nCode's verdict on this page: opened.",
+          "screenshot": "s11.jpg",
+          "verdict": "opened",
+          "method": "Custom Connections (being retired)"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T05:58:20.381Z",
+      "elapsedMs": 460404,
+      "kind": "walkthrough",
+      "message": "Custom Connections (being retired): said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Custom Connections (being retired)",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T05:58:20.351Z",
+          "at": "2026-12-13T05:58:20.381Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 4
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Custom Connections (being retired)"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T05:58:25.821Z",
+      "elapsedMs": 465844,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T05:58:25.822Z",
+      "elapsedMs": 465845,
+      "kind": "walkthrough",
+      "message": "Single-organisation app with Client Credentials: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Single-organisation app with Client Credentials"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T05:58:25.822Z",
+      "elapsedMs": 465845,
+      "kind": "walkthrough",
+      "message": "Xero Remote MCP: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Xero Remote MCP"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T05:58:25.822Z",
+      "elapsedMs": 465845,
+      "kind": "walkthrough",
+      "message": "Custom Connections (being retired): making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Custom Connections (being retired)"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T05:58:25.891Z",
+      "elapsedMs": 465914,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/xero/video-signup.mp4",
+        "durationMs": 54000,
+        "bytes": 224706
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T05:58:26.110Z",
+      "elapsedMs": 466133,
+      "kind": "walkthrough",
+      "message": "Single-organisation app with Client Credentials: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Single-organisation app with Client Credentials",
+        "url": "/api/walkthrough/xero/video-singleorganisationappwithclientcredentials.mp4",
+        "durationMs": 2750,
+        "bytes": 19617
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T05:58:26.349Z",
+      "elapsedMs": 466372,
+      "kind": "walkthrough",
+      "message": "Custom Connections (being retired): the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Custom Connections (being retired)",
+        "url": "/api/walkthrough/xero/video-customconnectionsbeingretired.mp4",
+        "durationMs": 3000,
+        "bytes": 35011
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T05:58:26.869Z",
+      "elapsedMs": 466893,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/xero/video-signup.mp4",
+        "durationMs": 21500,
+        "bytes": 141274
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 228,
+      "at": "2026-12-13T05:58:26.890Z",
+      "elapsedMs": 466913,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "xero",
+          "provider": "Xero",
+          "startedAt": "2026-12-13T05:57:27.045Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 58777,
+          "costUsd": 0.09157330000000001,
+          "failure": null,
+          "summary": "I opened the Xero developer portal and was sent to the Xero login page. Sign-up from there led to a free trial form that asks for a phone number, so the rule closed the primary method before I could make an account. For the alternates I fetched what needs no account: the portal needs sign-in, the MCP address returned 405 to a plain GET, and the custom connections FAQ page opened. Nothing that needs an account could be tried.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to the Xero developer portal",
+              "reached": "sign_in",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The developer portal sends you to the Xero login page, and the sign-up form asks for a phone number.",
+              "difference": "Say that a Xero account must be created first, and that the free trial sign-up form asks for a phone number (and has a reCAPTCHA badge), so an agent cannot make the account.",
+              "proof": [
+                "s1",
+                "s5"
+              ]
+            }
+          ],
+          "tries": [],
+          "signUp": {
+            "startUrl": "https://developer.xero.com/app/manage",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "phone",
+              "text": "the page asks for a phone number (\"Phone\")"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "phone",
+                "text": "the page asks for a phone number (\"Phone\")"
+              }
+            },
+            "label": null,
+            "summary": "I opened the Xero developer portal and was sent to the Xero login page. Sign-up from there led to a free trial form that asks for a phone number, so the rule closed the primary method before I could make an account. For the alternates I fetched what needs no account: the portal needs sign-in, the MCP address returned 405 to a plain GET, and the custom connections FAQ page opened. Nothing that needs an account could be tried.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://developer.xero.com/faq/custom-integration",
+            "costUsd": 0.09157330000000001,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T05:57:39.044Z",
+                "at": "2026-12-13T05:57:39.439Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://login.xero.com/identity/user/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T05:57:41.200Z",
+                "at": "2026-12-13T05:57:47.626Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      246,
+                      520
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.\nA new tab opened, and you are now in it. Its address: https://www.xero.com/pricing-plans/",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 246,
+                  "y": 520
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T05:57:48.810Z",
+                "at": "2026-12-13T05:57:49.068Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.xero.com/pricing-plans/",
+                "screenshot": "s3.jpg"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T05:57:50.659Z",
+                "at": "2026-12-13T05:57:56.467Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      1086,
+                      30
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 1086,
+                  "y": 30
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T05:57:57.735Z",
+                "at": "2026-12-13T05:57:58.353Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.xero.com/signup/\nSTOPPED BY RULE: the page asks for a phone number (\"Phone\"). Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s5.jpg"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T05:57:59.981Z",
+                "at": "2026-12-13T05:58:00.038Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T05:58:01.553Z",
+                "at": "2026-12-13T05:58:07.391Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://developer.xero.com/app/manage",
+                  "method": 2
+                },
+                "output": "Method \"Single-organisation app with Client Credentials\" starts now.\nAsked for: https://developer.xero.com/app/manage\nEnded at: https://developer.xero.com/app/manage\nHTTP status: 200\nContent type: text/html\nStart of the answer:\n<!DOCTYPE html>\n<html class=\"xui-html\">\n\n<head>\n\t<meta charset=\"utf-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\" />\n\t<meta name=\"theme-color\" content=\"#0078c8\" />\n\t<script type=\"text/javascript\" src=\"https://edge.xero.com/developer/shell-config/1.x-beta/new-relic.js\"></script>\n\t<script defer src=\"https://edge.xero.com/xobs/xobs-banner.js\"></script>\n\t<link rel=\"shortcut icon\"  href=\"https://edge.xero.com/images/1.0.0/favicon/favicon.ico\" type=\"image/x-icon\"  />\n\t<link rel=\"apple-touch-icon\" sizes=\"180x180\"  href=\"https://edge.xero.com/images/1.0.0/logo/xero-logo-180.png\"  />\n\t<link rel=\"icon\" sizes=\"192x192\"  href=\"https://edge.xero.com/images/1.0.0/logo/xero-logo-192.png\" type=\"image/png\"  />\n\t<title>Xero</title>\n</head>\n\n<body class=\"xui-body\">\n\t<noscript>\n\t\tYou need to enable JavaScript to run this app.\n\t</noscript>\n\n\t<script type=\"application/json\" id=\"shell-config\">{\n  \"basePath\": \"/app\",\n  \"identity\": {\n    \"authority\": \"https://identity.xero.com\",\n    \"clientId\": \"xero_dxt_devportal_ui\",\n    \"enableDebugLogging\": false,\n    \"enableLogging\": false,\n    \"postLogoutRedirectUri\": \"https://developer.xero.com\",\n    \"redirectUri\": \"https://developer.xero.com/oidc/callback.html\",\n    \"userActivityEvents\": [\n      \"mousemove\",\n      \"keypress\"\n    ],\n    \"userInactivityDuration\": 20000,\n    \"scope\": \"openid profile email xero_frontend-apis xero_dxt_devportal_api xero_frontend-platform-apis xero_ecosystem_marketplace-api.reviews.readwrite\",\n    \"silentRedirectUri\": \"https://developer.xero.com/oidc/silent.html\",\n    \"modalRedirectUri\": \"https://developer.xero.com/oidc/modal.html\",\n    \"shouldSignInAutomatically\": true\n  },\n  \"nav\": {\n    \"appType\": \"developer\",\n    \"navigationServiceUrl\": \"/api/navigation/public/latest\"\n  },\n  \"internalRoutes\": [\n    {\n      \"appName\": \"Common Errors\",\n      \"path\": \"/errors\",\n      \"shouldMatchExactPathOnly\": false,\n      \"manifestUrl\": \"https://edge.xero.com/platform/common-errors/shell-manifest.json\"\n    }\n  ],\n  \"apps\": [\n    {\n      \"appName\": \"Common Errors\",\n      \"path\": \"/errors\",\n      \"shouldMatchExactPathOnly\": false,\n      \"manifestUrl\": \"https://edge.xero.com/platform/common-errors/shell-manifest.json\"\n    },\n    {\n      \"appName\": \"Ecosystem Billing\",\n      \"manifestUrl\": \"https://edge.xero.com/ecosystem/billing/shell-manifest.json\",\n      \"navigationTabName\": \"navigation-menu/myapps\",\n      \"path\": \"/billing\",\n      \"shouldMatchExactPathOnly\": false\n    },\n    {\n      \"appName\": \"App Store\",\n      \"path\": \"/appstore\",\n      \"isIsolationMode\": false,\n      \"shouldMatchExactPathOnly\": false,\n      \"manifestUrl\": \"https://edge.xero.com/ecosystem/partnerexperience/partner/shell-manifest.json\",\n      \"navigationTabName\": \"navigation-menu/myapps\"\n    },\n    {\n      \"appName\": \"Marketplace Reviews\",\n      \"path\": \"/reviews\",\n      \"shouldMatchExactPathOnly\": false,\n      \"manifestUrl\": \"https://edge.xero.com/ecosystem/marketplace/reviews/shell-manifest.json\",\n  \nCode's verdict on this page: sign in.",
+                "screenshot": "s7.jpg",
+                "verdict": "sign_in",
+                "method": "Single-organisation app with Client Credentials"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T05:58:09.005Z",
+                "at": "2026-12-13T05:58:09.013Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Single-organisation app with Client Credentials"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T05:58:10.284Z",
+                "at": "2026-12-13T05:58:11.113Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://api.xero.com/mcp/v1",
+                  "method": 3
+                },
+                "output": "Method \"Xero Remote MCP\" starts now.\nAsked for: https://api.xero.com/mcp/v1\nEnded at: https://api.xero.com/mcp/v1\nHTTP status: 405\nContent type: \nStart of the answer:\n",
+                "method": "Xero Remote MCP"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T05:58:12.250Z",
+                "at": "2026-12-13T05:58:12.260Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Xero Remote MCP"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T05:58:12.551Z",
+                "at": "2026-12-13T05:58:19.149Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://developer.xero.com/faq/custom-integration",
+                  "method": 4
+                },
+                "output": "Method \"Custom Connections (being retired)\" starts now.\nAsked for: https://developer.xero.com/faq/custom-integration\nEnded at: https://developer.xero.com/faq/custom-integration\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n<!DOCTYPE html><html lang=\"en\" class=\"__variable_d8ebd1 __variable_ae7f5d\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" href=\"/_next/static/media/58db1e27231b47ed-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/media/76ad85615b90d714-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/media/de6bfe0c0b489bbf-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"preload\" href=\"/_next/static/media/e4af272ccee01ff0-s.p.woff2\" as=\"font\" crossorigin=\"\" type=\"font/woff2\"/><link rel=\"stylesheet\" href=\"/_next/static/css/f32d7adc0a30a5d3.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/css/6422c6fb1269bdb1.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/[hidden].js\"/><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/faq/%5B%5B...slug%5D%5D/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/[hidden].js\" async=\"\"></script><script src=\"/_next/static/chunks/app/faq/%5B%5B...slug%5D%5D/[hidden].js\" async=\"\"></script><link rel=\"preload\" href=\"https://cdn-au.onetrust.com/scripttemplates/otSDKStub.js\" as=\"script\"/><meta name=\"next-size-adjust\" content=\"\"/><title>Custom Integration FAQs — Xero Developer</title><meta name=\"description\" content=\"Get help with your most common Xero Developer questions\"/><meta name=\"google-site-verification\" content=\"[hidden]\"/><meta property=\"og:title\" content=\"Custom Integration FAQs — Xero Developer\"/><meta property=\"og:description\" co\nCode's verdict on this page: opened.",
+                "screenshot": "s11.jpg",
+                "verdict": "opened",
+                "method": "Custom Connections (being retired)"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T05:58:20.351Z",
+                "at": "2026-12-13T05:58:20.381Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 4
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Custom Connections (being retired)"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Step 1 needs a Xero login. The sign-up form asks for a phone number, so code closed the method before any app was made.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s5"
+              ]
+            },
+            {
+              "name": "Single-organisation app with Client Credentials",
+              "reason": "The app manage page asks for sign-in, and I had no account because sign-up needed a phone number. It also needs a paid plan.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s7"
+              ]
+            },
+            {
+              "name": "Xero Remote MCP",
+              "reason": "A plain GET to the MCP address returned HTTP 405 with no body. Using it needs a Xero account and connection, which I could not make.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s9"
+              ]
+            },
+            {
+              "name": "Custom Connections (being retired)",
+              "reason": "The FAQ page opened, but creating a connection needs a signed-in Xero account, which I could not make.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s11"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The developer portal sends you to the Xero login page, and the sign-up form asks for a phone number.",
+            "pageAsked": "sign_in",
+            "proof": [
+              "s1",
+              "s5"
+            ]
+          },
+          "differences": [
+            {
+              "step": 1,
+              "difference": "Say that a Xero account must be created first, and that the free trial sign-up form asks for a phone number (and has a reCAPTCHA badge), so an agent cannot make the account.",
+              "proof": [
+                "s5"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 21500,
+              "bytes": 141274,
+              "moments": []
+            },
+            {
+              "method": "Single-organisation app with Client Credentials",
+              "file": "video-singleorganisationappwithclientcredentials.mp4",
+              "durationMs": 2750,
+              "bytes": 19617,
+              "moments": []
+            },
+            {
+              "method": "Custom Connections (being retired)",
+              "file": "video-customconnectionsbeingretired.mp4",
+              "durationMs": 3000,
+              "bytes": 35011,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s4",
+              "screenshot": "s4-after.jpg",
+              "method": "Sign up",
+              "atMs": 16500
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s4"
+              ],
+              "screenshot": "s4-after.jpg",
+              "method": "Sign up",
+              "atMs": 16500
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 229,
+      "at": "2026-12-13T05:58:26.891Z",
+      "elapsedMs": 466914,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: not checked (our walkthrough agent found no registration address in what it read)"
+    },
+    {
+      "seq": 230,
+      "at": "2026-12-13T05:58:26.897Z",
+      "elapsedMs": 466920,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "xero",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 2.0109,
+        "durationMs": 466920
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 2.0109,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T05:50:28.608Z",
+        "endedAt": "2026-12-13T05:50:39.407Z",
+        "durationMs": 10799,
+        "costUsd": 0.01338664,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 16328,
+            "outputTokens": 1628,
+            "cacheReadTokens": 6424,
+            "cacheWriteTokens": 4378,
+            "webSearches": 1,
+            "costUsd": 0.01338664
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T05:50:42.359Z",
+        "endedAt": "2026-12-13T05:51:27.074Z",
+        "durationMs": 44715,
+        "costUsd": 0.17172689999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 70494,
+            "outputTokens": 3143,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 5,
+            "costUsd": 0.058620900000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 2409,
+            "cacheReadTokens": 128560,
+            "cacheWriteTokens": 19032,
+            "webSearches": 0,
+            "costUsd": 0.11310599999999998
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T05:50:42.374Z",
+        "endedAt": "2026-12-13T05:51:39.595Z",
+        "durationMs": 57221,
+        "costUsd": 0.23882630000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 49472,
+            "outputTokens": 2952,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0364232
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 5702,
+            "cacheReadTokens": 225191,
+            "cacheWriteTokens": 30706,
+            "webSearches": 0,
+            "costUsd": 0.2024031
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T05:50:42.326Z",
+        "endedAt": "2026-12-13T05:52:12.321Z",
+        "durationMs": 89995,
+        "costUsd": 0.2616309,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 47440,
+            "outputTokens": 3142,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.036315
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 4789,
+            "cacheReadTokens": 332259,
+            "cacheWriteTokens": 36038,
+            "webSearches": 0,
+            "costUsd": 0.2253159
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T05:50:42.342Z",
+        "endedAt": "2026-12-13T05:52:12.541Z",
+        "durationMs": 90199,
+        "costUsd": 0.34940619999999994,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 100267,
+            "outputTokens": 6181,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 7,
+            "costUsd": 0.0831172
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 6801,
+            "cacheReadTokens": 330590,
+            "cacheWriteTokens": 41293,
+            "webSearches": 0,
+            "costUsd": 0.266289
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T05:52:13.153Z",
+        "endedAt": "2026-12-13T05:54:56.695Z",
+        "durationMs": 163542,
+        "costUsd": 0.44753419999999994,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 30363,
+            "outputTokens": 19,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0030458000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 6,
+            "outputTokens": 26281,
+            "cacheReadTokens": 108944,
+            "cacheWriteTokens": 42693,
+            "webSearches": 0,
+            "costUsd": 0.44448839999999995
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:58.097Z",
+        "endedAt": "2026-12-13T05:55:06.547Z",
+        "durationMs": 8450,
+        "costUsd": 0.03531,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6048,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0006158000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 388,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 7687,
+            "webSearches": 0,
+            "costUsd": 0.0346942
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:58.048Z",
+        "endedAt": "2026-12-13T05:55:06.838Z",
+        "durationMs": 8790,
+        "costUsd": 0.0490459,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8767,
+            "outputTokens": 18,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008857000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 647,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10406,
+            "webSearches": 0,
+            "costUsd": 0.0481602
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:57.801Z",
+        "endedAt": "2026-12-13T05:55:07.457Z",
+        "durationMs": 9656,
+        "costUsd": 0.0491702,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8465,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.000858
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 783,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10104,
+            "webSearches": 0,
+            "costUsd": 0.0483122
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:57.737Z",
+        "endedAt": "2026-12-13T05:55:08.409Z",
+        "durationMs": 10672,
+        "costUsd": 0.05219770000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8845,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008955000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 930,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10484,
+            "webSearches": 0,
+            "costUsd": 0.051302200000000006
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:57.689Z",
+        "endedAt": "2026-12-13T05:55:08.616Z",
+        "durationMs": 10927,
+        "costUsd": 0.05283,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8753,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008858000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1031,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10392,
+            "webSearches": 0,
+            "costUsd": 0.0519442
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:54:57.634Z",
+        "endedAt": "2026-12-13T05:55:19.670Z",
+        "durationMs": 22036,
+        "costUsd": 0.0949473,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 15006,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0015111000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 2679,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 16645,
+            "webSearches": 0,
+            "costUsd": 0.0934362
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:55:21.964Z",
+        "endedAt": "2026-12-13T05:55:29.449Z",
+        "durationMs": 7485,
+        "costUsd": 0.00134786,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1777,
+            "outputTokens": 1247,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 2693,
+            "webSearches": 0,
+            "costUsd": 0.00134786
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:55:30.084Z",
+        "endedAt": "2026-12-13T05:55:37.433Z",
+        "durationMs": 7349,
+        "costUsd": 0.019928400000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2095,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00022000000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 760,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 2992,
+            "webSearches": 0,
+            "costUsd": 0.0197084
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:55:38.077Z",
+        "endedAt": "2026-12-13T05:55:57.632Z",
+        "durationMs": 19555,
+        "costUsd": 0.00282182,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2502,
+            "outputTokens": 3762,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 3418,
+            "webSearches": 0,
+            "costUsd": 0.00282182
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:55:58.183Z",
+        "endedAt": "2026-12-13T05:56:10.024Z",
+        "durationMs": 11841,
+        "costUsd": 0.00326183,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5623,
+            "outputTokens": 2764,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 6539,
+            "webSearches": 0,
+            "costUsd": 0.00326183
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:10.624Z",
+        "endedAt": "2026-12-13T05:56:15.821Z",
+        "durationMs": 5197,
+        "costUsd": 0.030966,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5436,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0005536
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 494,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 6333,
+            "webSearches": 0,
+            "costUsd": 0.0304124
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:18.267Z",
+        "endedAt": "2026-12-13T05:56:25.760Z",
+        "durationMs": 7493,
+        "costUsd": 0.00128313,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1969,
+            "outputTokens": 1002,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2885,
+            "webSearches": 0,
+            "costUsd": 0.00128313
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:26.379Z",
+        "endedAt": "2026-12-13T05:56:32.307Z",
+        "durationMs": 5928,
+        "costUsd": 0.020731000000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2466,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0002586
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 688,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 3363,
+            "webSearches": 0,
+            "costUsd": 0.0204724
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:33.048Z",
+        "endedAt": "2026-12-13T05:56:36.504Z",
+        "durationMs": 3456,
+        "costUsd": 0.0012268200000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3032,
+            "outputTokens": 242,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 3948,
+            "webSearches": 0,
+            "costUsd": 0.0012268200000000002
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:33.058Z",
+        "endedAt": "2026-12-13T05:56:45.592Z",
+        "durationMs": 12534,
+        "costUsd": 0.00247623,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3916,
+            "outputTokens": 2220,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4832,
+            "webSearches": 0,
+            "costUsd": 0.00247623
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:33.040Z",
+        "endedAt": "2026-12-13T05:56:51.695Z",
+        "durationMs": 18655,
+        "costUsd": 0.00360832,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4442,
+            "outputTokens": 4159,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5358,
+            "webSearches": 0,
+            "costUsd": 0.00360832
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:33.032Z",
+        "endedAt": "2026-12-13T05:56:53.059Z",
+        "durationMs": 20027,
+        "costUsd": 0.0040668200000000005,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5882,
+            "outputTokens": 4212,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6798,
+            "webSearches": 0,
+            "costUsd": 0.0040668200000000005
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:33.023Z",
+        "endedAt": "2026-12-13T05:56:57.207Z",
+        "durationMs": 24184,
+        "costUsd": 0.0045086200000000005,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5523,
+            "outputTokens": 5311,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6439,
+            "webSearches": 0,
+            "costUsd": 0.0045086200000000005
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:56:33.016Z",
+        "endedAt": "2026-12-13T05:57:13.779Z",
+        "durationMs": 40763,
+        "costUsd": 0.006755819999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6442,
+            "outputTokens": 9254,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7358,
+            "webSearches": 0,
+            "costUsd": 0.006755819999999999
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:57:15.707Z",
+        "endedAt": "2026-12-13T05:57:21.343Z",
+        "durationMs": 5636,
+        "costUsd": 0.00117073,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2116,
+            "outputTokens": 689,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3032,
+            "webSearches": 0,
+            "costUsd": 0.00117073
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T05:57:22.255Z",
+        "endedAt": "2026-12-13T05:57:25.383Z",
+        "durationMs": 3128,
+        "costUsd": 0.012567,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1836,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00019460000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 130,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 2733,
+            "webSearches": 0,
+            "costUsd": 0.0123724
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T05:57:36.243Z",
+        "endedAt": "2026-12-13T05:58:24.838Z",
+        "durationMs": 48595,
+        "costUsd": 0.09157330000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3949,
+            "outputTokens": 197,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0004934000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 1765,
+            "cacheReadTokens": 186699,
+            "cacheWriteTokens": 13679,
+            "webSearches": 0,
+            "costUsd": 0.0910799
+          }
+        ]
+      }
+    ]
+  }
+}

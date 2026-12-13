@@ -89,3 +89,12 @@ test("the explicit providerFound signal decides the outcome, the heuristic is th
   assert.equal(deriveOutcome({ ...(allUnknown as object), providerFound: { found: true, reason: "docs" } } as never), "guide");
   assert.equal(deriveOutcome(allUnknown), "provider_not_found");
 });
+
+test("an unknown OAuth answer, or a guide with no steps that is not a no, is OAuth unknown (Goibibo, 13 December 2026)", async () => {
+  const { finishedStatus } = await import("./outcome");
+  assert.equal(finishedStatus("yes", 5), "complete");
+  assert.equal(finishedStatus("no", 0), "no_oauth");
+  assert.equal(finishedStatus("unknown", 0), "oauth_unknown");
+  assert.equal(finishedStatus("unknown", 3), "oauth_unknown");
+  assert.equal(finishedStatus("yes", 0), "oauth_unknown");
+});

@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, readdirSync, existsSync, rmSync } from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { decideGuide, decideLogo, seedData } from "./seed";
+import { decideGuide, decideLogo, isRunRecordFile, seedData } from "./seed";
 
 const g = (generatedAt: string, extra: object = {}) => ({ slug: "x", generatedAt, ...extra });
 
@@ -173,6 +173,27 @@ test("walkthrough screenshots are copied when the disk has none, and not overwri
   writeFileSync(path.join(data, "walkthroughs", "acme", "t2.jpg"), "disk");
   await seedData(seed, data);
   assert.equal(readFileSync(path.join(data, "walkthroughs", "acme", "t2.jpg"), "utf8"), "disk");
+  rmSync(seed, { recursive: true, force: true });
+  rmSync(data, { recursive: true, force: true });
+});
+
+test("run records of library guides are copied when the disk lacks them, and never replaced", async () => {
+  const seed = mkdtempSync(path.join(os.tmpdir(), "seed-test-"));
+  const data = mkdtempSync(path.join(os.tmpdir(), "seed-test-"));
+  mkdirSync(path.join(seed, "runs"), { recursive: true });
+  writeFileSync(path.join(seed, "runs", "acme-mx1.json"), "seed run");
+  writeFileSync(path.join(seed, "runs", "acme-mx1.findings.json"), "notes");
+  writeFileSync(path.join(seed, "runs", "acme-mx1.transcript.jsonl"), "conversation");
+  await seedData(seed, data);
+  assert.equal(readFileSync(path.join(data, "runs", "acme-mx1.json"), "utf8"), "seed run");
+  assert.ok(!existsSync(path.join(data, "runs", "acme-mx1.findings.json")), "notes stay out");
+  assert.ok(!existsSync(path.join(data, "runs", "acme-mx1.transcript.jsonl")), "the conversation stays out");
+  writeFileSync(path.join(data, "runs", "acme-mx1.json"), "disk run");
+  await seedData(seed, data);
+  assert.equal(readFileSync(path.join(data, "runs", "acme-mx1.json"), "utf8"), "disk run", "a run on the disk is never replaced");
+  assert.equal(isRunRecordFile("acme-mx1.json"), true);
+  assert.equal(isRunRecordFile("acme-mx1.findings.json"), false);
+  assert.equal(isRunRecordFile("../x.json"), false);
   rmSync(seed, { recursive: true, force: true });
   rmSync(data, { recursive: true, force: true });
 });

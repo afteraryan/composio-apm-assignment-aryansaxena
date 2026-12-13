@@ -1,6 +1,6 @@
 /**
  * "What our agent saw" on the evidence page: one block per method the walkthrough tried, in the run page's order
- * (Sign up, Create by code, Browser, then methods the agent named). Each block has its status chip, its video when
+ * (the primary method, Create by code, Browser, then the alternate methods). Each block has its status chip, its video when
  * one was saved, the create-by-code request and answer, and its key moments: the screenshots of calls code marked
  * with a key (call.key).
  *
@@ -41,7 +41,7 @@ export type MethodBlock = {
 
 /** The note under a key moment: for sign-up calls, where code stopped the agent, else what the page said. */
 function noteOf(c: LoggedCall, player: string): string {
-  if (player !== PLAYERS.sign_up) return "";
+  if (player !== PLAYERS.primary) return "";
   const stop = stopTextOf(c);
   return stop ? `A person is needed here: ${stop}.` : pageMessages(c);
 }

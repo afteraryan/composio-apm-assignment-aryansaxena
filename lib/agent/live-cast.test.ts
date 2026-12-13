@@ -5,7 +5,7 @@ import { PLAYERS, videoFile } from "../guide/walkthrough";
 import { MethodCast, ffmpegArgs, joinedMs, liveOf, methodStretches, onVideoClock, videoMsAt } from "./live-cast";
 
 test("each method's video has a fixed, safe file name", () => {
-  assert.equal(videoFile(PLAYERS.sign_up), "video-signup.mp4");
+  assert.equal(videoFile(PLAYERS.primary), "video-primary.mp4");
   assert.equal(videoFile(PLAYERS.browser), "video-browser.mp4");
   assert.match(videoFile("Sandbox page / v2"), /^video-[a-z0-9]{1,30}\.mp4$/);
 });
@@ -19,8 +19,8 @@ test("ffmpeg reads JPEG frames and writes one fixed-size H.264 mp4", () => {
 
 test("a run is live from its cast until the cast ends, and a cast with no frames makes no video", async () => {
   assert.equal(liveOf("no-such-run"), null);
-  const c = new MethodCast("live-test-run", PLAYERS.sign_up, null);
-  assert.equal(liveOf("live-test-run")?.method, PLAYERS.sign_up);
+  const c = new MethodCast("live-test-run", PLAYERS.primary, null);
+  assert.equal(liveOf("live-test-run")?.method, PLAYERS.primary);
   assert.equal(await c.end(), null);
   assert.equal(liveOf("live-test-run"), null);
 });

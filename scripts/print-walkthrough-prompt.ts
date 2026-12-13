@@ -12,7 +12,8 @@ import { methodHints } from "../lib/guide/alternate-methods";
 import { DEFAULT_REDIRECT } from "../lib/agent/registration";
 import { WalkReportSchema } from "../lib/agent/walk-report";
 import { jsonSchemaFor } from "../lib/agent/sdk";
-import { closedText, stopRefusal, noWayStops, recordStop, MAIN_WAY } from "../lib/agent/signup-rules";
+import { closedText, noSuchMethodText, stopRefusal, noWayStops, recordStop, wayShown } from "../lib/agent/signup-rules";
+import { PLAYERS } from "../lib/guide/walkthrough";
 
 const [guideFile, outFile = "walkthrough-prompt.printed.md"] = process.argv.slice(2);
 if (!guideFile) throw new Error("Give a guide file, for example data/guides/typeform.json");
@@ -82,13 +83,14 @@ ${lines.join("\n")}
 
 # Part 5: Messages code adds during the run
 
-- When a method gets its first action: \`Method "<method>" starts now.\`
+- When a method gets its first action: \`Method <number> starts now.\`
 - After a page opens: \`Code's verdict on this page: <verdict>.\`
 - When a link opens a new tab: \`A new tab opened, and you are now in it. Its address: <address>\`
 - After finish_method: \`Recorded: this method is finished.\`
-- When code finds a CAPTCHA, phone, card or file field: \`${closedText("<method>", stop, true)}\`
-- When the agent acts again on a closed method: \`${stopRefusal({ tool: "left_click", way: "<method>", pageUrl: "https://example.com/other" }, w, true)}\`
-- When the agent acts on a page where a person is needed: \`${stopRefusal({ tool: "left_click", way: MAIN_WAY, pageUrl: "https://example.com/signup" }, w, true)}\`
+- When code finds a CAPTCHA, phone, card or file field: \`${closedText(wayShown("<method>", 0).replace("0", "<number>"), stop, true)}\`
+- When an action names a method number that is not in the list: \`${noSuchMethodText("<number>", ["", "", ""])}\`
+- When the agent acts again on a closed method: \`${stopRefusal({ tool: "left_click", way: "<method>", shown: wayShown("<method>", 0).replace("0", "<number>"), pageUrl: "https://example.com/other" }, w, true)}\`
+- When the agent acts on a page where a person is needed: \`${stopRefusal({ tool: "left_click", way: PLAYERS.primary, pageUrl: "https://example.com/signup" }, w, true)}\`
 ${refusals.map((r) => `- \`${r}\``).join("\n")}
 `;
 fs.writeFileSync(outFile, out, "utf8");

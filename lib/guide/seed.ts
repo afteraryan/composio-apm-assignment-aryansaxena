@@ -17,6 +17,8 @@
  * Logo rule: copy when the disk has no logo for that slug (any extension), or when the guide for that
  * slug was copied in this run (so a replaced guide brings its logo with it). Otherwise keep the disk's.
  * Screenshots of developer consoles (console-looks) follow the logo rule.
+ * Run records (runs/<runId>.json, the run each library guide came from, for its run panel): copied when the disk has
+ * no file of that name. A run record never changes once written, so the disk's copy is never replaced.
  * Registrations (registrations.json) record which providers already had their one registration attempt. Entries
  * that the disk lacks are added, so the server never tries a provider that was tried before. The disk's own stay.
  * Known gap: if a replaced guide's logo has a different extension, the old logo file stays (nothing is
@@ -27,6 +29,9 @@ import path from "node:path";
 
 /** A walkthrough file the server serves: a screenshot, or a method's video (lib/guide/walkthrough.ts videoFile). */
 export const isWalkthroughFile = (f: string) => /^[a-z0-9-]+\.jpg$/.test(f) || /^video-[a-z0-9]{1,80}\.mp4$/.test(f);
+
+/** A run record the seed carries: <slug>-<id>.json (not the run's notes, conversation or other files). */
+export const isRunRecordFile = (f: string) => /^[a-z0-9][a-z0-9-]*\.json$/.test(f);
 
 export type Decision = { action: "copy" | "keep" | "skip"; reason: string };
 
@@ -170,6 +175,16 @@ export async function seedData(seedDir: string, dataDir: string): Promise<SeedSu
       await copyAtomic(path.join(seedDir, "walkthroughs", slug, f), path.join(dataDir, "walkthroughs", slug, f));
       out.copied++;
     }
+  }
+  // Run records of library guides: one file per run, never changed once written, so only missing ones are copied.
+  const runsDisk = await list(path.join(dataDir, "runs"));
+  for (const f of (await list(path.join(seedDir, "runs"))).filter(isRunRecordFile).sort()) {
+    if (runsDisk.includes(f)) {
+      out.kept++;
+      continue;
+    }
+    await copyAtomic(path.join(seedDir, "runs", f), path.join(dataDir, "runs", f));
+    out.copied++;
   }
   await seedRegistrations(seedDir, dataDir, out);
   return out;

@@ -241,7 +241,7 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
     const fromDraft = deriveLiveGuide(events).text.alternateMethods;
     const list = (savedGuide?.alternateMethods ?? (Array.isArray(fromDraft) ? fromDraft : [])) as { name?: unknown }[];
     const names = list.map((m) => (typeof m?.name === "string" ? m.name.trim() : "")).filter(Boolean);
-    return [PLAYERS.sign_up as string, ...names];
+    return [PLAYERS.primary as string, ...names];
   }, [events, savedGuide]);
   const walkView = useMemo(
     () => deriveWalkView(events, { saved: walk?.saved ?? null, steps: walkSteps, verifiedCount: walkVerified, statuses: walkStatuses, runEnded, expected: !!walk?.expected, videos: walkVideos, codeMethod: walkCodeMethod, planned: walkPlanned }),

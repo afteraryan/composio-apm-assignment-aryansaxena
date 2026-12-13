@@ -69,7 +69,7 @@ const METHOD_PATHS: Record<string, string> = {
 // Methods are named by the walkthrough (lib/guide/walkthrough.ts PLAYERS); the names map onto the same icons.
 METHOD_PATHS["Browser"] = METHOD_PATHS.browser;
 METHOD_PATHS["Create by code"] = METHOD_PATHS.create_by_code;
-METHOD_PATHS["Sign up"] = METHOD_PATHS.sign_up;
+METHOD_PATHS["primary"] = METHOD_PATHS.sign_up;
 
 /** Shown at 12 or 24px, so every 2-unit cell lands on whole screen pixels. */
 export const MethodIcon = ({ method, size = 12 }: { method: string; size?: 12 | 24 }) => (

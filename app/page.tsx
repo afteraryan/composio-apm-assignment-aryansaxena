@@ -70,8 +70,8 @@ function Tile({ g }: { g: Guide }) {
             </span>
           )}
         </div>
-        {g.status === "no_oauth" ? (
-          <p className="tile-note">No OAuth for third-party apps</p>
+        {g.status === "no_oauth" || g.status === "oauth_unknown" ? (
+          <p className="tile-note">{g.status === "no_oauth" ? "No OAuth for third-party apps" : "Not known whether it offers OAuth"}</p>
         ) : (
           <dl className="tile-rows">
             <dt>Setup difficulty</dt>

@@ -144,7 +144,7 @@ test("an account our agent created verifies the account step; sign-up tools are 
   assert.equal(accountStep(steps), 1);
   assert.deepEqual(agentVerifiedSteps({ steps, walkthrough: { signUp: { outcome: "account_created" } } }).map((d) => d.step), [1]);
   assert.deepEqual(agentVerifiedSteps({ steps, walkthrough: { signUp: { outcome: "needs_person" } } }), []);
-  assert.equal(playerOf({ tool: "type" }), "Sign up");
+  assert.equal(playerOf({ tool: "type" }), "primary");
   assert.equal(playerOf({ tool: "look_at_page" }), "Browser");
 });
 
@@ -170,7 +170,7 @@ test("each method gets one status from code: worked, blocked, neutral or failed"
   };
   const out = methodStatuses({ registration: { result: "allowed", mcpOnly: true }, walkthrough: w });
   assert.deepEqual(out.map((m) => [m.name, m.status, m.label]), [
-    ["Sign up", "blocked", "Blocked: a human check"],
+    ["primary", "blocked", "Blocked: a human check"],
     ["Create by code", "worked", "Worked: MCP server only"],
     ["Browser", "blocked", "Blocked: sign-in at step 2"],
   ]);
@@ -189,7 +189,7 @@ test("an app our agent registered marks the account and the create-the-app steps
   ]);
   assert.match(agentVerifiedSteps({ ...g, provider: { name: "Typeform" } })[1].how, /your own Typeform account\.$/);
   const su = { startUrl: "", outcome: "app_created" as const, stop: null, summary: null, emailsReceived: 1, emailLinksOpened: 1, finalUrl: null, costUsd: null, failure: null, calls: [] };
-  assert.deepEqual(methodStatuses({ registration: null, walkthrough: { stoppedAtStep: null, steps: [], tries: [], calls: [], signUp: su } })[0], { name: "Sign up", status: "worked", label: "App registered" });
+  assert.deepEqual(methodStatuses({ registration: null, walkthrough: { stoppedAtStep: null, steps: [], tries: [], calls: [], signUp: su } })[0], { name: "primary", status: "worked", label: "App registered" });
 });
 
 test("a saved guide keeps the key moment marks and code's app finding", () => {
@@ -254,22 +254,22 @@ test("the agent's own label says what stopped it, under a category code maps fro
   assert.equal(signUpOutcome({ ...base, agentOutcome: "blocked_by_site" }), "blocked");
   const su = (outcome: "needs_person" | "blocked" | "stuck", label: string | null, stop: { reason: "phone"; text: string } | null = null) => ({ startUrl: "https://x.dev", outcome, label, stop, summary: null, emailsReceived: 0, emailLinksOpened: 0, finalUrl: null, costUsd: null, failure: null, calls: [] });
   const status = (s: ReturnType<typeof su>) => methodStatuses({ walkthrough: { signUp: s, steps: [], tries: [], calls: [], stoppedAtStep: null } })[0];
-  assert.deepEqual(status(su("blocked", "Access denied by the site")), { name: "Sign up", status: "blocked", label: "Blocked: Access denied by the site" });
-  assert.deepEqual(status(su("needs_person", "Robot check: picture puzzle")), { name: "Sign up", status: "blocked", label: "Blocked: Robot check: picture puzzle" });
+  assert.deepEqual(status(su("blocked", "Access denied by the site")), { name: "primary", status: "blocked", label: "Blocked: Access denied by the site" });
+  assert.deepEqual(status(su("needs_person", "Robot check: picture puzzle")), { name: "primary", status: "blocked", label: "Blocked: Robot check: picture puzzle" });
   assert.equal(status(su("needs_person", "anything", { reason: "phone", text: "a phone field" })).label, "Blocked: a phone number", "code's own reason wins when code stopped it");
-  assert.deepEqual(status(su("stuck", "Continue button did nothing")), { name: "Sign up", status: "failed", label: "Did not work: Continue button did nothing" });
+  assert.deepEqual(status(su("stuck", "Continue button did nothing")), { name: "primary", status: "failed", label: "Did not work: Continue button did nothing" });
 });
 test("what the agent reached and what stopped it are two facts: the account step is done, and the result says both", () => {
   const su = (outcome: "stuck" | "blocked" | "failed" | "needs_person", label: string | null, keys: string[]) => ({ startUrl: "https://x.dev", outcome, label, stop: null, summary: null, emailsReceived: 0, emailLinksOpened: 0, finalUrl: null, costUsd: null, failure: null, calls: keys.map((key, i) => ({ id: `s${i + 1}`, at: "2026-12-12T00:00:00Z", tool: "left_click", input: {}, output: "", key })) });
   const status = (s: ReturnType<typeof su>) => methodStatuses({ walkthrough: { signUp: s, steps: [], tries: [], calls: [], stoppedAtStep: null } })[0];
   const fakturoid = su("blocked", "API disabled, no OAuth app form", ["Email verified", "Account created"]);
   assert.deepEqual([...signUpReached(fakturoid)], ["Email verified", "Account created"]);
-  assert.deepEqual(status(fakturoid), { name: "Sign up", status: "worked", label: "Account created, then blocked: API disabled, no OAuth app form" });
+  assert.deepEqual(status(fakturoid), { name: "primary", status: "worked", label: "Account created, then blocked: API disabled, no OAuth app form" });
   const steps = [{ title: "Sign up for a Fakturoid account", role: "account" }, { title: "Register the app", role: "create_app" }];
   assert.deepEqual(agentVerifiedSteps({ steps, walkthrough: { signUp: fakturoid } }).map((d) => d.step), [1], "the account step is done by code's proof");
-  assert.deepEqual(status(su("stuck", "No OAuth app settings", ["Account created"])), { name: "Sign up", status: "worked", label: "Account created, then did not work: No OAuth app settings" });
-  assert.deepEqual(status(su("needs_person", "Robot check", [])), { name: "Sign up", status: "blocked", label: "Blocked: Robot check" });
-  assert.deepEqual(status(su("failed", null, [])), { name: "Sign up", status: "neutral", label: "Not tested" });
+  assert.deepEqual(status(su("stuck", "No OAuth app settings", ["Account created"])), { name: "primary", status: "worked", label: "Account created, then did not work: No OAuth app settings" });
+  assert.deepEqual(status(su("needs_person", "Robot check", [])), { name: "primary", status: "blocked", label: "Blocked: Robot check" });
+  assert.deepEqual(status(su("failed", null, [])), { name: "primary", status: "neutral", label: "Not tested" });
   assert.ok(signUpReached({ outcome: "app_created", calls: [] }).has("Account created"), "an app implies the account, also in older guides");
 });
 
@@ -280,7 +280,7 @@ test("each way has its own result: a stop closes one way, the others go on, and 
     startUrl: "https://miro.com",
     outcome: "needs_person",
     stop: captcha,
-    wayStops: { "Sign up": captcha, "Partner program": { reason: "phone", text: "a phone field" } },
+    wayStops: { "primary": captcha, "Partner program": { reason: "phone", text: "a phone field" } },
     notTried: [{ name: "Sandbox OAuth app", reason: "the time ran out" }],
     summary: null, emailsReceived: 0, emailLinksOpened: 0, finalUrl: null, costUsd: null, failure: null,
     appCreatedAt: "s6",
@@ -290,7 +290,7 @@ test("each way has its own result: a stop closes one way, the others go on, and 
   assert.deepEqual(signUp.notTried, [{ name: "Sandbox OAuth app", reason: "the time ran out" }]);
   const out = methodStatuses({ walkthrough: { signUp, steps: [], tries: [], calls: [], stoppedAtStep: null } });
   assert.deepEqual(out.map((m) => [m.name, m.status, m.label]), [
-    ["Sign up", "blocked", "Blocked: a human check"],
+    ["primary", "blocked", "Blocked: a human check"],
     ["Partner program", "blocked", "Blocked: a person is needed"],
     ["Developer portal", "worked", "App registered"],
     ["Sandbox OAuth app", "neutral", "Not tried: the time ran out"],
@@ -316,7 +316,7 @@ test("the one agent: its step check proves lines with navigate verdicts, and its
   assert.deepEqual(
     out.map((m) => [m.name, m.status, m.label]),
     [
-      ["Sign up", "worked", "Account created"],
+      ["primary", "worked", "Account created"],
       ["Browser", "blocked", "Blocked: sign-in at step 2"],
       ["Slow one", "neutral", "Not finished: time ran out"],
       ["Create by code", "worked", "Worked: MCP server only"],
@@ -350,4 +350,18 @@ test("older guides get their steps' roles once on load; new guides keep the writ
   const fresh: Record<string, unknown>[] = [{ title: "Create the Slack app", role: null }, { title: "Open the settings", role: "create_app" }];
   rolesForOlderSteps(fresh);
   assert.deepEqual(fresh.map((s) => s.role), [null, "create_app"], "a guide with roles is left as the writer wrote it");
+});
+
+test("a primary method that never acted gets no status, not a red 'did not work' (Goibibo, 13 December 2026)", () => {
+  const call = (id: string, method: string) => ({ id, tool: "navigate", input: { url: "https://publicapis.io/goibibo-api", method: 2 }, method, output: "ok", at: "2026-12-13T10:50:00.000Z" });
+  const walkthrough = {
+    steps: [],
+    tries: [],
+    calls: [],
+    stoppedAtStep: null,
+    signUp: { outcome: "stuck", label: null, calls: [call("s1", "Legacy search API"), call("s2", "Legacy search API")] },
+    methodResults: [{ name: "Legacy search API", status: "blocked", reason: "the site could not be reached" }],
+  } as unknown as Parameters<typeof methodStatuses>[0]["walkthrough"];
+  const out = methodStatuses({ registration: null, walkthrough });
+  assert.ok(!out.some((m) => m.name === "primary"), JSON.stringify(out));
 });

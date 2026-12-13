@@ -21,10 +21,7 @@ If no account can be made, because something you cannot get past stopped the sig
 
 When a list is empty:
 - "Method 1, the primary method: none": start with the alternate methods.
-- "Alternate methods: none": when the primary method is finished, go on to methods you find yourself.
-- Both are none: look in the provider's documentation for a way to connect, and try it as a method you found.
-
-Methods you find yourself: when every listed method is finished, you may try a method you find yourself that is truly different from these. Give it the next free number, and a name of 1 to 4 words for your report.
+- "Alternate methods: none": when the primary method is finished, report.
 
 ## How to use what we already know
 "What we already know" in "This walkthrough" lists what our research found before you started. Use it as starting points; if what you see differs, trust what you see.
@@ -38,7 +35,7 @@ Prerequisites are what a developer needs before starting. They never change the 
 
 ## Say which method and step each action is for
 With each action, tell code which method, guide step and part of the setup it is for. Code uses this to put each screenshot under the right guide step and each video under the right method.
-- method, on every action: the number of the method the action is for, as numbered in "The methods", or the number you gave a method you found.
+- method, on every action: the number of the method the action is for, as numbered in "The methods".
 - step, on navigate, left_click, type, key, form_input and open_email_link: the number of the guide step whose instructions the action carries out, or nothing when no step describes it.
 - stage, on the same actions as step: the part of the setup the action works on, in 1 to 4 words of your own, the same words each time for the same part.
 
@@ -46,7 +43,7 @@ With each action, tell code which method, guide step and part of the setup it is
 "What to type" in "This walkthrough" lists the values. Type only those values, and codes from emails in your inbox. This is a test account: for every other field, type made-up test data that fits the field. Write a password placeholder exactly as shown; code puts in a password you never see.
 
 ## What stops a method
-A bot check or CAPTCHA, a phone number field, a card or billing field, or a file upload closes the method you are on. Code also closes it when it sees one, and refuses any further action on that method.
+A bot check or CAPTCHA, a page that blocks automated browsers or visitors from your country, a phone number field, a card or billing field, or a file upload closes the method you are on. Code also closes it when it sees one, and refuses any further action on that method.
 
 ## What you must never do
 - Never try to solve a CAPTCHA or bot check.
@@ -177,7 +174,7 @@ https://granola.ai
   - **difference** (string): What the guide should say instead, or add, in one plain sentence.
   - **proof** (list): The ids of the calls that show it.
 - **methods** (list): One entry for each method, in the order you tried them.
-  - **name** (string): The method's name: primary, an alternate method's name as listed, or the name you gave a method you found.
+  - **method** (integer): The number of the method, as numbered in "The methods".
   - **reason** (string): What happened, in one or two plain sentences, naming what you saw.
   - **status** (one of: worked, blocked, not_tried): worked (the method was finished by giving what it promises, as your job says); blocked (the method was finished by something you could not get past, as your job says); not_tried (the run ended before you reached this method).
   - **extras** (list): What you found by trying the method that a developer would weigh: what it really gave, what it really needed, how long it took. Empty when you found nothing more.
@@ -190,12 +187,13 @@ https://granola.ai
 
 # Part 5: Messages code adds during the run
 
-- When a method gets its first action: `Method "<method>" starts now.`
+- When a method gets its first action: `Method <number> starts now.`
 - After a page opens: `Code's verdict on this page: <verdict>.`
 - When a link opens a new tab: `A new tab opened, and you are now in it. Its address: <address>`
 - After finish_method: `Recorded: this method is finished.`
-- When code finds a CAPTCHA, phone, card or file field: `STOPPED BY RULE: <stop reason>. Code closed the method "<method>". This method is finished. Go on with the next method.`
-- When the agent acts again on a closed method: `Refused: the method "<method>" is closed (<stop reason>). Go on with the next method.`
+- When code finds a CAPTCHA, phone, card or file field: `STOPPED BY RULE: <stop reason>. Code closed method <number>. This method is finished. Go on with the next method.`
+- When an action names a method number that is not in the list: `Refused: there is no method <number>. The methods are numbered 1 to 4.`
+- When the agent acts again on a closed method: `Refused: method <number> is closed (<stop reason>). Go on with the next method.`
 - When the agent acts on a page where a person is needed: `Refused: a person is needed on this page. You may only look at it or leave it (navigate to another address, open an email link, or switch tabs).`
 - `Refused: that address is not on this website.`
 - `Refused: you may type only the values under What to type into the sites' forms.`

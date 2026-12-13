@@ -18,11 +18,11 @@ import type { Guide } from "../guide/schema";
 import { providerDomain, type RegistrationCheck } from "../guide/registration";
 import { methodHints, type MethodHint } from "../guide/alternate-methods";
 import { stripMarks } from "../guide/references";
-import { checkReport, createByCodeLine, signUpOutcome, stoppedAtStep, withoutCreateByCodeEchoes, type SignUp, type StepLine, type TryLine, type Walkthrough } from "../guide/walkthrough";
+import { PLAYERS, checkReport, createByCodeLine, signUpOutcome, stoppedAtStep, withoutCreateByCodeEchoes, type SignUp, type StepLine, type TryLine, type Walkthrough } from "../guide/walkthrough";
 import { runBrowserAgent } from "./browser-agent";
 import { linksIn } from "./key-moments";
 import { DEFAULT_REDIRECT } from "./registration";
-import { waysNotTried, type NotTried } from "./signup-rules";
+import { wayOfNumber, waysNotTried, type NotTried } from "./signup-rules";
 import type { WalkReport } from "./walk-report";
 
 export const WALKTHROUGH_MODEL = process.env.SIGNUP_MODEL ?? "sonnet";
@@ -57,10 +57,7 @@ If no account can be made, because something you cannot get past stopped the sig
 
 When a list is empty:
 - "Method 1, the primary method: none": start with the alternate methods.
-- "Alternate methods: none": when the primary method is finished, go on to methods you find yourself.
-- Both are none: look in the provider's documentation for a way to connect, and try it as a method you found.
-
-Methods you find yourself: when every listed method is finished, you may try a method you find yourself that is truly different from these. Give it the next free number, and a name of 1 to 4 words for your report.
+- "Alternate methods: none": when the primary method is finished, report.
 
 ## How to use what we already know
 "What we already know" in "This walkthrough" lists what our research found before you started. Use it as starting points; if what you see differs, trust what you see.
@@ -74,7 +71,7 @@ Prerequisites are what a developer needs before starting. They never change the 
 
 ## Say which method and step each action is for
 With each action, tell code which method, guide step and part of the setup it is for. Code uses this to put each screenshot under the right guide step and each video under the right method.
-- method, on every action: the number of the method the action is for, as numbered in "The methods", or the number you gave a method you found.
+- method, on every action: the number of the method the action is for, as numbered in "The methods".
 - step, on navigate, left_click, type, key, form_input and open_email_link: the number of the guide step whose instructions the action carries out, or nothing when no step describes it.
 - stage, on the same actions as step: the part of the setup the action works on, in 1 to 4 words of your own, the same words each time for the same part.
 
@@ -82,7 +79,7 @@ With each action, tell code which method, guide step and part of the setup it is
 "What to type" in "This walkthrough" lists the values. Type only those values, and codes from emails in your inbox. This is a test account: for every other field, type made-up test data that fits the field. Write a password placeholder exactly as shown; code puts in a password you never see.
 
 ## What stops a method
-A bot check or CAPTCHA, a phone number field, a card or billing field, or a file upload closes the method you are on. Code also closes it when it sees one, and refuses any further action on that method.
+A bot check or CAPTCHA, a page that blocks automated browsers or visitors from your country, a phone number field, a card or billing field, or a file upload closes the method you are on. Code also closes it when it sees one, and refuses any further action on that method.
 
 ## What you must never do
 - Never try to solve a CAPTCHA or bot check.
@@ -158,7 +155,7 @@ function guideSites(g: Guide, methods: MethodHint[]): string[] {
 export async function runWalkthrough(
   g: Guide,
   dir: string,
-  opts: { onCall?: (c: Walkthrough["calls"][number]) => void | Promise<void>; maxMinutes?: number; /** A caster for the agent's browser, by its player name ("Sign up"). */ cast?: (method: string) => Caster } = {},
+  opts: { onCall?: (c: Walkthrough["calls"][number]) => void | Promise<void>; maxMinutes?: number; /** A caster for the agent's browser, by its player name (PLAYERS.primary). */ cast?: (method: string) => Caster } = {},
 ): Promise<WalkthroughRun> {
   await fs.mkdir(dir, { recursive: true });
   const t0 = Date.now();
@@ -167,7 +164,7 @@ export async function runWalkthrough(
   const redirectUri = g.composio.redirectUri ?? DEFAULT_REDIRECT;
   const domains = [...new Set([g.provider.website, g.provider.developerDocsUrl, g.provider.developerConsoleUrl].map(providerDomain).filter((d): d is string => d !== null))];
   const maxMinutes = Math.max(1, Math.min(opts.maxMinutes ?? MAX_MINUTES, MAX_MINUTES));
-  const cast = opts.cast?.("Sign up");
+  const cast = opts.cast?.(PLAYERS.primary);
   const base = { slug: g.slug, provider: g.provider.name, startedAt: new Date(t0).toISOString(), model: WALKTHROUGH_MODEL, calls: [] as Walkthrough["calls"] };
 
   let signUp: SignUp | undefined;
@@ -176,6 +173,8 @@ export async function runWalkthrough(
   let report: Awaited<ReturnType<typeof runBrowserAgent>>["walkReport"];
   let costUsd: number | null = null;
   if (!startUrl) failure = "The guide gives no website of the provider's own to start from.";
+  // Nothing to try: no steps and no alternate methods (the agent tries only the methods it is given).
+  else if (!g.steps.length && !methods.length) failure = "The guide has no steps and no alternate methods to try.";
   else {
     try {
       // The guide's steps, so the agent can name the step each action works on (code checks it against these sites).
@@ -236,8 +235,9 @@ export async function runWalkthrough(
     steps,
     tries,
     ...(signUp ? { signUp } : {}),
-    // The agent's own result for each method, with proof only to calls that exist.
-    ...(report ? { methodResults: report.methods.map((m) => ({ ...m, proof: m.proof.filter((id) => callIds.has(id)) })) } : {}),
+    // The agent's own result for each method, under the name code gives the method's number ("primary", else the
+    // alternate method's name as listed), with proof only to calls that exist. An entry whose number names no method is dropped.
+    ...(report ? { methodResults: methodResultsOf(report, methods.map((m) => m.name), callIds) } : {}),
     ...(report ? { primaryWithoutSigningIn: report.primaryWithoutSigningIn, differences: report.differences } : {}),
     stoppedAtStep: stoppedAtStep(steps),
     // The report no longer has a line for every step, so code does not ask for one.
@@ -248,6 +248,14 @@ export async function runWalkthrough(
 }
 
 const notTriedOf = (n: NotTried[]) => (n.length ? { notTried: n } : {});
+
+/** The report's method entries as saved: each method's number becomes its name (wayOfNumber), proof only to real calls. */
+export function methodResultsOf(report: Pick<WalkReport, "methods">, listed: string[], callIds: Set<string>): Walkthrough["methodResults"] {
+  return report.methods.flatMap(({ method, ...m }) => {
+    const name = wayOfNumber(method, listed);
+    return name ? [{ ...m, name, proof: m.proof.filter((id) => callIds.has(id)) }] : [];
+  });
+}
 
 /**
  * The step and try lines the pages read, made by code from the report: the step that needed an account (with what its

@@ -57,7 +57,7 @@ const guide = (w: Walkthrough | undefined) => ({ steps: [], registration: { resu
 
 test("blocks come in the run page's order (the order the agent took the methods), numbered from firstN, one number per block", () => {
   const blocks = methodBlocks(guide(walk()), 12);
-  assert.deepEqual(blocks.map((b) => [b.index, b.name, b.n]), [[1, "Sign up", 12], [2, "Docs page", 13], [3, "Create by code", 14], [4, "Browser", 15]]);
+  assert.deepEqual(blocks.map((b) => [b.index, b.name, b.n]), [[1, "primary", 12], [2, "Docs page", 13], [3, "Create by code", 14], [4, "Browser", 15]]);
   assert.equal(blockNumber(blocks, "Create by code"), 14);
   assert.equal(blockNumber(blocks, "Nope"), null);
   assert.deepEqual(methodBlocks(guide(undefined), 12), []);
@@ -65,7 +65,7 @@ test("blocks come in the run page's order (the order the agent took the methods)
 
 test("each block carries its method's chip from methodStatuses, and create by code its request and answer", () => {
   const blocks = methodBlocks(guide(walk()), 1);
-  assert.deepEqual(blocks[0].status, { name: "Sign up", status: "worked", label: "Account created" });
+  assert.deepEqual(blocks[0].status, { name: "primary", status: "worked", label: "Account created" });
   assert.equal(blocks[2].status?.name, "Create by code");
   assert.equal(blocks[2].code.length, 1);
   assert.ok(blocks[2].code[0].startsWith("POST https://example.com/oauth/register"));
@@ -76,7 +76,7 @@ test("each block carries its method's chip from methodStatuses, and create by co
 
 test("only video files that pass the file rule are used, and only for their own method", () => {
   const videos = [
-    { method: "Sign up", file: "video-sign-up.mp4", durationMs: 30_000, bytes: 1000 },
+    { method: "primary", file: "video-sign-up.mp4", durationMs: 30_000, bytes: 1000 },
     { method: "Browser", file: "../secret.mp4", durationMs: 1000, bytes: 10 },
     { method: "Create by code", file: "video-code.mp4" },
     "junk",
@@ -84,7 +84,7 @@ test("only video files that pass the file rule are used, and only for their own 
   ];
   const blocks = methodBlocks(guide(walk({ videos })), 1);
   const by = (n: string) => blocks.find((b) => b.name === n)!;
-  assert.deepEqual(by("Sign up").video, { file: "video-sign-up.mp4", durationMs: 30_000 });
+  assert.deepEqual(by("primary").video, { file: "video-sign-up.mp4", durationMs: 30_000 });
   assert.equal(by("Browser").video, null, "a bad file name is dropped");
   assert.equal(by("Create by code").video, null, "create by code never has a video");
   assert.equal(by("Docs page").video, null, "an agent-named method does not borrow the Browser video");
@@ -109,12 +109,12 @@ test("key moments: only calls with a key, the after picture when there is one, a
 
 test("a key moment gets its place in its method's video from the video's moments, read with care", () => {
   const videos = [
-    { method: "Sign up", file: "video-sign-up.mp4", durationMs: 30_000, moments: [{ callId: "s2", key: "Account form sent", atMs: 4200, step: 2 }, { callId: "s4", atMs: "late" }, null] },
+    { method: "primary", file: "video-sign-up.mp4", durationMs: 30_000, moments: [{ callId: "s2", key: "Account form sent", atMs: 4200, step: 2 }, { callId: "s4", atMs: "late" }, null] },
     { method: "Browser", file: "video-browser.mp4", moments: "junk" },
   ];
   const blocks = methodBlocks(guide(walk({ videos })), 1);
   assert.deepEqual(blocks[0].moments.map((m) => [m.id, m.atMs]), [["s2", 4200], ["s4", null]]);
   assert.deepEqual(blocks[3].moments.map((m) => [m.id, m.atMs]), [["t3", null]]);
-  assert.equal(videoMoments(undefined, "Sign up").size, 0);
+  assert.equal(videoMoments(undefined, "primary").size, 0);
   assert.equal(videoMoments(videos, "Browser").size, 0);
 });

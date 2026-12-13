@@ -17,7 +17,7 @@ import { walkthroughOn, walkthroughStage } from "./walkthrough-stage";
 import { lookAtConsole, saveScreenshot } from "./console-look";
 import { registrationLine, withoutRequest, REGISTRATION_REASONS, type RegistrationCheck } from "../guide/registration";
 import { consoleLine, noLook } from "../guide/console-look";
-import { deriveOutcome } from "../guide/outcome";
+import { deriveOutcome, finishedStatus } from "../guide/outcome";
 import { computeDifficulty } from "../guide/difficulty";
 import {
   FACT_KEYS,
@@ -506,7 +506,7 @@ export async function runGuide(
         const guide = await Promise.race([work, limit]);
         record.status = "done";
         const done: DoneData = { slug: guide.slug, status: guide.status, outcome: guide.outcome, costUsd: guide.run.costUsd, durationMs: Date.now() - t0 };
-        emit("done", guide.outcome === "provider_not_found" ? "No such provider was found" : guide.status === "complete" ? "Guide ready" : guide.status === "no_oauth" ? "Guide ready: this provider has no OAuth" : `Guide saved, but incomplete: ${guide.incompleteReason}`, { data: done });
+        emit("done", guide.outcome === "provider_not_found" ? "No such provider was found" : guide.status === "complete" ? "Guide ready" : guide.status === "no_oauth" ? "Guide ready: this provider has no OAuth" : guide.status === "oauth_unknown" ? "Guide ready: no page from this provider says whether it offers OAuth" : `Guide saved, but incomplete: ${guide.incompleteReason}`, { data: done });
         outcome = { ok: true, guide };
       } catch (err) {
         record.status = "error";
@@ -830,15 +830,19 @@ export async function execute(
     for (const m of referenceProblems(typed)) emit("warning", `Proof number check: ${m}`);
   }
 
+  // The guide's status, from the writer's OAuth answer and its own steps (before code adds any step).
+  const finished = finishedStatus(typed.oauth.supported, typed.steps.length);
+  if (research.guide && finished === "oauth_unknown") emit("warning", typed.oauth.supported === "unknown" ? "No page from the provider says whether it offers OAuth: the guide says so and has no steps" : "The writer answered that the provider offers OAuth but wrote no steps: the guide is shown as OAuth unknown");
+
   // 3d. When Composio can connect the provider, code adds the last Part 1 step: pass the auth config ID in your code.
-  if (research.guide && typed.oauth.supported !== "no") {
+  if (research.guide && finished === "complete") {
     const name = typed.provider.name.replace(/\s*\(.*\)\s*$/, "").trim() || typed.provider.name;
     typed.steps = withSessionCodeStep({ steps: typed.steps, composio: composio.answer, provider: typed.provider }, name);
   }
 
   // 3e. A look at the developer console without signing in. Runs beside the checker pass, and never throws. Read in 4e.
   // Creating an app by code is no longer done here: the walkthrough agent asks for it (step 6).
-  const skip = byCode ? "no_oauth" : !research.guide ? "research_unfinished" : research.guide.providerFound?.found === false ? "provider_not_found" : typed.oauth.supported === "no" ? "no_oauth" : null;
+  const skip = byCode ? "no_oauth" : !research.guide ? "research_unfinished" : research.guide.providerFound?.found === false ? "provider_not_found" : finished !== "complete" ? finished : null;
   const domains = [...new Set([p.website, typed.provider.website, typed.provider.developerDocsUrl, typed.provider.developerConsoleUrl].map(providerDomain).filter((d): d is string => d !== null))];
   const tried = Promise.all([
     skip ? null : S.savedRegistration(domains).catch(() => null),
@@ -974,7 +978,7 @@ export async function execute(
   const byLabel = { tested_by_person: 0, quote_confirmed: 0, endpoint_checked: 0, source_cited: 0, unverified: 0 };
   for (const c of allClaims) byLabel[c.evidence.label]++;
 
-  const status: Guide["status"] = byCode ? "no_oauth" : !research.guide ? "incomplete" : typed.oauth.supported === "no" ? "no_oauth" : "complete";
+  const status: Guide["status"] = byCode ? "no_oauth" : !research.guide ? "incomplete" : finished;
   const guide: Guide = {
     schemaVersion: 1,
     slug: record.slug,
@@ -1039,7 +1043,10 @@ export async function execute(
   guide.outcome = deriveOutcome(guide);
 
   // 6. The walkthrough: our agent tries the finished guide with no account (only when switched on). Never fails the run.
-  if (S.walkthrough && status === "complete" && guide.outcome === "guide") {
+  // A guide whose OAuth answer is unknown has no steps: it is tried only when it has an alternate method, since the
+  // walkthrough agent tries only the methods it is given.
+  const triable = status === "complete" || (status === "oauth_unknown" && (guide.alternateMethods ?? []).length > 0);
+  if (S.walkthrough && triable && guide.outcome === "guide") {
     // The checked guide is saved first, so its page and its link work while the walkthrough agent tries it; the run
     // page says "Guide is ready" at this moment (Aryan, 12 December 2026). It is saved again with the walkthrough below.
     // A run given up on before this point saves nothing, as below.

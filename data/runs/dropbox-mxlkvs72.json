@@ -1,0 +1,4385 @@
+{
+  "runId": "dropbox-mxlkvs72",
+  "slug": "dropbox",
+  "input": "Dropbox",
+  "providerName": "Dropbox",
+  "status": "done",
+  "startedAt": "2026-12-13T08:24:52.099Z",
+  "finishedAt": "2026-12-13T08:30:29.512Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T08:24:52.103Z",
+      "elapsedMs": 4,
+      "kind": "status",
+      "message": "Writing a guide for Dropbox",
+      "data": {
+        "providerName": "Dropbox",
+        "slug": "dropbox",
+        "triage": {
+          "reason": "Dropbox is a well-known cloud file storage and sync service that users sign in to, so a third-party app can access their data with their permission. The name is plainly a real product, so no search was needed.",
+          "searches": [],
+          "site": null,
+          "website": "https://www.dropbox.com",
+          "docsUrl": "https://www.dropbox.com/developers/documentation"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T08:24:52.104Z",
+      "elapsedMs": 5,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T08:24:53.309Z",
+      "elapsedMs": 1210,
+      "kind": "logo",
+      "message": "Logo found early at https://cfl.dropboxstatic.com/static/metaserver/static/images/favicon.ico",
+      "data": {
+        "url": "/api/logos/dropbox?v=mxlkvt4t",
+        "sourceUrl": "https://cfl.dropboxstatic.com/static/metaserver/static/images/favicon.ico",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T08:24:58.618Z",
+      "elapsedMs": 6519,
+      "kind": "early_answer",
+      "message": "Composio has a shared Dropbox app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Dropbox rate limits are shared with other Composio customers. Use this guide when you want your own Dropbox app. Composio also has: Dropbox Sign. Developer docs: https://docs.dropboxapi.com/dropbox-api/docs/get-started/welcome.",
+      "data": {
+        "providerName": "Dropbox",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/dropbox",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Dropbox",
+          "url": "https://docs.composio.dev/toolkits/dropbox",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/welcome"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T08:24:58.619Z",
+      "elapsedMs": 6520,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T08:24:58.620Z",
+      "elapsedMs": 6521,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T08:24:58.630Z",
+      "elapsedMs": 6531,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T08:24:58.655Z",
+      "elapsedMs": 6556,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T08:24:58.677Z",
+      "elapsedMs": 6578,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T08:24:58.696Z",
+      "elapsedMs": 6597,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T08:25:02.806Z",
+      "elapsedMs": 10707,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/get-started/welcome",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/welcome",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T08:25:02.985Z",
+      "elapsedMs": 10886,
+      "kind": "search",
+      "message": "Searching: Dropbox API production approval apply for production status review",
+      "agent": "review"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T08:25:03.159Z",
+      "elapsedMs": 11060,
+      "kind": "search",
+      "message": "Searching: Dropbox MCP server remote OAuth dynamic client registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T08:25:03.409Z",
+      "elapsedMs": 11310,
+      "kind": "search",
+      "message": "Searching: Dropbox app production approval how long did it take developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T08:25:03.410Z",
+      "elapsedMs": 11311,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/dropbox (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/dropbox",
+      "agent": "app"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T08:25:03.438Z",
+      "elapsedMs": 11339,
+      "kind": "read",
+      "message": "Reading: https://www.dropbox.com/developers/reference/developer-guide",
+      "url": "https://www.dropbox.com/developers/reference/developer-guide",
+      "agent": "app"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T08:25:03.678Z",
+      "elapsedMs": 11579,
+      "kind": "search",
+      "message": "Searching: Dropbox app console development status 500 users production approval apply",
+      "agent": "app"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T08:25:03.688Z",
+      "elapsedMs": 11589,
+      "kind": "search",
+      "message": "Searching: Dropbox developer support contact forum developers.dropbox.com",
+      "agent": "review"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T08:25:03.711Z",
+      "elapsedMs": 11612,
+      "kind": "search",
+      "message": "Searching: Dropbox developer app production approval cost API pricing free",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T08:25:08.762Z",
+      "elapsedMs": 16663,
+      "kind": "search",
+      "message": "Searching https://www.dropboxforum.com for: production approval",
+      "url": "https://www.dropboxforum.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T08:25:08.996Z",
+      "elapsedMs": 16897,
+      "kind": "read",
+      "message": "Reading: https://www.dropbox.com/developers/reference/developer-guide",
+      "url": "https://www.dropbox.com/developers/reference/developer-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T08:25:10.476Z",
+      "elapsedMs": 18377,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://www.dropbox.com/.well-known/oauth-authorization-server",
+      "url": "https://www.dropbox.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T08:25:10.935Z",
+      "elapsedMs": 18836,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://www.dropbox.com/.well-known/oauth-authorization-server",
+      "url": "https://www.dropbox.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T08:25:10.953Z",
+      "elapsedMs": 18854,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://www.dropbox.com/.well-known/openid-configuration",
+      "url": "https://www.dropbox.com/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T08:25:11.296Z",
+      "elapsedMs": 19197,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://www.dropbox.com/.well-known/openid-configuration",
+      "url": "https://www.dropbox.com/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T08:25:12.439Z",
+      "elapsedMs": 20340,
+      "kind": "read",
+      "message": "Reading: https://dropboxforum.com/discussions/101000014/production-approval-for-a-very-small-amount-of-users/503543",
+      "url": "https://dropboxforum.com/discussions/101000014/production-approval-for-a-very-small-amount-of-users/503543",
+      "agent": "reports"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T08:25:12.807Z",
+      "elapsedMs": 20708,
+      "kind": "read",
+      "message": "Reading: https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+      "url": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T08:25:14.764Z",
+      "elapsedMs": 22665,
+      "kind": "read",
+      "message": "Reading: https://www.dropbox.com/developers/reference/developer-guide (looking for \"cost\")",
+      "url": "https://www.dropbox.com/developers/reference/developer-guide",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T08:25:14.781Z",
+      "elapsedMs": 22682,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000042/account-plan-for-production-status/791835",
+      "url": "https://www.dropboxforum.com/discussions/101000042/account-plan-for-production-status/791835",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T08:25:15.094Z",
+      "elapsedMs": 22995,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console",
+      "agent": "app"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T08:25:16.153Z",
+      "elapsedMs": 24054,
+      "kind": "read",
+      "message": "Reading: https://www.dropbox.com/developers/support",
+      "url": "https://www.dropbox.com/developers/support",
+      "agent": "review"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T08:25:16.191Z",
+      "elapsedMs": 24092,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671",
+      "url": "https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671",
+      "agent": "app"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T08:25:16.921Z",
+      "elapsedMs": 24822,
+      "kind": "status",
+      "message": "Read https://dropboxforum.com/discussions/101000014/production-approval-for-a-very-small-amount-of-users/503543 through the site's plain-data form",
+      "url": "https://dropboxforum.com/discussions/101000014/production-approval-for-a-very-small-amount-of-users/503543",
+      "agent": "reports"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T08:25:16.938Z",
+      "elapsedMs": 24839,
+      "kind": "read",
+      "message": "Reading: https://dropboxforum.com/discussions/101000042/need-a-clarity-on-dropbox-app-production-mode/720545",
+      "url": "https://dropboxforum.com/discussions/101000042/need-a-clarity-on-dropbox-app-production-mode/720545",
+      "agent": "reports"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T08:25:17.115Z",
+      "elapsedMs": 25016,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597",
+      "url": "https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597",
+      "agent": "review"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T08:25:18.609Z",
+      "elapsedMs": 26510,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000042/account-plan-for-production-status/791835 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000042/account-plan-for-production-status/791835",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T08:25:18.628Z",
+      "elapsedMs": 26529,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/get-started/quick-start (looking for \"token\")",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/quick-start",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T08:25:20.340Z",
+      "elapsedMs": 28241,
+      "kind": "status",
+      "message": "Read https://dropboxforum.com/discussions/101000042/need-a-clarity-on-dropbox-app-production-mode/720545 through the site's plain-data form",
+      "url": "https://dropboxforum.com/discussions/101000042/need-a-clarity-on-dropbox-app-production-mode/720545",
+      "agent": "reports"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T08:25:20.359Z",
+      "elapsedMs": 28260,
+      "kind": "read",
+      "message": "Reading: https://dropboxforum.com/discussions/101000042/account-plan-for-production-status/791835/replies/791899",
+      "url": "https://dropboxforum.com/discussions/101000042/account-plan-for-production-status/791835/replies/791899",
+      "agent": "reports"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T08:25:20.569Z",
+      "elapsedMs": 28470,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671",
+      "agent": "app"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T08:25:20.573Z",
+      "elapsedMs": 28474,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597",
+      "agent": "review"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T08:25:20.589Z",
+      "elapsedMs": 28490,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/oauth (looking for \"scope\")",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T08:25:20.596Z",
+      "elapsedMs": 28497,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/oauth (looking for \"team\")",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/oauth",
+      "agent": "review"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T08:25:22.273Z",
+      "elapsedMs": 30174,
+      "kind": "read",
+      "message": "Reading: https://www.dropbox.com/developers/reference/developer-guide (looking for \"free\")",
+      "url": "https://www.dropbox.com/developers/reference/developer-guide",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T08:25:22.658Z",
+      "elapsedMs": 30559,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671/replies/846684",
+      "url": "https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671/replies/846684",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T08:25:23.258Z",
+      "elapsedMs": 31159,
+      "kind": "status",
+      "message": "Read https://dropboxforum.com/discussions/101000042/account-plan-for-production-status/791835/replies/791899 through the site's plain-data form",
+      "url": "https://dropboxforum.com/discussions/101000042/account-plan-for-production-status/791835/replies/791899",
+      "agent": "reports"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T08:25:24.343Z",
+      "elapsedMs": 32244,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671/replies/846690",
+      "url": "https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671/replies/846690",
+      "agent": "app"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T08:25:24.632Z",
+      "elapsedMs": 32533,
+      "kind": "search",
+      "message": "Searching: Dropbox team admin approve third-party apps connected apps block app team members",
+      "agent": "review"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T08:25:24.833Z",
+      "elapsedMs": 32734,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597",
+      "url": "https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597",
+      "agent": "reports"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T08:25:24.833Z",
+      "elapsedMs": 32734,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597",
+      "agent": "reports"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T08:25:25.062Z",
+      "elapsedMs": 32963,
+      "kind": "search",
+      "message": "Searching: Dropbox API status page status.dropbox.com developer",
+      "agent": "review"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T08:25:25.190Z",
+      "elapsedMs": 33091,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/t5/Dropbox-API-Support-Feedback/Apply-for-Production/m-p/123994",
+      "url": "https://www.dropboxforum.com/t5/Dropbox-API-Support-Feedback/Apply-for-Production/m-p/123994",
+      "agent": "reports"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T08:25:25.573Z",
+      "elapsedMs": 33474,
+      "kind": "search",
+      "message": "Searching: dropboxforum production status application waiting weeks no response approval 2024 2025",
+      "agent": "reports"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T08:25:26.878Z",
+      "elapsedMs": 34779,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671/replies/846684 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671/replies/846684",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T08:25:26.894Z",
+      "elapsedMs": 34795,
+      "kind": "read",
+      "message": "Reading: https://help.dropbox.com/pl-pl/plans/how-much-does-the-dropbox-sign-api-cost",
+      "url": "https://help.dropbox.com/pl-pl/plans/how-much-does-the-dropbox-sign-api-cost",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T08:25:27.537Z",
+      "elapsedMs": 35438,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671/replies/846690 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000014/does-a-dropbox-app-have-a-limit-on-development-users/846671/replies/846690",
+      "agent": "app"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T08:25:27.556Z",
+      "elapsedMs": 35457,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/oauth (looking for \"Minimal Access\")",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T08:25:29.321Z",
+      "elapsedMs": 37222,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/t5/Dropbox-API-Support-Feedback/Apply-for-Production/m-p/123994 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/t5/Dropbox-API-Support-Feedback/Apply-for-Production/m-p/123994",
+      "agent": "reports"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T08:25:30.283Z",
+      "elapsedMs": 38184,
+      "kind": "read",
+      "message": "Reading: https://www.dropbox.com/lp/developers/support (looking for \"cost\")",
+      "url": "https://www.dropbox.com/lp/developers/support",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T08:25:30.896Z",
+      "elapsedMs": 38797,
+      "kind": "read",
+      "message": "Reading: https://help.dropbox.com/integrations/app-integrations (looking for \"Block\")",
+      "url": "https://help.dropbox.com/integrations/app-integrations",
+      "agent": "review"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T08:25:31.695Z",
+      "elapsedMs": 39596,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/oauth (looking for \"token\")",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/oauth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T08:25:35.853Z",
+      "elapsedMs": 43754,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000042/failed-to-apply-for-producer-status/791169",
+      "url": "https://www.dropboxforum.com/discussions/101000042/failed-to-apply-for-producer-status/791169",
+      "agent": "reports"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T08:25:37.635Z",
+      "elapsedMs": 45536,
+      "kind": "status",
+      "message": "Found (create_app): Anyone can create an app in the Developer Console via Create app: choose API, access type, name.",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console",
+      "agent": "app"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T08:25:37.646Z",
+      "elapsedMs": 45547,
+      "kind": "status",
+      "message": "Found (create_app): Access type cannot be changed later; must delete and recreate the app.",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console",
+      "agent": "app"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T08:25:37.751Z",
+      "elapsedMs": 45652,
+      "kind": "status",
+      "message": "Found (scopes): Scopes are chosen on the Permissions tab and saved; saved changes do not affect existing tokens.",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console",
+      "agent": "app"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T08:25:37.759Z",
+      "elapsedMs": 45660,
+      "kind": "status",
+      "message": "Found (scopes): Production review checks that the app does not request unnecessarily broad permission; broader planned needs should be mentioned.",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "app"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T08:25:37.859Z",
+      "elapsedMs": 45760,
+      "kind": "status",
+      "message": "Found (scopes): Composio's default auth config scopes.",
+      "url": "https://docs.composio.dev/toolkits/dropbox",
+      "agent": "app"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T08:25:37.866Z",
+      "elapsedMs": 45767,
+      "kind": "status",
+      "message": "Found (own_account): New app works only with the developer's own account at once; no provider action needed.",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "app"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T08:25:37.874Z",
+      "elapsedMs": 45775,
+      "kind": "status",
+      "message": "Found (user_limits): Development apps: enable additional users, max 500 linked users; 50 users starts a two-week production deadline before freeze.",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T08:25:37.883Z",
+      "elapsedMs": 45784,
+      "kind": "status",
+      "message": "Found (user_limits): Review is not done until 50 users linked, unless early review requested; unlinking does not unfreeze.",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T08:25:39.337Z",
+      "elapsedMs": 47238,
+      "kind": "status",
+      "message": "Found (review_rules): Production review requires branding and terms compliance, icon, and API-use description; rejected if not compliant",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T08:25:39.343Z",
+      "elapsedMs": 47244,
+      "kind": "status",
+      "message": "Found (review_rules): Dropbox's own list of what the application needs: icon plus info on API use; review checks minimal permissions; privacy policy expected",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T08:25:39.349Z",
+      "elapsedMs": 47250,
+      "kind": "status",
+      "message": "Found (review_rules): Review checks that permissions are not unnecessarily broad",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T08:25:39.359Z",
+      "elapsedMs": 47260,
+      "kind": "status",
+      "message": "Found (review_time_official): Dropbox says nearly all production requests are answered within a few business days",
+      "url": "https://www.dropbox.com/developers/support",
+      "agent": "review"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T08:25:39.363Z",
+      "elapsedMs": 47264,
+      "kind": "status",
+      "message": "Found (customer_admin): Team admins can block members from connecting to apps; custom apps can be allowed by exception using app key. Not required to approve by default.",
+      "url": "https://help.dropbox.com/integrations/app-integrations",
+      "agent": "review"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T08:25:39.368Z",
+      "elapsedMs": 47269,
+      "kind": "status",
+      "message": "Found (contacts): Developer forum, Stack Overflow, GitHub, and API support ticket are the official channels",
+      "url": "https://www.dropbox.com/developers/support",
+      "agent": "review"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T08:25:40.677Z",
+      "elapsedMs": 48578,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000042/failed-to-apply-for-producer-status/791169 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000042/failed-to-apply-for-producer-status/791169",
+      "agent": "reports"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T08:25:40.700Z",
+      "elapsedMs": 48601,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000014/apply-for-production-ability-to-link-additional-users-frozen/214014",
+      "url": "https://www.dropboxforum.com/discussions/101000014/apply-for-production-ability-to-link-additional-users-frozen/214014",
+      "agent": "reports"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T08:25:40.706Z",
+      "elapsedMs": 48607,
+      "kind": "status",
+      "message": "Found (cost): Dropbox API use is free for developers; any account type can use the app",
+      "url": "https://www.dropbox.com/developers/support",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T08:25:40.707Z",
+      "elapsedMs": 48608,
+      "kind": "status",
+      "message": "Found (cost): Owner account must stay active, but can be Basic free",
+      "url": "https://community.dropbox.com/en/discussion/791835/account-plan-for-production-status",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T08:25:40.712Z",
+      "elapsedMs": 48613,
+      "kind": "status",
+      "message": "Found (cost): Business API testing: free Dropbox Business Development Account available by request, with extra terms",
+      "url": "https://www.dropbox.com/developers/support",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T08:25:40.713Z",
+      "elapsedMs": 48614,
+      "kind": "status",
+      "message": "Found (alternate_methods): Dropbox publishes OAuth server metadata with a registration_endpoint (dynamic client registration) at www.dropbox.com/oauth2/register",
+      "url": "https://www.dropbox.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T08:25:42.052Z",
+      "elapsedMs": 49953,
+      "kind": "status",
+      "message": "Found (user_limits): Review is not done until the app has linked 50 users, unless early review is requested.",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T08:25:42.160Z",
+      "elapsedMs": 50061,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio redirect URI for Dropbox to add under Redirect URIs.",
+      "url": "https://docs.composio.dev/toolkits/dropbox",
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T08:25:42.582Z",
+      "elapsedMs": 50483,
+      "kind": "status",
+      "message": "Found (review_rules): Production review is not done until the app has linked at least 50 users",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T08:25:42.583Z",
+      "elapsedMs": 50484,
+      "kind": "status",
+      "message": "Found (review_time_official): Forum moderator post dated 2015-01-27 says production requests handled within a few business days",
+      "url": "https://www.dropboxforum.com/discussions/101000014/how-quickly-does-an-app-get-approved-for-production-status/11597",
+      "agent": "review"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T08:25:44.674Z",
+      "elapsedMs": 52575,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000014/apply-for-production-ability-to-link-additional-users-frozen/214014 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000014/apply-for-production-ability-to-link-additional-users-frozen/214014",
+      "agent": "reports"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T08:25:44.692Z",
+      "elapsedMs": 52593,
+      "kind": "read",
+      "message": "Reading: https://www.dropboxforum.com/discussions/101000042/developer-console-app/635982",
+      "url": "https://www.dropboxforum.com/discussions/101000042/developer-console-app/635982",
+      "agent": "reports"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T08:25:45.896Z",
+      "elapsedMs": 53797,
+      "kind": "status",
+      "message": "Found (cost): Staff said no paid plan is needed for production status",
+      "url": "https://community.dropbox.com/en/discussion/791835/account-plan-for-production-status",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T08:25:45.913Z",
+      "elapsedMs": 53814,
+      "kind": "status",
+      "message": "Found (alternate_methods): Other MCP clients must register their own Dropbox app",
+      "url": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T08:25:45.916Z",
+      "elapsedMs": 53817,
+      "kind": "status",
+      "message": "Found (alternate_methods): Short-lived access token generated in the console for testing",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/quick-start",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T08:25:46.184Z",
+      "elapsedMs": 54085,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T08:25:46.184Z",
+      "elapsedMs": 54085,
+      "kind": "status",
+      "message": "Closed review_time_official as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T08:25:46.185Z",
+      "elapsedMs": 54086,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T08:25:46.185Z",
+      "elapsedMs": 54086,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T08:25:47.683Z",
+      "elapsedMs": 55584,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T08:25:47.683Z",
+      "elapsedMs": 55584,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T08:25:47.684Z",
+      "elapsedMs": 55585,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T08:25:47.684Z",
+      "elapsedMs": 55585,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T08:25:47.684Z",
+      "elapsedMs": 55585,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T08:25:48.378Z",
+      "elapsedMs": 56279,
+      "kind": "status",
+      "message": "Read https://www.dropboxforum.com/discussions/101000042/developer-console-app/635982 through the site's plain-data form",
+      "url": "https://www.dropboxforum.com/discussions/101000042/developer-console-app/635982",
+      "agent": "reports"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T08:25:48.703Z",
+      "elapsedMs": 56604,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T08:25:48.703Z",
+      "elapsedMs": 56604,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T08:25:50.676Z",
+      "elapsedMs": 58577,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 52021,
+        "searches": 4,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T08:25:52.080Z",
+      "elapsedMs": 59981,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 53450,
+        "searches": 1,
+        "pages": 6,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T08:25:52.764Z",
+      "elapsedMs": 60665,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 54068,
+        "searches": 2,
+        "pages": 9,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T08:25:53.568Z",
+      "elapsedMs": 61469,
+      "kind": "status",
+      "message": "Found (review_time_reports): Dropbox moderator said in 2015 production requests are generally handled within a few business days, and expedited one request.",
+      "url": "https://community.dropbox.com/en/discussion/11597/how-quickly-does-an-app-get-approved-for-production-status",
+      "agent": "reports"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T08:25:53.569Z",
+      "elapsedMs": 61470,
+      "kind": "status",
+      "message": "Found (review_time_reports): Same 'few business days' statement repeated in July 2015.",
+      "url": "https://community.dropbox.com/en/discussion/comment/123994#Comment_123994",
+      "agent": "reports"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T08:25:53.570Z",
+      "elapsedMs": 61471,
+      "kind": "status",
+      "message": "Found (review_time_reports): 2017: developer waiting several days with a pending request; moderator said review happens only once 50 users are linked, and to open a ticket if no response.",
+      "url": "https://community.dropbox.com/en/discussion/214014/apply-for-production-ability-to-link-additional-users-frozen",
+      "agent": "reports"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T08:25:53.571Z",
+      "elapsedMs": 61472,
+      "kind": "status",
+      "message": "Found (review_time_reports): Aug 2024: developer with 500 linked users had production application fail twice with no reason or email; staff asked for an API ticket via the developer contact",
+      "url": "https://community.dropbox.com/en/discussion/791169/failed-to-apply-for-producer-status",
+      "agent": "reports"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T08:25:55.993Z",
+      "elapsedMs": 63894,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T08:26:00.647Z",
+      "elapsedMs": 68548,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 61970,
+        "searches": 3,
+        "pages": 8,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T08:26:00.651Z",
+      "elapsedMs": 68552,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T08:26:08.086Z",
+      "elapsedMs": 75988,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide (looking for \"privacy\")",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T08:26:08.447Z",
+      "elapsedMs": 76348,
+      "kind": "read",
+      "message": "Reading: https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console (looking for \"Redirect\")",
+      "url": "https://docs.dropboxapi.com/dropbox-api/docs/get-started/tutorial/app-console",
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T08:26:40.804Z",
+      "elapsedMs": 108706,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T08:26:40.823Z",
+      "elapsedMs": 108724,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T08:26:41.190Z",
+      "elapsedMs": 109091,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T08:26:41.190Z",
+      "elapsedMs": 109091,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T08:26:41.736Z",
+      "elapsedMs": 109637,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T08:26:41.736Z",
+      "elapsedMs": 109637,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T08:26:42.259Z",
+      "elapsedMs": 110160,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T08:26:42.259Z",
+      "elapsedMs": 110160,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T08:26:44.859Z",
+      "elapsedMs": 112760,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the app yourself in the Dropbox Developer Console and it works at once with your own account, and Dropbox approves production status once the app has linked users.[[1]][[2]]",
+          "surprises": "Once 50 users have linked, you have two weeks to get production approval or linking more users is frozen, and the review itself only starts after 50 users have linked.[[3]][[4]]",
+          "decideFirst": "Decide the access type (App folder or Full Dropbox) before creating the app, because changing it means deleting the app and creating a new one.[[5]]",
+          "claims": [
+            {
+              "text": "Anyone can create an app in the Developer Console by choosing an API, an access type and a name.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "A new app has development status and can only be connected to the developer's own account.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "Once the app links 50 users, there are two weeks to apply for and receive production approval before linking additional users is frozen.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            },
+            {
+              "text": "Production review does not happen until the app has linked at least 50 users.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            },
+            {
+              "text": "Changing the access type requires deleting the app and creating a new one.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T08:26:44.859Z",
+      "elapsedMs": 112760,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T08:26:45.526Z",
+      "elapsedMs": 113427,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T08:26:45.527Z",
+      "elapsedMs": 113428,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T08:26:51.263Z",
+      "elapsedMs": 119164,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T08:26:51.263Z",
+      "elapsedMs": 119164,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T08:26:53.699Z",
+      "elapsedMs": 121600,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T08:26:53.700Z",
+      "elapsedMs": 121601,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T08:26:55.778Z",
+      "elapsedMs": 123679,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T08:26:55.778Z",
+      "elapsedMs": 123679,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T08:26:56.435Z",
+      "elapsedMs": 124336,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T08:26:56.435Z",
+      "elapsedMs": 124336,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T08:26:57.432Z",
+      "elapsedMs": 125333,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T08:26:57.433Z",
+      "elapsedMs": 125334,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T08:26:58.233Z",
+      "elapsedMs": 126134,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T08:26:58.233Z",
+      "elapsedMs": 126134,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T08:27:02.334Z",
+      "elapsedMs": 130235,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T08:27:02.334Z",
+      "elapsedMs": 130235,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T08:27:02.536Z",
+      "elapsedMs": 130437,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T08:27:02.536Z",
+      "elapsedMs": 130437,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T08:27:04.667Z",
+      "elapsedMs": 132568,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T08:27:04.668Z",
+      "elapsedMs": 132569,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T08:27:08.001Z",
+      "elapsedMs": 135902,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Dropbox remote MCP server",
+            "description": "Dropbox runs a remote MCP server at https://mcp.dropbox.com/mcp. Dropbox publishes OAuth metadata with a registration endpoint.[[1]] Other MCP clients still need their own Dropbox app to get API credentials.[[2]] Dynamic client registration is reported to work only for trusted clients such as Claude, ChatGPT and Cursor.[[3]] Whether Composio supports this route was not confirmed.",
+            "where": "https://mcp.dropbox.com/mcp",
+            "extras": [
+              {
+                "label": "Registration endpoint",
+                "type": "link",
+                "value": "https://www.dropbox.com/oauth2/register"
+              }
+            ],
+            "claims": [
+              {
+                "text": "Dropbox publishes OAuth metadata with a registration_endpoint.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              },
+              {
+                "text": "Before connecting to the MCP server you need a Dropbox app to obtain API credentials.",
+                "sourceUrl": null,
+                "quote": "F23",
+                "endpointUrl": null
+              },
+              {
+                "text": "Dynamic client registration works only for trusted clients (Claude, ChatGPT, Cursor).",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Generated access token",
+            "description": "The Developer Console can generate a short-lived access token for testing against your own account.[[1]] It is for testing, not for connecting other users. Whether Composio supports this route was not confirmed.",
+            "where": "Developer Console, app Settings tab, OAuth 2 section, Generate access token",
+            "extras": [],
+            "claims": [
+              {
+                "text": "For testing, you can generate a short-lived access token with Generate access token in the OAuth 2 section of the app's Settings tab.",
+                "sourceUrl": null,
+                "quote": "F24",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T08:27:08.002Z",
+      "elapsedMs": 135903,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T08:27:09.761Z",
+      "elapsedMs": 137662,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Dropbox account to own the app, which can be on the free Basic plan.[[1]]",
+            "An app icon for the Branding tab.[[2]]",
+            "A description of how your app uses the API.[[2]]",
+            "A clear privacy policy specific to your app.[[3]]"
+          ],
+          "claims": [
+            {
+              "text": "The app owner can remain on the Basic (free) plan.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            },
+            {
+              "text": "Before applying, add an app icon on the Branding tab; the application asks for information such as how the app uses the API.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            },
+            {
+              "text": "The developer guide says to include a clear privacy policy specific to your app.",
+              "sourceUrl": "https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide",
+              "quote": "Be sure to include a clear privacy policy that’s specific to your app and describes what your app will and won’t do with user data.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T08:27:09.761Z",
+      "elapsedMs": 137662,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T08:27:10.433Z",
+      "elapsedMs": 138334,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T08:27:10.433Z",
+      "elapsedMs": 138334,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T08:27:14.849Z",
+      "elapsedMs": 142750,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "Your app can no longer link additional Dropbox users.[[1]]",
+            "why": "Two weeks passed after the app linked 50 users without production approval.[[1]]",
+            "fix": "Apply for production status and wait for Dropbox's approval.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Once the app links 50 users, there are two weeks to apply for and receive production approval before linking additional users is frozen.",
+                "sourceUrl": null,
+                "quote": "F7",
+                "endpointUrl": null
+              },
+              {
+                "text": "Production review is not done until the app has linked at least 50 users.",
+                "sourceUrl": null,
+                "quote": "F20",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Your production application is rejected.[[1]]",
+            "why": "The app does not adhere to the developer branding guidelines and terms and conditions.[[1]]",
+            "fix": "Fix the branding and terms issues, add the app icon, then apply again.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The app will be rejected if it does not adhere to the branding guidelines and terms and conditions.",
+                "sourceUrl": null,
+                "quote": "F9",
+                "endpointUrl": null
+              },
+              {
+                "text": "Before applying, add an app icon on the Branding tab.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Dropbox reviews that the app does not ask for unnecessarily broad permissions.[[1]]",
+            "why": "Broad scopes beyond the app's functionality can count against the application.[[1]]",
+            "fix": "Enable only the scopes your app needs on the Permissions tab.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Review checks that the app does not request an unnecessarily broad permission based on its functionality.",
+                "sourceUrl": null,
+                "quote": "F11",
+                "endpointUrl": null
+              },
+              {
+                "text": "The Permissions tab enables and disables specific scopes for the app.",
+                "sourceUrl": null,
+                "quote": "F3",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "The production application fails with no reason or email.[[1]]",
+            "why": "One developer reported this with 500 linked users; the cause was not given.[[1]]",
+            "fix": "Open an API support ticket through the developer contact page.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "One developer reported on 2024-08-27 that the production application failed twice with no reason or email.",
+                "sourceUrl": null,
+                "quote": "F28",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T08:27:14.849Z",
+      "elapsedMs": 142750,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T08:27:16.736Z",
+      "elapsedMs": 144637,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T08:27:16.737Z",
+      "elapsedMs": 144638,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T08:27:19.050Z",
+      "elapsedMs": 146951,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Is a privacy policy a hard requirement for production approval, or only advised?",
+            "whoToAsk": "Dropbox API support",
+            "whereToLook": "The production application form in the Developer Console, or the API support ticket page at dropbox.com/developers/contact"
+          },
+          {
+            "question": "Is there an optional public listing with its own review?",
+            "whoToAsk": "Dropbox API support",
+            "whereToLook": "The Dropbox developer forum and the App Center pages"
+          },
+          {
+            "question": "How long does production approval actually take today?",
+            "whoToAsk": "Dropbox developer forum",
+            "whereToLook": "Recent threads in the Dropbox developer forum category for API support"
+          },
+          {
+            "question": "What are the limits for team (Business) apps in development status?",
+            "whoToAsk": "Dropbox API support",
+            "whereToLook": "The Dropbox developer forum, searching for development team limit"
+          },
+          {
+            "question": "Is there an official Dropbox API status page?",
+            "whoToAsk": "Dropbox API support",
+            "whereToLook": "The Dropbox developer support page"
+          },
+          {
+            "question": "Does Composio support the Dropbox MCP server or generated tokens?",
+            "whoToAsk": "Composio support",
+            "whereToLook": "Composio docs on custom auth configs"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T08:27:19.050Z",
+      "elapsedMs": 146951,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T08:27:19.838Z",
+      "elapsedMs": 147739,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T08:27:19.839Z",
+      "elapsedMs": 147740,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T08:27:19.904Z",
+      "elapsedMs": 147805,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to the Dropbox App Console",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Dropbox App Console"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T08:27:21.070Z",
+      "elapsedMs": 148971,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to the Dropbox App Console",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Dropbox App Console",
+        "value": {
+          "title": "Sign in to the Dropbox App Console",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [Dropbox App Console](https://www.dropbox.com/developers/apps).",
+              "paste": null
+            },
+            {
+              "text": "Sign in with the Dropbox account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the **My apps** page opens.",
+          "role": "account",
+          "url": "https://www.dropbox.com/developers/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in to the App Console with the Dropbox account that will own the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 minutes",
+          "time": {
+            "min": 2,
+            "max": 2,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T08:27:21.137Z",
+      "elapsedMs": 149038,
+      "kind": "draft",
+      "message": "Writing step 2: Create the Dropbox app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the Dropbox app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T08:27:24.437Z",
+      "elapsedMs": 152338,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the Dropbox app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the Dropbox app",
+        "value": {
+          "title": "Create the Dropbox app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **Create app**.",
+              "paste": null
+            },
+            {
+              "text": "Choose an API.",
+              "paste": null
+            },
+            {
+              "text": "Choose the access type, **App folder** or **Full Dropbox**.",
+              "paste": null
+            },
+            {
+              "text": "Enter the app name your users will see.",
+              "paste": null
+            },
+            {
+              "text": "Click **Create app**.",
+              "paste": null
+            }
+          ],
+          "why": "The access type cannot be changed later without deleting the app.[[2]]",
+          "finishedWhen": "the new app's settings page opens.",
+          "role": "create_app",
+          "url": "https://www.dropbox.com/developers/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the access type your users need, because changing it later means deleting the app and creating a new one."
+            },
+            {
+              "text": "Create the app with the chosen API, access type and name."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.dropboxapi.com/_fern-files/_img/c422ab2058d3035ff3f39abb9d9518ba0e00602873494843ee5dc71e4bc7bb0d.webp",
+              "caption": "The Create app page with API selection, access type and app name.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The Create app page walks through choosing an API, the type of access, and naming the app.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "Changing the access type requires deleting the app and creating a new one.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T08:27:24.505Z",
+      "elapsedMs": 152406,
+      "kind": "draft",
+      "message": "Writing step 3: Add the redirect URI and scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URI and scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T08:27:30.508Z",
+      "elapsedMs": 158409,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the redirect URI and scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URI and scopes",
+        "value": {
+          "title": "Add the redirect URI and scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the **Settings** tab.",
+              "paste": null
+            },
+            {
+              "text": "Under **OAuth 2**, find **Redirect URIs**.",
+              "paste": null
+            },
+            {
+              "text": "Paste this redirect URI:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Click the button to add the URI.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **App key** and click **Reveal app secret** to copy the **App secret**; you paste both into Composio in the next step.",
+              "paste": null
+            },
+            {
+              "text": "Open the **Permissions** tab.",
+              "paste": null
+            },
+            {
+              "text": "Tick only the scopes your app needs, for example `files.metadata.read` and `files.content.read`.",
+              "paste": null
+            },
+            {
+              "text": "Click **Save changes**.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match the one in your Composio auth config, character for character.[[1]]",
+          "finishedWhen": "the redirect URI is listed under **Redirect URIs** and your scopes are saved.",
+          "role": null,
+          "url": "https://www.dropbox.com/developers/apps",
+          "commonMistake": "Requesting broad scopes the app does not use, which review checks for.[[3]]",
+          "actions": [
+            {
+              "text": "Add the Composio redirect URI under Redirect URIs on the Settings tab, and check it matches the redirect URI shown in your Composio auth config."
+            },
+            {
+              "text": "Enable only the scopes your app needs on the Permissions tab and save."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 10,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.dropboxapi.com/_fern-files/_img/095abbdc9859ca7c867c2bafd81d6034e8793a10bbaca42f7733d771959c0415.webp",
+              "caption": "The Settings tab with the Credentials and OAuth 2 sections.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://docs.dropboxapi.com/_fern-files/_img/571148e6efa466f99118e83518e042e3220f61b51c37c3151e6e5c25901c4010.webp",
+              "caption": "The Permissions tab with Save changes and Cancel in the page header.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The redirect URI must exactly match the oauth_redirect_uri field in your Composio auth config.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Permissions tab enables and disables specific scopes for the app.",
+              "sourceUrl": null,
+              "quote": "F3",
+              "endpointUrl": null
+            },
+            {
+              "text": "Review checks that the app does not request an unnecessarily broad permission.",
+              "sourceUrl": null,
+              "quote": "F11",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T08:27:30.570Z",
+      "elapsedMs": 158472,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T08:27:32.437Z",
+      "elapsedMs": 160338,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Composio dashboard, open **Auth Configs** and click **Create Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Select **Dropbox**.",
+              "paste": null
+            },
+            {
+              "text": "Set the authentication type to **OAuth2** and choose **Use your own developer authentication**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the **App key** in **Client ID**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the **App secret** in **Client Secret**.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the one you added in Dropbox.",
+              "paste": null
+            },
+            {
+              "text": "Click **Create Dropbox Auth Config**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the Dropbox auth config appears in **Auth Configs**.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a Composio auth config for Dropbox with your own app key and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T08:27:32.516Z",
+      "elapsedMs": 160417,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own Dropbox account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own Dropbox account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T08:27:34.046Z",
+      "elapsedMs": 161947,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own Dropbox account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own Dropbox account",
+        "value": {
+          "title": "Connect your own Dropbox account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click **Connect Account** on the Dropbox auth config.",
+              "paste": null
+            },
+            {
+              "text": "Sign in to Dropbox with the app owner account and approve access.",
+              "paste": null
+            }
+          ],
+          "why": "A new app can only be connected to your own account until you enable more users.[[1]]",
+          "finishedWhen": "the account shows **Active** in Composio.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Dropbox account through Composio and approve access."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 minutes",
+          "time": {
+            "min": 3,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A new app can only be connected to the developer's own account.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T08:27:34.111Z",
+      "elapsedMs": 162012,
+      "kind": "draft",
+      "message": "Writing step 6: Let more users connect",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Let more users connect"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T08:27:37.359Z",
+      "elapsedMs": 165260,
+      "kind": "draft",
+      "message": "Wrote step 6: Let more users connect",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Let more users connect",
+        "value": {
+          "title": "Let more users connect",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open your app in the [Dropbox App Console](https://www.dropbox.com/developers/apps).",
+              "paste": null
+            },
+            {
+              "text": "On the **Settings** tab, find **Development users**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Enable additional users**.",
+              "paste": null
+            }
+          ],
+          "why": "Until you do, only your own account can connect.[[1]]",
+          "finishedWhen": "other Dropbox users can link the app.",
+          "role": null,
+          "url": "https://www.dropbox.com/developers/apps",
+          "commonMistake": "Waiting past the 50th user: you then have two weeks to get production approval before linking is frozen.[[2]]",
+          "actions": [
+            {
+              "text": "Enable additional users so up to 500 Dropbox users can link the app in development status."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.dropboxapi.com/_fern-files/_img/829baceb99bdbe1d5d2008f62ea0191ce826d181e169b9cd8e8af79261b3b88d.webp",
+              "caption": "App configuration showing Development users and Permission type.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A new app can only be connected to the developer's own account.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "Once 50 users link there are two weeks to get production approval before linking is frozen; up to 500 users can link.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T08:27:37.478Z",
+      "elapsedMs": 165379,
+      "kind": "draft",
+      "message": "Writing step 7: Prepare the app for production review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Prepare the app for production review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T08:27:39.865Z",
+      "elapsedMs": 167766,
+      "kind": "draft",
+      "message": "Wrote step 7: Prepare the app for production review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Prepare the app for production review",
+        "value": {
+          "title": "Prepare the app for production review",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Read the [developer branding guidelines and terms](https://docs.dropboxapi.com/dropbox-api/docs/developer-resources/developer-guide) and make sure your app follows them.",
+              "paste": null
+            },
+            {
+              "text": "Open the **Branding** tab of your app.",
+              "paste": null
+            },
+            {
+              "text": "Add an app icon.",
+              "paste": null
+            },
+            {
+              "text": "Publish a privacy policy specific to your app.",
+              "paste": null
+            }
+          ],
+          "why": "Dropbox rejects apps that do not follow its branding guidelines and terms.[[1]]",
+          "finishedWhen": "the app icon shows on the **Branding** tab.",
+          "role": null,
+          "url": "https://www.dropbox.com/developers/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Make the app follow Dropbox's branding guidelines and terms."
+            },
+            {
+              "text": "Add the app icon and have a privacy policy ready."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "30 to 60 minutes",
+          "time": {
+            "min": 30,
+            "max": 60,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The app will be rejected if it does not adhere to the branding guidelines and terms and conditions.",
+              "sourceUrl": null,
+              "quote": "F9",
+              "endpointUrl": null
+            },
+            {
+              "text": "Before applying, add an app icon on the app's Branding tab.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T08:27:39.872Z",
+      "elapsedMs": 167773,
+      "kind": "draft",
+      "message": "Writing step 8: Apply for production status",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Apply for production status"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T08:27:42.738Z",
+      "elapsedMs": 170639,
+      "kind": "draft",
+      "message": "Wrote step 8: Apply for production status",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Apply for production status",
+        "value": {
+          "title": "Apply for production status",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In your app in the [Dropbox App Console](https://www.dropbox.com/developers/apps), start the application for production status; its button name was not found.",
+              "paste": null
+            },
+            {
+              "text": "Answer the prompts, including how your app uses the API.",
+              "paste": null
+            },
+            {
+              "text": "Submit the application.",
+              "paste": null
+            }
+          ],
+          "why": "Production status removes the user cap.[[1]]",
+          "finishedWhen": "Dropbox shows the application as submitted.",
+          "role": null,
+          "url": "https://www.dropbox.com/developers/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Submit the production application with an honest description of how your app uses the API and why each scope is needed."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "15 to 30 minutes",
+          "time": {
+            "min": 15,
+            "max": 30,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": {
+            "label": "How the app uses the API",
+            "text": "Our app lets users connect their Dropbox account so that [describe feature]. It uses only the scopes [list scopes] for [reason]. We store [what] and delete it when the user disconnects. Our privacy policy is at [URL]."
+          },
+          "claims": [
+            {
+              "text": "When applying for production, you are prompted to supply information such as how the app uses the API.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T08:27:42.841Z",
+      "elapsedMs": 170742,
+      "kind": "draft",
+      "message": "Writing step 9: Wait for Dropbox's review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for Dropbox's review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T08:27:44.038Z",
+      "elapsedMs": 171939,
+      "kind": "draft",
+      "message": "Wrote step 9: Wait for Dropbox's review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for Dropbox's review",
+        "value": {
+          "title": "Wait for Dropbox's review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Dropbox tells you the app has production status.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Dropbox reviews the application; the review only starts once the app has linked at least 50 users."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "A few business days, per Dropbox",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Dropbox says it responds to nearly all production requests within a few business days.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            },
+            {
+              "text": "The app is not reviewed until it has linked at least 50 users.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T08:27:44.141Z",
+      "elapsedMs": 172042,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T08:27:44.745Z",
+      "elapsedMs": 172646,
+      "kind": "verify",
+      "message": "Checking 65 quotes against the pages"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T08:27:45.137Z",
+      "elapsedMs": 173038,
+      "kind": "verify",
+      "message": "Quote check: 65 of 65 found",
+      "data": {
+        "found": 65,
+        "total": 65,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T08:27:45.142Z",
+      "elapsedMs": 173043,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to the Dropbox App Console\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T08:27:45.144Z",
+      "elapsedMs": 173045,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 56 claims follow from their quotes (14 behind the difficulty facts and time estimates, 42 others)"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T08:28:01.839Z",
+      "elapsedMs": 189740,
+      "kind": "verify",
+      "message": "Second check: 56 supported, 3 partly supported, 6 not supported",
+      "data": {
+        "supported": 56,
+        "partlySupported": 3,
+        "notSupported": 6
+      }
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T08:28:33.017Z",
+      "elapsedMs": 220918,
+      "kind": "verify",
+      "message": "Repaired 9 claims: 0 got a better quote, 9 were split, 0 were marked unverified or unknown",
+      "data": {
+        "corrected": 9
+      }
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T08:28:45.534Z",
+      "elapsedMs": 233435,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 8 kept as probable"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T08:28:55.604Z",
+      "elapsedMs": 243505,
+      "kind": "verify",
+      "message": "Text check: 45 statements checked against the claims their numbers point to; 6 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T08:29:06.437Z",
+      "elapsedMs": 254338,
+      "kind": "verify",
+      "message": "Proof search: of 6 unproven statements, 2 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T08:29:07.773Z",
+      "elapsedMs": 255674,
+      "kind": "status",
+      "message": "Logo saved from https://cfl.dropboxstatic.com/static/metaserver/static/images/favicon.ico"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T08:29:07.773Z",
+      "elapsedMs": 255674,
+      "kind": "logo",
+      "message": "Logo saved from https://cfl.dropboxstatic.com/static/metaserver/static/images/favicon.ico",
+      "data": {
+        "url": "/api/logos/dropbox?v=mxll19h9",
+        "sourceUrl": "https://cfl.dropboxstatic.com/static/metaserver/static/images/favicon.ico",
+        "early": false
+      }
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T08:29:07.774Z",
+      "elapsedMs": 255675,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a sign-in form.",
+      "url": "https://www.dropbox.com/developers/apps"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T08:29:07.778Z",
+      "elapsedMs": 255679,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T08:29:20.369Z",
+      "elapsedMs": 268270,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/dropbox-mxlkvs72"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T08:29:20.369Z",
+      "elapsedMs": 268270,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T08:29:19.825Z",
+          "at": "2026-12-13T08:29:20.368Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://www.dropbox.com/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T08:29:21.732Z",
+      "elapsedMs": 269633,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T08:29:21.684Z",
+          "at": "2026-12-13T08:29:21.732Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Dropbox\"\nref_2 button \"Select a language\"\nref_3 button \"Continue with Apple\"\nref_4 button \"Continue with Microsoft\"\nref_5 input(email) \"Email\"\nref_6 button(submit) \"Continue\"\nref_7 a \"Desktop app\"\nref_8 a \"Mobile app\"\nref_9 a \"Integrations\"\nref_10 a \"Features\"\nref_11 a \"Solutions\"\nref_12 a \"Security\"\nref_13 a \"Early access\"\nref_14 a \"Templates\"\nref_15 a \"Free tools\"\nref_16 a \"Plus\"\nref_17 a \"Business\"\nref_18 a \"Enterprise\"\nref_19 a \"DocSend\"\nref_20 a \"Dropbox Sign\"\nref_21 a \"Reclaim.ai\"\nref_22 a \"Dropbox Fax\"\nref_23 a \"Plans\"\nref_24 a \"Release notes\"\nref_25 a \"Send large files\"\nref_26 a \"Send long videos\"\nref_27 a \"Cloud photo storage\"\nref_28 a \"Secure file transfer\"\nref_29 a \"Cloud backup\"\nref_30 a \"Edit PDFs\"\nref_31 a \"Electronic signatures\"\nref_32 a \"Convert to PDF\"\nref_33 a \"Help center\"\nref_34 a \"Contact us\"\nref_35 a \"Privacy & terms\"\nref_36 a \"Cookie policy\"\nref_37 a \"Cookies & CCPA preferences\"\nref_38 a \"AI principles\"\nref_39 a \"Sitemap\"\nref_40 a \"Learning resources\"\nref_41 a \"Blog\"\nref_42 a \"Events\"\nref_43 a \"Customer stories\"\nref_44 a \"Resources library\"\nref_45 a \"Developers\"\nref_46 a \"Community forums\"\nref_47 a \"Referrals\"\nref_48 a \"Reseller partners\"\nref_49 a \"Integration partners\"\nref_50 a \"Find a partner\"\nref_51 a \"About us\"\nref_52 a \"Jobs\"\nref_53 a \"Investor relations\"\nref_54 a \"Corporate responsibility\"\nref_55 a \"Twitter\"\nref_56 a \"Facebook\"\nref_57 a \"Youtube\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T08:29:29.558Z",
+      "elapsedMs": 277459,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T08:29:23.702Z",
+          "at": "2026-12-13T08:29:29.556Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_5"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s3.jpg",
+          "after": "s3-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 522
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T08:29:35.641Z",
+      "elapsedMs": 283542,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T08:29:29.575Z",
+          "at": "2026-12-13T08:29:35.639Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_6"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 589
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T08:29:37.060Z",
+      "elapsedMs": 284961,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T08:29:36.831Z",
+          "at": "2026-12-13T08:29:37.060Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.dropbox.com/login"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T08:29:38.778Z",
+      "elapsedMs": 286679,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T08:29:38.718Z",
+          "at": "2026-12-13T08:29:38.778Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Dropbox\"\nref_2 button \"Select a language\"\nref_3 button(button) \"Back\"\nref_4 input(email) \"Email\"\nref_5 input(text) \"First name\"\nref_6 input(text) \"Last name\"\nref_7 input(password) \"Password\"\nref_8 button(button) \"Show password\"\nref_9 div(button) \"Show more information about password strength\"\nref_10 a \"Dropbox Terms\"\nref_11 a \"Services Agreement\"\nref_12 a \"Privacy Policy\"\nref_13 button(submit) \"Agree and sign up\"\nref_14 a \"Desktop app\"\nref_15 a \"Mobile app\"\nref_16 a \"Integrations\"\nref_17 a \"Features\"\nref_18 a \"Solutions\"\nref_19 a \"Security\"\nref_20 a \"Early access\"\nref_21 a \"Templates\"\nref_22 a \"Free tools\"\nref_23 a \"Plus\"\nref_24 a \"Business\"\nref_25 a \"Enterprise\"\nref_26 a \"DocSend\"\nref_27 a \"Dropbox Sign\"\nref_28 a \"Reclaim.ai\"\nref_29 a \"Dropbox Fax\"\nref_30 a \"Plans\"\nref_31 a \"Release notes\"\nref_32 a \"Send large files\"\nref_33 a \"Send long videos\"\nref_34 a \"Cloud photo storage\"\nref_35 a \"Secure file transfer\"\nref_36 a \"Cloud backup\"\nref_37 a \"Edit PDFs\"\nref_38 a \"Electronic signatures\"\nref_39 a \"Convert to PDF\"\nref_40 a \"Help center\"\nref_41 a \"Contact us\"\nref_42 a \"Privacy & terms\"\nref_43 a \"Cookie policy\"\nref_44 a \"Cookies & CCPA preferences\"\nref_45 a \"AI principles\"\nref_46 a \"Sitemap\"\nref_47 a \"Learning resources\"\nref_48 a \"Blog\"\nref_49 a \"Events\"\nref_50 a \"Customer stories\"\nref_51 a \"Resources library\"\nref_52 a \"Developers\"\nref_53 a \"Community forums\"\nref_54 a \"Referrals\"\nref_55 a \"Reseller partners\"\nref_56 a \"Integration partners\"\nref_57 a \"Find a partner\"\nref_58 a \"About us\"\nref_59 a \"Jobs\"\nref_60 a \"Investor relations\"\nref_61 a \"Corporate responsibility\"\nref_62 a \"Twitter\"\nref_63 a \"Facebook\"\nref_64 a \"Youtube\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T08:29:46.530Z",
+      "elapsedMs": 294431,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T08:29:40.552Z",
+          "at": "2026-12-13T08:29:46.528Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_5"
+            },
+            "value": "Test",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s7.jpg",
+          "after": "s7-after.jpg",
+          "point": {
+            "x": 545,
+            "y": 413
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T08:29:52.388Z",
+      "elapsedMs": 300289,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T08:29:46.546Z",
+          "at": "2026-12-13T08:29:52.387Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_6"
+            },
+            "value": "Tester",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 735,
+            "y": 413
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T08:29:58.267Z",
+      "elapsedMs": 306168,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T08:29:52.405Z",
+          "at": "2026-12-13T08:29:58.266Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_7"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s9.jpg",
+          "after": "s9-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 477
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T08:30:04.391Z",
+      "elapsedMs": 312292,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T08:29:58.280Z",
+          "at": "2026-12-13T08:30:04.388Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_13"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s10.jpg",
+          "after": "s10-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 718
+          },
+          "key": "A person is needed here",
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T08:30:05.801Z",
+      "elapsedMs": 313702,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T08:30:05.749Z",
+          "at": "2026-12-13T08:30:05.801Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T08:30:08.400Z",
+      "elapsedMs": 316301,
+      "kind": "walkthrough",
+      "message": "Dropbox remote MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Dropbox remote MCP server",
+        "url": "/api/walkthrough-live/dropbox-mxlkvs72"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T08:30:08.400Z",
+      "elapsedMs": 316301,
+      "kind": "walkthrough",
+      "message": "Dropbox remote MCP server: fetched https://mcp.dropbox.com/mcp",
+      "data": {
+        "type": "call",
+        "player": "Dropbox remote MCP server",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T08:30:07.791Z",
+          "at": "2026-12-13T08:30:08.399Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.dropbox.com/mcp",
+            "method": 2
+          },
+          "output": "Method \"Dropbox remote MCP server\" starts now.\nAsked for: https://mcp.dropbox.com/mcp\nEnded at: https://mcp.dropbox.com/mcp\nHTTP status: 401\nContent type: text/plain; charset=utf-8\nStart of the answer:\nmissing bearer token\n",
+          "method": "Dropbox remote MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T08:30:09.033Z",
+      "elapsedMs": 316934,
+      "kind": "walkthrough",
+      "message": "Dropbox remote MCP server: fetched https://www.dropbox.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Dropbox remote MCP server",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T08:30:08.425Z",
+          "at": "2026-12-13T08:30:09.032Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://www.dropbox.com/.well-known/oauth-authorization-server",
+            "method": 2
+          },
+          "output": "Asked for: https://www.dropbox.com/.well-known/oauth-authorization-server\nEnded at: https://www.dropbox.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\": \"https://www.dropbox.com\", \"authorization_endpoint\": \"https://www.dropbox.com/oauth2/authorize\", \"token_endpoint\": \"https://api.dropboxapi.com/oauth2/token\", \"revocation_endpoint\": \"https://api.dropboxapi.com/2/auth/token/revoke\", \"scopes_supported\": [\"account_info.read\", \"contacts.read\", \"contacts.write\", \"files.metadata.read\", \"files.content.read\", \"files.content.write\", \"files.permanent_delete\", \"files.metadata.write\", \"sharing.read\", \"sharing.write\", \"file_requests.read\", \"file_requests.write\", \"openid\", \"profile\", \"email\", \"account_info.write\", \"backup.read\", \"backup.write\", \"dash/content.read\", \"dash/content.write\", \"team_info.read\", \"team_info.write\", \"sessions.list\", \"sessions.modify\", \"members.read\", \"members.write\", \"members.delete\", \"groups.read\", \"groups.write\", \"events.read\", \"team_data.governance.read\", \"team_data.governance.write\", \"team_data.member\", \"team_data.content.read\", \"team_data.content.write\", \"team_data.team_space\", \"files.team_metadata.write\", \"events.write\", \"files.team_metadata.read\"], \"response_types_supported\": [\"code\"], \"grant_types_supported\": [\"authorization_code\", \"client_credentials\", \"refresh_token\", \"device_code\", \"urn:ietf:params:oauth:grant-type:jwt-bearer\"], \"code_challenge_methods_supported\": [\"plain\", \"S256\"], \"token_endpoint_auth_methods_supported\": [\"client_secret_post\", \"client_secret_basic\", \"none\", \"private_key_jwt\"], \"registration_endpoint\": \"https://www.dropbox.com/oauth2/register\", \"authorization_grant_profiles_supported\": [\"urn:ietf:params:oauth:grant-profile:id-jag\"]}",
+          "method": "Dropbox remote MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T08:30:10.454Z",
+      "elapsedMs": 318355,
+      "kind": "walkthrough",
+      "message": "2: asked our code to register an app at https://www.dropbox.com/oauth2/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T08:30:10.404Z",
+          "at": "2026-12-13T08:30:10.454Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://www.dropbox.com/oauth2/register",
+            "method": 2
+          },
+          "output": "Result: refused. HTTP status 403. The provider said: \"Dynamic client registration is not supported. Only pre-registered MCP trusted partners are allowed.\".",
+          "method": "Dropbox remote MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T08:30:11.533Z",
+      "elapsedMs": 319434,
+      "kind": "walkthrough",
+      "message": "Dropbox remote MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Dropbox remote MCP server",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T08:30:11.472Z",
+          "at": "2026-12-13T08:30:11.533Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Dropbox remote MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T08:30:20.208Z",
+      "elapsedMs": 328109,
+      "kind": "walkthrough",
+      "message": "Generated access token: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Generated access token",
+        "url": "/api/walkthrough-live/dropbox-mxlkvs72"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T08:30:20.209Z",
+      "elapsedMs": 328110,
+      "kind": "walkthrough",
+      "message": "Generated access token: opened https://www.dropbox.com/developers/apps",
+      "data": {
+        "type": "call",
+        "player": "Generated access token",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T08:30:12.960Z",
+          "at": "2026-12-13T08:30:20.207Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://www.dropbox.com/developers/apps",
+            "method": 3
+          },
+          "output": "Method \"Generated access token\" starts now.\nNavigated to https://www.dropbox.com/login\nCode's verdict on this page: sign in.",
+          "screenshot": "s16.jpg",
+          "verdict": "sign_in",
+          "method": "Generated access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T08:30:21.470Z",
+      "elapsedMs": 329371,
+      "kind": "walkthrough",
+      "message": "Generated access token: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Generated access token",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T08:30:21.453Z",
+          "at": "2026-12-13T08:30:21.470Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Generated access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T08:30:28.739Z",
+      "elapsedMs": 336640,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T08:30:28.739Z",
+      "elapsedMs": 336640,
+      "kind": "walkthrough",
+      "message": "Dropbox remote MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Dropbox remote MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T08:30:28.740Z",
+      "elapsedMs": 336641,
+      "kind": "walkthrough",
+      "message": "Generated access token: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Generated access token"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T08:30:28.807Z",
+      "elapsedMs": 336708,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/dropbox/video-signup.mp4",
+        "durationMs": 76000,
+        "bytes": 132069
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T08:30:28.981Z",
+      "elapsedMs": 336882,
+      "kind": "walkthrough",
+      "message": "Generated access token: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Generated access token",
+        "url": "/api/walkthrough/dropbox/video-generatedaccesstoken.mp4",
+        "durationMs": 3250,
+        "bytes": 17978
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T08:30:29.489Z",
+      "elapsedMs": 337390,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/dropbox/video-signup.mp4",
+        "durationMs": 46000,
+        "bytes": 74374
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T08:30:29.508Z",
+      "elapsedMs": 337409,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "dropbox",
+          "provider": "Dropbox",
+          "startedAt": "2026-12-13T08:29:07.779Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 80962,
+          "costUsd": 0.1371652,
+          "failure": null,
+          "summary": "The Dropbox App Console redirected to a login page. I entered the test email and sign-up asked for a name and password. Submitting the form triggered a CAPTCHA, so code closed method 1 before any account existed. Method 2 failed at the registration endpoint, which refused with 403. Method 3 needs an account, so I only confirmed that the console redirects to sign-in.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to the Dropbox App Console",
+              "reached": "bot_check",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The App Console redirected to a login page, and sign-up with the test email showed a CAPTCHA after I submitted the form.",
+              "difference": "Step 1 should say that the App Console redirects to a Dropbox login page, and that creating a new account can trigger a CAPTCHA, which a person must solve.",
+              "proof": [
+                "s1",
+                "s5",
+                "s10"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://www.dropbox.com/oauth2/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": null,
+              "proof": [
+                "s14"
+              ],
+              "reached": "refused",
+              "guide": "cannot_tell",
+              "whatHappened": "The provider publishes a registration address, but refused our request (HTTP 403): \"Dynamic client registration is not supported. Only pre-registered MCP trusted partners are allowed.\"."
+            },
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "The guide should say that Dropbox's registration endpoint refuses dynamic client registration with 403 for anyone who is not a pre-registered trusted partner, and that the MCP server returns 401 without a bearer token.",
+              "proof": [
+                "s12",
+                "s14"
+              ]
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://www.dropbox.com/developers/apps",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "human_check",
+              "text": "a CAPTCHA is on the page"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "human_check",
+                "text": "a CAPTCHA is on the page"
+              }
+            },
+            "label": null,
+            "summary": "The Dropbox App Console redirected to a login page. I entered the test email and sign-up asked for a name and password. Submitting the form triggered a CAPTCHA, so code closed method 1 before any account existed. Method 2 failed at the registration endpoint, which refused with 403. Method 3 needs an account, so I only confirmed that the console redirects to sign-in.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://www.dropbox.com/login?cont=https%3A%2F%2Fwww.dropbox.com%2Fdevelopers%2Fapps",
+            "costUsd": 0.1371652,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T08:29:19.825Z",
+                "at": "2026-12-13T08:29:20.368Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://www.dropbox.com/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T08:29:21.684Z",
+                "at": "2026-12-13T08:29:21.732Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Dropbox\"\nref_2 button \"Select a language\"\nref_3 button \"Continue with Apple\"\nref_4 button \"Continue with Microsoft\"\nref_5 input(email) \"Email\"\nref_6 button(submit) \"Continue\"\nref_7 a \"Desktop app\"\nref_8 a \"Mobile app\"\nref_9 a \"Integrations\"\nref_10 a \"Features\"\nref_11 a \"Solutions\"\nref_12 a \"Security\"\nref_13 a \"Early access\"\nref_14 a \"Templates\"\nref_15 a \"Free tools\"\nref_16 a \"Plus\"\nref_17 a \"Business\"\nref_18 a \"Enterprise\"\nref_19 a \"DocSend\"\nref_20 a \"Dropbox Sign\"\nref_21 a \"Reclaim.ai\"\nref_22 a \"Dropbox Fax\"\nref_23 a \"Plans\"\nref_24 a \"Release notes\"\nref_25 a \"Send large files\"\nref_26 a \"Send long videos\"\nref_27 a \"Cloud photo storage\"\nref_28 a \"Secure file transfer\"\nref_29 a \"Cloud backup\"\nref_30 a \"Edit PDFs\"\nref_31 a \"Electronic signatures\"\nref_32 a \"Convert to PDF\"\nref_33 a \"Help center\"\nref_34 a \"Contact us\"\nref_35 a \"Privacy & terms\"\nref_36 a \"Cookie policy\"\nref_37 a \"Cookies & CCPA preferences\"\nref_38 a \"AI principles\"\nref_39 a \"Sitemap\"\nref_40 a \"Learning resources\"\nref_41 a \"Blog\"\nref_42 a \"Events\"\nref_43 a \"Customer stories\"\nref_44 a \"Resources library\"\nref_45 a \"Developers\"\nref_46 a \"Community forums\"\nref_47 a \"Referrals\"\nref_48 a \"Reseller partners\"\nref_49 a \"Integration partners\"\nref_50 a \"Find a partner\"\nref_51 a \"About us\"\nref_52 a \"Jobs\"\nref_53 a \"Investor relations\"\nref_54 a \"Corporate responsibility\"\nref_55 a \"Twitter\"\nref_56 a \"Facebook\"\nref_57 a \"Youtube\""
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T08:29:23.702Z",
+                "at": "2026-12-13T08:29:29.556Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_5"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s3.jpg",
+                "after": "s3-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 522
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T08:29:29.575Z",
+                "at": "2026-12-13T08:29:35.639Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_6"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 589
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T08:29:36.831Z",
+                "at": "2026-12-13T08:29:37.060Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.dropbox.com/login"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T08:29:38.718Z",
+                "at": "2026-12-13T08:29:38.778Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Dropbox\"\nref_2 button \"Select a language\"\nref_3 button(button) \"Back\"\nref_4 input(email) \"Email\"\nref_5 input(text) \"First name\"\nref_6 input(text) \"Last name\"\nref_7 input(password) \"Password\"\nref_8 button(button) \"Show password\"\nref_9 div(button) \"Show more information about password strength\"\nref_10 a \"Dropbox Terms\"\nref_11 a \"Services Agreement\"\nref_12 a \"Privacy Policy\"\nref_13 button(submit) \"Agree and sign up\"\nref_14 a \"Desktop app\"\nref_15 a \"Mobile app\"\nref_16 a \"Integrations\"\nref_17 a \"Features\"\nref_18 a \"Solutions\"\nref_19 a \"Security\"\nref_20 a \"Early access\"\nref_21 a \"Templates\"\nref_22 a \"Free tools\"\nref_23 a \"Plus\"\nref_24 a \"Business\"\nref_25 a \"Enterprise\"\nref_26 a \"DocSend\"\nref_27 a \"Dropbox Sign\"\nref_28 a \"Reclaim.ai\"\nref_29 a \"Dropbox Fax\"\nref_30 a \"Plans\"\nref_31 a \"Release notes\"\nref_32 a \"Send large files\"\nref_33 a \"Send long videos\"\nref_34 a \"Cloud photo storage\"\nref_35 a \"Secure file transfer\"\nref_36 a \"Cloud backup\"\nref_37 a \"Edit PDFs\"\nref_38 a \"Electronic signatures\"\nref_39 a \"Convert to PDF\"\nref_40 a \"Help center\"\nref_41 a \"Contact us\"\nref_42 a \"Privacy & terms\"\nref_43 a \"Cookie policy\"\nref_44 a \"Cookies & CCPA preferences\"\nref_45 a \"AI principles\"\nref_46 a \"Sitemap\"\nref_47 a \"Learning resources\"\nref_48 a \"Blog\"\nref_49 a \"Events\"\nref_50 a \"Customer stories\"\nref_51 a \"Resources library\"\nref_52 a \"Developers\"\nref_53 a \"Community forums\"\nref_54 a \"Referrals\"\nref_55 a \"Reseller partners\"\nref_56 a \"Integration partners\"\nref_57 a \"Find a partner\"\nref_58 a \"About us\"\nref_59 a \"Jobs\"\nref_60 a \"Investor relations\"\nref_61 a \"Corporate responsibility\"\nref_62 a \"Twitter\"\nref_63 a \"Facebook\"\nref_64 a \"Youtube\""
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T08:29:40.552Z",
+                "at": "2026-12-13T08:29:46.528Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_5"
+                  },
+                  "value": "Test",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s7.jpg",
+                "after": "s7-after.jpg",
+                "point": {
+                  "x": 545,
+                  "y": 413
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T08:29:46.546Z",
+                "at": "2026-12-13T08:29:52.387Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_6"
+                  },
+                  "value": "Tester",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s8.jpg",
+                "after": "s8-after.jpg",
+                "point": {
+                  "x": 735,
+                  "y": 413
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T08:29:52.405Z",
+                "at": "2026-12-13T08:29:58.266Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_7"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s9.jpg",
+                "after": "s9-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 477
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T08:29:58.280Z",
+                "at": "2026-12-13T08:30:04.388Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_13"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s10.jpg",
+                "after": "s10-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 718
+                },
+                "key": "A person is needed here",
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T08:30:05.749Z",
+                "at": "2026-12-13T08:30:05.801Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T08:30:07.791Z",
+                "at": "2026-12-13T08:30:08.399Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.dropbox.com/mcp",
+                  "method": 2
+                },
+                "output": "Method \"Dropbox remote MCP server\" starts now.\nAsked for: https://mcp.dropbox.com/mcp\nEnded at: https://mcp.dropbox.com/mcp\nHTTP status: 401\nContent type: text/plain; charset=utf-8\nStart of the answer:\nmissing bearer token\n",
+                "method": "Dropbox remote MCP server"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T08:30:08.425Z",
+                "at": "2026-12-13T08:30:09.032Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://www.dropbox.com/.well-known/oauth-authorization-server",
+                  "method": 2
+                },
+                "output": "Asked for: https://www.dropbox.com/.well-known/oauth-authorization-server\nEnded at: https://www.dropbox.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\": \"https://www.dropbox.com\", \"authorization_endpoint\": \"https://www.dropbox.com/oauth2/authorize\", \"token_endpoint\": \"https://api.dropboxapi.com/oauth2/token\", \"revocation_endpoint\": \"https://api.dropboxapi.com/2/auth/token/revoke\", \"scopes_supported\": [\"account_info.read\", \"contacts.read\", \"contacts.write\", \"files.metadata.read\", \"files.content.read\", \"files.content.write\", \"files.permanent_delete\", \"files.metadata.write\", \"sharing.read\", \"sharing.write\", \"file_requests.read\", \"file_requests.write\", \"openid\", \"profile\", \"email\", \"account_info.write\", \"backup.read\", \"backup.write\", \"dash/content.read\", \"dash/content.write\", \"team_info.read\", \"team_info.write\", \"sessions.list\", \"sessions.modify\", \"members.read\", \"members.write\", \"members.delete\", \"groups.read\", \"groups.write\", \"events.read\", \"team_data.governance.read\", \"team_data.governance.write\", \"team_data.member\", \"team_data.content.read\", \"team_data.content.write\", \"team_data.team_space\", \"files.team_metadata.write\", \"events.write\", \"files.team_metadata.read\"], \"response_types_supported\": [\"code\"], \"grant_types_supported\": [\"authorization_code\", \"client_credentials\", \"refresh_token\", \"device_code\", \"urn:ietf:params:oauth:grant-type:jwt-bearer\"], \"code_challenge_methods_supported\": [\"plain\", \"S256\"], \"token_endpoint_auth_methods_supported\": [\"client_secret_post\", \"client_secret_basic\", \"none\", \"private_key_jwt\"], \"registration_endpoint\": \"https://www.dropbox.com/oauth2/register\", \"authorization_grant_profiles_supported\": [\"urn:ietf:params:oauth:grant-profile:id-jag\"]}",
+                "method": "Dropbox remote MCP server"
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T08:30:10.404Z",
+                "at": "2026-12-13T08:30:10.454Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://www.dropbox.com/oauth2/register",
+                  "method": 2
+                },
+                "output": "Result: refused. HTTP status 403. The provider said: \"Dynamic client registration is not supported. Only pre-registered MCP trusted partners are allowed.\".",
+                "method": "Dropbox remote MCP server"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T08:30:11.472Z",
+                "at": "2026-12-13T08:30:11.533Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Dropbox remote MCP server"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T08:30:12.960Z",
+                "at": "2026-12-13T08:30:20.207Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://www.dropbox.com/developers/apps",
+                  "method": 3
+                },
+                "output": "Method \"Generated access token\" starts now.\nNavigated to https://www.dropbox.com/login\nCode's verdict on this page: sign in.",
+                "screenshot": "s16.jpg",
+                "verdict": "sign_in",
+                "method": "Generated access token"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T08:30:21.453Z",
+                "at": "2026-12-13T08:30:21.470Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Generated access token"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "The App Console redirected to login. Sign-up with the test email asked for a name and password, then a CAPTCHA appeared and code closed the method. No account or app was created.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s5",
+                "s10"
+              ]
+            },
+            {
+              "name": "Dropbox remote MCP server",
+              "reason": "The MCP address returned 401 'missing bearer token'. The OAuth metadata lists a registration endpoint, but registering there was refused with 403: 'Dynamic client registration is not supported. Only pre-registered MCP trusted partners are allowed.'",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "MCP no-token status",
+                  "type": "text",
+                  "value": "401 missing bearer token"
+                },
+                {
+                  "label": "Registration result",
+                  "type": "text",
+                  "value": "403, trusted partners only"
+                }
+              ],
+              "proof": [
+                "s12",
+                "s13",
+                "s14"
+              ]
+            },
+            {
+              "name": "Generated access token",
+              "reason": "This method needs a Dropbox account and app, and I had none because sign-up hit a CAPTCHA. The developer apps page redirected to the login page.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s16"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The App Console redirected to a login page, and sign-up with the test email showed a CAPTCHA after I submitted the form.",
+            "pageAsked": "bot_check",
+            "proof": [
+              "s1",
+              "s5",
+              "s10"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "Step 1 should say that the App Console redirects to a Dropbox login page, and that creating a new account can trigger a CAPTCHA, which a person must solve.",
+              "proof": [
+                "s1",
+                "s10"
+              ]
+            },
+            {
+              "method": 2,
+              "step": null,
+              "difference": "The guide should say that Dropbox's registration endpoint refuses dynamic client registration with 403 for anyone who is not a pre-registered trusted partner, and that the MCP server returns 401 without a bearer token.",
+              "proof": [
+                "s12",
+                "s14"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 46000,
+              "bytes": 74374,
+              "moments": [
+                {
+                  "callId": "s10",
+                  "key": "A person is needed here",
+                  "atMs": 42500,
+                  "step": null
+                }
+              ]
+            },
+            {
+              "method": "Generated access token",
+              "file": "video-generatedaccesstoken.mp4",
+              "durationMs": 3250,
+              "bytes": 17978,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s10",
+              "screenshot": "s10-after.jpg",
+              "method": "Sign up",
+              "atMs": 42500
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s3",
+                "s4",
+                "s7",
+                "s8",
+                "s9",
+                "s10"
+              ],
+              "screenshot": "s10-after.jpg",
+              "method": "Sign up",
+              "atMs": 42500
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T08:30:29.509Z",
+      "elapsedMs": 337410,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: refused (the provider answered our request with a 4xx error)",
+      "url": "https://www.dropbox.com/oauth2/register"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T08:30:29.512Z",
+      "elapsedMs": 337413,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "dropbox",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.6304,
+        "durationMs": 337413
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.6304,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T08:24:46.664Z",
+        "endedAt": "2026-12-13T08:24:51.283Z",
+        "durationMs": 4619,
+        "costUsd": 0.0012744000000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1188,
+            "outputTokens": 612,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 4248,
+            "webSearches": 0,
+            "costUsd": 0.0012744000000000002
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T08:24:58.661Z",
+        "endedAt": "2026-12-13T08:25:50.187Z",
+        "durationMs": 51526,
+        "costUsd": 0.22584880000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 61860,
+            "outputTokens": 3515,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.0479435
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 3414,
+            "cacheReadTokens": 194853,
+            "cacheWriteTokens": 31062,
+            "webSearches": 0,
+            "costUsd": 0.1779053
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T08:24:58.638Z",
+        "endedAt": "2026-12-13T08:25:51.549Z",
+        "durationMs": 52911,
+        "costUsd": 0.19685080000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 20339,
+            "outputTokens": 1025,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 1,
+            "costUsd": 0.0125464
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 14,
+            "outputTokens": 4411,
+            "cacheReadTokens": 160744,
+            "cacheWriteTokens": 31023,
+            "webSearches": 0,
+            "costUsd": 0.1843044
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T08:24:58.702Z",
+        "endedAt": "2026-12-13T08:25:52.172Z",
+        "durationMs": 53470,
+        "costUsd": 0.2468128,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 34374,
+            "outputTokens": 1908,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0243914
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 4623,
+            "cacheReadTokens": 221274,
+            "cacheWriteTokens": 38508,
+            "webSearches": 0,
+            "costUsd": 0.22242140000000002
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T08:24:58.681Z",
+        "endedAt": "2026-12-13T08:26:00.088Z",
+        "durationMs": 61407,
+        "costUsd": 0.130711,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 33565,
+            "outputTokens": 1634,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0241735
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 14,
+            "outputTokens": 2576,
+            "cacheReadTokens": 101895,
+            "cacheWriteTokens": 17640,
+            "webSearches": 0,
+            "costUsd": 0.10653750000000001
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T08:26:00.653Z",
+        "endedAt": "2026-12-13T08:27:44.181Z",
+        "durationMs": 103528,
+        "costUsd": 0.3697507,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 31289,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0031394
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 17241,
+            "cacheReadTokens": 44893,
+            "cacheWriteTokens": 47426,
+            "webSearches": 0,
+            "costUsd": 0.36661130000000003
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:27:45.663Z",
+        "endedAt": "2026-12-13T08:27:52.435Z",
+        "durationMs": 6772,
+        "costUsd": 0.037687899999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5794,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0005899
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 511,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 7996,
+            "webSearches": 0,
+            "costUsd": 0.037098
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:27:45.618Z",
+        "endedAt": "2026-12-13T08:27:53.464Z",
+        "durationMs": 7846,
+        "costUsd": 0.0518564,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8774,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008884000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 706,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 10976,
+            "webSearches": 0,
+            "costUsd": 0.050968
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:27:45.353Z",
+        "endedAt": "2026-12-13T08:27:53.680Z",
+        "durationMs": 8327,
+        "costUsd": 0.0484025,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7915,
+            "outputTokens": 18,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008005000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 713,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 10117,
+            "webSearches": 0,
+            "costUsd": 0.047602
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:27:45.294Z",
+        "endedAt": "2026-12-13T08:27:53.740Z",
+        "durationMs": 8446,
+        "costUsd": 0.04962080000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8178,
+            "outputTokens": 18,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008268
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 727,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 10380,
+            "webSearches": 0,
+            "costUsd": 0.048794000000000004
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:27:45.181Z",
+        "endedAt": "2026-12-13T08:28:00.944Z",
+        "durationMs": 15763,
+        "costUsd": 0.060964500000000005,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8525,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008625
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1719,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 10727,
+            "webSearches": 0,
+            "costUsd": 0.060102
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:02.750Z",
+        "endedAt": "2026-12-13T08:28:06.070Z",
+        "durationMs": 3320,
+        "costUsd": 0.001057,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1764,
+            "outputTokens": 392,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 3423,
+            "webSearches": 0,
+            "costUsd": 0.001057
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:07.069Z",
+        "endedAt": "2026-12-13T08:28:14.146Z",
+        "durationMs": 7077,
+        "costUsd": 0.0016172,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2339,
+            "outputTokens": 1209,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 3894,
+            "webSearches": 0,
+            "costUsd": 0.0016172
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:14.742Z",
+        "endedAt": "2026-12-13T08:28:25.923Z",
+        "durationMs": 11181,
+        "costUsd": 0.0037135000000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6736,
+            "outputTokens": 2655,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 8562,
+            "webSearches": 0,
+            "costUsd": 0.0037135000000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:26.510Z",
+        "endedAt": "2026-12-13T08:28:32.127Z",
+        "durationMs": 5617,
+        "costUsd": 0.03748219999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6694,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0006794000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 655,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 7528,
+            "webSearches": 0,
+            "costUsd": 0.0368028
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:33.059Z",
+        "endedAt": "2026-12-13T08:28:44.971Z",
+        "durationMs": 11912,
+        "costUsd": 0.0026361,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3978,
+            "outputTokens": 2215,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 5654,
+            "webSearches": 0,
+            "costUsd": 0.0026361
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:33.034Z",
+        "endedAt": "2026-12-13T08:28:49.986Z",
+        "durationMs": 16952,
+        "costUsd": 0.0036495999999999994,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5352,
+            "outputTokens": 3226,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 7507,
+            "webSearches": 0,
+            "costUsd": 0.0036495999999999994
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:33.021Z",
+        "endedAt": "2026-12-13T08:28:50.901Z",
+        "durationMs": 17880,
+        "costUsd": 0.004065,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6370,
+            "outputTokens": 3446,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 8525,
+            "webSearches": 0,
+            "costUsd": 0.004065
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:33.046Z",
+        "endedAt": "2026-12-13T08:28:55.136Z",
+        "durationMs": 22090,
+        "costUsd": 0.0040833,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4966,
+            "outputTokens": 4325,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 7121,
+            "webSearches": 0,
+            "costUsd": 0.0040833
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:57.744Z",
+        "endedAt": "2026-12-13T08:29:01.579Z",
+        "durationMs": 3835,
+        "costUsd": 0.00115093,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2197,
+            "outputTokens": 626,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3050,
+            "webSearches": 0,
+            "costUsd": 0.00115093
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:29:02.414Z",
+        "endedAt": "2026-12-13T08:29:05.518Z",
+        "durationMs": 3104,
+        "costUsd": 0.0152634,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2416,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0002526
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 187,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 3250,
+            "webSearches": 0,
+            "costUsd": 0.0150108
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T08:29:16.821Z",
+        "endedAt": "2026-12-13T08:30:27.508Z",
+        "durationMs": 70687,
+        "costUsd": 0.1371652,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3829,
+            "outputTokens": 229,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0004974000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 26,
+            "outputTokens": 2700,
+            "cacheReadTokens": 223638,
+            "cacheWriteTokens": 21813,
+            "webSearches": 0,
+            "costUsd": 0.13666779999999998
+          }
+        ]
+      }
+    ]
+  }
+}

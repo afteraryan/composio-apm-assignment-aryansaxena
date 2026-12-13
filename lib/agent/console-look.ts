@@ -16,6 +16,14 @@ export const CONSOLE_LOOKS_DIR = path.join(DATA_DIR, "console-looks");
 export const BOT_CHECK =
   /just a moment\.\.\.|attention required! \||checking your browser|press (and|&|&amp;) hold|(verify|confirm|prove|make sure|verifying)( that)? (you are|you're|you’re) (a |not a )?(human|robot|bot)|are you a (human|robot)|unusual traffic from your|complete the security check|performing security verification|prove your humanity/i;
 const CHALLENGE_FRAME = /captcha|challenges\.cloudflare\.com|arkoselabs|funcaptcha|px-cloud|perimeterx|datadome/i;
+/**
+ * Words that only a block page shows: a bot-protection service's own refusal (Cloudflare, Akamai, Imperva, AWS
+ * CloudFront) or a page that says the service is not offered in the visitor's country. Strict on purpose (Aryan,
+ * 13 December 2026): a connection error, a timeout or an empty page is never read as a block, because code cannot tell
+ * those from a site that is down.
+ */
+export const BLOCK_PAGE =
+  /sorry, you have been blocked|you are unable to access [^.]{1,80}\. .{0,200}cloudflare|error(?: code)?:? 10(?:06|07|08|20)\b|access denied.{0,300}reference #\s?\d+\.[0-9a-f]+|request unsuccessful\. incapsula incident id|request blocked\..{0,200}cloudfront|(?:not|isn't|is not) available in your (?:country|region|location)|not available in your country or region/i;
 /** A bot check replaces the page, so there is little else on it. */
 const BOT_CHECK_MAX_TEXT = 1_500;
 
@@ -44,6 +52,8 @@ export function judgeLook(url: string, { finalUrl, status, signs: s }: Omit<Look
   const signInButton = s.buttons.find((b) => SIGN_IN_BUTTON.test(b));
 
   if (s.passwordFields === 0 && s.text.length < BOT_CHECK_MAX_TEXT) {
+    const blocked = [s.text, s.title].map((t) => t.match(BLOCK_PAGE)?.[0]).find(Boolean);
+    if (blocked) return say("blocked", "The page is a block page: the site refuses this browser, or visitors from this country.", blocked);
     const words = [s.text, s.title].map((t) => t.match(new RegExp(`[^.!?]*(?:${BOT_CHECK.source})[^.!?]*[.!?]?`, "i"))?.[0]).find(Boolean);
     if (words) return say("bot_check", "The page shows the words of a bot check and little else.", words);
     if (s.nameFields === 0 && s.text.length < MIN_TEXT && s.frames.some((f) => CHALLENGE_FRAME.test(f))) return say("bot_check", "The page shows a bot check and little else.");

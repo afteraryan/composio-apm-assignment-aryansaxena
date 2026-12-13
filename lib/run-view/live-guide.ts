@@ -8,6 +8,7 @@
  * returns, with no marks; the walkthrough agent shows its work in Steps and in Alternate methods.
  */
 import type { DraftEventData, RunEvent } from "../guide/schema";
+import { methodTitle, primaryName } from "../guide/walkthrough";
 
 export type SectionId = "facts" | "overview" | "composio" | "prerequisites" | "steps" | "otherWays" | "blockers" | "contacts" | "unknowns" | "sources";
 
@@ -207,7 +208,7 @@ export function deriveLiveGuide(events: RunEvent[]): LiveGuide {
     }
     if (id === "composio") return composio ? view("final") : view("hidden");
     if (checked) {
-      if (walkLive && id === "steps") return { ...view("checked", walkMethod ? `Walkthrough agent: trying ${walkMethod.toLowerCase()}` : "Walkthrough agent: trying the steps", "globe") };
+      if (walkLive && id === "steps") return { ...view("checked", walkMethod ? `Walkthrough agent: trying ${methodTitle(primaryName(walkMethod)).toLowerCase()}` : "Walkthrough agent: trying the steps", "globe") };
       // While the walkthrough agent works, both sections it touches show it working (Aryan, 12 December 2026).
       if (walkLive && id === "otherWays") return view("checked", "Walkthrough agent: tries the alternate methods too", "globe");
       return view("checked");

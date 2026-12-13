@@ -12,6 +12,7 @@ import { isSafeId } from "../guide/store";
 import { spendConfig } from "../spend/config";
 import type { Emit } from "./context";
 import { runWalkthrough, type Caster } from "./walkthrough";
+import { afterCuts, cutNotice, keepWhole, type Clip, type VideoNotice } from "./video-events";
 import type { RegistrationCheck } from "../guide/registration";
 
 /** On unless GUIDE_WALKTHROUGH is "off" (Aryan, 11 December 2026: it runs on the live site). */
@@ -27,7 +28,7 @@ export function callLine(c: LoggedCall): string {
   if (c.tool === "register_app") return `${c.input.method ? `${String(c.input.method)}: ` : ""}asked our code to register an app at ${String(c.input.address ?? "an address")}${c.output.includes("Refused") ? ", and code refused" : ""}`;
   if (/^s\d+$/.test(c.id)) {
     const stop = c.output.includes("STOPPED BY RULE") ? ", and a person is needed here" : c.output.includes("TIME UP") ? ", and this method's time is up" : "";
-    const who = playerOf(c) === PLAYERS.sign_up ? "Sign-up" : playerOf(c) === PLAYERS.browser ? "Checking the guide's steps" : playerOf(c);
+    const who = playerOf(c) === PLAYERS.primary ? "Sign-up" : playerOf(c) === PLAYERS.browser ? "Checking the guide's steps" : playerOf(c);
     const words: Record<string, string> = {
       open_address: `fetched ${url}`,
       read_doc: `read ${url}${typeof c.input.find === "string" ? `, looking for "${c.input.find}"` : ""}`, screenshot: "looked at the page", read_page: "read the page's controls", get_page_text: "read the page's text", left_click: "clicked", form_input: "filled a field", type: `typed ${String(c.input.text ?? "").startsWith("{{") ? "the password" : "a value"}`, key: `pressed ${String(c.input.text ?? "a key")}`, scroll: "scrolled", scroll_to: "scrolled to a field", navigate: `opened ${url}`, check_inbox: "checked the inbox", open_email_link: "opened the link in the confirmation email", list_tabs: "listed the tabs", switch_tab: "moved to another tab", zoom: "zoomed in", wait: "waited", finish_method: "said this method is finished" };
@@ -69,6 +70,13 @@ export async function walkthroughStage(guide: Guide, runId: string, emit: Emit, 
     let browserLive = false;
     let liveMethod: string | null = null;
     const announced = new Set<string>();
+    // The browser was used, so a recording was expected; its video events are decided in video-events.ts.
+    let recorded = false;
+    const notify = (n: VideoNotice | null) => {
+      if (!n) return;
+      if (n.type === "video_failed") return say(`${n.method}: no video could be made`, n);
+      say(`${n.method}: the video is ready`, { type: "video", method: n.method, url: `/api/walkthrough/${guide.slug}/${n.file}`, durationMs: n.durationMs, bytes: n.bytes } as WalkthroughEventData);
+    };
     const announceLive = (method: string) => {
       if (!browserLive || method === liveMethod || method === PLAYERS.create_by_code) return;
       liveMethod = method;
@@ -94,12 +102,13 @@ export async function walkthroughStage(guide: Guide, runId: string, emit: Emit, 
               if (!live) return void (await c.end());
               // The browser has closed: every method that was live has ended, and its video is being made.
               for (const m of announced.size ? announced : [method]) say(`${m}: making the video`, { type: "live_end", method: m });
+              recorded = true;
               const v = await c.end();
               const moved = v && (await fs.rename(v.file, path.join(shots, file)).then(() => true, () => fs.copyFile(v.file, path.join(shots, file)).then(() => true, () => false)));
-              if (!v || !moved) return say(`${method}: no video could be made`, { type: "video_failed", method });
-              videos.push({ method, file, durationMs: v.durationMs, bytes: v.bytes, startedAtMs: v.startedAtMs, frameTimes: v.frameTimes });
-              say(`${method}: the video is ready`, { type: "video", method, url: `/api/walkthrough/${guide.slug}/${file}`, durationMs: v.durationMs, bytes: v.bytes });
-            })().catch(() => say(`${method}: no video could be made`, { type: "video_failed", method })),
+              // The whole recording is not announced here: it is only the source of each method's clip, and it is
+              // deleted after the cutting unless nothing could be cut. Its event, if any, comes after the cutting.
+              if (v && moved) videos.push({ method, file, durationMs: v.durationMs, bytes: v.bytes, startedAtMs: v.startedAtMs, frameTimes: v.frameTimes });
+            })().catch(() => {}),
           );
         },
       };
@@ -120,18 +129,19 @@ export async function walkthroughStage(guide: Guide, runId: string, emit: Emit, 
     }
     const base = withCurrentRules(run, guide.steps.length);
     // One browser recorded the whole walkthrough. Each method's part of that recording becomes the method's own video,
-    // the main method's ("Sign up") included; the recording is kept whole only when the main method's part cannot be cut.
-    const whole = videos.find((v) => v.method === PLAYERS.sign_up);
+    // the primary method's included; the recording is kept whole only when the primary method's part cannot be cut.
+    const whole = videos.find((v) => v.method === PLAYERS.primary);
     const savedCalls = base.signUp?.calls ?? [];
     // Every time below is on the video's clock: a skipped frame makes the video shorter than the time it covers.
     const allCalls = whole?.frameTimes?.length ? onVideoClock(savedCalls, { startedAtMs: whole.startedAtMs, frameTimes: whole.frameTimes }) : savedCalls;
     const names = [...new Set(allCalls.map((c) => playerOf(c)).filter((m) => m !== PLAYERS.create_by_code))];
     const parts: typeof videos = [];
+    const cuts: { method: string; clip: Clip | null }[] = [];
     // Each method's own stretches of the recording (the agent may go back and forth), so a method's calls can be placed in its joined video.
     const stretchesOf = new Map<string, { fromMs: number; toMs: number }[]>();
     if (whole) {
-      // The main method last, because its cut replaces the whole recording the others are cut from.
-      for (const method of [...names.filter((m) => m !== PLAYERS.sign_up), ...(names.includes(PLAYERS.sign_up) ? [PLAYERS.sign_up] : [])]) {
+      // The primary method last, because its cut replaces the whole recording the others are cut from.
+      for (const method of [...names.filter((m) => m !== PLAYERS.primary), ...(names.includes(PLAYERS.primary) ? [PLAYERS.primary] : [])]) {
         const stretches = methodStretches(
           allCalls.filter((c) => playerOf(c) === method),
           allCalls.filter((c) => playerOf(c) !== method && playerOf(c) !== PLAYERS.create_by_code),
@@ -141,23 +151,26 @@ export async function walkthroughStage(guide: Guide, runId: string, emit: Emit, 
         const fromMs = 0;
         const toMs = stretches.reduce((n, x) => n + x.toMs - x.fromMs, 0);
         const file = videoFile(method);
-        const cut = method === PLAYERS.sign_up ? `${file}.part.mp4` : file;
+        const cut = method === PLAYERS.primary ? `${file}.part.mp4` : file;
         const ok = await cutStretches(path.join(shots, whole.file), path.join(shots, cut), stretches);
         const moved = ok && (cut === file || (await fs.rename(path.join(shots, cut), path.join(shots, file)).then(() => true, () => false)));
         const st = moved ? await fs.stat(path.join(shots, file)).catch(() => null) : null;
-        if (!st) {
-          if (method !== PLAYERS.sign_up) say(`${method}: no video could be made`, { type: "video_failed", method });
-          continue;
-        }
+        const clip = st ? { file, durationMs: toMs - fromMs, bytes: st.size } : null;
+        cuts.push({ method, clip });
+        // Each clip is announced as soon as it is cut.
+        notify(cutNotice(method, clip));
+        if (!clip) continue;
         stretchesOf.set(method, stretches);
-        parts.push({ method, file, durationMs: toMs - fromMs, bytes: st.size, startedAtMs: whole.startedAtMs });
-        say(`${method}: the video is ready`, { type: "video", method, url: `/api/walkthrough/${guide.slug}/${file}`, durationMs: toMs - fromMs, bytes: st.size });
+        parts.push({ method, ...clip, startedAtMs: whole.startedAtMs });
       }
     }
-    // The whole recording is only the source of the cuts. It is kept, under "Sign up", only when nothing could be cut
-    // from it at all; a sign-up that never acted must not show the other methods under its name.
-    const kept = [...parts, ...videos.filter((v) => !parts.some((p) => p.method === v.method) && !(v === whole && (parts.length > 0 || !names.includes(PLAYERS.sign_up))))];
-    const order = (m: string) => (m === PLAYERS.sign_up ? 0 : m === PLAYERS.browser ? 2 : 1);
+    // The whole recording is only the source of the cuts. It is kept, under the primary method, only when nothing could be cut
+    // from it at all; a sign-up that never acted must not show the other methods under its name. Only then is it
+    // announced, after the cutting, so a "video" event never points to a file that was deleted.
+    const keptWhole = !!whole && keepWhole({ whole: true, clips: parts.length, signUpActed: names.includes(PLAYERS.primary) });
+    for (const n of afterCuts({ recorded, whole: whole ? { file: whole.file, durationMs: whole.durationMs, bytes: whole.bytes } : null, cuts, acted: names })) notify(n);
+    const kept = [...parts, ...videos.filter((v) => !parts.some((p) => p.method === v.method) && !(v === whole && !keptWhole))];
+    const order = (m: string) => (m === PLAYERS.primary ? 0 : m === PLAYERS.browser ? 2 : 1);
     // A method's calls on its own video's timeline: with several stretches joined, a call's place is inside the joined video.
     const onOwnVideo = (m: string, cs: typeof allCalls) => {
       const st = stretchesOf.get(m);
@@ -169,17 +182,17 @@ export async function walkthroughStage(guide: Guide, runId: string, emit: Emit, 
       return cs.map((c) => ({ ...c, at: move(c.at), ...(c.startedAt ? { startedAt: move(c.startedAt) } : {}) }));
     };
     const ownCalls = (m: string) => onOwnVideo(m, allCalls.filter((c) => playerOf(c) === m));
-    const callsOf = (m: string) => (m === PLAYERS.sign_up && !parts.some((p) => p.method === PLAYERS.sign_up) ? allCalls : ownCalls(m));
+    const callsOf = (m: string) => (m === PLAYERS.primary && !parts.some((p) => p.method === PLAYERS.primary) ? allCalls : ownCalls(m));
     const videoOf = (m: string) => {
-      const v = kept.find((x) => x.method === m) ?? kept.find((x) => x.method === PLAYERS.sign_up);
+      const v = kept.find((x) => x.method === m) ?? kept.find((x) => x.method === PLAYERS.primary);
       return v ? { startedAtMs: v.startedAtMs, durationMs: v.durationMs } : null;
     };
     // Each video carries its key moments: where in the video each key screenshot was taken, and the step it proves.
     const saved = kept
       .sort((a, b) => order(a.method) - order(b.method))
       .map(({ startedAtMs, frameTimes: _frames, ...v }) => ({ ...v, moments: videoMoments(callsOf(v.method), { startedAtMs, durationMs: v.durationMs }, guide.steps) }));
-    // The real screen under each guide step our agent reached: the main method's first, then the step check's, then the others'.
-    const byMethod = [PLAYERS.sign_up, PLAYERS.browser, ...names.filter((m) => m !== PLAYERS.sign_up && m !== PLAYERS.browser)];
+    // The real screen under each guide step our agent reached: the primary method's first, then the step check's, then the others'.
+    const byMethod = [PLAYERS.primary, PLAYERS.browser, ...names.filter((m) => m !== PLAYERS.primary && m !== PLAYERS.browser)];
     const shotsByStep = byMethod
       .flatMap((m) => stepShots(ownCalls(m), m, videoOf(m)))
       .filter((s, i, all) => all.findIndex((x) => x.step === s.step) === i)

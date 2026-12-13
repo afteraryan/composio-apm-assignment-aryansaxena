@@ -5,13 +5,13 @@
  *
  * For each guide with a one-agent walkthrough, it removes the screenshot of every open_address call whose answer was
  * not a web page, with its file, and anything that pointed at it (a step's screen, a stage's screen, a key moment).
- * A method left with no screenshot loses its video (its file and its entry). That includes a "Sign up" video when the
+ * A method left with no screenshot loses its video (its file and its entry). That includes the primary method's video when the
  * sign-up never acted: it was the whole recording, kept under that name, showing the other methods. Nothing else changes. No model, no
  * network. Prints what it changed. Usage: npx tsx scripts/repair-walkthrough-media.ts [data folder] (default: data).
  */
 import { promises as fs } from "node:fs";
 import path from "node:path";
-import { playerOf, videoFile } from "../lib/guide/walkthrough";
+import { playerOf, primaryName, videoFile } from "../lib/guide/walkthrough";
 
 type Call = { id: string; tool: string; method?: string; output: string; screenshot?: string; after?: string; [k: string]: unknown };
 
@@ -51,7 +51,7 @@ async function main() {
     if (Array.isArray(w.videos)) {
       w.videos = w.videos.filter((v: { method: string; file: string; moments?: { callId: string }[] }) => {
         if (v.moments) v.moments = v.moments.filter((m) => !badIds.has(m.callId));
-        const own = calls.filter((c) => playerOf(c) === v.method);
+        const own = calls.filter((c) => playerOf(c) === primaryName(v.method));
         if (own.some((c) => c.screenshot) || v.file !== videoFile(v.method)) return true;
         dropped.push(v.file);
         return false;

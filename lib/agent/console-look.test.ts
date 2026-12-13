@@ -81,3 +81,15 @@ test("page text is kept short and plain", () => {
   assert.equal(plainText("  "), null);
   assert.equal(plainText("a".repeat(900))?.length, 200);
 });
+
+test("a block page is recognised only from its own words, never from a connection error (Goibibo, 13 December 2026)", () => {
+  assert.equal(judge({ title: "Attention Required! | Cloudflare", text: "Sorry, you have been blocked You are unable to access example.com" }, { status: 403 }).result, "blocked");
+  assert.equal(judge({ title: "Access Denied", text: "Access Denied You don't have permission to access \"http://www.example.com/\" on this server. Reference #18.6a2d3e17.1734000000.1f2e3d" }, { status: 403 }).result, "blocked");
+  assert.equal(judge({ text: "Request unsuccessful. Incapsula incident ID: 123000-456" }).result, "blocked");
+  assert.equal(judge({ text: "Sorry, this service is not available in your country." }).result, "blocked");
+  // A browser connection error is not proof of a block: the site may simply be down.
+  const chrome = judge({ title: "www.goibibo.com", text: "This site can't be reached The webpage at https://www.goibibo.com/ might be temporarily down or it may have moved permanently to a new web address. ERR_HTTP2_PROTOCOL_ERROR" });
+  assert.notEqual(chrome.result, "blocked");
+  // An article that mentions a country rule is an article.
+  assert.equal(judge({ text: `${ARTICLE} Some plans are not available in your country.`, headings: ["Pricing"] }).result, "opened");
+});

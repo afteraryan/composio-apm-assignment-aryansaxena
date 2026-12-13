@@ -9,142 +9,104 @@
     "reason": "Plausible Analytics is a real analytics product with public developer docs at plausible.io/docs."
   },
   "incompleteReason": null,
-  "generatedAt": "2026-12-12T20:05:54.907Z",
-  "runId": "plausible-analytics-mxkudkuu",
+  "generatedAt": "2026-12-13T09:43:37.654Z",
+  "runId": "plausible-analytics-mxlnm1cw",
   "provider": {
     "name": "Plausible Analytics",
     "website": "https://plausible.io",
-    "developerDocsUrl": "https://plausible.io/docs/stats-api",
+    "developerDocsUrl": "https://plausible.io/docs",
     "developerConsoleUrl": null
   },
-  "summary": "Plausible Analytics has no OAuth app registration for developers; OAuth exists only for its own hosted MCP server, and direct API access uses team-scoped API keys.",
+  "summary": "Plausible Analytics has no way to register an OAuth app; no OAuth app registration or review was found, and access goes through API keys or its official MCP server.",
   "overview": {
-    "howItWorks": "Plausible has no developer console where you register an OAuth app; its OAuth sign-in is only for its own MCP server at plausible.io/mcp, where clients identify themselves with a Client ID Metadata Document.[[1]][[8]][[9]]",
-    "surprises": "Each API key is scoped to one team, so every customer would have to create and give you their own key.[[2]]",
-    "decideFirst": "Decide whether you need a registered OAuth app at all, because Plausible offers none; see Alternate methods for the routes it does offer.[[3]][[10]]"
+    "howItWorks": "No console for registering an OAuth app was found; access is through team API keys or the MCP server, see Alternate methods.[[1]]",
+    "surprises": "The Stats API is a Business plan feature, available during the 30-day free trial.[[2]]",
+    "decideFirst": "Decide whether you need only read-only stats, because the MCP server's OAuth scope is read-only access to the team's sites and their stats.[[3]]"
   },
   "oauth": {
     "supported": "no",
-    "notes": "No OAuth app registration for third-party developers was found. OAuth 2.1 with PKCE is used only by the Plausible MCP server, with Client ID Metadata Documents and a read-only scope.",
+    "notes": "No OAuth app registration for third-party developers was found. The official MCP server uses OAuth 2.1 with PKCE and Client ID Metadata Documents; see Alternate methods.",
     "claim": {
-      "text": "The MCP server uses OAuth 2.1 with PKCE; clients identify themselves with a Client ID Metadata Document.",
-      "sourceUrl": "https://plausible.io/docs/mcp",
-      "quote": "Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document",
+      "text": "Plausible grants Stats API access through a personal API key created in account settings.",
+      "sourceUrl": "https://plausible.io/docs/stats-api",
+      "quote": "Click New API Key , choose Stats API and save the key because it will only be shown once.",
       "endpointUrl": null,
       "id": "c1",
       "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...Technical reference ​ - Server URL: https://plausible.io/mcp - Transport: Streamable HTTP. The server is stateless and accepts POST requests only - Protocol versions: 2026-07-28 and 2025-11-25 - Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document - Scopes: read-only access to the team's list of sites and to their stats - Tools: list_sites and query_stats - Query reference: Stats API . query_stats accepts the same query as POST /api/v2/quer...",
+        "checkedAt": "2026-12-13T09:43:06.416Z",
+        "excerpt": "...oss Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. - Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once. - Click Create API Key to confirm its creation. After creating an API key, you can authenticate your request by sending the key in the Authorization header of your request. Who can create a Stats...",
         "endpoint": null,
         "note": null,
         "label": "quote_confirmed",
         "reason": "quote_found"
       },
       "check": {
-        "verdict": "partly_supported",
-        "reason": "Quote proves OAuth 2.1 with PKCE and Client ID Metadata Documents, but not that no app registration page exists.",
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
         "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
+        "checkedAt": "2026-12-13T09:43:06.586Z"
       },
-      "originalText": "The MCP server uses OAuth 2.1 with PKCE; clients identify themselves with a Client ID Metadata Document. No developer app registration page was found.",
-      "correctionReason": "Quote proves OAuth 2.1 with PKCE and Client ID Metadata Documents, but not that no app registration page exists.",
-      "correctionKind": "split",
-      "splitOff": [
-        {
-          "id": "c1s1",
-          "text": "No developer app registration page was found.",
-          "sourceUrl": null,
-          "quote": null,
-          "endpointUrl": null,
-          "evidence": {
-            "label": "unverified",
-            "reason": "no_source",
-            "checkedAt": "2026-12-12T20:05:13.562Z",
-            "excerpt": null,
-            "endpoint": null,
-            "note": "No quote was found for this detail."
-          },
-          "check": null,
-          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-        }
-      ]
+      "extraQuote": {
+        "sourceUrl": "https://plausible.io/docs/stats-api",
+        "quote": "Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once."
+      }
     },
-    "endpointClaims": []
+    "endpointClaims": [
+      {
+        "text": "The OAuth server metadata file lists the authorize URL https://plausible.io/login/oauth/authorize and the token URL https://plausible.io/login/oauth/token, and no registration address.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": "https://plausible.io/.well-known/oauth-authorization-server",
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-13T09:43:06.416Z",
+          "excerpt": null,
+          "endpoint": {
+            "url": "https://plausible.io/.well-known/oauth-authorization-server",
+            "status": 200,
+            "contentType": "application/json; charset=utf-8",
+            "bodyExcerpt": "{\"issuer\":\"https://plausible.io\",\"authorization_endpoint\":\"https://plausible.io/login/oauth/authorize\",\"client_id_metadata_document_supported\":true,\"code_challenge_methods_supported\":[\"S256\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"response_types_supported\":[\"code\"],\"token_endpoint\":\"https://plausible.io/login/oauth/token\",\"token_endpoint_auth_methods_supported\":[\"none\"]}",
+            "error": null,
+            "checkedAt": "2026-12-13T09:41:30.593Z"
+          },
+          "note": "GET returned HTTP 200.",
+          "label": "endpoint_checked",
+          "reason": "endpoint_response"
+        },
+        "check": null
+      }
+    ]
   },
   "facts": {
     "selfServeCreate": {
-      "answer": "no",
-      "claim": {
-        "text": "Direct API access uses an API key from account settings, found under API Keys.",
-        "sourceUrl": "https://plausible.io/docs/stats-api",
-        "quote": "Click your account name, open the settings and go to API Keys .",
-        "endpointUrl": null,
-        "id": "c2",
-        "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
-          "excerpt": "...A key does not inherit access to every site its owner can view across Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. - Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once. - Click Create API Key to confirm its creation. After creating an API key, you can authenticate your req...",
-          "endpoint": null,
-          "note": null,
-          "label": "quote_confirmed",
-          "reason": "quote_found"
-        },
-        "check": {
-          "verdict": "partly_supported",
-          "reason": "Quote shows the API Keys path in settings, but not that it is a Stats API key for direct access or that no OAuth app can be registered.",
-          "model": "sonnet",
-          "checkedAt": "2026-12-12T20:04:30.622Z"
-        },
-        "originalText": "Direct API access uses a Stats API key from account settings; no OAuth app can be registered.",
-        "correctionReason": "Quote shows the API Keys path in settings, but not that it is a Stats API key for direct access or that no OAuth app can be registered.",
-        "correctionKind": "split",
-        "splitOff": [
-          {
-            "id": "c2s1",
-            "text": "The key is a Stats API key.",
-            "sourceUrl": null,
-            "quote": null,
-            "endpointUrl": null,
-            "evidence": {
-              "label": "unverified",
-              "reason": "no_source",
-              "checkedAt": "2026-12-12T20:05:13.562Z",
-              "excerpt": null,
-              "endpoint": null,
-              "note": "No quote was found for this detail."
-            },
-            "check": null,
-            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-          },
-          {
-            "id": "c2s2",
-            "text": "No OAuth app can be registered.",
-            "sourceUrl": null,
-            "quote": null,
-            "endpointUrl": null,
-            "evidence": {
-              "label": "unverified",
-              "reason": "no_source",
-              "checkedAt": "2026-12-12T20:05:13.562Z",
-              "excerpt": null,
-              "endpoint": null,
-              "note": "No quote was found for this detail."
-            },
-            "check": null,
-            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-          }
-        ]
-      }
-    },
-    "ownAccountWorksImmediately": {
       "answer": "unknown",
       "claim": {
-        "text": "No OAuth route exists to test with an own account.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
         "id": "c3",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No OAuth app registration was found, so this does not apply.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -155,42 +117,34 @@
       }
     },
     "userCapBeforeReview": {
-      "answer": "no",
+      "answer": "unknown",
       "claim": {
-        "text": "No user cap was found; the only limit is a shared team-wide hourly request budget.",
-        "sourceUrl": "https://plausible.io/docs/mcp",
-        "quote": "This is a shared, team-wide budget for API requests and MCP tool calls.",
-        "endpointUrl": null,
-        "id": "c4",
-        "evidence": {
-          "label": "unverified",
-          "reason": "no_quote",
-          "checkedAt": "2026-12-12T20:04:54.456Z",
-          "excerpt": null,
-          "endpoint": null,
-          "note": "The quote on file is not about this question, so it does not support this statement."
-        },
-        "check": {
-          "verdict": "not_supported",
-          "reason": "Quote shows a shared team-wide budget, but does not prove there is no user cap or that this is the only limit.",
-          "model": "sonnet",
-          "checkedAt": "2026-12-12T20:04:30.622Z"
-        },
-        "originalText": "No user cap was found; the only limit is a shared team-wide hourly request budget.",
-        "correctionReason": "Quote shows a shared team-wide budget, but does not prove there is no user cap or that this is the only limit.",
-        "correctionKind": "unverified"
-      }
-    },
-    "reviewBeforeOutsideUsers": {
-      "answer": "no",
-      "claim": {
-        "text": "No OAuth app review was found; Plausible has no app review.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
         "id": "c5",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No OAuth app registration was found, so this does not apply.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -203,13 +157,13 @@
     "optionalListingReview": {
       "answer": "unknown",
       "claim": {
-        "text": "No developer app listing was found.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
-        "id": "c6",
+        "id": "c7",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -222,13 +176,13 @@
     "securityAssessment": {
       "answer": "unknown",
       "claim": {
-        "text": "No list of review requirements exists because there is no review.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
-        "id": "c7",
+        "id": "c8",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -241,13 +195,13 @@
     "paidAudit": {
       "answer": "unknown",
       "claim": {
-        "text": "No review requirements were found.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
-        "id": "c8",
+        "id": "c9",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -260,13 +214,13 @@
     "businessVerification": {
       "answer": "unknown",
       "claim": {
-        "text": "No review requirements were found.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
-        "id": "c9",
+        "id": "c10",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -279,13 +233,13 @@
     "privacyPolicyRequired": {
       "answer": "unknown",
       "claim": {
-        "text": "No review requirements were found.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
-        "id": "c10",
+        "id": "c11",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -298,13 +252,13 @@
     "demoVideoRequired": {
       "answer": "unknown",
       "claim": {
-        "text": "No review requirements were found.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
-        "id": "c11",
+        "id": "c12",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -315,158 +269,53 @@
       }
     },
     "customerAdminApproval": {
-      "answer": "yes",
+      "answer": "unknown",
       "claim": {
-        "text": "API keys are scoped to one team, and the team selected when the key is created determines which sites it can query.",
-        "sourceUrl": "https://plausible.io/docs/stats-api",
-        "quote": "API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query.",
+        "text": "No OAuth app registration was found, so this does not apply.",
+        "sourceUrl": null,
+        "quote": null,
         "endpointUrl": null,
-        "id": "c12",
+        "id": "c13",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
-          "excerpt": "...ur sites over the API. Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial. No credit card required Start free trial Authentication ​ API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query. A key does not inherit access to every site its owner can view across Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. -...",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
+          "excerpt": null,
           "endpoint": null,
           "note": null,
-          "label": "quote_confirmed",
-          "reason": "quote_found"
+          "label": "unverified",
+          "reason": "no_source"
         },
-        "check": {
-          "verdict": "partly_supported",
-          "reason": "Quote proves keys are scoped to one team, but not that each customer's member creates one or that there is no OAuth install.",
-          "model": "sonnet",
-          "checkedAt": "2026-12-12T20:04:30.622Z"
-        },
-        "originalText": "Each customer's team member creates an API key scoped to their own team; there is no OAuth install.",
-        "correctionReason": "Quote proves keys are scoped to one team, but not that each customer's member creates one or that there is no OAuth install.",
-        "correctionKind": "split",
-        "splitOff": [
-          {
-            "id": "c12s1",
-            "text": "Each customer's team member creates an API key.",
-            "sourceUrl": null,
-            "quote": null,
-            "endpointUrl": null,
-            "evidence": {
-              "label": "unverified",
-              "reason": "no_source",
-              "checkedAt": "2026-12-12T20:05:13.562Z",
-              "excerpt": null,
-              "endpoint": null,
-              "note": "No quote was found for this detail."
-            },
-            "check": null,
-            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-          },
-          {
-            "id": "c12s2",
-            "text": "The key is scoped to the creator's own team.",
-            "sourceUrl": null,
-            "quote": null,
-            "endpointUrl": null,
-            "evidence": {
-              "label": "unverified",
-              "reason": "no_source",
-              "checkedAt": "2026-12-12T20:05:13.562Z",
-              "excerpt": null,
-              "endpoint": null,
-              "note": "No quote was found for this detail."
-            },
-            "check": null,
-            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-          },
-          {
-            "id": "c12s3",
-            "text": "There is no OAuth install.",
-            "sourceUrl": null,
-            "quote": null,
-            "endpointUrl": null,
-            "evidence": {
-              "label": "unverified",
-              "reason": "no_source",
-              "checkedAt": "2026-12-12T20:05:13.562Z",
-              "excerpt": null,
-              "endpoint": null,
-              "note": "No quote was found for this detail."
-            },
-            "check": null,
-            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-          }
-        ]
+        "check": null
       }
     },
     "partnerOrSalesRequired": {
       "answer": "unknown",
       "claim": {
-        "text": "The Sites API needs contact with Plausible to get an API key with the required permissions, and it is available on Enterprise plans.",
-        "sourceUrl": "https://plausible.io/docs/sites-api",
-        "quote": "Sites API is available on Enterprise plans . Please contact us to discuss your needs and to get an API key with permissions for the endpoints listed in this document.",
-        "endpointUrl": null,
-        "id": "c13",
-        "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
-          "excerpt": "...g custom property - List site guests/invitations - Create site guest invitations - Delete site guests/invitations Each request must be authenticated with an API key using the Bearer Token method. Sites API is available on Enterprise plans . Please contact us to discuss your needs and to get an API key with permissions for the endpoints listed in this document. note The read-only endpoints (listing sites, teams, goals, custom properties and guests, and getting a site by domain) also work with a Stats API key on any plan that includes the Stats API. Authen...",
-          "endpoint": null,
-          "note": null,
-          "label": "quote_confirmed",
-          "reason": "quote_found"
-        },
-        "check": {
-          "verdict": "partly_supported",
-          "reason": "Quote shows Sites API needs contacting Plausible, but not that it is the only API needing contact or that it is not OAuth.",
-          "model": "sonnet",
-          "checkedAt": "2026-12-12T20:04:30.622Z"
-        },
-        "originalText": "Only the Sites API needs contact with Plausible, and it is not an OAuth route.",
-        "correctionReason": "Quote shows Sites API needs contacting Plausible, but not that it is the only API needing contact or that it is not OAuth.",
-        "correctionKind": "split",
-        "splitOff": [
-          {
-            "id": "c13s1",
-            "text": "Only the Sites API needs contact with Plausible.",
-            "sourceUrl": null,
-            "quote": null,
-            "endpointUrl": null,
-            "evidence": {
-              "label": "unverified",
-              "reason": "no_source",
-              "checkedAt": "2026-12-12T20:05:13.563Z",
-              "excerpt": null,
-              "endpoint": null,
-              "note": "No quote was found for this detail."
-            },
-            "check": null,
-            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-          },
-          {
-            "id": "c13s2",
-            "text": "The Sites API is not an OAuth route.",
-            "sourceUrl": null,
-            "quote": null,
-            "endpointUrl": null,
-            "evidence": {
-              "label": "unverified",
-              "reason": "no_source",
-              "checkedAt": "2026-12-12T20:05:13.563Z",
-              "excerpt": null,
-              "endpoint": null,
-              "note": "No quote was found for this detail."
-            },
-            "check": null,
-            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-          }
-        ]
-      }
-    },
-    "paidPlanRequired": {
-      "answer": "unknown",
-      "claim": {
-        "text": "No OAuth route exists; the Stats API needs a Business plan or the trial.",
+        "text": "No OAuth app registration was found, so this does not apply.",
         "sourceUrl": null,
         "quote": null,
         "endpointUrl": null,
         "id": "c14",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No OAuth app registration was found, so this does not apply.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c15",
+        "evidence": {
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": null,
           "endpoint": null,
           "note": null,
@@ -480,19 +329,19 @@
   "stages": [
     {
       "stage": "build",
-      "whoCanConnect": "No OAuth app can be registered, so no one can connect through your own OAuth app.",
+      "whoCanConnect": "Not applicable: no OAuth app registration was found.",
       "entryRequirements": [],
       "claims": []
     },
     {
       "stage": "beta",
-      "whoCanConnect": "Not applicable: there is no OAuth app stage with limited users.",
+      "whoCanConnect": "Not applicable: no OAuth app registration was found.",
       "entryRequirements": [],
       "claims": []
     },
     {
       "stage": "launch",
-      "whoCanConnect": "Not applicable: there is no OAuth app to launch.",
+      "whoCanConnect": "Not applicable: no OAuth app registration was found.",
       "entryRequirements": [],
       "claims": []
     }
@@ -505,7 +354,7 @@
           "max": null,
           "unit": "minutes"
         },
-        "basis": "No OAuth app setup exists, so no estimate applies."
+        "basis": "No OAuth route exists, so no estimate applies."
       },
       "waitParts": []
     },
@@ -516,39 +365,75 @@
           "max": null,
           "unit": "minutes"
         },
-        "basis": "No OAuth app setup exists, so no estimate applies."
+        "basis": "No OAuth route exists, so no estimate applies."
       },
       "waitParts": []
     }
   },
   "steps": [],
   "beforeYouStart": [],
-  "timeNotes": "No OAuth app registration or review exists, so no review time is published. Support email replies are typically within one business day.[[4]][[11]]",
-  "costNotes": "No cost for an OAuth app, since none exists. Plausible's [pricing page](https://plausible.io/#pricing) lists Starter at ==$9 a month==.[[5]][[12]] Business is ==$19 a month==.[[6]] The Stats API is included in the ==30-day== free trial with no credit card.[[7]] No per-connection fee or third-party assessor was found.",
+  "timeNotes": "No OAuth app review or approval step was found, so Plausible publishes no review time for it. No dated developer reports of wait times were found.",
+  "costNotes": "No OAuth app registration was found, so no OAuth cost applies. Costs of the other routes are listed under Alternate methods.",
   "otherWays": null,
   "alternateMethods": [
     {
-      "id": "plausible-mcp-server-oauth",
-      "name": "Plausible MCP server (OAuth)",
-      "description": "Plausible runs a hosted MCP server at https://plausible.io/mcp.[[1]] It uses OAuth 2.1 with PKCE, and the access is read-only.[[2]][[3]] No API key is needed and it is included on all plans.[[4]] Composio does not list Plausible OAuth; choose this when your users connect from an MCP-capable AI assistant.[[5]]",
+      "id": "official-mcp-server",
+      "name": "Official MCP server",
+      "description": "Plausible runs a remote MCP server at [plausible.io/mcp](https://plausible.io/mcp).[[1]] It uses OAuth 2.1 with PKCE, and clients identify themselves with a Client ID Metadata Document, so no app is registered in a console.[[1]] The OAuth scope is read-only access to the team's list of sites and their stats.[[2]][[7]] You must be a member of the Plausible team whose stats you want to use, and any team role works.[[3]] The integration is included on all plans at no extra charge.[[4]] The server's metadata file lists an authorize URL and a token URL and no registration address.[[5]] Composio connects Plausible with an API key, not through this route.[[6]] Choose it when your own client needs read-only stats through OAuth.",
       "where": "https://plausible.io/mcp",
       "extras": [
         {
-          "label": "Request limit",
+          "label": "Authorize URL",
+          "type": "link",
+          "value": "https://plausible.io/login/oauth/authorize"
+        },
+        {
+          "label": "Token URL",
+          "type": "link",
+          "value": "https://plausible.io/login/oauth/token"
+        },
+        {
+          "label": "Scope",
           "type": "text",
-          "value": "300 per hour on Starter and Growth, 600 on Business, shared team-wide"
+          "value": "Read-only access to the team's list of sites and to their stats"
+        },
+        {
+          "label": "Request limit per hour",
+          "type": "text",
+          "value": "300 on Starter and Growth, 600 on Business"
         }
       ],
       "claims": [
         {
-          "text": "Server URL is https://plausible.io/mcp.",
+          "text": "Plausible's MCP server URL is https://plausible.io/mcp and it uses OAuth 2.1 with PKCE and Client ID Metadata Documents.",
           "sourceUrl": "https://plausible.io/docs/mcp",
-          "quote": "Add the server URL: https://plausible.io/mcp",
+          "quote": "Server URL: https://plausible.io/mcp ... Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document",
+          "endpointUrl": null,
+          "id": "c18",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...this answer so I can compare it with my Plausible dashboard. My team's stats are locked ​ Ask the team owner to check the team's subscription and any notices in Plausible. Technical reference ​ - Server URL: https://plausible.io/mcp - Transport: Streamable HTTP. The server is stateless and accepts POST requests only - Protocol versions: 2026-07-28 and 2025-11-25 - Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document - Scopes: read-only access to the team's list of sites and to their stats - Tools: list_sites and query_stats - Query reference: Stats API . query_stats accepts the same query as POST /api/v2/quer...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote gives the server URL, OAuth 2.1 with PKCE, and Client ID Metadata Document identification.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "The MCP OAuth scope is read-only.",
+          "sourceUrl": "https://plausible.io/docs/mcp",
+          "quote": "Scopes: read-only access to the team's list of sites and to their stats",
           "endpointUrl": null,
           "id": "c19",
           "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
-            "excerpt": "...ursor . For other assistants, follow these steps: - Open your assistant's settings for adding an MCP server or external connection. The name and location of this setting depend on your assistant. - Add the server URL: https://plausible.io/mcp . - Follow the authorization flow to sign in to Plausible, select the team you want to use and approve access. - Return to your assistant and try your first question . Connect in Claude ​ The eas...",
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...accepts POST requests only - Protocol versions: 2026-07-28 and 2025-11-25 - Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document - Scopes: read-only access to the team's list of sites and to their stats - Tools: list_sites and query_stats - Query reference: Stats API . query_stats accepts the same query as POST /api/v2/query The query reference describes how to structure analytics queries. The MC...",
             "endpoint": null,
             "note": null,
             "label": "quote_confirmed",
@@ -556,20 +441,20 @@
           },
           "check": {
             "verdict": "supported",
-            "reason": "Quote gives the server URL https://plausible.io/mcp to add.",
+            "reason": "Quote states the scopes are read-only access to sites list and stats.",
             "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
+            "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         },
         {
-          "text": "Authentication is OAuth 2.1 with PKCE.",
+          "text": "MCP needs team membership, any role.",
           "sourceUrl": "https://plausible.io/docs/mcp",
-          "quote": "Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document",
+          "quote": "You’ll need to be a member of the Plausible team whose stats you want to use. Any team role works.",
           "endpointUrl": null,
           "id": "c20",
           "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
-            "excerpt": "...Technical reference ​ - Server URL: https://plausible.io/mcp - Transport: Streamable HTTP. The server is stateless and accepts POST requests only - Protocol versions: 2026-07-28 and 2025-11-25 - Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document - Scopes: read-only access to the team's list of sites and to their stats - Tools: list_sites and query_stats - Query reference: Stats API . query_stats accepts the same query as POST /api/v2/quer...",
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...ans, at no extra charge. No Plausible account yet? Start a free trial and ask your AI assistant about your stats. No credit card required Start free trial See what you can ask Before you connect ​ You’ll need to be a member of the Plausible team whose stats you want to use. Any team role works. If you only have guest access to a site, ask the team owner to add you as a member. Your AI assistant needs to support custom MCP connections through OAuth. You don’t need a Plausible API key. Look...",
             "endpoint": null,
             "note": null,
             "label": "quote_confirmed",
@@ -577,20 +462,20 @@
           },
           "check": {
             "verdict": "supported",
-            "reason": "Quote states authentication is OAuth 2.1 with PKCE, on the MCP page.",
+            "reason": "Quote states team membership is needed and any team role works, matching the claim.",
             "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
+            "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         },
         {
-          "text": "The MCP server provides read-only access.",
+          "text": "MCP is included on all plans at no charge.",
           "sourceUrl": "https://plausible.io/docs/mcp",
-          "quote": "The MCP server provides read-only access to your analytics.",
+          "quote": "Our integration is included on all plans, at no extra charge.",
           "endpointUrl": null,
           "id": "c21",
           "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
-            "excerpt": "...s, upgrading from Starter or Growth to Business doubles the hourly limit from 300 to 600. For more than 600 requests per hour, contact us about an Enterprise plan . What the connection can access ​ The MCP server provides read-only access to your analytics. It can list the sites available to you in the authorized team and query their analytics. It cannot change settings or create, edit or delete sites and goals. Selecting a team does not grant access t...",
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...connect your AI assistant (like Claude, ChatGPT, etc.) to Plausible and ask questions about your stats. We use MCP (Model Context Protocol), a standard that lets AI assistants connect to other apps. Our integration is included on all plans, at no extra charge. No Plausible account yet? Start a free trial and ask your AI assistant about your stats. No credit card required Start free trial See what you can ask Before you connect ​ You’ll need to be a memb...",
             "endpoint": null,
             "note": null,
             "label": "quote_confirmed",
@@ -598,128 +483,42 @@
           },
           "check": {
             "verdict": "supported",
-            "reason": "Quote states exactly this.",
+            "reason": "Quote states included on all plans at no extra charge, which covers no charge.",
             "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
+            "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         },
         {
-          "text": "The integration is included on all plans and needs no API key.",
-          "sourceUrl": "https://plausible.io/docs/mcp",
-          "quote": "Our integration is included on all plans, at no extra charge. ... You don’t need a Plausible API key.",
-          "endpointUrl": null,
-          "id": "c22",
-          "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
-            "excerpt": "...connect your AI assistant (like Claude, ChatGPT, etc.) to Plausible and ask questions about your stats. We use MCP (Model Context Protocol), a standard that lets AI assistants connect to other apps. Our integration is included on all plans, at no extra charge. No Plausible account yet? Start a free trial and ask your AI assistant about your stats. No credit card required Start free trial See what you can ask Before you connect ​ You’ll need to be a member of the Plausible team whose stats you want to use. Any team role works. If you only have guest access to a site, ask the team owner to add you as a member. Your AI assistant needs to support custom MCP connections through OAuth. You don’t need a Plausible API key. Looking for visits that AI assistants send to your website? That is a different feature. See the AI Assistants channel in your Sources report . Connect to Plausible ​ Jump to the setup steps for C...",
-            "endpoint": null,
-            "note": null,
-            "label": "quote_confirmed",
-            "reason": "quote_found"
-          },
-          "check": {
-            "verdict": "supported",
-            "reason": "Quote states all plans and no API key needed, on the MCP page.",
-            "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
-          }
-        },
-        {
-          "id": "u5",
-          "text": "Composio does not list Plausible OAuth; choose the Plausible MCP server when your users connect from an MCP-capable AI assistant.",
+          "text": "The OAuth server metadata file lists the authorize URL https://plausible.io/login/oauth/authorize and the token URL https://plausible.io/login/oauth/token, with no registration address.",
           "sourceUrl": null,
           "quote": null,
-          "endpointUrl": null,
-          "check": null,
+          "endpointUrl": "https://plausible.io/.well-known/oauth-authorization-server",
+          "id": "c22",
           "evidence": {
-            "label": "unverified",
-            "reason": "no_source",
-            "checkedAt": "2026-12-12T20:05:41.760Z",
+            "checkedAt": "2026-12-13T09:43:06.416Z",
             "excerpt": null,
-            "endpoint": null,
-            "note": "The guide says this, but none of its quotes states it."
-          }
-        }
-      ]
-    },
-    {
-      "id": "stats-api-key",
-      "name": "Stats API key",
-      "description": "A team member creates a key in account settings and the key only sees that team's sites.[[1]][[2]] The Stats API is a Business plan feature and is included in the free trial.[[3]][[5]] Composio's Plausible toolkit uses the developer's own API key.[[4]]",
-      "where": "Account name menu, then settings, then API Keys",
-      "extras": [],
-      "claims": [
-        {
-          "text": "Create the key under API Keys by clicking New API Key and choosing Stats API; it is shown once.",
-          "sourceUrl": "https://plausible.io/docs/stats-api",
-          "quote": "Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once.",
-          "endpointUrl": null,
-          "id": "c23",
-          "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
-            "excerpt": "...A key does not inherit access to every site its owner can view across Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. - Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once. - Click Create API Key to confirm its creation. After creating an API key, you can authenticate your request by sending the key in the Authorization header of your request. Who can create a Stats...",
-            "endpoint": null,
-            "note": null,
-            "label": "quote_confirmed",
-            "reason": "quote_found"
+            "endpoint": {
+              "url": "https://plausible.io/.well-known/oauth-authorization-server",
+              "status": 200,
+              "contentType": "application/json; charset=utf-8",
+              "bodyExcerpt": "{\"issuer\":\"https://plausible.io\",\"authorization_endpoint\":\"https://plausible.io/login/oauth/authorize\",\"client_id_metadata_document_supported\":true,\"code_challenge_methods_supported\":[\"S256\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"response_types_supported\":[\"code\"],\"token_endpoint\":\"https://plausible.io/login/oauth/token\",\"token_endpoint_auth_methods_supported\":[\"none\"]}",
+              "error": null,
+              "checkedAt": "2026-12-13T09:41:30.593Z"
+            },
+            "note": "GET returned HTTP 200.",
+            "label": "endpoint_checked",
+            "reason": "endpoint_response"
           },
-          "check": {
-            "verdict": "supported",
-            "reason": "Quote gives the steps: API Keys, New API Key, choose Stats API, and the key is shown only once.",
-            "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
-          }
+          "check": null
         },
         {
-          "text": "API keys are scoped to one team.",
-          "sourceUrl": "https://plausible.io/docs/stats-api",
-          "quote": "API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query.",
-          "endpointUrl": null,
-          "id": "c24",
-          "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
-            "excerpt": "...ur sites over the API. Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial. No credit card required Start free trial Authentication ​ API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query. A key does not inherit access to every site its owner can view across Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. -...",
-            "endpoint": null,
-            "note": null,
-            "label": "quote_confirmed",
-            "reason": "quote_found"
-          },
-          "check": {
-            "verdict": "supported",
-            "reason": "Quote states keys are scoped to one team, as claimed.",
-            "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
-          }
-        },
-        {
-          "text": "The Stats API is included in the 30-day free trial.",
-          "sourceUrl": "https://plausible.io/docs/stats-api",
-          "quote": "The Stats API is included in the 30-day free trial. No credit card required",
-          "endpointUrl": null,
-          "id": "c25",
-          "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
-            "excerpt": "...if you want to record pageviews or custom events for your sites, or Sites API Reference if you want to manage your sites over the API. Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial. No credit card required Start free trial Authentication ​ API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query. A key does not inherit access...",
-            "endpoint": null,
-            "note": null,
-            "label": "quote_confirmed",
-            "reason": "quote_found"
-          },
-          "check": {
-            "verdict": "supported",
-            "reason": "Quote states exactly this.",
-            "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
-          }
-        },
-        {
-          "text": "Composio says Plausible Analytics requires you to configure your own API key credentials.",
+          "text": "Composio's Plausible toolkit requires your own API key.",
           "sourceUrl": "https://composio.dev/toolkits/plausible_analytics.md",
           "quote": "Yes, Plausible Analytics requires you to configure your own API key credentials.",
           "endpointUrl": null,
-          "id": "c26",
+          "id": "c23",
           "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
+            "checkedAt": "2026-12-13T09:43:06.416Z",
             "excerpt": "...r gives AI agents direct access to scraping, crawling, and data automation tools. ## Frequently Asked Questions ### Do I need my own developer credentials to use Plausible Analytics with Composio? Yes, Plausible Analytics requires you to configure your own API key credentials. Once set up, Composio handles secure credential storage and API request handling for you. ### Can I use multiple toolkits together? Yes! Composio's Tool Router enables agents to use multiple toolki...",
             "endpoint": null,
             "note": null,
@@ -728,49 +527,275 @@
           },
           "check": {
             "verdict": "supported",
-            "reason": "Quote states exactly this on Composio's Plausible toolkit page.",
+            "reason": "Quote says Plausible Analytics requires you to configure your own API key credentials with Composio.",
             "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
+            "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         },
         {
-          "id": "u6",
-          "text": "The Stats API is a Business plan feature.",
-          "sourceUrl": "https://plausible.io/docs/stats-api",
-          "quote": "Business Stats API is a Business plan feature.",
+          "text": "The MCP OAuth scope is read-only access to the team's sites and stats.",
+          "sourceUrl": "https://plausible.io/docs/mcp",
+          "quote": "Scopes: read-only access to the team's list of sites and to their stats",
           "endpointUrl": null,
+          "id": "c38",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...accepts POST requests only - Protocol versions: 2026-07-28 and 2025-11-25 - Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document - Scopes: read-only access to the team's list of sites and to their stats - Tools: list_sites and query_stats - Query reference: Stats API . query_stats accepts the same query as POST /api/v2/query The query reference describes how to structure analytics queries. The MC...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
           "check": {
             "verdict": "supported",
-            "reason": "The quote says the Stats API is a Business plan feature, which matches the claim; the leading 'Business' is just a badge label.",
+            "reason": "Quote states read-only scope for the team's list of sites and their stats.",
             "model": "sonnet",
-            "checkedAt": "2026-12-12T20:05:49.986Z"
-          },
-          "evidence": {
-            "label": "quote_confirmed",
-            "reason": "quote_found",
-            "checkedAt": "2026-12-12T20:05:54.673Z",
-            "excerpt": "...visioning API reference - Export your website stats - Scheduled raw event data exports - Data Studio connector - Viewing Plausible stats elsewhere - Account Settings - Team - Billing - - APIs & Data Access - Stats API reference On this page Plausible Stats API reference Plausible Stats API is a read-only HTTP interface for viewing historical and real-time stats . The /api/v2/query endpoint accepts simple and complex stats queries in the POST request body and returns the metrics as JSON. Not what you need? Take a look at our Events API Reference if you want to record pageviews or custom events for your sites, or Sites API Reference if you want to manage your sites over the API. Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial. No credit card required Start free trial Authentication ​ API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query. A key does not inherit access to every site its owner can view across Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. - Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once. - Click Create API Key to confirm its creation. After creating an API key, you...",
-            "endpoint": null,
-            "note": null
+            "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         }
-      ]
+      ],
+      "readyToTest": null,
+      "cost": {
+        "value": "Free on all plans",
+        "claim": {
+          "text": "MCP is included on all plans at no extra charge.",
+          "sourceUrl": "https://plausible.io/docs/mcp",
+          "quote": "Our integration is included on all plans, at no extra charge.",
+          "endpointUrl": null,
+          "id": "c24",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...connect your AI assistant (like Claude, ChatGPT, etc.) to Plausible and ask questions about your stats. We use MCP (Model Context Protocol), a standard that lets AI assistants connect to other apps. Our integration is included on all plans, at no extra charge. No Plausible account yet? Start a free trial and ask your AI assistant about your stats. No credit card required Start free trial See what you can ask Before you connect ​ You’ll need to be a memb...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the MCP integration is included on all plans at no extra charge.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        }
+      }
+    },
+    {
+      "id": "stats-api-key",
+      "name": "Stats API key",
+      "description": "A team member creates a Stats API key in account settings and it is shown once.[[1]][[5]][[6]] Owner, Admin, Editor or Billing roles can create it, not Viewers.[[2]] The Stats API is a Business plan feature, included in the 30-day free trial.[[3]] Composio's toolkit uses this route: you bring your own API key.[[4]][[7]] Choose it for server-side stats queries beyond the read-only MCP scope.",
+      "where": "https://plausible.io/docs/stats-api",
+      "extras": [],
+      "claims": [
+        {
+          "text": "Create the key with New API Key, choose Stats API, and save it because it is shown once.",
+          "sourceUrl": "https://plausible.io/docs/stats-api",
+          "quote": "Click New API Key , choose Stats API and save the key because it will only be shown once.",
+          "endpointUrl": null,
+          "id": "c25",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...oss Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. - Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once. - Click Create API Key to confirm its creation. After creating an API key, you can authenticate your request by sending the key in the Authorization header of your request. Who can create a Stats...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states exactly clicking New API Key, choosing Stats API and saving the key because it is shown once.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "Owner, Admin, Editor or Billing can create Stats API keys.",
+          "sourceUrl": "https://plausible.io/docs/stats-api",
+          "quote": "Owner, Admin, Editor or Billing | Yes",
+          "endpointUrl": null,
+          "id": "c26",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "..., you can authenticate your request by sending the key in the Authorization header of your request. Who can create a Stats API key? ​ | Role in the selected team | Can create a key for that team? | Owner, Admin, Editor or Billing | Yes | Viewer | No | Guest Viewer or Guest Editor for an individual site | No Which sites can a key access? ​ A Stats API key can query sites owned by the team it was created for. It cannot query: - Si...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Table row says Owner, Admin, Editor or Billing can create a key; the column header is in the passage.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "The Stats API is a Business plan feature included in the trial.",
+          "sourceUrl": "https://plausible.io/docs/stats-api",
+          "quote": "Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial.",
+          "endpointUrl": null,
+          "id": "c27",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...ON. Not what you need? Take a look at our Events API Reference if you want to record pageviews or custom events for your sites, or Sites API Reference if you want to manage your sites over the API. Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial. No credit card required Start free trial Authentication ​ API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query. A key...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says Stats API is a Business plan feature and included in the 30-day free trial.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "Composio's toolkit uses an API key you bring.",
+          "sourceUrl": "https://composio.dev/toolkits/plausible_analytics",
+          "quote": "Bring your Plausible Analytics API key once, then let Composio store it securely",
+          "endpointUrl": null,
+          "id": "c28",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...egrations - Structured, LLM-friendly schemas for reliable analytics queries - Rich coverage for reading site traffic, top pages, referrers, goals, and realtime metrics Secure API Key Management - Bring your Plausible Analytics API key once, then let Composio store it securely - Central place to manage, scope, and revoke Plausible Analytics access - Per user and per environment credentials instead of hard-coded keys in agent code Agent Optimized Design - Tools are tune...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to bring your Plausible API key and Composio stores it, matching the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "Stats API keys are created in account settings and shown once.",
+          "sourceUrl": "https://plausible.io/docs/stats-api",
+          "quote": "Click New API Key , choose Stats API and save the key because it will only be shown once.",
+          "endpointUrl": null,
+          "id": "c36",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...oss Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. - Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once. - Click Create API Key to confirm its creation. After creating an API key, you can authenticate your request by sending the key in the Authorization header of your request. Who can create a Stats...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote and the text beside it on the page state the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://plausible.io/docs/stats-api",
+            "quote": "Click your account name, open the settings and go to API Keys ."
+          }
+        },
+        {
+          "text": "Owner, Admin, Editor or Billing can create Stats API keys.",
+          "sourceUrl": "https://plausible.io/docs/stats-api",
+          "quote": "Owner, Admin, Editor or Billing | Yes",
+          "endpointUrl": null,
+          "id": "c26",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "..., you can authenticate your request by sending the key in the Authorization header of your request. Who can create a Stats API key? ​ | Role in the selected team | Can create a key for that team? | Owner, Admin, Editor or Billing | Yes | Viewer | No | Guest Viewer or Guest Editor for an individual site | No Which sites can a key access? ​ A Stats API key can query sites owned by the team it was created for. It cannot query: - Si...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Table row says Owner, Admin, Editor or Billing can create a key; the column header is in the passage.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "id": "u1",
+          "text": "Composio's toolkit uses the Stats API key route.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-13T09:43:33.649Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ],
+      "readyToTest": null,
+      "cost": {
+        "value": "Business plan, or 30-day free trial",
+        "claim": {
+          "text": "All plans include a 30-day free trial with all Business features.",
+          "sourceUrl": "https://plausible.io/docs/subscription-plans",
+          "quote": "All plans include a 30-day free trial, no credit card required. During the trial you have access to all Business plan features and limits",
+          "endpointUrl": null,
+          "id": "c29",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...nce across all keys and connections. See request limits . Compare full features and pricing on our website or in the Subscription section of your settings. Save 2 months by choosing yearly billing. All plans include a 30-day free trial, no credit card required. During the trial you have access to all Business plan features and limits, so you can explore the full product before choosing a plan. Not sure which plan fits? When you choose a plan in your account, the page shows your billable pageviews over the last 30 days, selects t...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states all plans have a 30-day free trial with all Business features and limits.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        }
+      }
     },
     {
       "id": "sites-api-key",
       "name": "Sites API key",
-      "description": "The Sites API is for Enterprise plans and you must contact Plausible to get a key.[[1]]",
+      "description": "The Sites API creates, configures and deletes Plausible sites programmatically.[[1]] It is available on Enterprise plans, and you contact Plausible to get a key.[[2]] Enterprise plans are not self-serve.[[3]] A pull request lets Enterprise teams create Sites API keys themselves instead of contacting support.[[4]] No turnaround time is published. Choose it when your product must create sites for new customers.[[5]]",
       "where": "https://plausible.io/docs/sites-api",
       "extras": [],
       "claims": [
         {
-          "text": "Sites API is available on Enterprise plans and needs contact with Plausible.",
+          "text": "The Sites API creates, configures and deletes sites programmatically.",
+          "sourceUrl": "https://plausible.io/docs/data-access",
+          "quote": "The Sites API lets you create, configure and delete Plausible sites programmatically.",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...rds events from your own backend The Events API is for sending data to Plausible, not reading it. To query your stats programmatically, use the Stats API instead. Events API reference Sites API ​ The Sites API lets you create, configure and delete Plausible sites programmatically. It also covers managing goals, custom properties, shared links and site access. Use this when: - You are an agency or SaaS platform that provisions analytics for multiple clients automatically - Y...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states the Sites API lets you create, configure and delete sites programmatically.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "Sites API is on Enterprise plans and a key comes from contacting Plausible.",
           "sourceUrl": "https://plausible.io/docs/sites-api",
           "quote": "Sites API is available on Enterprise plans . Please contact us to discuss your needs and to get an API key with permissions for the endpoints listed in this document.",
           "endpointUrl": null,
-          "id": "c27",
+          "id": "c31",
           "evidence": {
-            "checkedAt": "2026-12-12T20:04:30.472Z",
+            "checkedAt": "2026-12-13T09:43:06.416Z",
             "excerpt": "...g custom property - List site guests/invitations - Create site guest invitations - Delete site guests/invitations Each request must be authenticated with an API key using the Bearer Token method. Sites API is available on Enterprise plans . Please contact us to discuss your needs and to get an API key with permissions for the endpoints listed in this document. note The read-only endpoints (listing sites, teams, goals, custom properties and guests, and getting a site by domain) also work with a Stats API key on any plan that includes the Stats API. Authen...",
             "endpoint": null,
             "note": null,
@@ -779,12 +804,100 @@
           },
           "check": {
             "verdict": "supported",
-            "reason": "Quote says Sites API is on Enterprise plans and to contact Plausible.",
+            "reason": "Quote says Sites API is on Enterprise plans and to contact Plausible to get an API key.",
             "model": "sonnet",
-            "checkedAt": "2026-12-12T20:04:30.622Z"
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "Enterprise plans are not self-serve.",
+          "sourceUrl": "https://plausible.io/docs/subscription-plans",
+          "quote": "The features below are not available on any lower plan and cannot be purchased as add-ons. ... Enterprise plans are not self-serve like Growth or Business.",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...billing only. See nonprofit and education pricing for eligibility and how to apply. Enterprise-only features ​ Enterprise includes everything in Business plus additional features and higher limits. The features below are not available on any lower plan and cannot be purchased as add-ons. If you need any of them, upgrading to Enterprise is required. - SSO (Single Sign-On) : log in via your existing identity provider using SAML 2.0. See SSO documentation . - Sites API : create and manage sites programmatically. See Sites API documentation . - Managed proxy : we handle the proxy setup and maintenance for you. See proxy options . - Scheduled raw event data exports : event- and session-level data delivered daily to your S3-compatible object storage. See raw event data exports . Limits that can be increased on Enterprise beyond standard plan tiers: - Monthly pageview volume - Number of sites - Number of team members - API rate limits Enterprise plans are not self-serve like Growth or Business. Contact us with your requirements and we will set up a custom plan tailored to your needs. You do not need to take every Enterprise feature. If you only need higher limits, we can set those up withou...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states Enterprise plans are not self-serve like Growth or Business.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "A pull request lets Enterprise teams create Sites API keys themselves.",
+          "sourceUrl": "https://github.com/plausible/analytics/pull/5361",
+          "quote": "This PR adds ability for user to create a Sites API enabled API key by themselves instead of having to reach out to customer support, provided the feature is enabled for their team's enterprise plan.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...ad branch name Conversation zoldar commented Apr 28, 2025 • edited Loading Uh oh! There was an error while loading. Please reload this page . Copy link Copy Markdown Contributor Changes This PR adds ability for user to create a Sites API enabled API key by themselves instead of having to reach out to customer support, provided the feature is enabled for their team's enterprise plan. Additionally, Enterprise Plan CRM now ensures that Stats API is always checked when Sites API is checked and that Sites API is unchecked if Stats API gets unchecked, to ensure consistency. [Image:...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says the PR lets users create Sites API keys themselves, provided the feature is enabled for their team's enterprise plan; this matches the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        },
+        {
+          "text": "Creating sites automatically for new customers needs the Sites API and an Enterprise plan.",
+          "sourceUrl": "https://plausible.io/docs/white-label",
+          "quote": "If your product needs to create a Plausible site automatically whenever a new customer signs up, you need the Sites API and therefore an Enterprise plan.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...shboard, Stats API, Consolidated View | Trial or Business | Sites API, managed proxy, more than 10 sites | Enterprise Start with a free 30-day trial to explore the product and test your integration. If your product needs to create a Plausible site automatically whenever a new customer signs up, you need the Sites API and therefore an Enterprise plan. Contact us and we can scope the right setup. Step 1: Provision sites with the Sites API ​ For automated integrations, the Sites API is where you start. It lets you create a Plausible site for each...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote states that auto-creating a site for each new customer needs the Sites API and so an Enterprise plan.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         }
-      ]
+      ],
+      "readyToTest": null,
+      "cost": {
+        "value": "Custom Enterprise plan",
+        "claim": {
+          "text": "Enterprise plans are not self-serve like Growth or Business.",
+          "sourceUrl": "https://plausible.io/docs/subscription-plans",
+          "quote": "The features below are not available on any lower plan and cannot be purchased as add-ons. ... Enterprise plans are not self-serve like Growth or Business.",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-13T09:43:06.416Z",
+            "excerpt": "...billing only. See nonprofit and education pricing for eligibility and how to apply. Enterprise-only features ​ Enterprise includes everything in Business plus additional features and higher limits. The features below are not available on any lower plan and cannot be purchased as add-ons. If you need any of them, upgrading to Enterprise is required. - SSO (Single Sign-On) : log in via your existing identity provider using SAML 2.0. See SSO documentation . - Sites API : create and manage sites programmatically. See Sites API documentation . - Managed proxy : we handle the proxy setup and maintenance for you. See proxy options . - Scheduled raw event data exports : event- and session-level data delivered daily to your S3-compatible object storage. See raw event data exports . Limits that can be increased on Enterprise beyond standard plan tiers: - Monthly pageview volume - Number of sites - Number of team members - API rate limits Enterprise plans are not self-serve like Growth or Business. Contact us with your requirements and we will set up a custom plan tailored to your needs. You do not need to take every Enterprise feature. If you only need higher limits, we can set those up withou...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote joins two pieces, and the passage between them doesn't change the meaning. The final sentence states the claim directly.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T09:43:06.586Z"
+          }
+        }
+      }
     }
   ],
   "cost": null,
@@ -797,14 +910,60 @@
   "parts": [],
   "textClaims": [
     {
-      "text": "The MCP server authenticates with OAuth 2.1 with PKCE, and clients identify themselves with a Client ID Metadata Document.",
+      "text": "Stats API keys are created in account settings and shown once.",
+      "sourceUrl": "https://plausible.io/docs/stats-api",
+      "quote": "Click New API Key , choose Stats API and save the key because it will only be shown once.",
+      "endpointUrl": null,
+      "id": "c36",
+      "evidence": {
+        "checkedAt": "2026-12-13T09:43:06.416Z",
+        "excerpt": "...oss Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. - Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once. - Click Create API Key to confirm its creation. After creating an API key, you can authenticate your request by sending the key in the Authorization header of your request. Who can create a Stats...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote and the text beside it on the page state the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T09:43:06.586Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://plausible.io/docs/stats-api",
+        "quote": "Click your account name, open the settings and go to API Keys ."
+      }
+    },
+    {
+      "text": "The Stats API is a Business plan feature included in the 30-day free trial.",
+      "sourceUrl": "https://plausible.io/docs/stats-api",
+      "quote": "Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial.",
+      "endpointUrl": null,
+      "id": "c37",
+      "evidence": {
+        "checkedAt": "2026-12-13T09:43:06.416Z",
+        "excerpt": "...ON. Not what you need? Take a look at our Events API Reference if you want to record pageviews or custom events for your sites, or Sites API Reference if you want to manage your sites over the API. Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial. No credit card required Start free trial Authentication ​ API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query. A key...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "Quote says the Stats API is a Business plan feature and is included in the 30-day free trial.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T09:43:06.586Z"
+      }
+    },
+    {
+      "text": "The MCP OAuth scope is read-only access to the team's sites and stats.",
       "sourceUrl": "https://plausible.io/docs/mcp",
-      "quote": "Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document",
+      "quote": "Scopes: read-only access to the team's list of sites and to their stats",
       "endpointUrl": null,
-      "id": "c28",
+      "id": "c38",
       "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...Technical reference ​ - Server URL: https://plausible.io/mcp - Transport: Streamable HTTP. The server is stateless and accepts POST requests only - Protocol versions: 2026-07-28 and 2025-11-25 - Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document - Scopes: read-only access to the team's list of sites and to their stats - Tools: list_sites and query_stats - Query reference: Stats API . query_stats accepts the same query as POST /api/v2/quer...",
+        "checkedAt": "2026-12-13T09:43:06.416Z",
+        "excerpt": "...accepts POST requests only - Protocol versions: 2026-07-28 and 2025-11-25 - Authentication: OAuth 2.1 with PKCE and team selection. Clients identify themselves with a Client ID Metadata Document - Scopes: read-only access to the team's list of sites and to their stats - Tools: list_sites and query_stats - Query reference: Stats API . query_stats accepts the same query as POST /api/v2/query The query reference describes how to structure analytics queries. The MC...",
         "endpoint": null,
         "note": null,
         "label": "quote_confirmed",
@@ -812,306 +971,28 @@
       },
       "check": {
         "verdict": "supported",
-        "reason": "Quote states OAuth 2.1 with PKCE and Client ID Metadata Document identification, matching the claim.",
+        "reason": "Quote states read-only scope for the team's list of sites and their stats.",
         "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
-      }
-    },
-    {
-      "text": "API keys are scoped to one team and the team chosen at creation decides which sites the key can query.",
-      "sourceUrl": "https://plausible.io/docs/stats-api",
-      "quote": "API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query.",
-      "endpointUrl": null,
-      "id": "c29",
-      "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...ur sites over the API. Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial. No credit card required Start free trial Authentication ​ API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query. A key does not inherit access to every site its owner can view across Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. -...",
-        "endpoint": null,
-        "note": null,
-        "label": "quote_confirmed",
-        "reason": "quote_found"
-      },
-      "check": {
-        "verdict": "supported",
-        "reason": "Quote states both parts of the claim directly.",
-        "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
-      }
-    },
-    {
-      "text": "Direct API access uses an API key created in account settings under API Keys.",
-      "sourceUrl": "https://plausible.io/docs/stats-api",
-      "quote": "Click your account name, open the settings and go to API Keys .",
-      "endpointUrl": null,
-      "id": "c30",
-      "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...A key does not inherit access to every site its owner can view across Plausible. To create a Stats API key: - Log in to your Plausible account and select the team whose sites you want to query. - Click your account name, open the settings and go to API Keys . - Click New API Key , choose Stats API and save the key because it will only be shown once. - Click Create API Key to confirm its creation. After creating an API key, you can authenticate your req...",
-        "endpoint": null,
-        "note": null,
-        "label": "quote_confirmed",
-        "reason": "quote_found"
-      },
-      "check": {
-        "verdict": "partly_supported",
-        "reason": "The quote shows API keys are made in account settings, but nothing there says this replaces a registered OAuth app.",
-        "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
-      },
-      "originalText": "Direct API access uses a Stats API key created in account settings, not a registered OAuth app.",
-      "correctionReason": "The quote shows API keys are made in account settings, but nothing there says this replaces a registered OAuth app.",
-      "correctionKind": "split",
-      "splitOff": [
-        {
-          "id": "c30s1",
-          "text": "The key is a Stats API key.",
-          "sourceUrl": null,
-          "quote": null,
-          "endpointUrl": null,
-          "evidence": {
-            "label": "unverified",
-            "reason": "no_source",
-            "checkedAt": "2026-12-12T20:05:13.563Z",
-            "excerpt": null,
-            "endpoint": null,
-            "note": "No quote was found for this detail."
-          },
-          "check": null,
-          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-        },
-        {
-          "id": "c30s2",
-          "text": "The key is used instead of a registered OAuth app.",
-          "sourceUrl": null,
-          "quote": null,
-          "endpointUrl": null,
-          "evidence": {
-            "label": "unverified",
-            "reason": "no_source",
-            "checkedAt": "2026-12-12T20:05:13.563Z",
-            "excerpt": null,
-            "endpoint": null,
-            "note": "No quote was found for this detail."
-          },
-          "check": null,
-          "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
-        }
-      ]
-    },
-    {
-      "text": "Plausible says it typically replies to email within one business day.",
-      "sourceUrl": "https://plausible.io/contact",
-      "quote": "We typically reply within one business day.",
-      "endpointUrl": null,
-      "id": "c31",
-      "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...ted monthly pageviews and custom events, number of sites, team size and API requirements. Still need help? Select what your question is about for a direct answer, or email us at hello@plausible.io . We typically reply within one business day. Please write from the email address you use to log in to Plausible and include your site's domain, so we can find your account straight away. Reporting a security issue? See our vulnerability disclos...",
-        "endpoint": null,
-        "note": null,
-        "label": "quote_confirmed",
-        "reason": "quote_found"
-      },
-      "check": {
-        "verdict": "supported",
-        "reason": "Quote says typically reply within one business day; the passage places it under emailing hello@plausible.io.",
-        "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
-      }
-    },
-    {
-      "text": "Starter costs $9 per month.",
-      "sourceUrl": "https://plausible.io/#pricing",
-      "quote": "Starter /year /month $9 /month",
-      "endpointUrl": null,
-      "id": "c32",
-      "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...ch your growth Sign up for 30-day free trial. No credit card required. response.json()).then(data => currency=data.currency)\"> 2 months free Monthly Yearly Up to 10k monthly pageviews 10k 10k 10M+ Starter /year /month $9 /month Custom Start free trial - One site - No retention limit - Intuitive, fast and privacy-friendly dashboard - Email/Slack reports - Google Analytics import - Goals and custom events - Saved Segme...",
-        "endpoint": null,
-        "note": null,
-        "label": "quote_confirmed",
-        "reason": "quote_found"
-      },
-      "check": {
-        "verdict": "supported",
-        "reason": "Quote shows Starter at $9 /month, matching the claim.",
-        "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
-      }
-    },
-    {
-      "text": "Business costs $19 per month.",
-      "sourceUrl": "https://plausible.io/#pricing",
-      "quote": "Business /year /month $19 /month",
-      "endpointUrl": null,
-      "id": "c33",
-      "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...14 /month Custom Start free trial - Everything in Starter - Up to 3 sites - Up to 3 team members - Team Management - Shared Links - Embedded Dashboards - Shared Segments - Shared Annotations Business /year /month $19 /month Custom Start free trial - Everything in Growth - Up to 10 sites - Up to 10 team members - Custom Properties - Stats API - 600 API/MCP calls/hr - Data Studio Connector - Ecommerce revenue attr...",
-        "endpoint": null,
-        "note": null,
-        "label": "quote_confirmed",
-        "reason": "quote_found"
-      },
-      "check": {
-        "verdict": "supported",
-        "reason": "Quote shows Business at $19 /month, matching the claim.",
-        "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
-      }
-    },
-    {
-      "text": "The Stats API is included in the 30-day free trial, no credit card required.",
-      "sourceUrl": "https://plausible.io/docs/stats-api",
-      "quote": "The Stats API is included in the 30-day free trial. No credit card required",
-      "endpointUrl": null,
-      "id": "c34",
-      "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...if you want to record pageviews or custom events for your sites, or Sites API Reference if you want to manage your sites over the API. Business Stats API is a Business plan feature. Compare plans → The Stats API is included in the 30-day free trial. No credit card required Start free trial Authentication ​ API keys are scoped to one team. The team selected in the top-right menu when you create the key determines which sites it can query. A key does not inherit access...",
-        "endpoint": null,
-        "note": null,
-        "label": "quote_confirmed",
-        "reason": "quote_found"
-      },
-      "check": {
-        "verdict": "supported",
-        "reason": "Quote states the Stats API is included in the 30-day free trial with no credit card required.",
-        "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
-      }
-    },
-    {
-      "text": "Server URL is https://plausible.io/mcp.",
-      "sourceUrl": "https://plausible.io/docs/mcp",
-      "quote": "Add the server URL: https://plausible.io/mcp",
-      "endpointUrl": null,
-      "id": "c19",
-      "evidence": {
-        "checkedAt": "2026-12-12T20:04:30.472Z",
-        "excerpt": "...ursor . For other assistants, follow these steps: - Open your assistant's settings for adding an MCP server or external connection. The name and location of this setting depend on your assistant. - Add the server URL: https://plausible.io/mcp . - Follow the authorization flow to sign in to Plausible, select the team you want to use and approve access. - Return to your assistant and try your first question . Connect in Claude ​ The eas...",
-        "endpoint": null,
-        "note": null,
-        "label": "quote_confirmed",
-        "reason": "quote_found"
-      },
-      "check": {
-        "verdict": "supported",
-        "reason": "Quote gives the server URL https://plausible.io/mcp to add.",
-        "model": "sonnet",
-        "checkedAt": "2026-12-12T20:04:30.622Z"
-      }
-    },
-    {
-      "id": "u1",
-      "text": "Plausible has no developer console where you register an OAuth app, and its OAuth sign-in is only for its own MCP server.",
-      "sourceUrl": null,
-      "quote": null,
-      "endpointUrl": null,
-      "check": null,
-      "evidence": {
-        "label": "unverified",
-        "reason": "no_source",
-        "checkedAt": "2026-12-12T20:05:41.759Z",
-        "excerpt": null,
-        "endpoint": null,
-        "note": "The guide says this, but none of its quotes states it."
-      }
-    },
-    {
-      "id": "u2",
-      "text": "Plausible offers no registered OAuth app.",
-      "sourceUrl": null,
-      "quote": null,
-      "endpointUrl": null,
-      "check": null,
-      "evidence": {
-        "label": "unverified",
-        "reason": "no_source",
-        "checkedAt": "2026-12-12T20:05:41.759Z",
-        "excerpt": null,
-        "endpoint": null,
-        "note": "The guide says this, but none of its quotes states it."
-      }
-    },
-    {
-      "id": "u3",
-      "text": "No OAuth app registration or review exists.",
-      "sourceUrl": null,
-      "quote": null,
-      "endpointUrl": null,
-      "check": null,
-      "evidence": {
-        "label": "unverified",
-        "reason": "no_source",
-        "checkedAt": "2026-12-12T20:05:41.759Z",
-        "excerpt": null,
-        "endpoint": null,
-        "note": "The guide says this, but none of its quotes states it."
-      }
-    },
-    {
-      "id": "u4",
-      "text": "No cost for an OAuth app, since none exists.",
-      "sourceUrl": null,
-      "quote": null,
-      "endpointUrl": null,
-      "check": null,
-      "evidence": {
-        "label": "unverified",
-        "reason": "no_source",
-        "checkedAt": "2026-12-12T20:05:41.759Z",
-        "excerpt": null,
-        "endpoint": null,
-        "note": "The guide says this, but none of its quotes states it."
+        "checkedAt": "2026-12-13T09:43:06.586Z"
       }
     }
   ],
   "blockers": [],
-  "scopes": [
-    {
-      "name": "Read-only access to team sites and stats (MCP)",
-      "purpose": "Lists the sites of the authorized team and queries their stats.",
-      "sensitivity": "normal",
-      "effectOnReview": null,
-      "claim": {
-        "text": "The MCP server provides read-only access to your analytics.",
-        "sourceUrl": "https://plausible.io/docs/mcp",
-        "quote": "The MCP server provides read-only access to your analytics.",
-        "endpointUrl": null,
-        "id": "c15",
-        "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
-          "excerpt": "...s, upgrading from Starter or Growth to Business doubles the hourly limit from 300 to 600. For more than 600 requests per hour, contact us about an Enterprise plan . What the connection can access ​ The MCP server provides read-only access to your analytics. It can list the sites available to you in the authorized team and query their analytics. It cannot change settings or create, edit or delete sites and goals. Selecting a team does not grant access t...",
-          "endpoint": null,
-          "note": null,
-          "label": "quote_confirmed",
-          "reason": "quote_found"
-        },
-        "check": {
-          "verdict": "supported",
-          "reason": "Quote states exactly this.",
-          "model": "sonnet",
-          "checkedAt": "2026-12-12T20:04:30.622Z"
-        }
-      }
-    }
-  ],
+  "scopes": [],
   "contacts": [
     {
       "kind": "Support form or email",
       "name": "hello@plausible.io",
       "url": "mailto:hello@plausible.io",
-      "useFor": "Questions about API keys, the MCP connection or access.",
+      "useFor": "Questions about API keys, plans or the MCP server.",
       "claim": {
-        "text": "Plausible support is by email and typically answered within one business day.",
+        "text": "Plausible support is by email and typically replies within one business day.",
         "sourceUrl": "https://plausible.io/contact",
         "quote": "email us at hello@plausible.io . We typically reply within one business day.",
         "endpointUrl": null,
         "id": "c16",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
           "excerpt": "...luded or email us with your expected monthly pageviews and custom events, number of sites, team size and API requirements. Still need help? Select what your question is about for a direct answer, or email us at hello@plausible.io . We typically reply within one business day. Please write from the email address you use to log in to Plausible and include your site's domain, so we can find your account straight away. Reporting a security issue? See our vulnerability disclos...",
           "endpoint": null,
           "note": null,
@@ -1120,53 +1001,26 @@
         },
         "check": {
           "verdict": "supported",
-          "reason": "Quote gives email support and a typical reply within one business day.",
+          "reason": "Quote says to email hello@plausible.io and that replies typically come within one business day.",
           "model": "sonnet",
-          "checkedAt": "2026-12-12T20:04:30.622Z"
-        }
-      }
-    },
-    {
-      "kind": "Community chat",
-      "name": "Community forum (self-hosted)",
-      "url": "https://plausible.io/contact",
-      "useFor": "Questions about the self-hosted Community Edition.",
-      "claim": {
-        "text": "Self-hosted Community Edition questions go to the community forum.",
-        "sourceUrl": "https://plausible.io/contact",
-        "quote": "Running the self-hosted Community Edition? Ask in the community forum .",
-        "endpointUrl": null,
-        "id": "c17",
-        "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
-          "excerpt": "...from the email address you use to log in to Plausible and include your site's domain, so we can find your account straight away. Reporting a security issue? See our vulnerability disclosure program . Running the self-hosted Community Edition? Ask in the community forum . Billing & invoices Goals & events Bot filtering Pricing & plans Nonprofit or EDU discount Installation & tracking GDPR & compliance Enterprise plan Most billing questions are answered in our billing...",
-          "endpoint": null,
-          "note": null,
-          "label": "quote_confirmed",
-          "reason": "quote_found"
-        },
-        "check": {
-          "verdict": "supported",
-          "reason": "Quote directly says self-hosted Community Edition questions go to the community forum.",
-          "model": "sonnet",
-          "checkedAt": "2026-12-12T20:04:30.622Z"
+          "checkedAt": "2026-12-13T09:43:06.586Z"
         }
       }
     },
     {
       "kind": "Status page",
-      "name": "Status page",
+      "name": "Status",
       "url": "https://plausible.io/contact",
-      "useFor": "Checking service issues first.",
+      "useFor": "Check live status and uptime of Plausible services.",
       "claim": {
-        "text": "The status page is the first stop for service issues.",
+        "text": "Plausible's contact page lists a status check.",
         "sourceUrl": "https://plausible.io/contact",
-        "quote": "If you're experiencing a service issue, check the status page first.",
+        "quote": "Status Check the live status and uptime of Plausible services.",
         "endpointUrl": null,
-        "id": "c18",
+        "id": "c17",
         "evidence": {
-          "checkedAt": "2026-12-12T20:04:30.472Z",
-          "excerpt": "...le Analytics - Migrate from GA4 - vs Matomo - vs Cloudflare Analytics Resources - Documentation - Blog - Tools - Status - Product updates Pricing Contact us Most common questions are answered below. If you're experiencing a service issue, check the status page first. Billing, invoices & VAT Invoice routing, VAT numbers, plan upgrades and more Goals, events & conversions Set up custom events, funnels, form tracking and revenue goals Bot filtering & traffic accu...",
+          "checkedAt": "2026-12-13T09:43:06.416Z",
+          "excerpt": "...ng you need to get up and running with Plausible. Blog Stories about privacy, web analytics and building Plausible. Tools Free calculators and utilities to help you understand your analytics data. Status Check the live status and uptime of Plausible services. Product updates Major new features and improvements. Follow Plausible: Twitter , Bluesky , Mastodon and LinkedIn Pricing - Login Start free trial My dashboard Start free trial Log in My dashboa...",
           "endpoint": null,
           "note": null,
           "label": "quote_confirmed",
@@ -1174,21 +1028,26 @@
         },
         "check": {
           "verdict": "supported",
-          "reason": "Quote says to check the status page first for a service issue.",
+          "reason": "Quote lists Status as a resource that checks live status and uptime of Plausible services. The passage is the contact page.",
           "model": "sonnet",
-          "checkedAt": "2026-12-12T20:04:30.622Z"
+          "checkedAt": "2026-12-13T09:43:06.586Z"
         }
       }
     }
   ],
   "couldNotVerify": [
     {
-      "question": "Can third-party apps register their own OAuth client for the Plausible MCP OAuth server?",
+      "question": "What do the Starter, Growth and Business plans cost per month?",
       "whoToAsk": "Plausible support at hello@plausible.io",
-      "whereToLook": "https://plausible.io/docs/mcp"
+      "whereToLook": "https://plausible.io pricing section"
     },
     {
-      "question": "Does Plausible offer any review, user cap or partner programme for OAuth clients?",
+      "question": "How long does it take to get a Sites API key on an Enterprise plan?",
+      "whoToAsk": "Plausible support at hello@plausible.io",
+      "whereToLook": "https://plausible.io/docs/sites-api"
+    },
+    {
+      "question": "What is the address of Plausible's status page?",
       "whoToAsk": "Plausible support at hello@plausible.io",
       "whereToLook": "https://plausible.io/contact"
     }
@@ -1200,50 +1059,69 @@
   "composio": {
     "managedOAuth": "no",
     "toolkitUrl": null,
-    "answer": "Composio's list of OAuth apps has no Plausible Analytics, so you cannot connect Plausible Analytics through Composio yet.",
+    "answer": "Composio connects Plausible Analytics with an API key, not OAuth. Each user gives their own key.",
     "reasonsForOwnApp": [],
     "claim": {
       "id": "composio",
-      "text": "Composio's list of OAuth apps does not include Plausible Analytics.",
-      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "text": "Composio's list of toolkits (https://docs.composio.dev/toolkits) has one toolkit for Plausible Analytics: Plausible Analytics. Code read the Plausible Analytics page (https://docs.composio.dev/toolkits/plausible_analytics): Auth: API_KEY; Composio-managed OAuth available? N/A.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/plausible_analytics",
       "quote": null,
-      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "endpointUrl": "https://docs.composio.dev/toolkits/plausible_analytics",
       "evidence": {
         "label": "endpoint_checked",
         "reason": "endpoint_response",
-        "checkedAt": "2026-12-12T20:02:53.092Z",
+        "checkedAt": "2026-12-13T09:41:17.347Z",
         "excerpt": null,
         "endpoint": {
-          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "url": "https://docs.composio.dev/toolkits/plausible_analytics",
           "status": 200,
           "contentType": null,
-          "bodyExcerpt": "",
+          "bodyExcerpt": "**Auth:** API_KEY\n**Composio-managed OAuth available?** N/A",
           "error": null,
-          "checkedAt": "2026-12-12T20:02:53.092Z"
+          "checkedAt": "2026-12-13T09:41:17.347Z"
         },
         "note": null
       },
       "check": null
     },
+    "support": "api_key",
+    "toolkit": {
+      "name": "Plausible Analytics",
+      "slug": "PLAUSIBLE_ANALYTICS",
+      "url": "https://docs.composio.dev/toolkits/plausible_analytics",
+      "auth": [
+        "API_KEY"
+      ],
+      "sharedApp": false
+    },
     "redirectUri": null,
-    "relatedToolkits": []
+    "relatedToolkits": [
+      {
+        "name": "Plausible Analytics",
+        "url": "https://docs.composio.dev/toolkits/plausible_analytics",
+        "sharedApp": false,
+        "auth": [
+          "API_KEY"
+        ]
+      }
+    ]
   },
   "difficulty": {
-    "rating": "Gated",
-    "confirmedTier": "Gated",
-    "couldBeUpTo": null,
-    "headline": "Gated: you need a partner agreement, a paid audit or a sales contact before real customers can connect. Each customer's admin must also approve the app.",
-    "unknownCount": 0,
-    "needsCustomerAdmin": true,
+    "rating": "Not enough evidence to rate",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": "Gated",
+    "headline": "9 key facts are unknown, so this guide does not rate the difficulty.",
+    "unknownCount": 9,
+    "needsCustomerAdmin": null,
     "breakdown": [
       {
         "fact": "selfServeCreate",
         "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
-        "answer": "no",
-        "label": "quote_confirmed",
+        "answer": "unknown",
+        "label": "unverified",
         "raisesTo": "Gated",
-        "counted": true,
-        "explanation": "You cannot create the app without contacting the provider. Confirmed by a quote, so it raises the tier to Gated."
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Gated."
       },
       {
         "fact": "ownAccountWorksImmediately",
@@ -1257,20 +1135,20 @@
       {
         "fact": "userCapBeforeReview",
         "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
-        "answer": "no",
+        "answer": "unknown",
         "label": "unverified",
         "raisesTo": "Capped until review",
         "counted": false,
-        "explanation": "Does not raise the tier."
+        "explanation": "Unknown. If it holds, the tier could be Capped until review."
       },
       {
         "fact": "reviewBeforeOutsideUsers",
         "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
-        "answer": "no",
+        "answer": "unknown",
         "label": "unverified",
         "raisesTo": "Review required",
         "counted": false,
-        "explanation": "Does not raise the tier."
+        "explanation": "Unknown. If it holds, the tier could be Review required."
       },
       {
         "fact": "optionalListingReview",
@@ -1288,7 +1166,7 @@
         "label": "unverified",
         "raisesTo": "Review required",
         "counted": false,
-        "explanation": "Review does not gate outside users, so this does not change the tier."
+        "explanation": "Unknown. If it holds, the tier could be Review required."
       },
       {
         "fact": "paidAudit",
@@ -1297,7 +1175,7 @@
         "label": "unverified",
         "raisesTo": "Gated",
         "counted": false,
-        "explanation": "Review does not gate outside users, so this does not change the tier."
+        "explanation": "Unknown. If it holds, the tier could be Gated."
       },
       {
         "fact": "businessVerification",
@@ -1306,7 +1184,7 @@
         "label": "unverified",
         "raisesTo": "Review required",
         "counted": false,
-        "explanation": "Review does not gate outside users, so this does not change the tier."
+        "explanation": "Unknown. If it holds, the tier could be Review required."
       },
       {
         "fact": "privacyPolicyRequired",
@@ -1324,16 +1202,16 @@
         "label": "unverified",
         "raisesTo": "Review required",
         "counted": false,
-        "explanation": "Review does not gate outside users, so this does not change the tier."
+        "explanation": "Unknown. If it holds, the tier could be Review required."
       },
       {
         "fact": "customerAdminApproval",
         "question": "Must each customer's admin approve or install the app before their users can connect?",
-        "answer": "yes",
-        "label": "quote_confirmed",
+        "answer": "unknown",
+        "label": "unverified",
         "raisesTo": null,
         "counted": false,
-        "explanation": "Each customer's admin must approve, which slows every new customer but is not a provider gate. Does not change the tier."
+        "explanation": "Does not change the tier."
       },
       {
         "fact": "partnerOrSalesRequired",
@@ -1356,21 +1234,21 @@
     ]
   },
   "verification": {
-    "totalClaims": 41,
+    "totalClaims": 40,
     "byLabel": {
       "tested_by_person": 0,
-      "quote_confirmed": 25,
-      "endpoint_checked": 1,
+      "quote_confirmed": 23,
+      "endpoint_checked": 3,
       "source_cited": 0,
-      "unverified": 15
+      "unverified": 14
     },
     "pageNotCheckable": 0,
     "checker": {
       "model": "sonnet",
-      "sampled": 25,
-      "supported": 19,
-      "partlySupported": 5,
-      "notSupported": 1,
+      "sampled": 23,
+      "supported": 23,
+      "partlySupported": 0,
+      "notSupported": 0,
       "contradicted": 0,
       "error": null
     }
@@ -1384,15 +1262,7 @@
       "contentType": "application/json; charset=utf-8",
       "bodyExcerpt": "{\"issuer\":\"https://plausible.io\",\"authorization_endpoint\":\"https://plausible.io/login/oauth/authorize\",\"client_id_metadata_document_supported\":true,\"code_challenge_methods_supported\":[\"S256\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"response_types_supported\":[\"code\"],\"token_endpoint\":\"https://plausible.io/login/oauth/token\",\"token_endpoint_auth_methods_supported\":[\"none\"]}",
       "error": null,
-      "checkedAt": "2026-12-12T20:03:08.630Z"
-    },
-    {
-      "url": "https://plausible.io/.well-known/oauth-authorization-server",
-      "status": 200,
-      "contentType": "application/json; charset=utf-8",
-      "bodyExcerpt": "{\"issuer\":\"https://plausible.io\",\"authorization_endpoint\":\"https://plausible.io/login/oauth/authorize\",\"client_id_metadata_document_supported\":true,\"code_challenge_methods_supported\":[\"S256\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"response_types_supported\":[\"code\"],\"token_endpoint\":\"https://plausible.io/login/oauth/token\",\"token_endpoint_auth_methods_supported\":[\"none\"]}",
-      "error": null,
-      "checkedAt": "2026-12-12T20:03:10.924Z"
+      "checkedAt": "2026-12-13T09:41:30.593Z"
     },
     {
       "url": "https://plausible.io/.well-known/oauth-protected-resource",
@@ -1400,14 +1270,30 @@
       "contentType": "text/html; charset=utf-8",
       "bodyExcerpt": "<!DOCTYPE html>\n<html lang=\"en\" class=\"h-full plausible\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/images/ee/apple-touch-icon-4287d8b1ef65809ad73b0e2e0ebd87ea.png?vsn=d\">\n<link rel=\"icon\" sizes=\"32x32\" href=\"/images/ee/favicon-c8e06fe032709e183d9b362cc1f562be.ico?vsn=d\">\n<link rel=\"icon\" type=\"image/svg+xml\" href=\"/images/ee/favicon-ce0749c28b7e4a344ee53c9302689590.svg?vsn=d\">\n    <title>Plausible · Web analytics",
       "error": null,
-      "checkedAt": "2026-12-12T20:03:11.203Z"
+      "checkedAt": "2026-12-13T09:41:30.891Z"
+    },
+    {
+      "url": "https://plausible.io/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bodyExcerpt": "{\"issuer\":\"https://plausible.io\",\"authorization_endpoint\":\"https://plausible.io/login/oauth/authorize\",\"client_id_metadata_document_supported\":true,\"code_challenge_methods_supported\":[\"S256\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"response_types_supported\":[\"code\"],\"token_endpoint\":\"https://plausible.io/login/oauth/token\",\"token_endpoint_auth_methods_supported\":[\"none\"]}",
+      "error": null,
+      "checkedAt": "2026-12-13T09:41:31.104Z"
+    },
+    {
+      "url": "https://plausible.io/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bodyExcerpt": "{\"issuer\":\"https://plausible.io\",\"authorization_endpoint\":\"https://plausible.io/login/oauth/authorize\",\"client_id_metadata_document_supported\":true,\"code_challenge_methods_supported\":[\"S256\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"response_types_supported\":[\"code\"],\"token_endpoint\":\"https://plausible.io/login/oauth/token\",\"token_endpoint_auth_methods_supported\":[\"none\"]}",
+      "error": null,
+      "checkedAt": "2026-12-13T09:41:32.942Z"
     }
   ],
   "registration": {
     "result": "not_checked",
     "reason": "no_oauth",
     "addresses": [],
-    "checkedAt": "2026-12-12T20:05:54.906Z",
+    "checkedAt": "2026-12-13T09:43:37.653Z",
     "metadataUrl": null,
     "endpoint": null,
     "status": null,
@@ -1425,33 +1311,52 @@
     "status": null,
     "title": null,
     "screenshot": null,
-    "checkedAt": "2026-12-12T20:04:30.621Z"
+    "checkedAt": "2026-12-13T09:43:06.585Z"
   },
   "pagesRead": [
     {
-      "url": "https://docs.composio.dev/toolkits/managed-auth",
-      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "url": "https://docs.composio.dev/toolkits.md",
+      "finalUrl": "https://docs.composio.dev/toolkits.md",
       "status": 200,
-      "chars": 44019,
+      "chars": 175966,
       "checkable": true,
       "note": null,
       "readBy": "composio_check"
     },
     {
-      "url": "https://plausible.io/docs/stats-api",
-      "finalUrl": "https://plausible.io/docs/stats-api",
+      "url": "https://docs.composio.dev/toolkits/plausible_analytics",
+      "finalUrl": "https://docs.composio.dev/toolkits/plausible_analytics",
       "status": 200,
-      "chars": 24384,
+      "chars": 17385,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://plausible.io/docs",
+      "finalUrl": "https://plausible.io/docs",
+      "status": 200,
+      "chars": 6953,
       "checkable": true,
       "note": null,
       "readBy": "agent",
       "method": "html"
     },
     {
-      "url": "https://composio.dev/toolkits/plausible_analytics.md",
-      "finalUrl": "https://composio.dev/toolkits/plausible_analytics.md",
+      "url": "https://plausible.io/docs/data-access",
+      "finalUrl": "https://plausible.io/docs/data-access",
       "status": 200,
-      "chars": 16905,
+      "chars": 7275,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://plausible.io/docs/mcp",
+      "finalUrl": "https://plausible.io/docs/mcp",
+      "status": 200,
+      "chars": 12309,
       "checkable": true,
       "note": null,
       "readBy": "agent",
@@ -1478,30 +1383,30 @@
       "method": "html"
     },
     {
-      "url": "https://plausible.io/docs/mcp",
-      "finalUrl": "https://plausible.io/docs/mcp",
+      "url": "https://composio.dev/toolkits/plausible_analytics.md",
+      "finalUrl": "https://composio.dev/toolkits/plausible_analytics.md",
       "status": 200,
-      "chars": 12309,
+      "chars": 16905,
       "checkable": true,
       "note": null,
       "readBy": "agent",
       "method": "html"
     },
     {
-      "url": "https://plausible.io/docs/white-label-integration-guide",
-      "finalUrl": "https://plausible.io/docs/white-label-integration-guide",
-      "status": 404,
-      "chars": 0,
-      "checkable": false,
-      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://plausible.io/docs/stats-api",
+      "finalUrl": "https://plausible.io/docs/stats-api",
+      "status": 200,
+      "chars": 24384,
+      "checkable": true,
+      "note": null,
       "readBy": "agent",
-      "method": "none"
+      "method": "html"
     },
     {
-      "url": "https://composio.dev/toolkits/plausible_analytics",
-      "finalUrl": "https://composio.dev/toolkits/plausible_analytics",
+      "url": "https://plausible.io/docs/white-label",
+      "finalUrl": "https://plausible.io/docs/white-label",
       "status": 200,
-      "chars": 16823,
+      "chars": 7754,
       "checkable": true,
       "note": null,
       "readBy": "agent",
@@ -1518,10 +1423,39 @@
       "method": "html"
     },
     {
-      "url": "https://plausible.io/#pricing",
-      "finalUrl": "https://plausible.io/#pricing",
+      "url": "https://plausible.io/.well-known/oauth-authorization-server",
+      "finalUrl": "https://plausible.io/.well-known/oauth-authorization-server",
+      "status": 200,
+      "chars": 398,
+      "checkable": true,
+      "note": "The answer of an endpoint check (check_endpoint).",
+      "readBy": "agent"
+    },
+    {
+      "url": "https://plausible.io/",
+      "finalUrl": "https://plausible.io/",
       "status": 200,
       "chars": 9787,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://github.com/plausible/analytics/pull/5361",
+      "finalUrl": "https://github.com/plausible/analytics/pull/5361",
+      "status": 200,
+      "chars": 12670,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://composio.dev/toolkits/plausible_analytics",
+      "finalUrl": "https://composio.dev/toolkits/plausible_analytics",
+      "status": 200,
+      "chars": 16823,
       "checkable": true,
       "note": null,
       "readBy": "agent",
@@ -1530,9 +1464,9 @@
   ],
   "run": {
     "model": "sonnet",
-    "costUsd": 0.9934,
-    "durationMs": 182140,
-    "turns": 55,
+    "costUsd": 1.1982,
+    "durationMs": 141386,
+    "turns": 64,
     "stopReason": "success"
   }
 }

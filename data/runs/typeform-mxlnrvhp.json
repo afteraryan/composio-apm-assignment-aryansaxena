@@ -1,0 +1,5548 @@
+{
+  "runId": "typeform-mxlnrvhp",
+  "slug": "typeform",
+  "input": "Typeform",
+  "providerName": "Typeform",
+  "status": "done",
+  "startedAt": "2026-12-13T09:45:48.593Z",
+  "finishedAt": "2026-12-13T09:52:43.951Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:45:48.598Z",
+      "elapsedMs": 5,
+      "kind": "status",
+      "message": "Writing a guide for Typeform",
+      "data": {
+        "providerName": "Typeform",
+        "slug": "typeform",
+        "triage": {
+          "reason": "Typeform is a well-known online form and survey service that people sign in to. Its developer docs describe registering an OAuth application in a Typeform account, so a third-party app can access user data with permission. Sources: https://developer.typeform.com/get-started/applications and https://www.typeform.com/developers/get-started/scopes",
+          "searches": [
+            "Typeform developers API OAuth"
+          ],
+          "site": null,
+          "website": "https://www.typeform.com",
+          "docsUrl": "https://developer.typeform.com/get-started/applications"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:45:48.598Z",
+      "elapsedMs": 5,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:45:48.889Z",
+      "elapsedMs": 296,
+      "kind": "logo",
+      "message": "Logo found early at https://cdn.prod.website-files.com/66ffe2174aa8e8d5661c2708/68b6f00951eb33cd19b77288_Frame%201867174.png",
+      "data": {
+        "url": "/api/logos/typeform?v=mxlnrvq1",
+        "sourceUrl": "https://cdn.prod.website-files.com/66ffe2174aa8e8d5661c2708/68b6f00951eb33cd19b77288_Frame%201867174.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:45:50.653Z",
+      "elapsedMs": 2060,
+      "kind": "early_answer",
+      "message": "Composio has a shared Typeform app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Typeform rate limits are shared with other Composio customers. Use this guide when you want your own Typeform app. Composio also has: Typeform MCP. Developer docs: https://www.typeform.com/developers/.",
+      "data": {
+        "providerName": "Typeform",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/typeform",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Typeform",
+          "url": "https://docs.composio.dev/toolkits/typeform",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://www.typeform.com/developers/"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:45:50.653Z",
+      "elapsedMs": 2060,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:45:50.654Z",
+      "elapsedMs": 2061,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:45:50.658Z",
+      "elapsedMs": 2065,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:45:50.670Z",
+      "elapsedMs": 2077,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:45:50.681Z",
+      "elapsedMs": 2088,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:45:50.694Z",
+      "elapsedMs": 2101,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:45:54.170Z",
+      "elapsedMs": 5577,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/",
+      "url": "https://www.typeform.com/developers/",
+      "agent": "review"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:45:54.175Z",
+      "elapsedMs": 5582,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/",
+      "url": "https://www.typeform.com/developers/",
+      "agent": "app"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:45:54.353Z",
+      "elapsedMs": 5760,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/",
+      "url": "https://www.typeform.com/developers/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:45:54.613Z",
+      "elapsedMs": 6020,
+      "kind": "search",
+      "message": "Searching: Typeform OAuth application review public app approval developer",
+      "agent": "review"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:45:54.622Z",
+      "elapsedMs": 6029,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/typeform (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/typeform",
+      "agent": "app"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:45:54.749Z",
+      "elapsedMs": 6156,
+      "kind": "search",
+      "message": "Searching: Typeform OAuth application approval how long developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:45:54.841Z",
+      "elapsedMs": 6248,
+      "kind": "search",
+      "message": "Searching: Typeform pricing plans API access developer free plan",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:45:54.848Z",
+      "elapsedMs": 6255,
+      "kind": "search",
+      "message": "Searching: Typeform developers community support contact API",
+      "agent": "review"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:45:54.867Z",
+      "elapsedMs": 6274,
+      "kind": "search",
+      "message": "Searching: Typeform developers create OAuth application scopes redirect URI",
+      "agent": "app"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:45:55.075Z",
+      "elapsedMs": 6482,
+      "kind": "search",
+      "message": "Searching: Typeform personal access token API MCP server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:45:59.219Z",
+      "elapsedMs": 10626,
+      "kind": "search",
+      "message": "Searching https://community.typeform.com for: OAuth app review",
+      "url": "https://community.typeform.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:46:01.474Z",
+      "elapsedMs": 12881,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/get-started/mcp/",
+      "url": "https://www.typeform.com/developers/get-started/mcp/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:46:01.809Z",
+      "elapsedMs": 13216,
+      "kind": "read",
+      "message": "Reading: https://typeform.com/developers/get-started/personal-access-token",
+      "url": "https://typeform.com/developers/get-started/personal-access-token",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:46:02.059Z",
+      "elapsedMs": 13466,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/pricing/",
+      "url": "https://www.typeform.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:46:02.644Z",
+      "elapsedMs": 14051,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://api.typeform.com/.well-known/oauth-authorization-server",
+      "url": "https://api.typeform.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:46:02.746Z",
+      "elapsedMs": 14153,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/get-started/applications/",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "app"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:46:02.848Z",
+      "elapsedMs": 14255,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/get-started/applications/",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "review"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:46:03.071Z",
+      "elapsedMs": 14478,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/get-started/scopes",
+      "url": "https://www.typeform.com/developers/get-started/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:46:03.082Z",
+      "elapsedMs": 14490,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/community/",
+      "url": "https://www.typeform.com/developers/community/",
+      "agent": "review"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:46:03.263Z",
+      "elapsedMs": 14670,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/",
+      "url": "https://www.typeform.com/developers/mcp/",
+      "agent": "review"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:46:03.356Z",
+      "elapsedMs": 14763,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/typeform.md (looking for \"callback\")",
+      "url": "https://docs.composio.dev/toolkits/typeform.md",
+      "agent": "app"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:46:03.461Z",
+      "elapsedMs": 14868,
+      "kind": "read",
+      "message": "Reading: https://community.typeform.com/manage-your-typeform-account-48/how-long-for-partner-application-approval-7625",
+      "url": "https://community.typeform.com/manage-your-typeform-account-48/how-long-for-partner-application-approval-7625",
+      "agent": "reports"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:46:03.647Z",
+      "elapsedMs": 15054,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://api.typeform.com/.well-known/oauth-authorization-server",
+      "url": "https://api.typeform.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:46:04.478Z",
+      "elapsedMs": 15885,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/get-started/applications/",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "reports"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:46:06.252Z",
+      "elapsedMs": 17660,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/build-a-connector/ (looking for \"review\")",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "review"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:46:06.453Z",
+      "elapsedMs": 17860,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/build-a-connector/ (looking for \"regist\")",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "app"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:46:06.653Z",
+      "elapsedMs": 18060,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/troubleshooting/ (looking for \"support\")",
+      "url": "https://www.typeform.com/developers/troubleshooting/",
+      "agent": "review"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:46:06.849Z",
+      "elapsedMs": 18256,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/get-started/personal-access-token/ (looking for \"token\")",
+      "url": "https://www.typeform.com/developers/get-started/personal-access-token/",
+      "agent": "app"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:46:07.063Z",
+      "elapsedMs": 18470,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/plans/ (looking for \"plan\")",
+      "url": "https://www.typeform.com/developers/mcp/plans/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:46:07.237Z",
+      "elapsedMs": 18644,
+      "kind": "search",
+      "message": "Searching: Composio custom auth config OAuth redirect URI backend.composio.dev/api/v1/auth-apps/add",
+      "agent": "app"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:46:07.344Z",
+      "elapsedMs": 18751,
+      "kind": "search",
+      "message": "Searching: Typeform developer app \"approval\" OR \"review\" OAuth app registered instantly community.typeform.com developers",
+      "agent": "reports"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:46:08.269Z",
+      "elapsedMs": 19676,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/build-a-connector/ (looking for \"register\")",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:46:08.271Z",
+      "elapsedMs": 19678,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/build-a-connector/",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "review"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:46:08.292Z",
+      "elapsedMs": 19699,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/get-started/applications/ (looking for \"application\")",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:46:08.645Z",
+      "elapsedMs": 20052,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/troubleshooting/ (looking for \"let us know\")",
+      "url": "https://www.typeform.com/developers/troubleshooting/",
+      "agent": "review"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:46:10.671Z",
+      "elapsedMs": 22078,
+      "kind": "search",
+      "message": "Searching: Typeform help center Create API Responses API available on free plan webhooks which plans",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:46:10.831Z",
+      "elapsedMs": 22238,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/build-a-connector/ (looking for \"self-service\")",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:46:11.267Z",
+      "elapsedMs": 22674,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/feedback/ (looking for \"feedback\")",
+      "url": "https://www.typeform.com/developers/mcp/feedback/",
+      "agent": "review"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:46:11.653Z",
+      "elapsedMs": 23060,
+      "kind": "read",
+      "message": "Reading: https://community.typeform.com/developers-corner-44 (looking for \"Developers Corner\")",
+      "url": "https://community.typeform.com/developers-corner-44",
+      "agent": "review"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:46:13.529Z",
+      "elapsedMs": 24936,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/build-a-connector/ (looking for \"review\")",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "reports"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:46:14.346Z",
+      "elapsedMs": 25753,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/docs/auth-configuration/custom-auth-configs (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:46:14.750Z",
+      "elapsedMs": 26157,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/plans/ (looking for \"plan\")",
+      "url": "https://www.typeform.com/developers/mcp/plans/",
+      "agent": "app"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:46:14.850Z",
+      "elapsedMs": 26257,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/core-concepts/ (looking for \"scope\")",
+      "url": "https://www.typeform.com/developers/mcp/core-concepts/",
+      "agent": "app"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:46:16.269Z",
+      "elapsedMs": 27676,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/build-a-connector/ (looking for \"approval\")",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "review"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:46:16.588Z",
+      "elapsedMs": 27995,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/help/contact/",
+      "url": "https://www.typeform.com/help/contact/",
+      "agent": "review"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:46:16.715Z",
+      "elapsedMs": 28122,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/pricing/",
+      "url": "https://www.typeform.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:46:16.804Z",
+      "elapsedMs": 28211,
+      "kind": "status",
+      "message": "Found (review_time_reports): Typeform's registration steps for an OAuth app list no review or approval step: the developer registers the app in Developer Apps and gets the client_id and sec",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "reports"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:46:17.953Z",
+      "elapsedMs": 29360,
+      "kind": "search",
+      "message": "Searching: Typeform Developer Apps organization \"Register a new app\" available plan free account",
+      "agent": "app"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:46:19.138Z",
+      "elapsedMs": 30545,
+      "kind": "status",
+      "message": "Found (review_time_reports): On Nov 28, 2022 a Typeform community advocate relayed from the Partnerships team that Service Partner Application review can take 5-7 days. This is the partner ",
+      "url": "https://community.typeform.com/manage-your-typeform-account-48/how-long-for-partner-application-approval-7625",
+      "agent": "reports"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:46:22.829Z",
+      "elapsedMs": 34236,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/core-concepts/ (looking for \"registration\")",
+      "url": "https://www.typeform.com/developers/mcp/core-concepts/",
+      "agent": "app"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:46:24.603Z",
+      "elapsedMs": 36010,
+      "kind": "warning",
+      "message": "No readable text: https://www.typeform.com/help/contact/. No readable text was found. Tried: the page's HTML (HTTP 403, the site blocks automated readers, or the page does not exist); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none); a headless browser (135 characters of text).",
+      "url": "https://www.typeform.com/help/contact/",
+      "agent": "review"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:46:24.635Z",
+      "elapsedMs": 36042,
+      "kind": "read",
+      "message": "Reading: https://www.typeform.com/developers/mcp/plans/ (looking for \"plan\")",
+      "url": "https://www.typeform.com/developers/mcp/plans/",
+      "agent": "review"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:46:24.878Z",
+      "elapsedMs": 36285,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:46:29.959Z",
+      "elapsedMs": 41366,
+      "kind": "status",
+      "message": "Found (cost): Response caps: test submissions via a published form count; at 100% forms go Private; max per plan",
+      "url": "https://www.typeform.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:46:29.973Z",
+      "elapsedMs": 41380,
+      "kind": "status",
+      "message": "Found (cost): Typeform MCP features gated by plan at call time; no separate MCP fee stated",
+      "url": "https://www.typeform.com/developers/mcp/plans/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:46:30.014Z",
+      "elapsedMs": 41421,
+      "kind": "status",
+      "message": "Found (alternate_methods): MCP connectors register self-service with Client ID Metadata Documents, no allowlist; DCR allowlist only by exception request",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:46:30.034Z",
+      "elapsedMs": 41441,
+      "kind": "read",
+      "message": "Reading: https://community.typeform.com/typeform-developers-44 (looking for \"API\")",
+      "url": "https://community.typeform.com/typeform-developers-44",
+      "agent": "review"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:46:41.251Z",
+      "elapsedMs": 52658,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 50570,
+        "searches": 3,
+        "pages": 3,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:46:41.294Z",
+      "elapsedMs": 52701,
+      "kind": "status",
+      "message": "Found (create_app): Anyone with a Typeform account can register an app in the admin panel under Organization > Developer Apps; fields are app name, app website, redirect URIs.",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:46:41.330Z",
+      "elapsedMs": 52737,
+      "kind": "status",
+      "message": "Found (scopes): Responses scope for reading submissions is responses:read.",
+      "url": "https://www.typeform.com/developers/get-started/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:46:41.340Z",
+      "elapsedMs": 52747,
+      "kind": "status",
+      "message": "Found (scopes): Refresh token only issued if offline scope requested; access tokens last 1 week; refresh invalidates the old refresh token.",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:46:41.347Z",
+      "elapsedMs": 52754,
+      "kind": "status",
+      "message": "Found (composio_redirect): Redirect URI in provider app must match oauth_redirect_uri in the Composio auth config; legacy v1 URL still supported.",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:46:41.352Z",
+      "elapsedMs": 52759,
+      "kind": "status",
+      "message": "Found (own_account): Personal access token works for your own account with no app registration, only a Typeform account.",
+      "url": "https://www.typeform.com/developers/get-started/personal-access-token/",
+      "agent": "app"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:46:41.359Z",
+      "elapsedMs": 52766,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal access token (tfp_...) for own account, no app registration.",
+      "url": "https://www.typeform.com/developers/get-started/personal-access-token/",
+      "agent": "app"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:46:41.384Z",
+      "elapsedMs": 52791,
+      "kind": "status",
+      "message": "Found (alternate_methods): MCP users must grant all scopes; cannot customize.",
+      "url": "https://www.typeform.com/developers/mcp/core-concepts/",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:46:41.399Z",
+      "elapsedMs": 52806,
+      "kind": "status",
+      "message": "Found (review_rules): Typeform's OAuth app docs describe only self-registration in Developer Apps (name, website, redirect URIs, click Register app); no review, audit, or approval st",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "review"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:46:41.408Z",
+      "elapsedMs": 52816,
+      "kind": "status",
+      "message": "Found (review_rules): The MCP connector route is self-service with a client metadata document; the doc lists document requirements only, with no review gate.",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "review"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:46:41.412Z",
+      "elapsedMs": 52819,
+      "kind": "status",
+      "message": "Found (review_rules): Typeform asks MCP connector builders to tell it about their connector so it can warn them of changes; this is notification, not approval.",
+      "url": "https://www.typeform.com/developers/mcp/feedback/",
+      "agent": "review"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:46:41.424Z",
+      "elapsedMs": 52831,
+      "kind": "status",
+      "message": "Found (customer_admin): The end user logs in to their own Typeform account and grants or denies access on a consent screen; no customer admin install step is described.",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "review"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:46:41.435Z",
+      "elapsedMs": 52842,
+      "kind": "status",
+      "message": "Found (contacts): Typeform runs a developer community forum for APIs, SDK and implementations.",
+      "url": "https://community.typeform.com/typeform-developers-44",
+      "agent": "review"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:46:41.443Z",
+      "elapsedMs": 52850,
+      "kind": "status",
+      "message": "Found (contacts): Typeform's troubleshooting page points to its Status page and asks developers to report uncovered issues.",
+      "url": "https://www.typeform.com/developers/troubleshooting/",
+      "agent": "review"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:46:41.447Z",
+      "elapsedMs": 52854,
+      "kind": "status",
+      "message": "Found (contacts): MCP builders can send feedback via the submit_feedback tool or a direct feedback form.",
+      "url": "https://www.typeform.com/developers/mcp/feedback/",
+      "agent": "review"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:46:41.595Z",
+      "elapsedMs": 53002,
+      "kind": "status",
+      "message": "Found (cost): Free plan includes 10 responses per month and API access",
+      "url": "https://www.typeform.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:46:41.618Z",
+      "elapsedMs": 53025,
+      "kind": "status",
+      "message": "Found (cost): Basic plan shown at 29 USD monthly and 25 USD per month on yearly billing",
+      "url": "https://www.typeform.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:46:41.624Z",
+      "elapsedMs": 53031,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal access token works for Create, Responses and Webhooks APIs; needs a Typeform account",
+      "url": "https://typeform.com/developers/get-started/personal-access-token",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:46:41.630Z",
+      "elapsedMs": 53037,
+      "kind": "status",
+      "message": "Found (alternate_methods): Typeform's own MCP server uses OAuth authorization on first connect",
+      "url": "https://www.typeform.com/developers/mcp/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:46:41.639Z",
+      "elapsedMs": 53046,
+      "kind": "status",
+      "message": "Found (alternate_methods): MCP connectors register through a hosted client metadata document, no allowlist",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:46:41.647Z",
+      "elapsedMs": 53054,
+      "kind": "status",
+      "message": "Found (alternate_methods): DCR only via exceptional allowlist request",
+      "url": "https://www.typeform.com/developers/mcp/build-a-connector/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:46:44.667Z",
+      "elapsedMs": 56074,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:46:44.668Z",
+      "elapsedMs": 56075,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:46:46.079Z",
+      "elapsedMs": 57486,
+      "kind": "status",
+      "message": "Found (alternate_methods): Typeform hosts an MCP server at https://api.typeform.com/mcp; authorization is OAuth and the client is prompted on first connect.",
+      "url": "https://www.typeform.com/developers/mcp/",
+      "agent": "review"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:46:46.092Z",
+      "elapsedMs": 57499,
+      "kind": "status",
+      "message": "Found (alternate_methods): A personal access token lets a developer call the API directly without an OAuth app.",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:46:46.097Z",
+      "elapsedMs": 57504,
+      "kind": "status",
+      "message": "Found (contacts): Typeform asks developers to share projects via a form on the developer community page.",
+      "url": "https://www.typeform.com/developers/community/",
+      "agent": "review"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:46:46.569Z",
+      "elapsedMs": 57976,
+      "kind": "status",
+      "message": "Found (create_app): Redirect URI field takes the complete callback URL of the app.",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "app"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:46:46.580Z",
+      "elapsedMs": 57987,
+      "kind": "status",
+      "message": "Found (create_app): OAuth authorize endpoint is https://api.typeform.com/oauth/authorize and token endpoint is https://api.typeform.com/oauth/token.",
+      "url": "https://www.typeform.com/developers/get-started/applications/",
+      "agent": "app"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:46:46.587Z",
+      "elapsedMs": 57994,
+      "kind": "status",
+      "message": "Found (scopes): Webhook scopes webhooks:read and webhooks:write exist.",
+      "url": "https://www.typeform.com/developers/get-started/scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:46:46.595Z",
+      "elapsedMs": 58002,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio says to set the Authorized Redirect URI to its v3 callback URL when creating your OAuth app.",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:46:49.015Z",
+      "elapsedMs": 60422,
+      "kind": "status",
+      "message": "Found (alternate_methods): Typeform MCP server users cannot customize scopes.",
+      "url": "https://www.typeform.com/developers/mcp/core-concepts/",
+      "agent": "app"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:46:49.577Z",
+      "elapsedMs": 60984,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 58883,
+        "searches": 3,
+        "pages": 7,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:46:50.263Z",
+      "elapsedMs": 61670,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:46:50.264Z",
+      "elapsedMs": 61671,
+      "kind": "status",
+      "message": "Closed review_time_official as not applicable",
+      "agent": "review"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:46:50.264Z",
+      "elapsedMs": 61671,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:46:52.270Z",
+      "elapsedMs": 63677,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:46:52.270Z",
+      "elapsedMs": 63677,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:46:52.270Z",
+      "elapsedMs": 63677,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:46:52.993Z",
+      "elapsedMs": 64400,
+      "kind": "search",
+      "message": "Searching: Typeform help center developer tools submit a request API support",
+      "agent": "review"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:46:53.744Z",
+      "elapsedMs": 65152,
+      "kind": "search",
+      "message": "Searching: Typeform OAuth app users limit approval review public app developer apps community",
+      "agent": "app"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:46:58.945Z",
+      "elapsedMs": 70352,
+      "kind": "read",
+      "message": "Reading: https://help.typeform.com/hc/en-us/articles/13573500466836-API-Troubleshooting-and-FAQ (looking for \"support\")",
+      "url": "https://help.typeform.com/hc/en-us/articles/13573500466836-API-Troubleshooting-and-FAQ",
+      "agent": "review"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:46:59.333Z",
+      "elapsedMs": 70740,
+      "kind": "status",
+      "message": "Read https://help.typeform.com/hc/en-us/articles/13573500466836-API-Troubleshooting-and-FAQ through the site's plain-data form",
+      "url": "https://help.typeform.com/hc/en-us/articles/13573500466836-API-Troubleshooting-and-FAQ",
+      "agent": "review"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:47:01.322Z",
+      "elapsedMs": 72729,
+      "kind": "status",
+      "message": "Found (contacts): Typeform's API FAQ tells developers to contact the Support team for help with API problems.",
+      "url": "https://help.typeform.com/hc/en-us/articles/13573500466836-API-Troubleshooting-and-FAQ",
+      "agent": "review"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:47:02.316Z",
+      "elapsedMs": 73723,
+      "kind": "status",
+      "message": "Closed contacts as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:47:04.040Z",
+      "elapsedMs": 75447,
+      "kind": "status",
+      "message": "Closed own_account as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:47:04.040Z",
+      "elapsedMs": 75447,
+      "kind": "status",
+      "message": "Closed user_limits as not found",
+      "agent": "app"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:47:06.710Z",
+      "elapsedMs": 78117,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 76040,
+        "searches": 3,
+        "pages": 12,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:47:10.223Z",
+      "elapsedMs": 81630,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 79565,
+        "searches": 4,
+        "pages": 10,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:47:10.226Z",
+      "elapsedMs": 81633,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:47:36.442Z",
+      "elapsedMs": 107849,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:47:36.465Z",
+      "elapsedMs": 107872,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:47:36.791Z",
+      "elapsedMs": 108198,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:47:36.791Z",
+      "elapsedMs": 108198,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:47:37.174Z",
+      "elapsedMs": 108581,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:47:37.175Z",
+      "elapsedMs": 108582,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:47:37.469Z",
+      "elapsedMs": 108876,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:47:37.469Z",
+      "elapsedMs": 108876,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:47:39.101Z",
+      "elapsedMs": 110508,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You register the app yourself in the Typeform admin panel under Developer Apps and enter a name, website and redirect URI.[[1]]",
+          "surprises": "Access tokens expire after 1 week by default, so token refresh matters early.[[2]]",
+          "decideFirst": "Decide the app name and homepage URL you will enter at registration, because the form asks for both.[[3]]",
+          "claims": [
+            {
+              "text": "Anyone with a Typeform account can register an app in the admin panel under Organization > Developer Apps.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "The default expiration period for access tokens is 1 week.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            },
+            {
+              "text": "Registration asks for an app name and an app website.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:47:39.102Z",
+      "elapsedMs": 110509,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:47:40.168Z",
+      "elapsedMs": 111575,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:47:40.168Z",
+      "elapsedMs": 111575,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:47:44.860Z",
+      "elapsedMs": 116267,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:47:44.860Z",
+      "elapsedMs": 116267,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:47:46.363Z",
+      "elapsedMs": 117770,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:47:46.364Z",
+      "elapsedMs": 117771,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:47:48.200Z",
+      "elapsedMs": 119607,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:47:48.201Z",
+      "elapsedMs": 119608,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:47:48.798Z",
+      "elapsedMs": 120205,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:47:48.799Z",
+      "elapsedMs": 120206,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:47:49.743Z",
+      "elapsedMs": 121150,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:47:49.744Z",
+      "elapsedMs": 121151,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:47:50.305Z",
+      "elapsedMs": 121712,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:47:50.306Z",
+      "elapsedMs": 121713,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:47:51.721Z",
+      "elapsedMs": 123128,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:47:51.722Z",
+      "elapsedMs": 123130,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:47:51.907Z",
+      "elapsedMs": 123314,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:47:51.909Z",
+      "elapsedMs": 123316,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:47:53.839Z",
+      "elapsedMs": 125246,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:47:53.839Z",
+      "elapsedMs": 125246,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:47:58.071Z",
+      "elapsedMs": 129478,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Personal access token",
+            "description": "A token for your own account that calls the API directly without an OAuth app.[[1]] It works for the Create, Responses and Webhooks APIs.[[2]] It needs only a Typeform account.[[3]] Choose it for your own account only, not for connecting other users. No approval is needed. Composio has no listed toolkit for it.",
+            "where": "https://www.typeform.com/developers/get-started/personal-access-token/",
+            "extras": [],
+            "claims": [
+              {
+                "text": "A personal access token lets a developer call the API directly without an OAuth app.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              },
+              {
+                "text": "A personal access token is needed for the Create and Responses APIs and webhooks.",
+                "sourceUrl": null,
+                "quote": "F22",
+                "endpointUrl": null
+              },
+              {
+                "text": "Using the APIs needs a Typeform account.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Typeform MCP server",
+            "description": "Typeform hosts an MCP server at https://api.typeform.com/mcp with OAuth 2.0 authorization on first connect.[[1]] Connectors register self-service by hosting a client metadata document, with no allowlist.[[2]] Dynamic client registration is only added exceptionally by request.[[3]] Users must grant all scopes and cannot customize them.[[4]] Composio lists a Typeform MCP toolkit. Choose it when an MCP client is enough.",
+            "where": "https://api.typeform.com/mcp",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Typeform hosts an MCP server at https://api.typeform.com/mcp and authorization is OAuth 2.0.",
+                "sourceUrl": null,
+                "quote": "F26",
+                "endpointUrl": null
+              },
+              {
+                "text": "Connectors register with a hosted client metadata document, with no allowlist request.",
+                "sourceUrl": null,
+                "quote": "F5",
+                "endpointUrl": null
+              },
+              {
+                "text": "Typeform may exceptionally add a developer to its Dynamic Client Registration allowlist.",
+                "sourceUrl": null,
+                "quote": "F25",
+                "endpointUrl": null
+              },
+              {
+                "text": "MCP users cannot customize the scopes they grant.",
+                "sourceUrl": null,
+                "quote": "F12",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:47:58.072Z",
+      "elapsedMs": 129479,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:47:59.439Z",
+      "elapsedMs": 130846,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Typeform account that will own the app.[[1]]",
+            "A complete homepage URL for your app.[[2]]",
+            "A complete callback URL, which is the redirect URI from your Composio auth config.[[3]]"
+          ],
+          "claims": [
+            {
+              "text": "To use Typeform's APIs you need a Typeform account.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            },
+            {
+              "text": "The App website field takes the complete URL of the app's homepage.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Redirect URI(s) field takes the complete callback URL of the app.",
+              "sourceUrl": null,
+              "quote": "F29",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:47:59.440Z",
+      "elapsedMs": 130847,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:47:59.739Z",
+      "elapsedMs": 131146,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:47:59.739Z",
+      "elapsedMs": 131146,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:48:01.180Z",
+      "elapsedMs": 132587,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "Your forms go into Private mode when responses reach 100% of the plan limit.[[1]]",
+            "why": "Test submissions through a published form count toward the monthly response limit.[[2]]",
+            "fix": "Wait for the next month or upgrade the plan.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "At 100%, forms go into Private mode until the next month begins or you upgrade your plan.",
+                "sourceUrl": null,
+                "quote": "F3",
+                "endpointUrl": null
+              },
+              {
+                "text": "The Free plan includes 10 responses per month across all forms combined.",
+                "sourceUrl": null,
+                "quote": "F20",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:48:01.180Z",
+      "elapsedMs": 132587,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:48:02.330Z",
+      "elapsedMs": 133737,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:48:02.331Z",
+      "elapsedMs": 133738,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:48:03.635Z",
+      "elapsedMs": 135042,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Which Typeform plan or organization setup is needed to see Developer Apps?",
+            "whoToAsk": "Typeform Support",
+            "whereToLook": "Typeform pricing page and the help center developer tools section"
+          },
+          {
+            "question": "Is there any limit on users or installs for an unreviewed app?",
+            "whoToAsk": "Typeform developer community",
+            "whereToLook": "https://community.typeform.com/typeform-developers-44"
+          },
+          {
+            "question": "Is there any activation delay after registering an app?",
+            "whoToAsk": "Typeform developer community",
+            "whereToLook": "https://community.typeform.com/typeform-developers-44"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:48:03.635Z",
+      "elapsedMs": 135042,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:48:04.973Z",
+      "elapsedMs": 136380,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:48:04.973Z",
+      "elapsedMs": 136380,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:48:05.041Z",
+      "elapsedMs": 136448,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to your Typeform account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Typeform account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:48:09.020Z",
+      "elapsedMs": 140427,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to your Typeform account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Typeform account",
+        "value": {
+          "title": "Sign in to your Typeform account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Sign in to the Typeform account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you are signed in to Typeform.",
+          "role": "account",
+          "url": "https://www.typeform.com",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the account that will own the OAuth app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:48:09.020Z",
+      "elapsedMs": 140427,
+      "kind": "draft",
+      "message": "Writing step 2: Register the app in Developer Apps",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Register the app in Developer Apps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:48:09.775Z",
+      "elapsedMs": 141182,
+      "kind": "draft",
+      "message": "Wrote step 2: Register the app in Developer Apps",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Register the app in Developer Apps",
+        "value": {
+          "title": "Register the app in Developer Apps",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the admin panel and, under the **Organization** section, click **Developer Apps**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Register a new app**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "In the **App Name** field, type the name your users will see.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "In the **App website** field, type the complete URL of your app's homepage.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "In the **Redirect URI(s)** field, type the complete callback URL: copy the redirect URI shown in your Composio auth config and paste it here.[[3]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Register app**.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Copy the client ID and client secret shown; you paste them into Composio in the next step.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match the one in your Composio auth config, character for character.",
+          "finishedWhen": "the app is registered and you have its client ID and client secret.",
+          "role": "create_app",
+          "url": "https://www.typeform.com/developers/get-started/applications/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the app name and homepage your users will see."
+            },
+            {
+              "text": "Register the app with Composio's redirect URI."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Under the Organization section, click Developer Apps, then Register a new app, then type the App Name.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "The App website field takes the complete homepage URL, and Register app finishes registration.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Redirect URI(s) field takes the complete callback URL of the app.",
+              "sourceUrl": null,
+              "quote": "F29",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:48:09.816Z",
+      "elapsedMs": 141223,
+      "kind": "draft",
+      "message": "Writing step 3: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:48:11.223Z",
+      "elapsedMs": 142630,
+      "kind": "draft",
+      "message": "Wrote step 3: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, create an auth config for Typeform that uses your own credentials.",
+              "paste": null
+            },
+            {
+              "text": "Paste the client ID and client secret from Typeform into the matching fields.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the one you entered in Typeform.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is saved.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config with your Typeform client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:48:11.251Z",
+      "elapsedMs": 142658,
+      "kind": "draft",
+      "message": "Writing step 4: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:48:13.041Z",
+      "elapsedMs": 144448,
+      "kind": "draft",
+      "message": "Wrote step 4: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, start a connection with the auth config.",
+              "paste": null
+            },
+            {
+              "text": "Log in to Typeform on the screen that opens.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "On the consent screen, click to grant access.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "Composio shows the Typeform account as connected.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Typeform account through the consent screen."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://public-assets.typeform.com/public/devportal-apps/auth.png",
+              "caption": "Example consent screen that lists the scope of access.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Users log in to Typeform, then see a consent screen listing the scope of access to grant or deny.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:48:13.408Z",
+      "elapsedMs": 144815,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:48:13.408Z",
+      "elapsedMs": 144815,
+      "kind": "draft",
+      "message": "Writing stages_unused",
+      "data": {
+        "phase": "start",
+        "key": "stages_unused"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:48:13.409Z",
+      "elapsedMs": 144816,
+      "kind": "draft",
+      "message": "Wrote stages_unused",
+      "data": {
+        "phase": "done",
+        "key": "stages_unused"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:48:14.502Z",
+      "elapsedMs": 145909,
+      "kind": "draft",
+      "message": "The writer started its answer again",
+      "data": {
+        "phase": "restart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:48:14.558Z",
+      "elapsedMs": 145965,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:48:14.793Z",
+      "elapsedMs": 146200,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:48:14.793Z",
+      "elapsedMs": 146200,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:48:15.195Z",
+      "elapsedMs": 146602,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:48:15.196Z",
+      "elapsedMs": 146603,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:48:15.459Z",
+      "elapsedMs": 146866,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:48:15.459Z",
+      "elapsedMs": 146866,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:48:16.792Z",
+      "elapsedMs": 148199,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You register the app yourself in the Typeform admin panel under Developer Apps and enter a name, website and redirect URI.[[1]]",
+          "surprises": "Access tokens expire after 1 week by default, so token refresh matters early.[[2]]",
+          "decideFirst": "Decide the app name and homepage URL you will enter at registration, because the form asks for both.[[3]]",
+          "claims": [
+            {
+              "text": "Anyone with a Typeform account can register an app in the admin panel under Organization > Developer Apps.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "The default expiration period for access tokens is 1 week.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            },
+            {
+              "text": "Registration asks for an app name and an app website.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:48:16.792Z",
+      "elapsedMs": 148199,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:48:17.691Z",
+      "elapsedMs": 149098,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:48:17.692Z",
+      "elapsedMs": 149099,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:48:29.064Z",
+      "elapsedMs": 160471,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:48:29.064Z",
+      "elapsedMs": 160471,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:48:29.065Z",
+      "elapsedMs": 160472,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:48:29.065Z",
+      "elapsedMs": 160472,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:48:29.066Z",
+      "elapsedMs": 160473,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:48:29.066Z",
+      "elapsedMs": 160473,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:48:29.067Z",
+      "elapsedMs": 160474,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:48:29.067Z",
+      "elapsedMs": 160474,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:48:29.067Z",
+      "elapsedMs": 160474,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:48:29.067Z",
+      "elapsedMs": 160474,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:48:29.073Z",
+      "elapsedMs": 160480,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:48:29.073Z",
+      "elapsedMs": 160480,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:48:29.078Z",
+      "elapsedMs": 160485,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:48:29.078Z",
+      "elapsedMs": 160485,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:48:29.079Z",
+      "elapsedMs": 160486,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:48:29.079Z",
+      "elapsedMs": 160486,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:48:30.125Z",
+      "elapsedMs": 161532,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:48:30.126Z",
+      "elapsedMs": 161533,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:48:33.729Z",
+      "elapsedMs": 165136,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Personal access token",
+            "description": "A token for your own account that calls the API directly without an OAuth app.[[1]] It is needed for the Create and Responses APIs and webhooks.[[2]] It needs only a Typeform account.[[3]] Choose it for your own account only, not for connecting other users. Composio lists no toolkit for it.",
+            "where": "https://www.typeform.com/developers/get-started/personal-access-token/",
+            "extras": [],
+            "claims": [
+              {
+                "text": "A personal access token lets a developer call the API directly without an OAuth app.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              },
+              {
+                "text": "A personal access token is needed for the Create and Responses APIs and webhooks.",
+                "sourceUrl": null,
+                "quote": "F22",
+                "endpointUrl": null
+              },
+              {
+                "text": "Using the APIs needs a Typeform account.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Typeform MCP server",
+            "description": "Typeform hosts an MCP server at https://api.typeform.com/mcp with OAuth 2.0 authorization on first connect.[[1]] Connectors register self-service by hosting a client metadata document, with no allowlist.[[2]] Dynamic client registration is only added exceptionally by request.[[3]] Users must grant all scopes and cannot customize them.[[4]] Composio lists a Typeform MCP toolkit. Choose it when an MCP client is enough.",
+            "where": "https://api.typeform.com/mcp",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Typeform hosts an MCP server at https://api.typeform.com/mcp and authorization is OAuth 2.0.",
+                "sourceUrl": null,
+                "quote": "F26",
+                "endpointUrl": null
+              },
+              {
+                "text": "Connectors register with a hosted client metadata document, with no allowlist request.",
+                "sourceUrl": null,
+                "quote": "F5",
+                "endpointUrl": null
+              },
+              {
+                "text": "Typeform may exceptionally add a developer to its Dynamic Client Registration allowlist.",
+                "sourceUrl": null,
+                "quote": "F25",
+                "endpointUrl": null
+              },
+              {
+                "text": "MCP users cannot customize the scopes they grant.",
+                "sourceUrl": null,
+                "quote": "F12",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:48:33.729Z",
+      "elapsedMs": 165137,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:48:34.862Z",
+      "elapsedMs": 166269,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Typeform account that will own the app.[[1]]",
+            "A complete homepage URL for your app.[[2]]",
+            "A complete callback URL, which is the redirect URI from your Composio auth config.[[3]]"
+          ],
+          "claims": [
+            {
+              "text": "To use Typeform's APIs you need a Typeform account.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            },
+            {
+              "text": "The App website field takes the complete URL of the app's homepage.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Redirect URI(s) field takes the complete callback URL of the app.",
+              "sourceUrl": null,
+              "quote": "F29",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:48:34.863Z",
+      "elapsedMs": 166270,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:48:35.159Z",
+      "elapsedMs": 166566,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:48:35.159Z",
+      "elapsedMs": 166566,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:48:36.232Z",
+      "elapsedMs": 167639,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "Your forms go into Private mode when responses reach 100% of the plan limit.[[1]]",
+            "why": "The Free plan includes 10 responses per month across all forms combined.[[2]]",
+            "fix": "Wait for the next month or upgrade the plan.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "At 100%, forms go into Private mode until the next month begins or you upgrade your plan.",
+                "sourceUrl": null,
+                "quote": "F3",
+                "endpointUrl": null
+              },
+              {
+                "text": "The Free plan includes 10 responses per month across all forms combined.",
+                "sourceUrl": null,
+                "quote": "F20",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:48:36.233Z",
+      "elapsedMs": 167640,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:48:37.293Z",
+      "elapsedMs": 168700,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:48:37.294Z",
+      "elapsedMs": 168701,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:48:38.292Z",
+      "elapsedMs": 169699,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Which Typeform plan or organization setup is needed to see Developer Apps?",
+            "whoToAsk": "Typeform Support",
+            "whereToLook": "Typeform pricing page and the help center developer tools section"
+          },
+          {
+            "question": "Is there any limit on users or installs for an unreviewed app?",
+            "whoToAsk": "Typeform developer community",
+            "whereToLook": "https://community.typeform.com/typeform-developers-44"
+          },
+          {
+            "question": "Is there any activation delay after registering an app?",
+            "whoToAsk": "Typeform developer community",
+            "whereToLook": "https://community.typeform.com/typeform-developers-44"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:48:38.292Z",
+      "elapsedMs": 169699,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:48:39.505Z",
+      "elapsedMs": 170912,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:48:39.506Z",
+      "elapsedMs": 170913,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:48:39.591Z",
+      "elapsedMs": 170998,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to your Typeform account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Typeform account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:48:40.427Z",
+      "elapsedMs": 171834,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to your Typeform account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Typeform account",
+        "value": {
+          "title": "Sign in to your Typeform account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Sign in to the Typeform account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you are signed in to Typeform.",
+          "role": "account",
+          "url": "https://www.typeform.com",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the account that will own the OAuth app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T09:48:40.524Z",
+      "elapsedMs": 171931,
+      "kind": "draft",
+      "message": "Writing step 2: Register the app in Developer Apps",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Register the app in Developer Apps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T09:48:43.470Z",
+      "elapsedMs": 174877,
+      "kind": "draft",
+      "message": "Wrote step 2: Register the app in Developer Apps",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Register the app in Developer Apps",
+        "value": {
+          "title": "Register the app in Developer Apps",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the admin panel and, under the **Organization** section, click **Developer Apps**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Register a new app**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "In the **App Name** field, type the name your users will see.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "In the **App website** field, type the complete URL of your app's homepage.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "In the **Redirect URI(s)** field, type the complete callback URL: copy the redirect URI shown in your Composio auth config and paste it here.[[3]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Register app**.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Copy the client ID and client secret shown; you paste them into Composio in the next step.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match the one in your Composio auth config, character for character.",
+          "finishedWhen": "the app is registered and you have its client ID and client secret.",
+          "role": "create_app",
+          "url": "https://www.typeform.com/developers/get-started/applications/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the app name and homepage your users will see."
+            },
+            {
+              "text": "Register the app with Composio's redirect URI."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Under the Organization section, click Developer Apps, then Register a new app, then type the App Name.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "The App website field takes the complete homepage URL, and Register app finishes registration.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Redirect URI(s) field takes the complete callback URL of the app.",
+              "sourceUrl": null,
+              "quote": "F29",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T09:48:43.529Z",
+      "elapsedMs": 174936,
+      "kind": "draft",
+      "message": "Writing step 3: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T09:48:44.746Z",
+      "elapsedMs": 176153,
+      "kind": "draft",
+      "message": "Wrote step 3: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, create an auth config for Typeform that uses your own credentials.",
+              "paste": null
+            },
+            {
+              "text": "Paste the client ID and client secret from Typeform into the matching fields.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the one you entered in Typeform.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is saved.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config with your Typeform client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T09:48:44.791Z",
+      "elapsedMs": 176198,
+      "kind": "draft",
+      "message": "Writing step 4: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T09:48:46.427Z",
+      "elapsedMs": 177834,
+      "kind": "draft",
+      "message": "Wrote step 4: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, start a connection with the auth config.",
+              "paste": null
+            },
+            {
+              "text": "Log in to Typeform on the screen that opens.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "On the consent screen, click to grant access.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "Composio shows the Typeform account as connected.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Typeform account through the consent screen."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://public-assets.typeform.com/public/devportal-apps/auth.png",
+              "caption": "Example consent screen that lists the scope of access.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Users log in to Typeform, then see a consent screen listing the scope of access to grant or deny.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T09:48:46.516Z",
+      "elapsedMs": 177923,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T09:48:47.222Z",
+      "elapsedMs": 178629,
+      "kind": "verify",
+      "message": "Checking 44 quotes against the pages"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T09:48:47.545Z",
+      "elapsedMs": 178952,
+      "kind": "verify",
+      "message": "Quote check: 44 of 44 found",
+      "data": {
+        "found": 44,
+        "total": 44,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T09:48:47.549Z",
+      "elapsedMs": 178956,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to your Typeform account\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 228,
+      "at": "2026-12-13T09:48:47.551Z",
+      "elapsedMs": 178958,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 39 claims follow from their quotes (11 behind the difficulty facts and time estimates, 28 others)"
+    },
+    {
+      "seq": 229,
+      "at": "2026-12-13T09:49:07.505Z",
+      "elapsedMs": 198913,
+      "kind": "verify",
+      "message": "Second check: 39 supported, 5 partly supported, 0 not supported",
+      "data": {
+        "supported": 39,
+        "partlySupported": 5,
+        "notSupported": 0
+      }
+    },
+    {
+      "seq": 230,
+      "at": "2026-12-13T09:49:38.863Z",
+      "elapsedMs": 230270,
+      "kind": "verify",
+      "message": "Repaired 5 claims: 0 got a better quote, 5 were split, 0 were marked unverified or unknown",
+      "data": {
+        "corrected": 5
+      }
+    },
+    {
+      "seq": 231,
+      "at": "2026-12-13T09:49:52.914Z",
+      "elapsedMs": 244321,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 3 kept as probable"
+    },
+    {
+      "seq": 232,
+      "at": "2026-12-13T09:50:01.195Z",
+      "elapsedMs": 252602,
+      "kind": "verify",
+      "message": "Text check: 34 statements checked against the claims their numbers point to; 9 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 233,
+      "at": "2026-12-13T09:50:10.457Z",
+      "elapsedMs": 261864,
+      "kind": "verify",
+      "message": "Proof search: of 9 unproven statements, 0 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 234,
+      "at": "2026-12-13T09:50:10.784Z",
+      "elapsedMs": 262191,
+      "kind": "status",
+      "message": "Logo saved from https://cdn.prod.website-files.com/66ffe2174aa8e8d5661c2708/68b6f00951eb33cd19b77288_Frame%201867174.png"
+    },
+    {
+      "seq": 235,
+      "at": "2026-12-13T09:50:10.784Z",
+      "elapsedMs": 262191,
+      "kind": "logo",
+      "message": "Logo saved from https://cdn.prod.website-files.com/66ffe2174aa8e8d5661c2708/68b6f00951eb33cd19b77288_Frame%201867174.png",
+      "data": {
+        "url": "/api/logos/typeform?v=mxlnxhsw",
+        "sourceUrl": "https://cdn.prod.website-files.com/66ffe2174aa8e8d5661c2708/68b6f00951eb33cd19b77288_Frame%201867174.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 236,
+      "at": "2026-12-13T09:50:10.784Z",
+      "elapsedMs": 262191,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: not checked. The guide has no developer console address."
+    },
+    {
+      "seq": 237,
+      "at": "2026-12-13T09:50:10.788Z",
+      "elapsedMs": 262195,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 238,
+      "at": "2026-12-13T09:50:32.410Z",
+      "elapsedMs": 283817,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/typeform-mxlnrvhp"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 239,
+      "at": "2026-12-13T09:50:32.411Z",
+      "elapsedMs": 283818,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:50:31.782Z",
+          "at": "2026-12-13T09:50:32.403Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://www.typeform.com/",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 240,
+      "at": "2026-12-13T09:50:40.032Z",
+      "elapsedMs": 291439,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:50:34.134Z",
+          "at": "2026-12-13T09:50:40.030Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                1183,
+                116
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 1183,
+            "y": 116
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 241,
+      "at": "2026-12-13T09:50:41.162Z",
+      "elapsedMs": 292569,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:50:41.103Z",
+          "at": "2026-12-13T09:50:41.162Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://admin.typeform.com/signup"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 242,
+      "at": "2026-12-13T09:50:53.190Z",
+      "elapsedMs": 304597,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:50:42.723Z",
+          "at": "2026-12-13T09:50:53.188Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                959,
+                605
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 959,
+            "y": 605
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 243,
+      "at": "2026-12-13T09:50:53.259Z",
+      "elapsedMs": 304666,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:50:53.218Z",
+          "at": "2026-12-13T09:50:53.259Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 button(button) \"Previous slide\"\nref_2 button(button) \"Start auto play\"\nref_3 button(button) \"Go to item 1\"\nref_4 button(button) \"Go to item 2\"\nref_5 button(button) \"Current item\"\nref_6 button(button) \"Next slide\"\nref_7 button(button) \"English\"\nref_8 button(button) \"Log in\"\nref_9 a(link) \"\"\nref_10 input(text) \"Email\"\nref_11 input(password) \"Password\"\nref_12 button(button) \"on\"\nref_13 a \"Typeform’s Terms of Service\"\nref_14 a \"Privacy Policy\"\nref_15 a \"Data Processing Agreement.\"\nref_16 button(button) \"See options\"\nref_17 input(submit) \"Create my free account\"\nref_18 a \"Privacy Policy\"\nref_19 a \"Terms of Service\"\nref_20 a \", opens in a new tab\"\nref_21 button \"Cookie settings, Opens the preference center dialog\"\nref_22 button \"Accept all cookies\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 244,
+      "at": "2026-12-13T09:51:00.811Z",
+      "elapsedMs": 312218,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:50:54.993Z",
+          "at": "2026-12-13T09:51:00.809Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_10"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 384
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 245,
+      "at": "2026-12-13T09:51:06.676Z",
+      "elapsedMs": 318083,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:51:00.826Z",
+          "at": "2026-12-13T09:51:06.673Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_11"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s7.jpg",
+          "after": "s7-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 443
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 246,
+      "at": "2026-12-13T09:51:06.773Z",
+      "elapsedMs": 318180,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:51:06.699Z",
+          "at": "2026-12-13T09:51:06.773Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://admin.typeform.com/signup-email"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 247,
+      "at": "2026-12-13T09:51:14.500Z",
+      "elapsedMs": 325907,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:51:08.565Z",
+          "at": "2026-12-13T09:51:14.497Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                769,
+                498
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s9.jpg",
+          "after": "s9-after.jpg",
+          "point": {
+            "x": 769,
+            "y": 498
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 248,
+      "at": "2026-12-13T09:51:20.446Z",
+      "elapsedMs": 331853,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:51:14.526Z",
+          "at": "2026-12-13T09:51:20.442Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                959,
+                614
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s10.jpg",
+          "after": "s10-after.jpg",
+          "point": {
+            "x": 959,
+            "y": 614
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 249,
+      "at": "2026-12-13T09:51:20.591Z",
+      "elapsedMs": 331998,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T09:51:20.471Z",
+          "at": "2026-12-13T09:51:20.591Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://admin.typeform.com/signup-email"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 250,
+      "at": "2026-12-13T09:51:28.191Z",
+      "elapsedMs": 339598,
+      "kind": "walkthrough",
+      "message": "Sign-up: opened https://admin.typeform.com/login",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T09:51:22.553Z",
+          "at": "2026-12-13T09:51:28.189Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://admin.typeform.com/login",
+            "stage": "Log in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Navigated to https://admin.typeform.com/login\nCode's verdict on this page: sign in.",
+          "screenshot": "s12.jpg",
+          "verdict": "sign_in",
+          "step": 1,
+          "stage": "Log in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 251,
+      "at": "2026-12-13T09:51:28.269Z",
+      "elapsedMs": 339676,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T09:51:28.220Z",
+          "at": "2026-12-13T09:51:28.269Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a(link) \"\"\nref_2 a(link) \"Contact us\"\nref_3 button(button) \"English\"\nref_4 button(button) \"Continue with Google\"\nref_5 button(button) \"Continue with Microsoft\"\nref_6 input(email) \"Email\"\nref_7 button(submit) \"Continue with email\"\nref_8 button \"Log in with SSO\"\nref_9 a(link) \"Sign up\"\nref_10 button(button) \"Previous slide\"\nref_11 button(button) \"Stop auto play\"\nref_12 button(button) \"Go to item 1\"\nref_13 button(button) \"Current item\"\nref_14 button(button) \"Go to item 3\"\nref_15 button(button) \"Next slide\"\nref_16 a \", opens in a new tab\"\nref_17 button \"Cookie settings, Opens the preference center dialog\"\nref_18 button \"Accept all cookies\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 252,
+      "at": "2026-12-13T09:51:35.791Z",
+      "elapsedMs": 347198,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T09:51:29.953Z",
+          "at": "2026-12-13T09:51:35.789Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_6"
+            },
+            "value": "[hidden]",
+            "stage": "Log in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s14.jpg",
+          "after": "s14-after.jpg",
+          "point": {
+            "x": 332,
+            "y": 502
+          },
+          "step": 1,
+          "stage": "Log in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 253,
+      "at": "2026-12-13T09:51:41.570Z",
+      "elapsedMs": 352977,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T09:51:35.804Z",
+          "at": "2026-12-13T09:51:41.568Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_7"
+            },
+            "stage": "Log in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s15.jpg",
+          "after": "s15-after.jpg",
+          "point": {
+            "x": 327,
+            "y": 562
+          },
+          "step": 1,
+          "stage": "Log in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 254,
+      "at": "2026-12-13T09:51:41.672Z",
+      "elapsedMs": 353079,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T09:51:41.587Z",
+          "at": "2026-12-13T09:51:41.672Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://admin.typeform.com/login"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 255,
+      "at": "2026-12-13T09:51:49.353Z",
+      "elapsedMs": 360760,
+      "kind": "walkthrough",
+      "message": "Sign-up: opened https://admin.typeform.com/signup-email",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T09:51:43.855Z",
+          "at": "2026-12-13T09:51:49.352Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://admin.typeform.com/signup-email",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Navigated to https://admin.typeform.com/signup-email\nCode's verdict on this page: sign in.",
+          "screenshot": "s17.jpg",
+          "verdict": "sign_in",
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 256,
+      "at": "2026-12-13T09:51:49.390Z",
+      "elapsedMs": 360797,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T09:51:49.366Z",
+          "at": "2026-12-13T09:51:49.390Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 button(button) \"Previous slide\"\nref_2 button(button) \"Stop auto play\"\nref_3 button(button) \"Current item\"\nref_4 button(button) \"Go to item 2\"\nref_5 button(button) \"Go to item 3\"\nref_6 button(button) \"Next slide\"\nref_7 button(button) \"English\"\nref_8 button(button) \"Log in\"\nref_9 a(link) \"\"\nref_10 input(text) \"Email\"\nref_11 input(password) \"Password\"\nref_12 button(button) \"on\"\nref_13 a \"Typeform’s Terms of Service\"\nref_14 a \"Privacy Policy\"\nref_15 a \"Data Processing Agreement.\"\nref_16 button(button) \"See options\"\nref_17 input(submit) \"Create my free account\"\nref_18 a \"Privacy Policy\"\nref_19 a \"Terms of Service\"\nref_20 a \", opens in a new tab\"\nref_21 button \"Cookie settings, Opens the preference center dialog\"\nref_22 button \"Accept all cookies\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 257,
+      "at": "2026-12-13T09:51:57.083Z",
+      "elapsedMs": 368490,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s19",
+          "startedAt": "2026-12-13T09:51:51.066Z",
+          "at": "2026-12-13T09:51:57.080Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_10"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s19.jpg",
+          "after": "s19-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 384
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 258,
+      "at": "2026-12-13T09:52:03.174Z",
+      "elapsedMs": 374581,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s20",
+          "startedAt": "2026-12-13T09:51:57.150Z",
+          "at": "2026-12-13T09:52:03.172Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_11"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s20.jpg",
+          "after": "s20-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 443
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 259,
+      "at": "2026-12-13T09:52:09.020Z",
+      "elapsedMs": 380427,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s21",
+          "startedAt": "2026-12-13T09:52:03.191Z",
+          "at": "2026-12-13T09:52:09.018Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_12"
+            },
+            "value": true,
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s21.jpg",
+          "after": "s21-after.jpg",
+          "point": {
+            "x": 770,
+            "y": 498
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 260,
+      "at": "2026-12-13T09:52:14.836Z",
+      "elapsedMs": 386243,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s22",
+          "startedAt": "2026-12-13T09:52:09.038Z",
+          "at": "2026-12-13T09:52:14.834Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_17"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s22.jpg",
+          "after": "s22-after.jpg",
+          "point": {
+            "x": 960,
+            "y": 614
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 261,
+      "at": "2026-12-13T09:52:14.951Z",
+      "elapsedMs": 386358,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s23",
+          "startedAt": "2026-12-13T09:52:14.853Z",
+          "at": "2026-12-13T09:52:14.951Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://admin.typeform.com/signup-email"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 262,
+      "at": "2026-12-13T09:52:16.757Z",
+      "elapsedMs": 388164,
+      "kind": "walkthrough",
+      "message": "Sign-up: checked the inbox",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s24",
+          "startedAt": "2026-12-13T09:52:16.180Z",
+          "at": "2026-12-13T09:52:16.757Z",
+          "tool": "check_inbox",
+          "input": {
+            "method": 1
+          },
+          "output": "No email yet."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 263,
+      "at": "2026-12-13T09:52:18.462Z",
+      "elapsedMs": 389869,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s25",
+          "startedAt": "2026-12-13T09:52:18.453Z",
+          "at": "2026-12-13T09:52:18.462Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 264,
+      "at": "2026-12-13T09:52:26.167Z",
+      "elapsedMs": 397574,
+      "kind": "walkthrough",
+      "message": "Personal access token: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Personal access token",
+        "url": "/api/walkthrough-live/typeform-mxlnrvhp"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 265,
+      "at": "2026-12-13T09:52:26.167Z",
+      "elapsedMs": 397574,
+      "kind": "walkthrough",
+      "message": "Personal access token: read https://www.typeform.com/developers/get-started/personal-access-token/",
+      "data": {
+        "type": "call",
+        "player": "Personal access token",
+        "call": {
+          "id": "s26",
+          "startedAt": "2026-12-13T09:52:19.930Z",
+          "at": "2026-12-13T09:52:26.166Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.typeform.com/developers/get-started/personal-access-token/",
+            "method": 2
+          },
+          "output": "Method \"Personal access token\" starts now.\nAsked for: https://www.typeform.com/developers/get-started/personal-access-token/\nEnded at: https://www.typeform.com/developers/get-started/personal-access-token/\nHTTP status: 200\nTitle: Personal access token\nDevelopers Search Ctrl K\n\n- Documentation\n\n- Community\n\n- Troubleshooting\n\n- Changelog\n\n- Get Involved\n\n- Support\n\nLogin\nSign up\n\n×\nLogin\nSign up\n\nGet Started Guides\n\n- Run in Postman\n\n- Applications\n\n- Login button script\n\n- OAuth 2.0 scopes\n\n- Personal access token\n\n- EU Responses Data Center\n\n- Get hands-on\n\n- Data portability\n\nMCP Server Guides\n\n- Build an MCP connector\n\n- Core concepts\n\n- Supported tools\n\n- Plans and feature access\n\n- Testing\n\n- Submit feedback\n\nCreate API Guides\n\n- Walkthroughs\n\n- Translations\n\n- URL Parameters\n\n- Logic Jumps\n\n- Image sizes\n\n- Score and price\n\n- Recall Information\n\n- Workspaces\n\nReference\n\n- Retrieve account workspaces\n\n- Create account workspace\n\n- Retrieve workspaces\n\n- Create workspace\n\n- Delete workspace\n\n- Retrieve workspace\n\n- Update workspace\n\n- Retrieve forms\n\n- Create form\n\n- Delete form\n\n- Retrieve form\n\n- Update form (patch)\n\n- Update form\n\n- Retrieve custom form messages\n\n- Update custom messages\n\n- Retrieve translation payload\n\n- Retrieve translation statuses\n\n- Delete form translation\n\n- Retrieve form translation\n\n- Update form translation\n\n- Auto-translate form\n\n- Retrieve images collection\n\n- Create image\n\n- Delete image\n\n- Retrieve image\n\n- Retrieve background by size\n\n- Retrieve choice image by size\n\n- Retrieve image by size\n\n- Upload a video file\n\n- Batch fetch videos with clip configurations\n\n- Retrieve themes\n\n- Create theme\n\n- Delete theme\n\n- Retrieve theme\n\n- Update theme (partial update)\n\n- Update theme (whole definition)\n\nResponses API Guides\n\n- Walkthroughs\n\n- JSON response explanation\n\n- Right To Be Forgotten (RTBF)\n\n- RTBF custom script\n\nReference\n\n- Delete responses\n\n- Retrieve responses\n\n- Search responses using advanced filters\n\n- Download all files uploaded by respondents for a form\n\n- Get a file from a response\n\n- Get audio master file (download)\n\n- Request audio master file generation\n\n- Get video master file (download)\n\n- Request video master file generation\n\nWebhooks API Guides\n\n- Walkthroughs\n\n- Example webhook payload\n\n- Secure your webhooks\n\nReference\n\n- Retrieve webhooks\n\n- Delete webhook\n\n- Retrieve single webhook\n\n- Create or update webhook\n\nEmbed Guides\n\n-\n\n- Vanilla Embed Library\n\n- -- Inline embed\n\n- -- Modal embeds\n\n- -- Configuration\n\n- -- Hidden Fields\n\n- -- Callbacks\n\n- React Embed Library\n\n- Contributing\n\n- Mobile apps\n\n- Custom embeds\n\nPersonal access token for Typeform's APIs\nTo use the Typeform Create, Responses, and Webhooks APIs, you need to pass your personal access token in the Authorization header of your requests. Our Embed SDK doesn't require an access token.\nAccess tokens are long strings of random characters that look something like this: [hidden] . Your access token is unique to you. We use it to identify you and make sure that only you can access your typeforms and results.\nTo use our APIs, you need a Typeform account — if you don't have one, head to www.typeform.com to register before you get started here.\nNOTE: Anyone with your personal access token can read, update, and delete your typeforms and data, so keep access tokens and your client_id and client_secret codes safe ! Also, don't commit to source control with your access token, client_id , or client_secret in your code — use a placeholder like ACCESS_TOKEN instead.\nTo use the Create and Responses APIs or set up a webhook (for example, with cURL or Postman), you need a personal access token. You must pass a valid personal access token in the Authorization header of every request.\nYou can generate personal access tokens in your Typeform account. Here's how:\n\n- Log in to your account at Typeform .\n\n- In the upper-left corner, in the drop-down menu next to your username, click Account .\n\n- In the left menu, click Personal to",
+          "screenshot": "s26.jpg",
+          "verdict": "opened",
+          "key": "Account created",
+          "method": "Personal access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 266,
+      "at": "2026-12-13T09:52:28.581Z",
+      "elapsedMs": 399988,
+      "kind": "walkthrough",
+      "message": "Personal access token: fetched https://api.typeform.com/me",
+      "data": {
+        "type": "call",
+        "player": "Personal access token",
+        "call": {
+          "id": "s27",
+          "startedAt": "2026-12-13T09:52:27.729Z",
+          "at": "2026-12-13T09:52:28.581Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://api.typeform.com/me",
+            "method": 2
+          },
+          "output": "Asked for: https://api.typeform.com/me\nEnded at: https://api.typeform.com/me\nHTTP status: 401\nContent type: text/plain; charset=utf-8\nStart of the answer:\n{\"code\":\"AUTHENTICATION_FAILED\",\"description\":\"authentication credentials not found on the Request Headers\"}",
+          "method": "Personal access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 267,
+      "at": "2026-12-13T09:52:29.658Z",
+      "elapsedMs": 401065,
+      "kind": "walkthrough",
+      "message": "Personal access token: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Personal access token",
+        "call": {
+          "id": "s28",
+          "startedAt": "2026-12-13T09:52:29.650Z",
+          "at": "2026-12-13T09:52:29.658Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Personal access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 268,
+      "at": "2026-12-13T09:52:31.401Z",
+      "elapsedMs": 402808,
+      "kind": "walkthrough",
+      "message": "Typeform MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Typeform MCP server",
+        "url": "/api/walkthrough-live/typeform-mxlnrvhp"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 269,
+      "at": "2026-12-13T09:52:31.401Z",
+      "elapsedMs": 402808,
+      "kind": "walkthrough",
+      "message": "Typeform MCP server: fetched https://api.typeform.com/mcp",
+      "data": {
+        "type": "call",
+        "player": "Typeform MCP server",
+        "call": {
+          "id": "s29",
+          "startedAt": "2026-12-13T09:52:31.115Z",
+          "at": "2026-12-13T09:52:31.401Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://api.typeform.com/mcp",
+            "method": 3
+          },
+          "output": "Method \"Typeform MCP server\" starts now.\nAsked for: https://api.typeform.com/mcp\nEnded at: https://api.typeform.com/mcp\nHTTP status: 401\nContent type: application/json\nStart of the answer:\n{\"error\":\"not authorized\"}\n",
+          "method": "Typeform MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 270,
+      "at": "2026-12-13T09:52:31.820Z",
+      "elapsedMs": 403227,
+      "kind": "walkthrough",
+      "message": "Typeform MCP server: fetched https://api.typeform.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Typeform MCP server",
+        "call": {
+          "id": "s30",
+          "startedAt": "2026-12-13T09:52:31.514Z",
+          "at": "2026-12-13T09:52:31.820Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://api.typeform.com/.well-known/oauth-authorization-server",
+            "method": 3
+          },
+          "output": "Asked for: https://api.typeform.com/.well-known/oauth-authorization-server\nEnded at: https://api.typeform.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://api.typeform.com\",\"authorization_endpoint\":\"https://api.typeform.com/oauth/authorize\",\"token_endpoint\":\"https://api.typeform.com/oauth/token\",\"registration_endpoint\":\"https://api.typeform.com/oauth/register\",\"jwks_uri\":\"https://api.typeform.com/.well-known/jwks.json\",\"scopes_supported\":[\"offline_access\",\"accounts:read\",\"automations:read\",\"automations:write\",\"contacts:read\",\"contacts:write\",\"forms:read\",\"forms:write\",\"pages:read\",\"pages:write\",\"images:read\",\"images:write\",\"insights:read\",\"packages:read\",\"subscriptions:read\",\"themes:read\",\"themes:write\",\"responses:read\",\"responses:write\",\"webhooks:read\",\"webhooks:write\",\"workspaces:read\",\"workspaces:write\",\"studies:read\",\"sessions:read\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"code_challenge_methods_supported\":[\"S256\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_post\",\"client_secret_basic\",\"none\",\"private_key_jwt\"],\"token_endpoint_auth_signing_alg_values_supported\":[\"RS256\"],\"client_id_metadata_document_supported\":true}\n",
+          "method": "Typeform MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 271,
+      "at": "2026-12-13T09:52:33.245Z",
+      "elapsedMs": 404652,
+      "kind": "walkthrough",
+      "message": "3: asked our code to register an app at https://api.typeform.com/oauth/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s31",
+          "startedAt": "2026-12-13T09:52:33.232Z",
+          "at": "2026-12-13T09:52:33.245Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://api.typeform.com/oauth/register",
+            "method": 3
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden).",
+          "method": "Typeform MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 272,
+      "at": "2026-12-13T09:52:34.228Z",
+      "elapsedMs": 405635,
+      "kind": "walkthrough",
+      "message": "Typeform MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Typeform MCP server",
+        "call": {
+          "id": "s32",
+          "startedAt": "2026-12-13T09:52:34.222Z",
+          "at": "2026-12-13T09:52:34.228Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Typeform MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 273,
+      "at": "2026-12-13T09:52:41.968Z",
+      "elapsedMs": 413375,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 274,
+      "at": "2026-12-13T09:52:41.969Z",
+      "elapsedMs": 413376,
+      "kind": "walkthrough",
+      "message": "Personal access token: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Personal access token"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 275,
+      "at": "2026-12-13T09:52:41.969Z",
+      "elapsedMs": 413376,
+      "kind": "walkthrough",
+      "message": "Typeform MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Typeform MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 276,
+      "at": "2026-12-13T09:52:42.039Z",
+      "elapsedMs": 413446,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/typeform/video-signup.mp4",
+        "durationMs": 130250,
+        "bytes": 388647
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 277,
+      "at": "2026-12-13T09:52:42.249Z",
+      "elapsedMs": 413656,
+      "kind": "walkthrough",
+      "message": "Personal access token: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Personal access token",
+        "url": "/api/walkthrough/typeform/video-personalaccesstoken.mp4",
+        "durationMs": 4750,
+        "bytes": 39084
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 278,
+      "at": "2026-12-13T09:52:43.353Z",
+      "elapsedMs": 414760,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/typeform/video-signup.mp4",
+        "durationMs": 98250,
+        "bytes": 261523
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 279,
+      "at": "2026-12-13T09:52:43.501Z",
+      "elapsedMs": 414908,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "typeform",
+          "provider": "Typeform",
+          "startedAt": "2026-12-13T09:50:10.789Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 151182,
+          "costUsd": 0.17457849999999997,
+          "failure": null,
+          "summary": "I could not make a Typeform account. Sign-up with the given email twice showed \"Something went wrong. You might already have an account\", yet login said the email is not linked to any account, and no email arrived. The primary method was blocked at step 1. The personal token method needs an account, so I only confirmed the API returns 401 without a token. The MCP server method worked: the registration endpoint listed in Typeform's OAuth metadata accepted an app registration and returned a client ID.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to your Typeform account",
+              "reached": "refused",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "Sign-up with the test email showed 'Something went wrong. You might already have an account', while login said no account is linked to that email.",
+              "difference": "The guide should say that email sign-up can fail with a generic 'Something went wrong. You might already have an account' error, even when login reports the email is unknown.",
+              "proof": [
+                "s11",
+                "s16",
+                "s23",
+                "s24"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://api.typeform.com/oauth/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": "An app can be created by code, with no account.",
+              "proof": [
+                "s31"
+              ],
+              "reached": "opened",
+              "guide": "adds",
+              "whatHappened": "The provider created an app and returned a client ID."
+            },
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "The guide says dynamic client registration is only added exceptionally by request, but Typeform's OAuth metadata lists a registration_endpoint (https://api.typeform.com/oauth/register) and it accepted an open registration and returned a client ID.",
+              "proof": [
+                "s30",
+                "s31"
+              ]
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://www.typeform.com",
+            "outcome": "account_created",
+            "stop": null,
+            "label": null,
+            "summary": "I could not make a Typeform account. Sign-up with the given email twice showed \"Something went wrong. You might already have an account\", yet login said the email is not linked to any account, and no email arrived. The primary method was blocked at step 1. The personal token method needs an account, so I only confirmed the API returns 401 without a token. The MCP server method worked: the registration endpoint listed in Typeform's OAuth metadata accepted an app registration and returned a client ID.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://www.typeform.com/developers/get-started/personal-access-token/",
+            "costUsd": 0.17457849999999997,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:50:31.782Z",
+                "at": "2026-12-13T09:50:32.403Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://www.typeform.com/",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:50:34.134Z",
+                "at": "2026-12-13T09:50:40.030Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      1183,
+                      116
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 1183,
+                  "y": 116
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:50:41.103Z",
+                "at": "2026-12-13T09:50:41.162Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://admin.typeform.com/signup"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:50:42.723Z",
+                "at": "2026-12-13T09:50:53.188Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      959,
+                      605
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 959,
+                  "y": 605
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:50:53.218Z",
+                "at": "2026-12-13T09:50:53.259Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 button(button) \"Previous slide\"\nref_2 button(button) \"Start auto play\"\nref_3 button(button) \"Go to item 1\"\nref_4 button(button) \"Go to item 2\"\nref_5 button(button) \"Current item\"\nref_6 button(button) \"Next slide\"\nref_7 button(button) \"English\"\nref_8 button(button) \"Log in\"\nref_9 a(link) \"\"\nref_10 input(text) \"Email\"\nref_11 input(password) \"Password\"\nref_12 button(button) \"on\"\nref_13 a \"Typeform’s Terms of Service\"\nref_14 a \"Privacy Policy\"\nref_15 a \"Data Processing Agreement.\"\nref_16 button(button) \"See options\"\nref_17 input(submit) \"Create my free account\"\nref_18 a \"Privacy Policy\"\nref_19 a \"Terms of Service\"\nref_20 a \", opens in a new tab\"\nref_21 button \"Cookie settings, Opens the preference center dialog\"\nref_22 button \"Accept all cookies\""
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:50:54.993Z",
+                "at": "2026-12-13T09:51:00.809Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_10"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s6.jpg",
+                "after": "s6-after.jpg",
+                "point": {
+                  "x": 960,
+                  "y": 384
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:51:00.826Z",
+                "at": "2026-12-13T09:51:06.673Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_11"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s7.jpg",
+                "after": "s7-after.jpg",
+                "point": {
+                  "x": 960,
+                  "y": 443
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:51:06.699Z",
+                "at": "2026-12-13T09:51:06.773Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://admin.typeform.com/signup-email"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:51:08.565Z",
+                "at": "2026-12-13T09:51:14.497Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      769,
+                      498
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s9.jpg",
+                "after": "s9-after.jpg",
+                "point": {
+                  "x": 769,
+                  "y": 498
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:51:14.526Z",
+                "at": "2026-12-13T09:51:20.442Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      959,
+                      614
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s10.jpg",
+                "after": "s10-after.jpg",
+                "point": {
+                  "x": 959,
+                  "y": 614
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T09:51:20.471Z",
+                "at": "2026-12-13T09:51:20.591Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://admin.typeform.com/signup-email"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T09:51:22.553Z",
+                "at": "2026-12-13T09:51:28.189Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://admin.typeform.com/login",
+                  "stage": "Log in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Navigated to https://admin.typeform.com/login\nCode's verdict on this page: sign in.",
+                "screenshot": "s12.jpg",
+                "verdict": "sign_in",
+                "step": 1,
+                "stage": "Log in"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T09:51:28.220Z",
+                "at": "2026-12-13T09:51:28.269Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a(link) \"\"\nref_2 a(link) \"Contact us\"\nref_3 button(button) \"English\"\nref_4 button(button) \"Continue with Google\"\nref_5 button(button) \"Continue with Microsoft\"\nref_6 input(email) \"Email\"\nref_7 button(submit) \"Continue with email\"\nref_8 button \"Log in with SSO\"\nref_9 a(link) \"Sign up\"\nref_10 button(button) \"Previous slide\"\nref_11 button(button) \"Stop auto play\"\nref_12 button(button) \"Go to item 1\"\nref_13 button(button) \"Current item\"\nref_14 button(button) \"Go to item 3\"\nref_15 button(button) \"Next slide\"\nref_16 a \", opens in a new tab\"\nref_17 button \"Cookie settings, Opens the preference center dialog\"\nref_18 button \"Accept all cookies\""
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T09:51:29.953Z",
+                "at": "2026-12-13T09:51:35.789Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_6"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Log in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s14.jpg",
+                "after": "s14-after.jpg",
+                "point": {
+                  "x": 332,
+                  "y": 502
+                },
+                "step": 1,
+                "stage": "Log in"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T09:51:35.804Z",
+                "at": "2026-12-13T09:51:41.568Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_7"
+                  },
+                  "stage": "Log in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s15.jpg",
+                "after": "s15-after.jpg",
+                "point": {
+                  "x": 327,
+                  "y": 562
+                },
+                "step": 1,
+                "stage": "Log in"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T09:51:41.587Z",
+                "at": "2026-12-13T09:51:41.672Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://admin.typeform.com/login"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T09:51:43.855Z",
+                "at": "2026-12-13T09:51:49.352Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://admin.typeform.com/signup-email",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Navigated to https://admin.typeform.com/signup-email\nCode's verdict on this page: sign in.",
+                "screenshot": "s17.jpg",
+                "verdict": "sign_in",
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T09:51:49.366Z",
+                "at": "2026-12-13T09:51:49.390Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 button(button) \"Previous slide\"\nref_2 button(button) \"Stop auto play\"\nref_3 button(button) \"Current item\"\nref_4 button(button) \"Go to item 2\"\nref_5 button(button) \"Go to item 3\"\nref_6 button(button) \"Next slide\"\nref_7 button(button) \"English\"\nref_8 button(button) \"Log in\"\nref_9 a(link) \"\"\nref_10 input(text) \"Email\"\nref_11 input(password) \"Password\"\nref_12 button(button) \"on\"\nref_13 a \"Typeform’s Terms of Service\"\nref_14 a \"Privacy Policy\"\nref_15 a \"Data Processing Agreement.\"\nref_16 button(button) \"See options\"\nref_17 input(submit) \"Create my free account\"\nref_18 a \"Privacy Policy\"\nref_19 a \"Terms of Service\"\nref_20 a \", opens in a new tab\"\nref_21 button \"Cookie settings, Opens the preference center dialog\"\nref_22 button \"Accept all cookies\""
+              },
+              {
+                "id": "s19",
+                "startedAt": "2026-12-13T09:51:51.066Z",
+                "at": "2026-12-13T09:51:57.080Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_10"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s19.jpg",
+                "after": "s19-after.jpg",
+                "point": {
+                  "x": 960,
+                  "y": 384
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s20",
+                "startedAt": "2026-12-13T09:51:57.150Z",
+                "at": "2026-12-13T09:52:03.172Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_11"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s20.jpg",
+                "after": "s20-after.jpg",
+                "point": {
+                  "x": 960,
+                  "y": 443
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s21",
+                "startedAt": "2026-12-13T09:52:03.191Z",
+                "at": "2026-12-13T09:52:09.018Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_12"
+                  },
+                  "value": true,
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s21.jpg",
+                "after": "s21-after.jpg",
+                "point": {
+                  "x": 770,
+                  "y": 498
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s22",
+                "startedAt": "2026-12-13T09:52:09.038Z",
+                "at": "2026-12-13T09:52:14.834Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_17"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s22.jpg",
+                "after": "s22-after.jpg",
+                "point": {
+                  "x": 960,
+                  "y": 614
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s23",
+                "startedAt": "2026-12-13T09:52:14.853Z",
+                "at": "2026-12-13T09:52:14.951Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://admin.typeform.com/signup-email"
+              },
+              {
+                "id": "s24",
+                "startedAt": "2026-12-13T09:52:16.180Z",
+                "at": "2026-12-13T09:52:16.757Z",
+                "tool": "check_inbox",
+                "input": {
+                  "method": 1
+                },
+                "output": "No email yet."
+              },
+              {
+                "id": "s25",
+                "startedAt": "2026-12-13T09:52:18.453Z",
+                "at": "2026-12-13T09:52:18.462Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s26",
+                "startedAt": "2026-12-13T09:52:19.930Z",
+                "at": "2026-12-13T09:52:26.166Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://www.typeform.com/developers/get-started/personal-access-token/",
+                  "method": 2
+                },
+                "output": "Method \"Personal access token\" starts now.\nAsked for: https://www.typeform.com/developers/get-started/personal-access-token/\nEnded at: https://www.typeform.com/developers/get-started/personal-access-token/\nHTTP status: 200\nTitle: Personal access token\nDevelopers Search Ctrl K\n\n- Documentation\n\n- Community\n\n- Troubleshooting\n\n- Changelog\n\n- Get Involved\n\n- Support\n\nLogin\nSign up\n\n×\nLogin\nSign up\n\nGet Started Guides\n\n- Run in Postman\n\n- Applications\n\n- Login button script\n\n- OAuth 2.0 scopes\n\n- Personal access token\n\n- EU Responses Data Center\n\n- Get hands-on\n\n- Data portability\n\nMCP Server Guides\n\n- Build an MCP connector\n\n- Core concepts\n\n- Supported tools\n\n- Plans and feature access\n\n- Testing\n\n- Submit feedback\n\nCreate API Guides\n\n- Walkthroughs\n\n- Translations\n\n- URL Parameters\n\n- Logic Jumps\n\n- Image sizes\n\n- Score and price\n\n- Recall Information\n\n- Workspaces\n\nReference\n\n- Retrieve account workspaces\n\n- Create account workspace\n\n- Retrieve workspaces\n\n- Create workspace\n\n- Delete workspace\n\n- Retrieve workspace\n\n- Update workspace\n\n- Retrieve forms\n\n- Create form\n\n- Delete form\n\n- Retrieve form\n\n- Update form (patch)\n\n- Update form\n\n- Retrieve custom form messages\n\n- Update custom messages\n\n- Retrieve translation payload\n\n- Retrieve translation statuses\n\n- Delete form translation\n\n- Retrieve form translation\n\n- Update form translation\n\n- Auto-translate form\n\n- Retrieve images collection\n\n- Create image\n\n- Delete image\n\n- Retrieve image\n\n- Retrieve background by size\n\n- Retrieve choice image by size\n\n- Retrieve image by size\n\n- Upload a video file\n\n- Batch fetch videos with clip configurations\n\n- Retrieve themes\n\n- Create theme\n\n- Delete theme\n\n- Retrieve theme\n\n- Update theme (partial update)\n\n- Update theme (whole definition)\n\nResponses API Guides\n\n- Walkthroughs\n\n- JSON response explanation\n\n- Right To Be Forgotten (RTBF)\n\n- RTBF custom script\n\nReference\n\n- Delete responses\n\n- Retrieve responses\n\n- Search responses using advanced filters\n\n- Download all files uploaded by respondents for a form\n\n- Get a file from a response\n\n- Get audio master file (download)\n\n- Request audio master file generation\n\n- Get video master file (download)\n\n- Request video master file generation\n\nWebhooks API Guides\n\n- Walkthroughs\n\n- Example webhook payload\n\n- Secure your webhooks\n\nReference\n\n- Retrieve webhooks\n\n- Delete webhook\n\n- Retrieve single webhook\n\n- Create or update webhook\n\nEmbed Guides\n\n-\n\n- Vanilla Embed Library\n\n- -- Inline embed\n\n- -- Modal embeds\n\n- -- Configuration\n\n- -- Hidden Fields\n\n- -- Callbacks\n\n- React Embed Library\n\n- Contributing\n\n- Mobile apps\n\n- Custom embeds\n\nPersonal access token for Typeform's APIs\nTo use the Typeform Create, Responses, and Webhooks APIs, you need to pass your personal access token in the Authorization header of your requests. Our Embed SDK doesn't require an access token.\nAccess tokens are long strings of random characters that look something like this: [hidden] . Your access token is unique to you. We use it to identify you and make sure that only you can access your typeforms and results.\nTo use our APIs, you need a Typeform account — if you don't have one, head to www.typeform.com to register before you get started here.\nNOTE: Anyone with your personal access token can read, update, and delete your typeforms and data, so keep access tokens and your client_id and client_secret codes safe ! Also, don't commit to source control with your access token, client_id , or client_secret in your code — use a placeholder like ACCESS_TOKEN instead.\nTo use the Create and Responses APIs or set up a webhook (for example, with cURL or Postman), you need a personal access token. You must pass a valid personal access token in the Authorization header of every request.\nYou can generate personal access tokens in your Typeform account. Here's how:\n\n- Log in to your account at Typeform .\n\n- In the upper-left corner, in the drop-down menu next to your username, click Account .\n\n- In the left menu, click Personal to",
+                "screenshot": "s26.jpg",
+                "verdict": "opened",
+                "key": "Account created",
+                "method": "Personal access token"
+              },
+              {
+                "id": "s27",
+                "startedAt": "2026-12-13T09:52:27.729Z",
+                "at": "2026-12-13T09:52:28.581Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://api.typeform.com/me",
+                  "method": 2
+                },
+                "output": "Asked for: https://api.typeform.com/me\nEnded at: https://api.typeform.com/me\nHTTP status: 401\nContent type: text/plain; charset=utf-8\nStart of the answer:\n{\"code\":\"AUTHENTICATION_FAILED\",\"description\":\"authentication credentials not found on the Request Headers\"}",
+                "method": "Personal access token"
+              },
+              {
+                "id": "s28",
+                "startedAt": "2026-12-13T09:52:29.650Z",
+                "at": "2026-12-13T09:52:29.658Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Personal access token"
+              },
+              {
+                "id": "s29",
+                "startedAt": "2026-12-13T09:52:31.115Z",
+                "at": "2026-12-13T09:52:31.401Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://api.typeform.com/mcp",
+                  "method": 3
+                },
+                "output": "Method \"Typeform MCP server\" starts now.\nAsked for: https://api.typeform.com/mcp\nEnded at: https://api.typeform.com/mcp\nHTTP status: 401\nContent type: application/json\nStart of the answer:\n{\"error\":\"not authorized\"}\n",
+                "method": "Typeform MCP server"
+              },
+              {
+                "id": "s30",
+                "startedAt": "2026-12-13T09:52:31.514Z",
+                "at": "2026-12-13T09:52:31.820Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://api.typeform.com/.well-known/oauth-authorization-server",
+                  "method": 3
+                },
+                "output": "Asked for: https://api.typeform.com/.well-known/oauth-authorization-server\nEnded at: https://api.typeform.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://api.typeform.com\",\"authorization_endpoint\":\"https://api.typeform.com/oauth/authorize\",\"token_endpoint\":\"https://api.typeform.com/oauth/token\",\"registration_endpoint\":\"https://api.typeform.com/oauth/register\",\"jwks_uri\":\"https://api.typeform.com/.well-known/jwks.json\",\"scopes_supported\":[\"offline_access\",\"accounts:read\",\"automations:read\",\"automations:write\",\"contacts:read\",\"contacts:write\",\"forms:read\",\"forms:write\",\"pages:read\",\"pages:write\",\"images:read\",\"images:write\",\"insights:read\",\"packages:read\",\"subscriptions:read\",\"themes:read\",\"themes:write\",\"responses:read\",\"responses:write\",\"webhooks:read\",\"webhooks:write\",\"workspaces:read\",\"workspaces:write\",\"studies:read\",\"sessions:read\"],\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"code_challenge_methods_supported\":[\"S256\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_post\",\"client_secret_basic\",\"none\",\"private_key_jwt\"],\"token_endpoint_auth_signing_alg_values_supported\":[\"RS256\"],\"client_id_metadata_document_supported\":true}\n",
+                "method": "Typeform MCP server"
+              },
+              {
+                "id": "s31",
+                "startedAt": "2026-12-13T09:52:33.232Z",
+                "at": "2026-12-13T09:52:33.245Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://api.typeform.com/oauth/register",
+                  "method": 3
+                },
+                "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden).",
+                "method": "Typeform MCP server"
+              },
+              {
+                "id": "s32",
+                "startedAt": "2026-12-13T09:52:34.222Z",
+                "at": "2026-12-13T09:52:34.228Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Typeform MCP server"
+              }
+            ],
+            "stoppedAtStep": null
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Sign-up with the test email was refused twice with a generic error, and login said the email has no account. So I could not reach Developer Apps.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s11",
+                "s16",
+                "s23",
+                "s24"
+              ]
+            },
+            {
+              "name": "Personal access token",
+              "reason": "Generating a token needs a signed-in account, which I could not create. The docs describe the steps, and the API returns 401 AUTHENTICATION_FAILED without a token.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Needs",
+                  "type": "text",
+                  "value": "A Typeform account, then Account > Personal tokens > Generate a new token"
+                }
+              ],
+              "proof": [
+                "s26",
+                "s27"
+              ]
+            },
+            {
+              "name": "Typeform MCP server",
+              "reason": "The MCP endpoint returns 401 without authorization. The OAuth metadata lists a registration endpoint, and registering there returned HTTP 201 with a client ID. Each user must still approve access.",
+              "status": "worked",
+              "extras": [
+                {
+                  "label": "Registration endpoint",
+                  "type": "link",
+                  "value": "https://api.typeform.com/oauth/register"
+                },
+                {
+                  "label": "PKCE",
+                  "type": "text",
+                  "value": "S256 only; client ID metadata documents are supported"
+                }
+              ],
+              "proof": [
+                "s29",
+                "s30",
+                "s31"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "Sign-up with the test email showed 'Something went wrong. You might already have an account', while login said no account is linked to that email.",
+            "pageAsked": "refused",
+            "proof": [
+              "s11",
+              "s16",
+              "s23",
+              "s24"
+            ]
+          },
+          "differences": [
+            {
+              "method": 3,
+              "step": null,
+              "difference": "The guide says dynamic client registration is only added exceptionally by request, but Typeform's OAuth metadata lists a registration_endpoint (https://api.typeform.com/oauth/register) and it accepted an open registration and returned a client ID.",
+              "proof": [
+                "s30",
+                "s31"
+              ]
+            },
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "The guide should say that email sign-up can fail with a generic 'Something went wrong. You might already have an account' error, even when login reports the email is unknown.",
+              "proof": [
+                "s11",
+                "s16",
+                "s23"
+              ]
+            }
+          ],
+          "stoppedAtStep": null,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 98250,
+              "bytes": 261523,
+              "moments": []
+            },
+            {
+              "method": "Personal access token",
+              "file": "video-personalaccesstoken.mp4",
+              "durationMs": 4750,
+              "bytes": 39084,
+              "moments": [
+                {
+                  "callId": "s26",
+                  "key": "Account created",
+                  "atMs": 0,
+                  "step": 1
+                }
+              ]
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s22",
+              "screenshot": "s22-after.jpg",
+              "method": "Sign up",
+              "atMs": 93250
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s4",
+                "s6",
+                "s7",
+                "s9",
+                "s10",
+                "s17",
+                "s19",
+                "s20",
+                "s21",
+                "s22"
+              ],
+              "screenshot": "s22-after.jpg",
+              "method": "Sign up",
+              "atMs": 93250
+            },
+            {
+              "name": "Log in",
+              "step": 1,
+              "callIds": [
+                "s12",
+                "s14",
+                "s15"
+              ],
+              "screenshot": "s15-after.jpg",
+              "method": "Sign up",
+              "atMs": 61250
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 280,
+      "at": "2026-12-13T09:52:43.947Z",
+      "elapsedMs": 415354,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: allowed (the provider returned a client ID)",
+      "url": "https://api.typeform.com/oauth/register"
+    },
+    {
+      "seq": 281,
+      "at": "2026-12-13T09:52:43.951Z",
+      "elapsedMs": 415358,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "typeform",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.9437,
+        "durationMs": 415358
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.9436,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:45:37.397Z",
+        "endedAt": "2026-12-13T09:45:48.006Z",
+        "durationMs": 10609,
+        "costUsd": 0.013196939999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 15215,
+            "outputTokens": 1687,
+            "cacheReadTokens": 6454,
+            "cacheWriteTokens": 3837,
+            "webSearches": 1,
+            "costUsd": 0.013196939999999999
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:45:50.684Z",
+        "endedAt": "2026-12-13T09:46:30.302Z",
+        "durationMs": 39618,
+        "costUsd": 0.16499720000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 32535,
+            "outputTokens": 1635,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.024071
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 2236,
+            "cacheReadTokens": 164742,
+            "cacheWriteTokens": 25515,
+            "webSearches": 0,
+            "costUsd": 0.1409262
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:45:50.697Z",
+        "endedAt": "2026-12-13T09:46:49.091Z",
+        "durationMs": 58394,
+        "costUsd": 0.3221664000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 49456,
+            "outputTokens": 2650,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0362706
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 4862,
+            "cacheReadTokens": 285398,
+            "cacheWriteTokens": 52176,
+            "webSearches": 0,
+            "costUsd": 0.2858958000000001
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:45:50.673Z",
+        "endedAt": "2026-12-13T09:47:06.148Z",
+        "durationMs": 75475,
+        "costUsd": 0.3618886,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 47363,
+            "outputTokens": 2575,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0360238
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 28,
+            "outputTokens": 5828,
+            "cacheReadTokens": 567728,
+            "cacheWriteTokens": 52689,
+            "webSearches": 0,
+            "costUsd": 0.32586479999999995
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:45:50.660Z",
+        "endedAt": "2026-12-13T09:47:09.582Z",
+        "durationMs": 78922,
+        "costUsd": 0.35292899999999994,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 61737,
+            "outputTokens": 3578,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.047962700000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 6529,
+            "cacheReadTokens": 439963,
+            "cacheWriteTokens": 48908,
+            "webSearches": 0,
+            "costUsd": 0.3049663
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:47:10.228Z",
+        "endedAt": "2026-12-13T09:48:46.597Z",
+        "durationMs": 96369,
+        "costUsd": 0.3527024,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 30288,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0030398
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 17762,
+            "cacheReadTokens": 56666,
+            "cacheWriteTokens": 41592,
+            "webSearches": 0,
+            "costUsd": 0.3496626
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:48.032Z",
+        "endedAt": "2026-12-13T09:48:57.397Z",
+        "durationMs": 9365,
+        "costUsd": 0.0186324,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3148,
+            "outputTokens": 18,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00032380000000000006
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 224,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 3982,
+            "webSearches": 0,
+            "costUsd": 0.0183086
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:47.830Z",
+        "endedAt": "2026-12-13T09:48:59.877Z",
+        "durationMs": 12047,
+        "costUsd": 0.050175300000000006,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8606,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008731000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 850,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10184,
+            "webSearches": 0,
+            "costUsd": 0.049302200000000004
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:47.969Z",
+        "endedAt": "2026-12-13T09:49:00.178Z",
+        "durationMs": 12209,
+        "costUsd": 0.0446968,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8127,
+            "outputTokens": 19,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008222
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 789,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 8961,
+            "webSearches": 0,
+            "costUsd": 0.0438746
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:47.648Z",
+        "endedAt": "2026-12-13T09:49:06.737Z",
+        "durationMs": 19089,
+        "costUsd": 0.0621223,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9291,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009401000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1764,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10869,
+            "webSearches": 0,
+            "costUsd": 0.0611822
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:07.508Z",
+        "endedAt": "2026-12-13T09:49:11.634Z",
+        "durationMs": 4126,
+        "costUsd": 0.00068812,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1485,
+            "outputTokens": 130,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2338,
+            "webSearches": 0,
+            "costUsd": 0.00068812
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:13.404Z",
+        "endedAt": "2026-12-13T09:49:29.817Z",
+        "durationMs": 16413,
+        "costUsd": 0.0023374299999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4007,
+            "outputTokens": 1910,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 4860,
+            "webSearches": 0,
+            "costUsd": 0.0023374299999999997
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:30.669Z",
+        "endedAt": "2026-12-13T09:49:37.820Z",
+        "durationMs": 7151,
+        "costUsd": 0.023136499999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3824,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00039390000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 397,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 4658,
+            "webSearches": 0,
+            "costUsd": 0.022742599999999998
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:38.902Z",
+        "endedAt": "2026-12-13T09:49:50.927Z",
+        "durationMs": 12025,
+        "costUsd": 0.0018890200000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2788,
+            "outputTokens": 1738,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 3641,
+            "webSearches": 0,
+            "costUsd": 0.0018890200000000002
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:38.920Z",
+        "endedAt": "2026-12-13T09:49:52.344Z",
+        "durationMs": 13424,
+        "costUsd": 0.00205833,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3175,
+            "outputTokens": 1854,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4028,
+            "webSearches": 0,
+            "costUsd": 0.00205833
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:38.886Z",
+        "endedAt": "2026-12-13T09:49:56.616Z",
+        "durationMs": 17730,
+        "costUsd": 0.00327072,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4947,
+            "outputTokens": 3206,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5800,
+            "webSearches": 0,
+            "costUsd": 0.00327072
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:38.869Z",
+        "endedAt": "2026-12-13T09:50:00.635Z",
+        "durationMs": 21766,
+        "costUsd": 0.003925120000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5605,
+            "outputTokens": 4120,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6458,
+            "webSearches": 0,
+            "costUsd": 0.003925120000000001
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:50:03.867Z",
+        "endedAt": "2026-12-13T09:50:09.533Z",
+        "durationMs": 5666,
+        "costUsd": 0.00143653,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2594,
+            "outputTokens": 959,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3447,
+            "webSearches": 0,
+            "costUsd": 0.00143653
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:50:28.131Z",
+        "endedAt": "2026-12-13T09:52:40.697Z",
+        "durationMs": 132566,
+        "costUsd": 0.17457849999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2812,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0002922
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 38,
+            "outputTokens": 4421,
+            "cacheReadTokens": 418363,
+            "cacheWriteTokens": 22041,
+            "webSearches": 0,
+            "costUsd": 0.17428629999999995
+          }
+        ]
+      }
+    ]
+  }
+}

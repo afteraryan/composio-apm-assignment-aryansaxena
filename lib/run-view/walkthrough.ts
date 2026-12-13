@@ -12,7 +12,7 @@
  */
 import type { GuideStep, RunEvent } from "../guide/schema";
 import { displayOrder } from "../guide/session-code";
-import { PLAYERS, methodTitle, playerOf, sameMethod, wasTried, type Line, type LoggedCall, type MethodStatus, type Player, type Walkthrough, type WalkthroughEventData } from "../guide/walkthrough";
+import { PLAYERS, isPrimary, methodTitle, playerOf, primaryName, sameMethod, upgradeMethodNames, wasTried, type Line, type LoggedCall, type MethodStatus, type Player, type Walkthrough, type WalkthroughEventData } from "../guide/walkthrough";
 import { REACHED_SHORT, callSummary as shownOutput } from "../../components/ProofWalkthrough";
 import { SIGN_UP_TAG, TIME_NOTE, firstLine, signUpLabel, stopTextOf } from "../guide/signup-view";
 import { host, sec, type Activity, type AgentView, type PhaseView } from "./model";
@@ -152,12 +152,12 @@ export const WALK_PHASE = { id: "walkthrough", name: "Walk through", typical: 25
 
 type WalkCall = { call: LoggedCall; player: Player; seq: number; t: number; message: string | null };
 /** What the events said of one method's browser stream and video. */
-type MediaEvents = { live: { url: string; seq: number; t: number } | null; ended: boolean; endT: number | null; video: { url: string; durationMs: number | null; seq: number } | null; failed: boolean };
+export type MediaEvents = { live: { url: string; seq: number; t: number } | null; ended: boolean; endT: number | null; video: { url: string; durationMs: number | null; seq: number } | null; failed: boolean };
 export type WalkState = {
   calls: WalkCall[];
   done: { walkthrough: Walkthrough; seq: number; t: number } | null;
   first: { seq: number; t: number } | null;
-  /** By method name ("Sign up", "Browser", or a method the agent named). */
+  /** By method name ("primary", "Browser" in older runs, or an alternate method's name). */
   media: Record<string, MediaEvents>;
 };
 export const EMPTY_WALK: WalkState = { calls: [], done: null, first: null, media: {} };
@@ -183,7 +183,8 @@ export const VIDEO_FILE = /^video-[a-z0-9-]+\.mp4$/;
 const NO_MEDIA: MediaEvents = { live: null, ended: false, endT: null, video: null, failed: false };
 
 function reduceMedia(s: WalkState, e: RunEvent, d: MediaEventData): WalkState {
-  const method = typeof d.method === "string" ? d.method.trim() : "";
+  // Older runs logged the primary method as "Sign up": read it in today's words.
+  const method = typeof d.method === "string" ? primaryName(d.method.trim()) : "";
   if (!method) return s;
   const m = s.media[method] ?? NO_MEDIA;
   let next: MediaEvents;
@@ -204,7 +205,8 @@ export function savedVideos(v: unknown): { method: string; file: string; duratio
   return v.flatMap((x) => {
     const o = x as { method?: unknown; file?: unknown; durationMs?: unknown } | null;
     if (!o || typeof o.method !== "string" || typeof o.file !== "string" || !VIDEO_FILE.test(o.file)) return [];
-    return [{ method: o.method.trim(), file: o.file, durationMs: typeof o.durationMs === "number" ? o.durationMs : null }];
+    // Older guides listed the primary method's video under "Sign up": read it in today's words, as the events are.
+    return [{ method: primaryName(o.method.trim()), file: o.file, durationMs: typeof o.durationMs === "number" ? o.durationMs : null }];
   });
 }
 
@@ -215,11 +217,16 @@ export function reduceWalk(s: WalkState, e: RunEvent): WalkState {
   if (d && MEDIA_TYPES.includes(d.type)) return reduceMedia(s, e, d as MediaEventData);
   if (!d || (d.type !== "call" && d.type !== "done")) return s;
   const first = s.first ?? { seq: e.seq, t: sec(e) };
-  if (d.type === "done") return d.walkthrough ? { ...s, first, done: { walkthrough: d.walkthrough, seq: e.seq, t: sec(e) } } : s;
+  if (d.type === "done") {
+    if (!d.walkthrough) return s;
+    upgradeMethodNames(d.walkthrough);
+    return { ...s, first, done: { walkthrough: d.walkthrough, seq: e.seq, t: sec(e) } };
+  }
   if (!d.call?.id) return s;
-  // Runs logged before methods had names carry the old keys: read them as today's names.
-  const legacy: Record<string, string> = { create_by_code: PLAYERS.create_by_code, browser: PLAYERS.browser, sign_up: PLAYERS.sign_up };
-  const named = d.player ? (legacy[d.player] ?? d.player) : playerOf(d.call);
+  // Runs logged before methods had names carry the old keys, and older runs called the primary method "Sign up": read
+  // them as today's names.
+  const legacy: Record<string, string> = { create_by_code: PLAYERS.create_by_code, browser: PLAYERS.browser, sign_up: PLAYERS.primary };
+  const named = d.player ? (legacy[d.player] ?? primaryName(d.player)) : playerOf(d.call);
   const c: WalkCall = { call: d.call, player: named, seq: e.seq, t: sec(e), message: e.message || null };
   return { ...s, first, calls: [...s.calls.filter((x) => x.call.id !== d.call.id), c] };
 }
@@ -411,9 +418,9 @@ export type WalkOptions = {
    */
   codeMethod?: string | null;
   /**
-   * The methods the guide plans before the agent starts (Aryan, 13 December 2026): its own steps ("Sign up"), then its
-   * alternate methods, by name. While the walkthrough runs, each one not started yet shows as a waiting card in this
-   * order; a method the agent finds on its own is added when its first action comes.
+   * The methods the guide plans before the agent starts (Aryan, 13 December 2026): its own steps (the primary method),
+   * then its alternate methods, by name. While the walkthrough runs, each one not started yet shows as a waiting card in
+   * this order.
    */
   planned?: string[] | null;
 };
@@ -422,8 +429,8 @@ export type WalkOptions = {
 /**
  * The method each call shows under. Code's registration request (register_app) belongs to the method the agent asked
  * it for, like any other action of that method (Aryan, 13 December 2026): from 13 December 2026 each action names its
- * method by number, and the request goes on the card of that number's other actions (1, the primary method, is "Sign
- * up"). Older calls name the method by words: "main" (or none) is "Sign up", the guide's steps check is "Browser",
+ * method by number, and the request goes on the card of that number's other actions (1 is the primary method). Older
+ * calls name the method by words: "main" (or none) is the primary method, the guide's steps check is "Browser",
  * another name is that method's card. Only code's own request, sent before the agent with no method, keeps the
  * separate "Create by code" card. A saved guide's registration.method, once known, settles which method it was.
  */
@@ -439,13 +446,13 @@ function placeCode(calls: WalkCall[], codeMethod: string | null | undefined): (c
     if (c.call.tool !== "register_app") return c.player;
     const n = numberOf(c.call);
     // The request may be its method's first action: then the name code gave the call says which card it is.
-    if (n !== null) return byNumber.get(n) ?? (n === 1 ? PLAYERS.sign_up : typeof c.call.method === "string" && c.call.method.trim() ? c.call.method.trim() : c.player);
+    if (n !== null) return byNumber.get(n) ?? (n === 1 ? PLAYERS.primary : typeof c.call.method === "string" && c.call.method.trim() ? c.call.method.trim() : c.player);
     const fromCall = typeof c.call.method === "string" ? c.call.method : typeof c.call.input.method === "string" ? c.call.input.method : null;
     const named = codeMethod ?? fromCall;
-    if (!named?.trim() || /^(?:main|primary)(?: method)?$/i.test(named.trim()) || sameMethod(named, PLAYERS.sign_up)) return PLAYERS.sign_up;
-    if (sameMethod(named, PLAYERS.browser) || /^steps$/i.test(named.trim())) return others.includes(PLAYERS.browser) ? PLAYERS.browser : PLAYERS.sign_up;
+    if (!named?.trim() || isPrimary(named)) return PLAYERS.primary;
+    if (sameMethod(named, PLAYERS.browser) || /^steps$/i.test(named.trim())) return others.includes(PLAYERS.browser) ? PLAYERS.browser : PLAYERS.primary;
     const k = named.trim().toLowerCase();
-    return others.find((o) => o.toLowerCase() === k) ?? others.find((o) => o !== PLAYERS.sign_up && o !== PLAYERS.browser && sameMethod(o, named)) ?? c.player;
+    return others.find((o) => o.toLowerCase() === k) ?? others.find((o) => o !== PLAYERS.primary && o !== PLAYERS.browser && sameMethod(o, named)) ?? c.player;
   };
 }
 
@@ -567,7 +574,7 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
     const shot = c.call.screenshot ?? null;
     const out = !shot && c.call.output.trim() ? shownOutput(c.call) : null;
     const line = shot ? null : callLine(c.call);
-    if (c.player === PLAYERS.sign_up && !isRegistration(c.call)) {
+    if (c.player === PLAYERS.primary && !isRegistration(c.call)) {
       const f = signUpFrame(c.call);
       const key = keyOf(c.call);
       const caption = actionCaption(c.call, names.get(id)) ?? f.label;
@@ -603,7 +610,11 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
 
   // Videos: from this run's events, else from the saved guide (the option, then the walkthrough itself).
   const stored = savedVideos(opts.videos ?? (w as { videos?: unknown } | null)?.videos);
-  const media: Record<string, MediaEvents> = saved ? {} : s.media;
+  // Once the walkthrough is done, the saved list of videos is the only source of a method's video: a "video" event
+  // for a method the list does not name is ignored. Runs before 13 December 2026 announced the whole recording under
+  // "Sign up" before it was cut, and dropped it after, so that event pointed to a missing file (Goibibo, 13 December
+  // 2026: an empty player and a red "Did not work" for a method that never acted).
+  const media: Record<string, MediaEvents> = saved ? {} : finished ? mediaWhenDone(s.media, stored, frames) : s.media;
 
   // One card per method, in the order the agent took them (Aryan, 13 December 2026): from 13 December 2026 by the
   // method's number, before that by the method's first action. A card appears when its method starts, so the list
@@ -708,11 +719,11 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
   const start = saved ? 0 : (s.first?.t ?? 0);
   const end = saved ? saved.durationMs / 1000 : s.done ? s.done.t : null;
 
-  const pages = frames.filter((f) => !f.byCode && f.player !== PLAYERS.create_by_code && f.player !== PLAYERS.sign_up).length;
+  const pages = frames.filter((f) => !f.byCode && f.player !== PLAYERS.create_by_code && f.player !== PLAYERS.primary).length;
   // The methods the agent started; one not started (still waiting) was not tried.
   // A method the agent's own result calls "Not tried" is not counted, even when it read a page for it.
   const tried = players.filter((p) => p.phase !== "waiting" && !/^Not tried/.test(p.status?.label ?? "")).length;
-  const signUpSteps = frames.filter((f) => f.player === PLAYERS.sign_up).length;
+  const signUpSteps = frames.filter((f) => f.player === PLAYERS.primary).length;
   // "Agent verified" has one source: agentVerifiedSteps(guide), counted by the page from the saved guide.
   const verified = opts.verifiedCount ?? 0;
   const last = frames[frames.length - 1];
@@ -754,6 +765,24 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
   };
   const reason = viewState === "failed" ? stopReason(opts.runError) : null;
   return { source: saved ? "saved" : "live", state: viewState, attached: finished, players, start, end, reason, agent, summary: w?.summary?.trim() || null };
+}
+
+/**
+ * The media events of a finished walkthrough, checked against its saved videos: a video the list does not name is
+ * dropped. A method left with nothing (no live picture and no actions) is dropped too, so it gets no card; one that
+ * was live keeps its entry, marked failed, so it never waits for a video that will not come.
+ */
+export function mediaWhenDone(media: Record<string, MediaEvents>, stored: { method: string }[], frames: { player: string }[]): Record<string, MediaEvents> {
+  const out: Record<string, MediaEvents> = {};
+  for (const [name, m] of Object.entries(media)) {
+    if (!m.video || stored.some((v) => v.method === name)) {
+      out[name] = m;
+      continue;
+    }
+    if (!m.live && !frames.some((f) => f.player === name)) continue;
+    out[name] = { ...m, video: null, failed: true };
+  }
+  return out;
 }
 
 /**

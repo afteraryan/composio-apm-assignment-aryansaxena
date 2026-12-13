@@ -175,6 +175,7 @@ export default function SearchBox({
     if (row.kind === "known") return headings || row.typo ? enter : <span className="sugg-status sugg-status-known">Not researched</span>;
     const e = row.entry;
     if (e.noOauth) return <span className="sugg-status">No OAuth</span>;
+    if (e.oauthUnknown) return <span className="sugg-status">OAuth unknown</span>;
     if (!e.level) return enter;
     return (
       <span className="sugg-status">

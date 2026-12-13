@@ -2,6 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { BLUR_SCRIPT, HIDDEN, hidePrivate, hidePrivateDeep, isPrivateLabel, labelPairsInText, looksPrivate, sawClientId } from "./private-blur";
+import { executablePath } from "./browser";
 import { KEY_LABELS, keyMoment, linksIn, stepLabelOk, type MomentFacts } from "./key-moments";
 import { stepShots } from "../guide/walkthrough";
 import { hideInboxSecrets } from "./signup";
@@ -103,13 +104,37 @@ test("under each step reached, the settled page after its last accepted action, 
     { id: "s5", at: "2026-12-12T10:00:30Z", screenshot: "s5.jpg" },
     { id: "s9", at: "2026-12-12T10:01:00Z", step: 3, screenshot: "s9.jpg", after: "s9-after.jpg" },
   ];
-  assert.deepEqual(stepShots(calls, "Sign up", { startedAtMs: Date.parse("2026-12-12T10:00:00Z"), durationMs: 50_000 }), [
-    { step: 1, callId: "s4", screenshot: "s4.jpg", method: "Sign up", atMs: 20_000 },
-    { step: 3, callId: "s9", screenshot: "s9-after.jpg", method: "Sign up", atMs: 50_000 },
+  assert.deepEqual(stepShots(calls, "primary", { startedAtMs: Date.parse("2026-12-12T10:00:00Z"), durationMs: 50_000 }), [
+    { step: 1, callId: "s4", screenshot: "s4.jpg", method: "primary", atMs: 20_000 },
+    { step: 3, callId: "s9", screenshot: "s9-after.jpg", method: "primary", atMs: 50_000 },
   ]);
-  assert.equal(stepShots(calls, "Sign up", null)[0].atMs, null);
+  assert.equal(stepShots(calls, "primary", null)[0].atMs, null);
 });
 test("inbox links are hidden, but a link to a site's home page does not cut other addresses on that site", () => {
   const links = ["https://www.typeform.com/", "https://admin.typeform.com/reset?token=abc123"];
   assert.equal(hideInboxSecrets("Opened https://www.typeform.com/developers/apps and https://admin.typeform.com/reset?token=abc123", links, []), "Opened https://www.typeform.com/developers/apps and [link from the email]");
+});
+
+test("in a real page: a label pairs with the value beside it, and with an ID-like value across words, never with a word in a sentence", { skip: !executablePath() && "no browser on this machine" }, async () => {
+  const { chromium } = await import("playwright-core");
+  const browser = await chromium.launch({ executablePath: executablePath()!, headless: true });
+  try {
+    const page = await browser.newPage();
+    await page.setContent(`
+      <p id="docs"><code>client_id</code> is your application's client_id. <code>scope</code> is a list of OAuth2 scopes separated by spaces.</p>
+      <p>On redirect, your redirect URI will contain <code>access_token</code>, <code>token_type</code>, <code>expires_in</code>.</p>
+      <div><span>Client ID</span><span>1234567890123456</span></div>
+      <dl><dt>Client secret</dt><dd>abcdEFGHijkl</dd></dl>
+      <div><span>Client ID</span>: <code>x1y2z3w4v5</code></div>
+      <p><span>Client ID</span> is <code>157730590492196864</code></p>
+    `);
+    await page.evaluate(BLUR_SCRIPT([]));
+    const pairs = (await page.evaluate("window.__agentBlur.pairs()")) as { label: string; value: string }[];
+    const values = pairs.map((p) => p.value).sort();
+    assert.deepEqual(values, ["1234567890123456", "157730590492196864", "abcdEFGHijkl", "x1y2z3w4v5"].sort());
+    const all = (await page.evaluate("window.__agentBlur.values()")) as string[];
+    for (const word of ["scope", "token_type", "expires_in"]) assert.ok(!all.includes(word), `${word} stays readable`);
+  } finally {
+    await browser.close();
+  }
 });

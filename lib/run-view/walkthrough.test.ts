@@ -253,7 +253,7 @@ const signUp = (outcome: "account_created" | "needs_person" | "email_refused" | 
 
 test("the sign-up calls are a method like any other, first in time, with short labels and the stop frame tagged", () => {
   const v = deriveWalkView([], { saved: { ...w, signUp: signUp("needs_person") }, steps })!;
-  assert.deepEqual(v.players.map((p) => p.id), ["Sign up", "Create by code", "Browser"]);
+  assert.deepEqual(v.players.map((p) => p.id), ["primary", "Create by code", "Browser"]);
   const su = v.players[0];
   assert.deepEqual(su.frames.map((f) => f.id), ["s1", "s2", "s3", "s4", "s5"]);
   assert.deepEqual(su.frames.map((f) => f.label), [
@@ -276,7 +276,7 @@ test("the sign-up calls are a method like any other, first in time, with short l
   const g = { ...guide, walkthrough: { ...w, signUp: signUp("needs_person") } };
   const withChips = deriveWalkView([], { saved: g.walkthrough, steps, statuses: methodStatuses(g) })!;
   assert.deepEqual(withChips.players.map((p) => [p.id, p.status?.status, p.status?.label]), [
-    ["Sign up", "blocked", "Blocked: a human check"],
+    ["primary", "blocked", "Blocked: a human check"],
     ["Create by code", "worked", "App created"],
     ["Browser", "blocked", "Blocked: sign-in at step 1"],
   ]);
@@ -286,19 +286,19 @@ test("live sign-up calls: no chip until the walkthrough is done, even once code 
   const live = (n: number) => suCalls.slice(0, n).map((c, i) => ev(i + 1, c.at, { type: "call", player: playerOf(c), call: c }, `Sign-up: ${c.output.split("\n")[0]}`));
   const before = deriveWalkView(live(3))!;
   assert.equal(before.state, "live");
-  assert.deepEqual(before.players.map((p) => [p.id, p.status, p.phase]), [["Sign up", null, "working"]]);
+  assert.deepEqual(before.players.map((p) => [p.id, p.status, p.phase]), [["primary", null, "working"]]);
   assert.equal(before.players[0].title, "The guide's steps");
   assert.equal(before.agent.activity.phrase, "Method 1, the guide's steps: tried to click");
   assert.equal(before.agent.counts, "3 sign-up actions");
-  const after = deriveWalkView(live(4), { statuses: [{ name: "Sign up", status: "blocked", label: "Blocked: a human check" }] })!.players[0];
+  const after = deriveWalkView(live(4), { statuses: [{ name: "primary", status: "blocked", label: "Blocked: a human check" }] })!.players[0];
   assert.equal(after.status, null);
   assert.equal(after.frames[3].tag, "needs a person");
   // The done event's walkthrough keeps the sign-up calls that came through the events.
   const done = { ...w, signUp: signUp("account_created", suCalls.slice(0, 2)) };
   const v = deriveWalkView([...live(2), ev(3, at(10), { type: "done", walkthrough: done }, "Walkthrough finished")], { statuses: methodStatuses({ registration: guide.registration, walkthrough: done }) })!;
-  const su = v.players.find((p) => p.id === "Sign up")!;
+  const su = v.players.find((p) => p.id === "primary")!;
   assert.deepEqual(su.frames.map((f) => [f.id, f.seq]), [["s1", 1], ["s2", 2]]);
-  assert.deepEqual(su.status, { name: "Sign up", status: "worked", label: "Account created" });
+  assert.deepEqual(su.status, { name: "primary", status: "worked", label: "Account created" });
   assert.equal(su.popSeq, 3);
 });
 
@@ -319,7 +319,7 @@ test("a sign-up action shows two frames, the pointer before it and the page afte
   const tick = { id: "s2", at: at(2), tool: "tick", input: { n: 4 }, output: 'Ticked [4] "I agree"\nMessages on the page: "This option is required"', screenshot: "s2.jpg", after: "s2-after.jpg", point: { x: 10, y: 20 } };
   const saved = { ...w, calls: [], tries: [], steps: [], signUp: { startUrl: "https://x.com", outcome: "stuck" as const, stop: null, summary: null, emailsReceived: 0, emailLinksOpened: 0, finalUrl: null, costUsd: null, failure: null, calls: [look, tick] } };
   const v = deriveWalkView([], { saved, steps })!;
-  const frames = v.players.find((p) => p.id === "Sign up")!.frames;
+  const frames = v.players.find((p) => p.id === "primary")!.frames;
   assert.deepEqual(frames.map((f) => f.shot), ["s1.jpg", "s2.jpg", "s2-after.jpg"]);
   assert.ok(frames[2].label.startsWith("After: "));
   assert.equal(frames[2].text, 'The page says: "This option is required"');
@@ -331,9 +331,9 @@ const media = (seq: number, s: number, data: Record<string, unknown>): RunEvent 
 const suEv = (seq: number, s: number, c: (typeof suCalls)[number]) => ({ ...ev(seq, at(s), { type: "call", player: playerOf(c), call: c }, ""), elapsedMs: s * 1000 });
 
 test("a live walkthrough shows a method's card from its first event, even a stream before any call", () => {
-  const v = deriveWalkView([media(1, 5, { type: "live", method: "Sign up", url: "/api/walkthrough-live/run-1" })])!;
+  const v = deriveWalkView([media(1, 5, { type: "live", method: "primary", url: "/api/walkthrough-live/run-1" })])!;
   assert.equal(v.state, "live");
-  assert.deepEqual(v.players.map((p) => [p.id, p.phase]), [["Sign up", "working"]]);
+  assert.deepEqual(v.players.map((p) => [p.id, p.phase]), [["primary", "working"]]);
   assert.deepEqual(v.players[0].media, { kind: "live", url: "/api/walkthrough-live/run-1", since: 5 });
   // Before any event the row waits, with no cards.
   assert.deepEqual(deriveWalkView([], { expected: true })!.players, []);
@@ -341,45 +341,45 @@ test("a live walkthrough shows a method's card from its first event, even a stre
 
 test("a method's video area goes live, then Making the video, then the video, and the next method takes over Working", () => {
   const evs = [
-    media(1, 5, { type: "live", method: "Sign up", url: "/api/walkthrough-live/run-1" }),
+    media(1, 5, { type: "live", method: "primary", url: "/api/walkthrough-live/run-1" }),
     suEv(2, 6, suCalls[0]),
     suEv(3, 7, suCalls[1]),
   ];
   const live = deriveWalkView(evs)!.players[0];
   assert.equal(live.media?.kind, "live");
   assert.deepEqual(live.frames.map((f) => f.n), [1, 2]);
-  const ended = deriveWalkView([...evs, media(4, 8, { type: "live_end", method: "Sign up" })])!;
+  const ended = deriveWalkView([...evs, media(4, 8, { type: "live_end", method: "primary" })])!;
   // Making the video counts from when the stream ended.
   assert.deepEqual(ended.players[0].media, { kind: "making", since: 8 });
   // The browser method starts: it is the one working now, and the finished sign-up waits for its video.
-  const next = deriveWalkView([...evs, media(4, 8, { type: "live_end", method: "Sign up" }), media(5, 9, { type: "live", method: "Browser", url: "/api/walkthrough-live/run-1" })])!;
-  assert.deepEqual(next.players.map((p) => [p.id, p.phase]), [["Sign up", "finished"], ["Browser", "working"]]);
-  const video = deriveWalkView([...evs, media(4, 8, { type: "live_end", method: "Sign up" }), media(6, 10, { type: "video", method: "Sign up", url: "/api/walkthrough/dropbox/video-signup.mp4", durationMs: 42_000, bytes: 900_000 })])!;
+  const next = deriveWalkView([...evs, media(4, 8, { type: "live_end", method: "primary" }), media(5, 9, { type: "live", method: "Browser", url: "/api/walkthrough-live/run-1" })])!;
+  assert.deepEqual(next.players.map((p) => [p.id, p.phase]), [["primary", "finished"], ["Browser", "working"]]);
+  const video = deriveWalkView([...evs, media(4, 8, { type: "live_end", method: "primary" }), media(6, 10, { type: "video", method: "primary", url: "/api/walkthrough/dropbox/video-signup.mp4", durationMs: 42_000, bytes: 900_000 })])!;
   assert.deepEqual(video.players[0].media, { kind: "video", url: "/api/walkthrough/dropbox/video-signup.mp4", file: null, durationMs: 42_000, seq: 6 });
   // A video event alone also ends the stream.
-  assert.equal(deriveWalkView([evs[0], media(2, 9, { type: "video", method: "Sign up", url: "/api/walkthrough/dropbox/video-signup.mp4" })])!.players[0].media?.kind, "video");
+  assert.equal(deriveWalkView([evs[0], media(2, 9, { type: "video", method: "primary", url: "/api/walkthrough/dropbox/video-signup.mp4" })])!.players[0].media?.kind, "video");
   // Only our own addresses are used as a source.
   assert.equal(deriveWalkView([media(1, 5, { type: "live", method: "Browser", url: "https://evil.example/x" })]), null);
 });
 
 test("video_failed shows the method's last screenshot; so does a method whose stream ended before the run stopped", () => {
-  const evs = [media(1, 5, { type: "live", method: "Sign up", url: "/api/walkthrough-live/run-1" }), suEv(2, 6, suCalls[0]), suEv(3, 7, suCalls[1]), suEv(4, 8, suCalls[2])];
-  const failed = deriveWalkView([...evs, media(5, 9, { type: "live_end", method: "Sign up" }), media(6, 10, { type: "video_failed", method: "Sign up" })])!;
+  const evs = [media(1, 5, { type: "live", method: "primary", url: "/api/walkthrough-live/run-1" }), suEv(2, 6, suCalls[0]), suEv(3, 7, suCalls[1]), suEv(4, 8, suCalls[2])];
+  const failed = deriveWalkView([...evs, media(5, 9, { type: "live_end", method: "primary" }), media(6, 10, { type: "video_failed", method: "primary" })])!;
   // s3 has no screenshot: the last one taken is s2's.
   assert.deepEqual(failed.players[0].media, { kind: "failed", shot: "s2.jpg" });
   // A method whose stream ended before the run stopped did not get its video.
-  const cut = deriveWalkView([...evs, media(5, 9, { type: "live_end", method: "Sign up" })], { runEnded: "error" })!;
+  const cut = deriveWalkView([...evs, media(5, 9, { type: "live_end", method: "primary" })], { runEnded: "error" })!;
   assert.deepEqual(cut.players[0].media, { kind: "failed", shot: "s2.jpg" });
   assert.equal(cut.players[0].stopped, false);
 });
 
 test("a run that fails during the walkthrough: the method being worked on is stopped", () => {
-  const evs = [media(1, 5, { type: "live", method: "Sign up", url: "/api/walkthrough-live/run-1" }), suEv(2, 6, suCalls[0]), suEv(3, 7, suCalls[1]), suEv(4, 8, suCalls[2])];
+  const evs = [media(1, 5, { type: "live", method: "primary", url: "/api/walkthrough-live/run-1" }), suEv(2, 6, suCalls[0]), suEv(3, 7, suCalls[1]), suEv(4, 8, suCalls[2])];
   const error: RunEvent = { seq: 5, at: at(20), elapsedMs: 20_000, kind: "error", message: "The run failed: The run hit its time limit." };
   const v = deriveWalkView([...evs, error], { runEnded: "error" })!;
   assert.equal(v.state, "failed");
   assert.equal(v.reason, "The run hit its time limit.");
-  assert.deepEqual(v.players.map((p) => [p.id, p.phase, p.stopped]), [["Sign up", "finished", true]]);
+  assert.deepEqual(v.players.map((p) => [p.id, p.phase, p.stopped]), [["primary", "finished", true]]);
   // Its video area shows its last screenshot (s3 has none, so s2's).
   assert.deepEqual(v.players[0].media, { kind: "stopped", shot: "s2.jpg" });
   // The page may pass the error itself; an interrupted run says so plainly; an unknown run says nothing.
@@ -387,7 +387,7 @@ test("a run that fails during the walkthrough: the method being worked on is sto
   assert.equal(deriveWalkView(evs, { runEnded: "error" })!.reason, null);
   assert.equal(deriveWalkView(evs)!.reason, null, "a live walkthrough has no reason");
   // A method with no screenshot yet has no video area when stopped.
-  const early = deriveWalkView([media(1, 5, { type: "live", method: "Sign up", url: "/api/walkthrough-live/run-1" })], { runEnded: "error" })!;
+  const early = deriveWalkView([media(1, 5, { type: "live", method: "primary", url: "/api/walkthrough-live/run-1" })], { runEnded: "error" })!;
   assert.equal(early.players[0].stopped, true);
   assert.equal(early.players[0].media, null);
 });
@@ -413,7 +413,7 @@ test("captions: the action on one line, the page's words or the line's first sen
   const look = { id: "s1", at: at(1), tool: "look", input: {}, output: "Look id: s1\nAddress: https://x.com/signup\nMessages on the page: none", screenshot: "s1.jpg" };
   const saved = { ...w, signUp: { startUrl: "https://x.com", outcome: "stuck" as const, stop: null, summary: null, emailsReceived: 0, emailLinksOpened: 0, finalUrl: null, costUsd: null, failure: null, calls: [look, tick] } };
   const v = deriveWalkView([], { saved, steps })!;
-  const su = v.players.find((p) => p.id === "Sign up")!.frames;
+  const su = v.players.find((p) => p.id === "primary")!.frames;
   assert.deepEqual(su.map((f) => [f.n, f.action, f.note, f.key]), [
     [1, "Looked at x.com/signup", "", null],
     [2, 'Ticked "I agree"', "", null],
@@ -432,43 +432,43 @@ test("captions: the action on one line, the page's words or the line's first sen
 // The one walkthrough agent (since 12 December 2026): one browser, a "live" event each time it moves to a new method,
 // no live_end when it switches, and one video per method cut from the one recording at the end.
 // The main method's calls carry no method name, as in the Miro run of 12 December 2026.
-const oneAgent = (id: string, s: number, tool: string, method: string, input: Record<string, unknown>, output: string, shot = false) => ({ id, at: at(s), tool, input: { ...input, ...(method === "Sign up" ? {} : { method }) }, ...(method === "Sign up" ? {} : { method }), output, ...(shot ? { screenshot: `${id}.jpg` } : {}) });
+const oneAgent = (id: string, s: number, tool: string, method: string, input: Record<string, unknown>, output: string, shot = false) => ({ id, at: at(s), tool, input: { ...input, ...(method === "primary" ? {} : { method }) }, ...(method === "primary" ? {} : { method }), output, ...(shot ? { screenshot: `${id}.jpg` } : {}) });
 const steps1 = oneAgent("s1", 1, "screenshot", "Browser", {}, 'Method "Browser" starts now: code gives it about 3 minutes.\nScreenshot of https://developers.x.com/', true);
 const steps2 = oneAgent("s2", 2, "read_doc", "Browser", { url: "https://developers.x.com/docs/apps" }, "Asked for: https://developers.x.com/docs/apps\nEnded at: https://developers.x.com/docs/apps\nHTTP status: 200\nTitle: Create an app\n\nLong page text that is never shown.");
-const signUp1 = oneAgent("s3", 3, "navigate", "Sign up", { url: "https://x.com/signup" }, 'Method "Sign up" starts now: code gives it about 12 minutes.\nNavigated to https://x.com/signup', true);
+const signUp1 = oneAgent("s3", 3, "navigate", "primary", { url: "https://x.com/signup" }, 'Method "primary" starts now: code gives it about 12 minutes.\nNavigated to https://x.com/signup', true);
 const mcp1 = oneAgent("s4", 4, "open_address", "X MCP server", { url: "https://mcp.x.com/.well-known/oauth-authorization-server" }, 'Method "X MCP server" starts now: code gives it about 15 minutes.\nAsked for: https://mcp.x.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.x.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{"issuer":"https://mcp.x.com/","client_id":"abc123"}');
 const mcp2 = oneAgent("s5", 5, "register_app", "X MCP server", { address: "https://mcp.x.com/register" }, "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.");
 const oneEv = (seq: number, s: number, c: ReturnType<typeof oneAgent>) => ({ ...ev(seq, at(s), { type: "call", player: playerOf(c), call: c }, ""), elapsedMs: s * 1000 });
 const URL_LIVE = "/api/walkthrough-live/run-1";
 
 test("one agent: the live view moves to the method with the newest live event; the one before keeps its screenshots and is not ended", () => {
-  const evs = [media(1, 1, { type: "live", method: "Browser", url: URL_LIVE }), oneEv(2, 1, steps1), oneEv(3, 2, steps2), media(4, 3, { type: "live", method: "Sign up", url: URL_LIVE }), oneEv(5, 3, signUp1)];
+  const evs = [media(1, 1, { type: "live", method: "Browser", url: URL_LIVE }), oneEv(2, 1, steps1), oneEv(3, 2, steps2), media(4, 3, { type: "live", method: "primary", url: URL_LIVE }), oneEv(5, 3, signUp1)];
   const first = deriveWalkView(evs.slice(0, 3))!;
   assert.deepEqual(first.players.find((p) => p.id === "Browser")!.media, { kind: "live", url: URL_LIVE, since: 1 });
   const v = deriveWalkView(evs)!;
   const browser = v.players.find((p) => p.id === "Browser")!;
-  const su = v.players.find((p) => p.id === "Sign up")!;
+  const su = v.players.find((p) => p.id === "primary")!;
   // Only the newest method shows the stream; the earlier one keeps its area with its last screenshot until its video
   // is made at the end (not "Making the video": it has not ended).
   assert.deepEqual(su.media, { kind: "live", url: URL_LIVE, since: 3 });
   assert.deepEqual(browser.media, { kind: "later", shot: "s1.jpg" });
   // In the order the agent took them: the steps check first, then the sign-up.
-  assert.deepEqual(v.players.map((p) => [p.id, p.phase]), [["Browser", "finished"], ["Sign up", "working"]]);
+  assert.deepEqual(v.players.map((p) => [p.id, p.phase]), [["Browser", "finished"], ["primary", "working"]]);
   // Its screenshots are still there.
   assert.deepEqual(browser.frames.filter((f) => f.shot).map((f) => f.id), ["s1"]);
 });
 
 test("one agent: each method's video replaces its area when it arrives, and a live_end alone means the video is being made", () => {
-  const evs = [media(1, 1, { type: "live", method: "Browser", url: URL_LIVE }), oneEv(2, 1, steps1), media(3, 3, { type: "live", method: "Sign up", url: URL_LIVE }), oneEv(4, 3, signUp1)];
+  const evs = [media(1, 1, { type: "live", method: "Browser", url: URL_LIVE }), oneEv(2, 1, steps1), media(3, 3, { type: "live", method: "primary", url: URL_LIVE }), oneEv(4, 3, signUp1)];
   const browserVideo = deriveWalkView([...evs, media(5, 9, { type: "video", method: "Browser", url: "/api/walkthrough/x/video-browser.mp4", durationMs: 30_000 })])!;
   assert.deepEqual(browserVideo.players.find((p) => p.id === "Browser")!.media, { kind: "video", url: "/api/walkthrough/x/video-browser.mp4", file: null, durationMs: 30_000, seq: 5 });
   // Sign up still streams until its own end.
-  assert.equal(browserVideo.players.find((p) => p.id === "Sign up")!.media?.kind, "live");
-  const ended = deriveWalkView([...evs, media(5, 9, { type: "live_end", method: "Sign up" })])!;
-  assert.deepEqual(ended.players.find((p) => p.id === "Sign up")!.media, { kind: "making", since: 9 });
+  assert.equal(browserVideo.players.find((p) => p.id === "primary")!.media?.kind, "live");
+  const ended = deriveWalkView([...evs, media(5, 9, { type: "live_end", method: "primary" })])!;
+  assert.deepEqual(ended.players.find((p) => p.id === "primary")!.media, { kind: "making", since: 9 });
   assert.deepEqual(ended.players.find((p) => p.id === "Browser")!.media, { kind: "later", shot: "s1.jpg" }, "an earlier method with no end event of its own keeps its area until its video comes");
-  const both = deriveWalkView([...evs, media(5, 9, { type: "live_end", method: "Sign up" }), media(6, 10, { type: "video", method: "Sign up", url: "/api/walkthrough/x/video-signup.mp4" }), media(7, 10, { type: "video", method: "Browser", url: "/api/walkthrough/x/video-browser.mp4" })])!;
-  assert.deepEqual(both.players.filter((p) => p.media).map((p) => [p.id, p.media!.kind]), [["Browser", "video"], ["Sign up", "video"]]);
+  const both = deriveWalkView([...evs, media(5, 9, { type: "live_end", method: "primary" }), media(6, 10, { type: "video", method: "primary", url: "/api/walkthrough/x/video-signup.mp4" }), media(7, 10, { type: "video", method: "Browser", url: "/api/walkthrough/x/video-browser.mp4" })])!;
+  assert.deepEqual(both.players.filter((p) => p.media).map((p) => [p.id, p.media!.kind]), [["Browser", "video"], ["primary", "video"]]);
 });
 
 test("a call with no screenshot is a plain line (what was fetched or sent, and the result in a few words), never the raw answer", () => {
@@ -491,11 +491,11 @@ test("code's registration request shows inside the method it was sent for, like 
   const evs = calls.map((c, i) => oneEv(i + 1, i + 1, c));
   // Live: the method named on the register_app call; methods in the order the agent took them.
   const live = deriveWalkView(evs)!;
-  assert.deepEqual(live.players.map((p) => p.id), ["Browser", "Sign up", "X MCP server"]);
+  assert.deepEqual(live.players.map((p) => p.id), ["Browser", "primary", "X MCP server"]);
   assert.deepEqual(live.players[2].frames.map((f) => [f.id, f.byCode]), [["s4", false], ["s5", true]]);
   assert.equal(live.agent.counts, "2 pages", "code's request is not a page");
   // Before the request there is no card for it either.
-  assert.deepEqual(deriveWalkView(evs.slice(0, 3))!.players.map((p) => p.id), ["Browser", "Sign up", "X MCP server"]);
+  assert.deepEqual(deriveWalkView(evs.slice(0, 3))!.players.map((p) => p.id), ["Browser", "primary", "X MCP server"]);
 
   // Done: with no result of the agent's own, the method's chip is code's answer to the request sent for it.
   const done = { ...w, calls: [], tries: [], steps: [], stoppedAtStep: null, signUp: { ...signUp("stuck", calls) } };
@@ -503,7 +503,7 @@ test("code's registration request shows inside the method it was sent for, like 
   const chips = methodStatuses({ registration, walkthrough: done });
   assert.equal(chips.find((x) => x.name === "X MCP server")!.label, "Worked: MCP server only");
   const v = deriveWalkView([...evs, ev(5, at(6), { type: "done", walkthrough: done }, "")], { statuses: chips, codeMethod: "X MCP server" })!;
-  assert.deepEqual(v.players.map((p) => p.id), ["Browser", "Sign up", "X MCP server"]);
+  assert.deepEqual(v.players.map((p) => p.id), ["Browser", "primary", "X MCP server"]);
   assert.deepEqual(v.players[2].status, { name: "X MCP server", status: "worked", label: "Worked: MCP server only" });
   assert.equal(v.players[2].popSeq, 5);
   // The agent's own result wins over code's answer.
@@ -512,13 +512,13 @@ test("code's registration request shows inside the method it was sent for, like 
 
   // The primary method ("main" before 13 December 2026, number 1 after): the request goes on its card.
   const main = deriveWalkView([...evs, ev(5, at(6), { type: "done", walkthrough: done }, "")], { statuses: chips, codeMethod: "main" })!;
-  assert.deepEqual(main.players.map((p) => p.id), ["Browser", "Sign up", "X MCP server"]);
+  assert.deepEqual(main.players.map((p) => p.id), ["Browser", "primary", "X MCP server"]);
   assert.ok(main.players[1].frames.some((f) => f.id === "s5" && f.byCode));
   // A card never copies code's result onto another method's chip.
   assert.notEqual(main.players[1].status?.label, "Worked: MCP server only");
   const numbered = [{ ...signUp1, input: { url: "https://x.com/signup", method: 1 } }, { ...mcp2, method: undefined, input: { address: "https://mcp.x.com/register", method: 1 } }];
   const n = deriveWalkView(numbered.map((c, i) => oneEv(i + 1, i + 1, c as unknown as ReturnType<typeof oneAgent>)))!;
-  assert.deepEqual(n.players.map((p) => [p.id, p.frames.length]), [["Sign up", 2]]);
+  assert.deepEqual(n.players.map((p) => [p.id, p.frames.length]), [["primary", 2]]);
 });
 
 test("finish_method ends a method's working state and is not a frame; cards come in method-number order", () => {
@@ -529,27 +529,27 @@ test("finish_method ends a method's working state and is not a frame; cards come
   const v = deriveWalkView(evs.slice(0, 2))!;
   assert.deepEqual(v.players.map((p) => [p.id, p.phase, p.frames.length]), [["API key", "finished", 1]], "finished, and its finish is not a frame");
   const all = deriveWalkView(evs)!;
-  assert.deepEqual(all.players.map((p) => [p.id, p.phase]), [["Sign up", "working"], ["API key", "finished"]]);
+  assert.deepEqual(all.players.map((p) => [p.id, p.phase]), [["primary", "working"], ["API key", "finished"]]);
   // A click on a control with no name known is still a plain sentence.
   assert.equal(all.players[0].frames[1].action, "Clicked on the page");
 });
 
 test("the guide's planned methods are waiting cards from the start, in plan order; one the agent adds comes in", () => {
   const a = (id: string, s: number, method: number, name?: string) => ({ id, at: at(s), tool: "screenshot", input: { method }, ...(name ? { method: name } : {}), output: "Screenshot of https://x.com/", screenshot: `${id}.jpg` });
-  const planned = ["Sign up", "API key", "MCP server"];
+  const planned = ["primary", "API key", "MCP server"];
   const start = deriveWalkView([oneEv(1, 1, a("s1", 1, 1) as unknown as ReturnType<typeof oneAgent>)], { planned })!;
-  assert.deepEqual(start.players.map((p) => [p.id, p.phase]), [["Sign up", "working"], ["API key", "waiting"], ["MCP server", "waiting"]]);
+  assert.deepEqual(start.players.map((p) => [p.id, p.phase]), [["primary", "working"], ["API key", "waiting"], ["MCP server", "waiting"]]);
   // A method the agent found on its own gets its card at its number; the plan's methods keep their places.
   const more = deriveWalkView([oneEv(1, 1, a("s1", 1, 1) as unknown as ReturnType<typeof oneAgent>), oneEv(2, 2, a("s2", 2, 4, "Docs route") as unknown as ReturnType<typeof oneAgent>)], { planned })!;
-  assert.deepEqual(more.players.map((p) => p.id), ["Sign up", "API key", "MCP server", "Docs route"]);
+  assert.deepEqual(more.players.map((p) => p.id), ["primary", "API key", "MCP server", "Docs route"]);
   // Once the walkthrough is done, a planned method with no action has no card of its own here.
   const done = deriveWalkView([], { saved: { ...w, calls: [], tries: [], steps: [], signUp: undefined }, planned })!;
   assert.ok(done.players.every((p) => !planned.slice(1).includes(p.id)));
 });
 
 test("a replay shows a running method's recording in step with its clock, with no controls; a real run shows the live picture", () => {
-  const evs = [media(1, 5, { type: "live", method: "Sign up", url: URL_LIVE }), suEv(2, 6, suCalls[0])];
-  const videos = [{ method: "Sign up", file: "video-signup.mp4", durationMs: 30_000 }];
+  const evs = [media(1, 5, { type: "live", method: "primary", url: URL_LIVE }), suEv(2, 6, suCalls[0])];
+  const videos = [{ method: "primary", file: "video-signup.mp4", durationMs: 30_000 }];
   assert.deepEqual(deriveWalkView(evs, { videos })!.players[0].media, { kind: "replay", file: "video-signup.mp4", since: 5 });
   assert.equal(deriveWalkView(evs)!.players[0].media?.kind, "live");
 });
@@ -557,12 +557,12 @@ test("a replay shows a running method's recording in step with its clock, with n
 test("the live picture follows the agent's newest action: a late or missing live event does not leave it on the method before", () => {
   const a = (id: string, s: number, tool: string, method: number, name: string | undefined, extra: Record<string, unknown> = {}) => ({ id, at: at(s), tool, input: { method, ...extra }, ...(name ? { method: name } : {}), output: tool === "register_app" ? "Result: allowed. HTTP status 201." : "Asked for: https://x.com/doc\\nHTTP status: 200", ...(tool === "left_click" ? { screenshot: `${id}.jpg` } : {}) });
   const ev1 = (seq: number, s: number, c: ReturnType<typeof a>) => oneEv(seq, s, c as unknown as ReturnType<typeof oneAgent>);
-  const base = [media(1, 1, { type: "live", method: "Sign up", url: URL_LIVE }), ev1(2, 1, a("s1", 1, "left_click", 1, undefined)), ev1(3, 2, a("s2", 2, "finish_method", 1, undefined))];
+  const base = [media(1, 1, { type: "live", method: "primary", url: URL_LIVE }), ev1(2, 1, a("s1", 1, "left_click", 1, undefined)), ev1(3, 2, a("s2", 2, "finish_method", 1, undefined))];
   // Method 2 is code only: a live event comes for it, but it gets no live picture.
   const m2 = [...base, media(4, 3, { type: "live", method: "MCP", url: URL_LIVE }), ev1(5, 3, a("s3", 3, "register_app", 2, "MCP", { address: "https://mcp.x.com/register" }))];
   const v2 = deriveWalkView(m2)!;
   assert.equal(v2.players.find((p) => p.id === "MCP")!.media, null);
-  assert.equal(v2.players.find((p) => p.id === "Sign up")!.phase, "finished");
+  assert.equal(v2.players.find((p) => p.id === "primary")!.phase, "finished");
   // Method 3 starts with no live event of its own. Reading a doc is not browser work: no live picture yet.
   const m3 = [...m2, ev1(6, 4, a("s4", 4, "finish_method", 2, "MCP")), ev1(7, 5, a("s5", 5, "read_doc", 3, "API token", { url: "https://x.com/doc" }))];
   assert.equal(deriveWalkView(m3)!.players.find((p) => p.id === "API token")!.media, null);
@@ -571,4 +571,32 @@ test("the live picture follows the agent's newest action: a late or missing live
   assert.equal(v3.players.find((p) => p.id === "API token")!.media?.kind, "live");
   assert.equal(v3.players.find((p) => p.id === "MCP")!.media, null);
   assert.deepEqual(v3.players.filter((p) => p.phase === "working").map((p) => p.id), ["API token"]);
+});
+
+test("once the walkthrough is done, a method's video comes only from the saved videos list (Goibibo, 13 December 2026)", () => {
+  const n = doneEvent.seq;
+  const at = new Date(t0 + w.durationMs - 1000).toISOString();
+  // The old server announced the whole recording under "Sign up" before cutting it, then deleted it.
+  const early = ev(n, at, { type: "video", method: "Sign up", url: "/api/walkthrough/airtable/video-signup.mp4", durationMs: 9000, bytes: 1 } as unknown as WalkthroughEventData, "Sign up: the video is ready");
+  const browserVideo = ev(n + 1, at, { type: "video", method: "Browser", url: "/api/walkthrough/airtable/video-browser.mp4", durationMs: 4000, bytes: 1 } as unknown as WalkthroughEventData, "Browser: the video is ready");
+  const done = { ...doneEvent, seq: n + 2 };
+
+  // While it runs, the event is trusted: Sign up shows its video.
+  const live = deriveWalkView([...callEvents, early]);
+  assert.equal(live?.players.find((p) => p.id === "primary")?.media?.kind, "video");
+
+  // Done, and the list names no video: Sign up never acted, so it has no card; Browser's video is not shown.
+  const v = walkView([...callEvents, early, browserVideo, done].reduce(reduceWalk, EMPTY_WALK), { statuses, videos: [] })!;
+  assert.deepEqual(v.players.map((p) => p.id), ["Create by code", "Browser"]);
+  assert.notEqual(v.players[1].media?.kind, "video");
+
+  // Done, and the list names Browser's clip: it shows, from the list.
+  const v2 = walkView([...callEvents, early, browserVideo, done].reduce(reduceWalk, EMPTY_WALK), { statuses, videos: [{ method: "Browser", file: "video-browser.mp4", durationMs: 4000 }] })!;
+  assert.deepEqual(v2.players.map((p) => p.id), ["Create by code", "Browser"]);
+  assert.equal(v2.players[1].media?.kind, "video");
+
+  // An old guide lists the primary method's video under "Sign up", and the old event says "Sign up": both are read as
+  // today's "primary", so its video is kept.
+  const v3 = walkView([...callEvents, early, done].reduce(reduceWalk, EMPTY_WALK), { statuses, videos: [{ method: "Sign up", file: "video-signup.mp4", durationMs: 9000 }] })!;
+  assert.equal(v3.players.find((p) => p.id === "primary")?.media?.kind, "video");
 });

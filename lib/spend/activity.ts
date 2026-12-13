@@ -70,7 +70,7 @@ export function finishedText(p: {
     const short = err.length > 200 ? `${err.slice(0, 197)}...` : err;
     return ["Guide failed", `${p.name}: failed after ${formatDuration(p.durationMs)}, ${cost}. Error: ${short}${total}`];
   }
-  const word = p.status === "complete" ? "complete" : p.status === "incomplete" ? "incomplete" : p.status === "no_oauth" ? "complete, no OAuth needed" : (p.status ?? "complete");
+  const word = p.status === "complete" ? "complete" : p.status === "incomplete" ? "incomplete" : p.status === "no_oauth" ? "complete, no OAuth needed" : p.status === "oauth_unknown" ? "complete, OAuth unknown" : (p.status ?? "complete");
   return ["Guide finished", `${p.name}: ${word} in ${formatDuration(p.durationMs)}, ${cost}.${total}`];
 }
 

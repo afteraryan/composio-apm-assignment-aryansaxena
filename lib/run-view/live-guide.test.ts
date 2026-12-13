@@ -119,13 +119,13 @@ test("a restart of the writer clears the collected text", () => {
 test("the check ends everything at once; the walkthrough works in Steps and Alternate methods; done shows the guide", () => {
   const base = [...research(), draft(20, "start", "overview"), draft(22, "done", "overview"), ev(50, "verify", "Checking 10 quotes")];
   assert.equal(deriveLiveGuide(base).sections.overview.state, "written", "still not checked while checking");
-  const walk = [...base, ev(60, "status", "Our walkthrough agent is trying the guide with no account", { agent: "walkthrough" }), ev(61, "walkthrough", "Sign up: live", { agent: "walkthrough", data: { type: "live", method: "Sign up", url: "/x" } })];
+  const walk = [...base, ev(60, "status", "Our walkthrough agent is trying the guide with no account", { agent: "walkthrough" }), ev(61, "walkthrough", "Sign up: live", { agent: "walkthrough", data: { type: "live", method: "primary", url: "/x" } })];
   const g = deriveLiveGuide(walk);
   assert.equal(g.checked, true);
   assert.equal(g.stepsWritten, null);
   assert.equal(g.sections.overview.state, "checked");
   assert.equal(g.sections.facts.state, "checked");
-  assert.equal(g.sections.steps.line, "Walkthrough agent: trying sign up");
+  assert.equal(g.sections.steps.line, "Walkthrough agent: trying the guide's steps");
   assert.equal(g.sections.otherWays.line, "Walkthrough agent: tries the alternate methods too");
   const done = deriveLiveGuide([...walk, ev(90, "done", "Guide ready", { data: { slug: "acme", status: "complete", outcome: "guide" } })]);
   assert.equal(done.done, true);
@@ -144,7 +144,7 @@ test("a section waiting for an agent at work shows it working; the walkthrough w
   assert.equal(checking.sections.contacts.idle, false);
   assert.equal(checking.sections.contacts.line, "Checking");
   assert.equal(checking.sections.contacts.tool, "check");
-  const walk = deriveLiveGuide([...writing, ev(60, "walkthrough", "Sign up: live", { agent: "walkthrough", data: { type: "live", method: "Sign up", url: "/x" } })]);
+  const walk = deriveLiveGuide([...writing, ev(60, "walkthrough", "Sign up: live", { agent: "walkthrough", data: { type: "live", method: "primary", url: "/x" } })]);
   assert.equal(walk.sections.otherWays.idle, false);
 });
 
@@ -177,7 +177,7 @@ test("a run that stops with an error keeps what was written, unchecked, and stop
 });
 
 test("a run that stops during the walkthrough shows the checked guide as final", () => {
-  const es = [...research(), ev(50, "verify", "Checking 10 quotes"), ev(61, "walkthrough", "Sign up: live", { agent: "walkthrough", data: { type: "live", method: "Sign up", url: "/x" } }), ev(90, "error", "The run failed: stopped")];
+  const es = [...research(), ev(50, "verify", "Checking 10 quotes"), ev(61, "walkthrough", "Sign up: live", { agent: "walkthrough", data: { type: "live", method: "primary", url: "/x" } }), ev(90, "error", "The run failed: stopped")];
   const g = deriveLiveGuide(es);
   assert.equal(g.failed, true);
   assert.equal(g.checked, true);

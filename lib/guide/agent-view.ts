@@ -37,7 +37,7 @@ function span(r: TimeRange): string {
 /**
  * The guide's own way: an app made in the provider's developer console, by the steps below. Our two tries of it
  * (signing up with a test email, and opening the steps with no account) are findings about this one way, not ways of
- * their own: a developer reading "Sign up" and "Browser" as two ways was the mistake agents made in a test.
+ * their own: a developer reading the primary method and "Browser" as two ways was the mistake agents made in a test.
  */
 type Group = "worked" | "stopped" | "other";
 
@@ -93,7 +93,7 @@ const GROUP_OF: Record<"worked" | "blocked" | "not_tried" | "neutral", Group> = 
 function waysSection(g: Guide): string[] {
   const name = g.provider.name;
   // A provider with no OAuth has no app to make in a console: its ways are its alternate methods only.
-  const oauthApp = outcomeOf(g) !== "no_oauth";
+  const oauthApp = outcomeOf(g) !== "no_oauth" && g.status !== "oauth_unknown";
   // Tried means a check really ran: a run that skipped the registration check still saves a "not checked" record.
   const tried = !!g.walkthrough || (!!g.registration && g.registration.result !== "not_checked");
   const ways: Record<Group, string[]> = { worked: [], stopped: [], other: [] };
@@ -194,7 +194,7 @@ export function agentView(marked: Guide, humanUrl: string): string {
   const L: string[] = [];
 
   L.push(
-    outcomeOf(g) === "no_oauth" ? `# ${name}: no OAuth app to register. Guide for coding agents` : `# ${name}: OAuth setup guide for coding agents`,
+    outcomeOf(g) === "no_oauth" ? `# ${name}: no OAuth app to register. Guide for coding agents` : g.status === "oauth_unknown" ? `# ${name}: not known whether it offers OAuth. Guide for coding agents` : `# ${name}: OAuth setup guide for coding agents`,
     "",
     `Written ${g.generatedAt.slice(0, 10)}${g.walkthrough ? `, tried by our agents ${g.walkthrough.startedAt.slice(0, 10)}` : ""}. The same guide for people, with its sources and screenshots: ${humanUrl}`,
     "",
@@ -210,9 +210,11 @@ export function agentView(marked: Guide, humanUrl: string): string {
   L.push(`## About ${name}`, "", g.summary);
   if (g.overview) L.push("", g.overview.howItWorks, "", `What surprises people: ${g.overview.surprises}`, "", `Decide first: ${g.overview.decideFirst}`);
   // A provider with no OAuth: no difficulty or times are calculated, and with no other way to connect, no ways either.
-  const noOauth = outcomeOf(g) === "no_oauth";
+  const unknown = g.status === "oauth_unknown";
+  const noOauth = outcomeOf(g) === "no_oauth" || unknown;
   const noWay = noOauth && g.steps.length === 0 && methodsView(g).length === 0;
-  if (noOauth) L.push("", "- Difficulty, hands-on time and waiting time: not calculated, because there is no OAuth method.", "");
+  if (unknown) L.push("", `- OAuth: unknown. No page from ${name} says how outside apps get access, so there are no steps.`, "- Difficulty, hands-on time and waiting time: unknown.", "");
+  else if (noOauth) L.push("", "- Difficulty, hands-on time and waiting time: not calculated, because there is no OAuth method.", "");
   else
     L.push(
       "",

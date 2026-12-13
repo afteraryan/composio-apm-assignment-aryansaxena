@@ -1,0 +1,4424 @@
+{
+  "runId": "fakturoid-mxlkvuui",
+  "slug": "fakturoid",
+  "input": "Fakturoid",
+  "providerName": "Fakturoid",
+  "status": "done",
+  "startedAt": "2026-12-13T08:24:55.534Z",
+  "finishedAt": "2026-12-13T08:30:26.248Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T08:24:55.548Z",
+      "elapsedMs": 14,
+      "kind": "status",
+      "message": "Writing a guide for Fakturoid",
+      "data": {
+        "providerName": "Fakturoid",
+        "slug": "fakturoid",
+        "triage": {
+          "reason": "Search shows Fakturoid is a real Czech online invoicing and accounting service with user accounts, an iPhone app, and Shopify, Make and Bitrix24 integrations, so people sign in and a third-party app could access their data with permission.",
+          "searches": [
+            "Fakturoid online invoicing app"
+          ],
+          "site": null,
+          "website": "https://www.fakturoid.cz",
+          "docsUrl": "https://www.fakturoid.cz/api/v3"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T08:24:55.548Z",
+      "elapsedMs": 14,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T08:24:56.708Z",
+      "elapsedMs": 1174,
+      "kind": "early_answer",
+      "message": "Composio has no toolkit for Fakturoid yet, so you cannot connect it through Composio. Developer docs: https://www.fakturoid.cz/api/v3.",
+      "data": {
+        "providerName": "Fakturoid",
+        "composioManagedOAuth": "no",
+        "composioToolkitUrl": null,
+        "composioSupport": "not_supported",
+        "composioToolkit": null,
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://www.fakturoid.cz/api/v3"
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T08:24:56.708Z",
+      "elapsedMs": 1174,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T08:24:56.709Z",
+      "elapsedMs": 1175,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T08:24:56.709Z",
+      "elapsedMs": 1175,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T08:24:56.721Z",
+      "elapsedMs": 1187,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T08:24:56.731Z",
+      "elapsedMs": 1197,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T08:24:56.742Z",
+      "elapsedMs": 1208,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T08:24:57.153Z",
+      "elapsedMs": 1620,
+      "kind": "logo",
+      "message": "Logo found early at https://cdnweb.fakturoid.cz/images/favicons/180x180.png",
+      "data": {
+        "url": "/api/logos/fakturoid?v=mxlkvw3l",
+        "sourceUrl": "https://cdnweb.fakturoid.cz/images/favicons/180x180.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T08:25:00.116Z",
+      "elapsedMs": 4582,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3",
+      "url": "https://www.fakturoid.cz/api/v3",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T08:25:00.212Z",
+      "elapsedMs": 4678,
+      "kind": "search",
+      "message": "Searching: Fakturoid API v3 OAuth application register client credentials",
+      "agent": "app"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T08:25:00.234Z",
+      "elapsedMs": 4700,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3",
+      "url": "https://www.fakturoid.cz/api/v3",
+      "agent": "review"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T08:25:00.243Z",
+      "elapsedMs": 4709,
+      "kind": "search",
+      "message": "Searching: Fakturoid API v3 OAuth app registration developer support",
+      "agent": "review"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T08:25:00.316Z",
+      "elapsedMs": 4782,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3",
+      "url": "https://www.fakturoid.cz/api/v3",
+      "agent": "app"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T08:25:00.501Z",
+      "elapsedMs": 4968,
+      "kind": "search",
+      "message": "Searching: Fakturoid API v3 authorization client credentials authorization code app registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T08:25:00.649Z",
+      "elapsedMs": 5115,
+      "kind": "search",
+      "message": "Searching: Fakturoid API v3 OAuth app approval how long developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T08:25:00.773Z",
+      "elapsedMs": 5239,
+      "kind": "search",
+      "message": "Searching: Fakturoid OAuth integration marketplace review approval waited weeks",
+      "agent": "reports"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T08:25:00.781Z",
+      "elapsedMs": 5247,
+      "kind": "search",
+      "message": "Searching: Fakturoid cena tarif API přístup",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T08:25:06.950Z",
+      "elapsedMs": 11416,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3",
+      "url": "https://www.fakturoid.cz/api/v3",
+      "agent": "reports"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T08:25:07.064Z",
+      "elapsedMs": 11530,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3/authorization",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "review"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T08:25:07.475Z",
+      "elapsedMs": 11941,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3/authorization",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "app"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T08:25:07.610Z",
+      "elapsedMs": 12076,
+      "kind": "read",
+      "message": "Reading: https://fakturoid.cz/api",
+      "url": "https://fakturoid.cz/api",
+      "agent": "review"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T08:25:08.072Z",
+      "elapsedMs": 12538,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/podpora/automatizace/api",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "app"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T08:25:08.663Z",
+      "elapsedMs": 13129,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3/authorization (looking for \"integration\")",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "reports"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T08:25:09.603Z",
+      "elapsedMs": 14069,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/podpora/automatizace/api",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T08:25:09.892Z",
+      "elapsedMs": 14358,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api",
+      "url": "https://www.fakturoid.cz/api",
+      "agent": "app"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T08:25:09.979Z",
+      "elapsedMs": 14445,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3/authorization (looking for \"Client\")",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T08:25:10.117Z",
+      "elapsedMs": 14583,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/ai",
+      "url": "https://www.fakturoid.cz/ai",
+      "agent": "app"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T08:25:10.269Z",
+      "elapsedMs": 14735,
+      "kind": "read",
+      "message": "Reading: https://fakturoid.cz/cenik (looking for \"Kč\")",
+      "url": "https://fakturoid.cz/cenik",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T08:25:10.320Z",
+      "elapsedMs": 14786,
+      "kind": "read",
+      "message": "Reading: https://fakturoid.cz/api (looking for \"integrac\")",
+      "url": "https://fakturoid.cz/api",
+      "agent": "reports"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T08:25:10.963Z",
+      "elapsedMs": 15429,
+      "kind": "search",
+      "message": "Searching: Fakturoid integrace schválení partner \"Fakturoid\" API OAuth zkušenost vývojář jak dlouho",
+      "agent": "reports"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T08:25:12.117Z",
+      "elapsedMs": 16583,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/podpora/automatizace/mcp-server (looking for \"server\")",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "agent": "app"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T08:25:12.393Z",
+      "elapsedMs": 16859,
+      "kind": "search",
+      "message": "Searching: composio fakturoid toolkit",
+      "agent": "app"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T08:25:13.036Z",
+      "elapsedMs": 17502,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/ai",
+      "url": "https://www.fakturoid.cz/ai",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T08:25:13.257Z",
+      "elapsedMs": 17723,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api",
+      "url": "https://www.fakturoid.cz/api",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T08:25:13.444Z",
+      "elapsedMs": 17910,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/podpora/automatizace/api",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "review"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T08:25:13.495Z",
+      "elapsedMs": 17961,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T08:25:14.190Z",
+      "elapsedMs": 18656,
+      "kind": "endpoint",
+      "message": "Endpoint answered 404: https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 404
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T08:25:15.796Z",
+      "elapsedMs": 20262,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/podpora/automatizace/mcp-server (looking for \"mcp\")",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T08:25:17.456Z",
+      "elapsedMs": 21922,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/podpora/automatizace/mcp-server (looking for \"zaplatíte\")",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T08:25:17.696Z",
+      "elapsedMs": 22162,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://app.fakturoid.cz/.well-known/oauth-protected-resource",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-protected-resource",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T08:25:17.871Z",
+      "elapsedMs": 22337,
+      "kind": "endpoint",
+      "message": "Endpoint answered 404: https://app.fakturoid.cz/.well-known/oauth-protected-resource",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-protected-resource",
+      "data": {
+        "status": 404
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T08:25:18.229Z",
+      "elapsedMs": 22695,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "agent": "app"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T08:25:18.577Z",
+      "elapsedMs": 23043,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "agent": "app"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T08:25:18.752Z",
+      "elapsedMs": 23218,
+      "kind": "endpoint",
+      "message": "Endpoint answered 404: https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 404
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T08:25:18.817Z",
+      "elapsedMs": 23283,
+      "kind": "status",
+      "message": "Found (review_time_reports): Integration is created by the developer in their own account settings; the docs mention no review step, so no approval wait applies to getting Client ID and Sec",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "reports"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T08:25:18.844Z",
+      "elapsedMs": 23310,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://app.fakturoid.cz/.well-known/oauth-protected-resource/mcp/v1/",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-protected-resource/mcp/v1/",
+      "agent": "app"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T08:25:19.065Z",
+      "elapsedMs": 23531,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://app.fakturoid.cz/.well-known/oauth-protected-resource/mcp/v1/",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-protected-resource/mcp/v1/",
+      "data": {
+        "status": 200
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T08:25:20.506Z",
+      "elapsedMs": 24972,
+      "kind": "status",
+      "message": "Found (review_rules): Docs describe no review or approval gate: the developer just creates an integration in account settings and receives Client ID and Secret.",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "review"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T08:25:20.511Z",
+      "elapsedMs": 24977,
+      "kind": "status",
+      "message": "Found (review_rules): Provider's only stated restriction: client credentials flow must not be used for multi-tenant apps, or access may be removed.",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "review"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T08:25:20.519Z",
+      "elapsedMs": 24985,
+      "kind": "status",
+      "message": "Found (customer_admin): Each user logs in to Fakturoid and allows the integration on a confirmation page; no separate admin install is described.",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "review"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T08:25:20.521Z",
+      "elapsedMs": 24987,
+      "kind": "status",
+      "message": "Found (contacts): Developer questions and test accounts go to podpora@fakturoid.cz.",
+      "url": "https://www.fakturoid.cz/api",
+      "agent": "review"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T08:25:20.525Z",
+      "elapsedMs": 24991,
+      "kind": "status",
+      "message": "Found (contacts): Support help centre offers email or a chat widget; developers can also register as developers for news.",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "review"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T08:25:20.529Z",
+      "elapsedMs": 24995,
+      "kind": "status",
+      "message": "Found (review_time_official): Only timing stated: developer test account permissions are set up by Fakturoid by the next working day after the dev creates the account; no app review time sta",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "review"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T08:25:20.654Z",
+      "elapsedMs": 25120,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+      "agent": "app"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T08:25:20.837Z",
+      "elapsedMs": 25303,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+      "data": {
+        "status": 200
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T08:25:23.831Z",
+      "elapsedMs": 28297,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T08:25:23.831Z",
+      "elapsedMs": 28297,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T08:25:23.832Z",
+      "elapsedMs": 28298,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T08:25:24.253Z",
+      "elapsedMs": 28719,
+      "kind": "search",
+      "message": "Searching stackoverflow.com for: Fakturoid OAuth",
+      "url": "stackoverflow.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T08:25:25.112Z",
+      "elapsedMs": 29578,
+      "kind": "search",
+      "message": "Searching github.com/fakturoid/fakturoid-php for: approval",
+      "url": "github.com/fakturoid/fakturoid-php",
+      "agent": "reports"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T08:25:25.928Z",
+      "elapsedMs": 30394,
+      "kind": "search",
+      "message": "Searching: Fakturoid integrace schválení OAuth 2 pro tvůrce aplikací jak dlouho",
+      "agent": "review"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T08:25:27.709Z",
+      "elapsedMs": 32175,
+      "kind": "status",
+      "message": "Closed review_time_reports as not found",
+      "agent": "reports"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T08:25:29.522Z",
+      "elapsedMs": 33988,
+      "kind": "status",
+      "message": "Found (cost): API is available on every tier; monthly request limits differ",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T08:25:29.552Z",
+      "elapsedMs": 34018,
+      "kind": "status",
+      "message": "Found (cost): MCP connection is free and MCP calls currently unlimited, but will later count toward API limits",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T08:25:29.588Z",
+      "elapsedMs": 34054,
+      "kind": "status",
+      "message": "Found (alternate_methods): Developers can get a test account by emailing support, and register as developers",
+      "url": "https://www.fakturoid.cz/api",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T08:25:31.376Z",
+      "elapsedMs": 35842,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 34644,
+        "searches": 5,
+        "pages": 3,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T08:25:33.698Z",
+      "elapsedMs": 38164,
+      "kind": "status",
+      "message": "Closed review_time_official as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T08:25:34.004Z",
+      "elapsedMs": 38470,
+      "kind": "status",
+      "message": "Found (create_app): Anyone with a Fakturoid account can create an OAuth integration in Settings, Connect other apps, OAuth 2 for app developers; it gives Client ID and Secret",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T08:25:34.013Z",
+      "elapsedMs": 38479,
+      "kind": "status",
+      "message": "Found (create_app): Authorization Code flow is for multi-tenant apps; client credentials for own account only and not recommended for multi-tenant",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T08:25:34.017Z",
+      "elapsedMs": 38483,
+      "kind": "status",
+      "message": "Found (create_app): Support article: multitenant app needs a new integration in Settings, Connect other apps, OAuth 2 for app creators, with its own Client ID and Secret",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "app"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T08:25:34.025Z",
+      "elapsedMs": 38491,
+      "kind": "status",
+      "message": "Found (create_app): Docs recommend two integrations, test and production",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "app"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T08:25:34.032Z",
+      "elapsedMs": 38498,
+      "kind": "status",
+      "message": "Found (own_account): Own-account use: Client ID and Secret are available in user settings at once, no approval mentioned; multiple credentials can be generated",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "app"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T08:25:34.037Z",
+      "elapsedMs": 38503,
+      "kind": "status",
+      "message": "Found (own_account): API is available on every plan including free",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T08:25:34.060Z",
+      "elapsedMs": 38526,
+      "kind": "status",
+      "message": "Found (alternate_methods): MCP server is free; calls currently unlimited",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "agent": "app"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T08:25:34.071Z",
+      "elapsedMs": 38537,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio has no Fakturoid toolkit; a search found no Composio page for it. Fakturoid requires exact redirect URL registered in the integration",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T08:25:35.896Z",
+      "elapsedMs": 40362,
+      "kind": "status",
+      "message": "Found (cost): Test accounts are free with API limit up to 10 000 requests monthly",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T08:25:35.901Z",
+      "elapsedMs": 40367,
+      "kind": "status",
+      "message": "Found (cost): Zdarma plan costs 0 Kč, with 1 500 API requests monthly",
+      "url": "https://www.fakturoid.cz/cenik",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T08:25:35.905Z",
+      "elapsedMs": 40371,
+      "kind": "status",
+      "message": "Found (alternate_methods): Client ID and Secret for own use are in Settings -> User account -> API access",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T08:25:35.914Z",
+      "elapsedMs": 40380,
+      "kind": "status",
+      "message": "Found (alternate_methods): Official MCP server at app.fakturoid.cz/mcp/v1/",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T08:25:35.917Z",
+      "elapsedMs": 40383,
+      "kind": "status",
+      "message": "Found (alternate_methods): Test account by emailing support",
+      "url": "https://www.fakturoid.cz/api",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T08:25:37.886Z",
+      "elapsedMs": 42352,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 41165,
+        "searches": 2,
+        "pages": 4,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T08:25:39.133Z",
+      "elapsedMs": 43599,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T08:25:39.134Z",
+      "elapsedMs": 43600,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T08:25:41.391Z",
+      "elapsedMs": 45857,
+      "kind": "status",
+      "message": "Found (user_limits): Rate limit 400 requests per 60 seconds",
+      "url": "https://www.fakturoid.cz/api/v3",
+      "agent": "app"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T08:25:41.403Z",
+      "elapsedMs": 45869,
+      "kind": "status",
+      "message": "Found (create_app): Integration gives Client ID and Client Secret",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "app"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T08:25:44.228Z",
+      "elapsedMs": 48694,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 47486,
+        "searches": 2,
+        "pages": 7,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T08:25:52.039Z",
+      "elapsedMs": 56505,
+      "kind": "status",
+      "message": "Found (user_limits): Free and Na lehko plans get 1 500 API požadavků per month",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "app"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T08:25:52.043Z",
+      "elapsedMs": 56509,
+      "kind": "status",
+      "message": "Found (user_limits): Testovací účty are free with API limit of 10 000 requests per month",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "app"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T08:25:52.044Z",
+      "elapsedMs": 56510,
+      "kind": "status",
+      "message": "Found (alternate_methods): Fakturoid MCP server metadata lists S256 code challenge",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+      "agent": "app"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T08:25:52.049Z",
+      "elapsedMs": 56515,
+      "kind": "status",
+      "message": "Found (alternate_methods): Client credentials flow uses Client ID and Client Secret from user settings",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "app"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T08:25:56.041Z",
+      "elapsedMs": 60507,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T08:25:56.041Z",
+      "elapsedMs": 60507,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T08:25:56.041Z",
+      "elapsedMs": 60507,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T08:25:57.937Z",
+      "elapsedMs": 62403,
+      "kind": "status",
+      "message": "Found (scopes): MCP server OAuth metadata lists one scope, mcp",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+      "agent": "app"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T08:25:58.253Z",
+      "elapsedMs": 62719,
+      "kind": "search",
+      "message": "Searching: composio.dev toolkits fakturoid",
+      "agent": "app"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T08:26:04.519Z",
+      "elapsedMs": 68985,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T08:26:05.759Z",
+      "elapsedMs": 70225,
+      "kind": "read",
+      "message": "Reading: https://composio.dev/toolkits/fakturoid",
+      "url": "https://composio.dev/toolkits/fakturoid",
+      "agent": "app"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T08:26:07.366Z",
+      "elapsedMs": 71832,
+      "kind": "warning",
+      "message": "No readable text: https://composio.dev/toolkits/fakturoid. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://composio.dev/toolkits/fakturoid",
+      "agent": "app"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T08:26:11.523Z",
+      "elapsedMs": 75989,
+      "kind": "status",
+      "message": "Closed composio_redirect as not found",
+      "agent": "app"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T08:26:16.115Z",
+      "elapsedMs": 80581,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 79406,
+        "searches": 3,
+        "pages": 7,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T08:26:20.608Z",
+      "elapsedMs": 85074,
+      "kind": "endpoint",
+      "message": "The provider publishes OAuth server settings: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+      "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T08:26:20.608Z",
+      "elapsedMs": 85074,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T08:26:24.650Z",
+      "elapsedMs": 89116,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/api/v3/authorization",
+      "url": "https://www.fakturoid.cz/api/v3/authorization",
+      "agent": "writer"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T08:26:24.991Z",
+      "elapsedMs": 89457,
+      "kind": "read",
+      "message": "Reading: https://www.fakturoid.cz/podpora/automatizace/api (looking for \"multitenant\")",
+      "url": "https://www.fakturoid.cz/podpora/automatizace/api",
+      "agent": "writer"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T08:27:05.617Z",
+      "elapsedMs": 130083,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T08:27:05.655Z",
+      "elapsedMs": 130121,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T08:27:06.081Z",
+      "elapsedMs": 130547,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T08:27:06.081Z",
+      "elapsedMs": 130547,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T08:27:06.548Z",
+      "elapsedMs": 131014,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T08:27:06.548Z",
+      "elapsedMs": 131014,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T08:27:07.014Z",
+      "elapsedMs": 131480,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T08:27:07.015Z",
+      "elapsedMs": 131481,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T08:27:09.882Z",
+      "elapsedMs": 134348,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the OAuth integration yourself in your own Fakturoid account settings and receive a Client ID and Client Secret right away, with no review step documented.[[1]]",
+          "surprises": "Fakturoid does not allow localhost as the redirect URL, and using the client credentials flow for a multi-tenant app can get your access removed.[[2]][[3]]",
+          "decideFirst": "Decide whether your app serves many Fakturoid accounts or only your own, because the provider says the Authorization Code Flow is the one for multi-tenant apps.[[4]]",
+          "claims": [
+            {
+              "text": "Any account holder creates an integration in Settings, Connect other apps, OAuth 2 for app developers and then receives a Client ID and Client Secret.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            },
+            {
+              "text": "Fakturoid does not permit localhost as the redirect URL.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Using the client credentials flow for multi-tenant applications can lead to removal of access to the integration.",
+              "sourceUrl": null,
+              "quote": "F3",
+              "endpointUrl": null
+            },
+            {
+              "text": "Authorization Code Flow should be used for multi-tenant applications.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "Authorization Code Flow should be used for multi-tenant applications (e.g. Shopify) where you need to provide access for multiple users to their accounts.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T08:27:09.882Z",
+      "elapsedMs": 134348,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T08:27:12.217Z",
+      "elapsedMs": 136684,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T08:27:12.218Z",
+      "elapsedMs": 136684,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T08:27:17.859Z",
+      "elapsedMs": 142325,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T08:27:17.859Z",
+      "elapsedMs": 142325,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T08:27:19.889Z",
+      "elapsedMs": 144355,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T08:27:19.889Z",
+      "elapsedMs": 144355,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T08:27:22.122Z",
+      "elapsedMs": 146588,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T08:27:22.122Z",
+      "elapsedMs": 146588,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T08:27:23.152Z",
+      "elapsedMs": 147618,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T08:27:23.153Z",
+      "elapsedMs": 147619,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T08:27:24.151Z",
+      "elapsedMs": 148618,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T08:27:24.152Z",
+      "elapsedMs": 148618,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T08:27:24.832Z",
+      "elapsedMs": 149298,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T08:27:24.832Z",
+      "elapsedMs": 149298,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T08:27:27.443Z",
+      "elapsedMs": 151909,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T08:27:27.443Z",
+      "elapsedMs": 151909,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T08:27:27.703Z",
+      "elapsedMs": 152169,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T08:27:27.703Z",
+      "elapsedMs": 152169,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T08:27:30.119Z",
+      "elapsedMs": 154585,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T08:27:30.120Z",
+      "elapsedMs": 154586,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T08:27:36.698Z",
+      "elapsedMs": 161164,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Client credentials for your own account",
+            "description": "You take a Client ID and Client Secret from your own user settings and exchange them for an access token. It gives access to your own Fakturoid account only.[[1]][[2]] Fakturoid says this flow is not recommended for multi-tenant apps and it can lead to removal of access.[[3]] No approval is needed, and the API is on every plan.[[4]] Composio has no Fakturoid toolkit.[[5]]",
+            "where": "Settings -> User account -> API access in Fakturoid",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Client ID and Client Secret for own use are in Settings -> User account -> API access.",
+                "sourceUrl": null,
+                "quote": "F21",
+                "endpointUrl": null
+              },
+              {
+                "text": "The client credentials flow uses the Client ID and Client Secret from user settings.",
+                "sourceUrl": null,
+                "quote": "F28",
+                "endpointUrl": null
+              },
+              {
+                "text": "Using the client credentials flow for multi-tenant applications can lead to removal of access.",
+                "sourceUrl": null,
+                "quote": "F3",
+                "endpointUrl": null
+              },
+              {
+                "text": "The API is available for every account on every tier.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio has no Fakturoid toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": {
+              "value": "Included in every plan",
+              "claim": {
+                "text": "The API is available for every account on every tier.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              }
+            }
+          },
+          {
+            "name": "Fakturoid MCP server",
+            "description": "Fakturoid runs an official MCP server for AI tools.[[1]] You enter its address in your AI tool and confirm access to your account.[[2]] The connection is free and MCP calls are currently unlimited, but Fakturoid says they will later count toward API limits.[[3]] Its OAuth settings file lists the scope `mcp`.[[4]] The file also lists a registration address.[[5]] Composio has no Fakturoid toolkit.[[6]]",
+            "where": "https://app.fakturoid.cz/mcp/v1/",
+            "extras": [
+              {
+                "label": "Server address",
+                "type": "link",
+                "value": "https://app.fakturoid.cz/mcp/v1/"
+              },
+              {
+                "label": "Registration address",
+                "type": "link",
+                "value": "https://app.fakturoid.cz/mcp/v1/oauth/register"
+              },
+              {
+                "label": "Scopes",
+                "type": "list",
+                "value": "mcp"
+              }
+            ],
+            "claims": [
+              {
+                "text": "The address of the Fakturoid MCP server is https://app.fakturoid.cz/mcp/v1/.",
+                "sourceUrl": null,
+                "quote": "F22",
+                "endpointUrl": null
+              },
+              {
+                "text": "You enter the MCP server address in your AI tool and confirm access to your account.",
+                "sourceUrl": null,
+                "quote": "F17",
+                "endpointUrl": null
+              },
+              {
+                "text": "The connection to Fakturoid is free and MCP calls are currently unlimited.",
+                "sourceUrl": null,
+                "quote": "F9",
+                "endpointUrl": null
+              },
+              {
+                "text": "The MCP server's OAuth metadata lists one scope, mcp.",
+                "sourceUrl": null,
+                "quote": "F29",
+                "endpointUrl": null
+              },
+              {
+                "text": "The settings file lists the registration address https://app.fakturoid.cz/mcp/v1/oauth/register.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1"
+              },
+              {
+                "text": "Composio has no Fakturoid toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": {
+              "value": "Free for now",
+              "claim": {
+                "text": "The connection is free and MCP calls are currently unlimited.",
+                "sourceUrl": null,
+                "quote": "F9",
+                "endpointUrl": null
+              }
+            }
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T08:27:36.698Z",
+      "elapsedMs": 161164,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T08:27:38.227Z",
+      "elapsedMs": 162693,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Fakturoid account",
+            "A callback URL on a domain you control (localhost is not allowed)[[1]]",
+            "A User-Agent string in the form YourApplicationName (your.email@example.org)[[2]]"
+          ],
+          "claims": [
+            {
+              "text": "Fakturoid does not permit localhost as the redirect URL.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Requests must set the user agent in this format.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "Please set your user agent in the format of YourApplicationName (your.email@example.org)",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T08:27:38.227Z",
+      "elapsedMs": 162693,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T08:27:38.733Z",
+      "elapsedMs": 163199,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T08:27:38.735Z",
+      "elapsedMs": 163201,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T08:27:42.520Z",
+      "elapsedMs": 166986,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "Fakturoid rejects your redirect URL, or the callback fails with a mismatch, when you use localhost or a different address.[[1]][[2]]",
+            "why": "Fakturoid does not allow localhost, and the redirect URI must match the integration settings.",
+            "fix": "Use a custom domain that points to your machine (for example through your hosts file) and enter the same address in the integration and in your request.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Fakturoid does not permit localhost as the redirect URL.",
+                "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+                "quote": "as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons.",
+                "endpointUrl": null
+              },
+              {
+                "text": "The redirect URI must match the one from the Fakturoid integration settings.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Your token request fails because the authorization code is too old.[[1]]",
+            "why": "The code must be exchanged within 5 minutes, otherwise the user has to allow access again.",
+            "fix": "Exchange the code right in your callback handler.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The token endpoint must be called within 5 minutes after obtaining the authorization code, or the user must allow access again.",
+                "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+                "quote": "Make sure to call this endpoint within 5 minutes after obtaining the authorization code.",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Access to your integration may be removed if you serve many customers with the client credentials flow.[[1]]",
+            "why": "Fakturoid says this flow is not recommended for multi-tenant apps.",
+            "fix": "Use the Authorization Code Flow for multi-tenant apps.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Using the client credentials flow for multi-tenant applications can lead to removal of access to the integration.",
+                "sourceUrl": null,
+                "quote": "F3",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T08:27:42.521Z",
+      "elapsedMs": 166987,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T08:27:42.667Z",
+      "elapsedMs": 167133,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T08:27:42.667Z",
+      "elapsedMs": 167133,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T08:27:44.521Z",
+      "elapsedMs": 168987,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Does the integrations catalogue listing need a review, and how long does it take?",
+            "whoToAsk": "Fakturoid support at podpora@fakturoid.cz",
+            "whereToLook": "The Fakturoid integrations catalogue page and the developer page at https://www.fakturoid.cz/api"
+          },
+          {
+            "question": "What are the exact field names and buttons on the OAuth 2 integration form?",
+            "whoToAsk": "Fakturoid support at podpora@fakturoid.cz",
+            "whereToLook": "Settings -> Connect other apps -> OAuth 2 for app developers in your account"
+          },
+          {
+            "question": "Are there any usage limits per customer account when many accounts connect through one integration?",
+            "whoToAsk": "Fakturoid support at podpora@fakturoid.cz",
+            "whereToLook": "The API library introduction at https://www.fakturoid.cz/api/v3"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T08:27:44.521Z",
+      "elapsedMs": 168987,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T08:27:45.889Z",
+      "elapsedMs": 170355,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T08:27:45.890Z",
+      "elapsedMs": 170356,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T08:27:45.954Z",
+      "elapsedMs": 170420,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to your Fakturoid account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Fakturoid account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T08:27:47.589Z",
+      "elapsedMs": 172055,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to your Fakturoid account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to your Fakturoid account",
+        "value": {
+          "title": "Sign in to your Fakturoid account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [app.fakturoid.cz](https://app.fakturoid.cz) and sign in, or create a new account.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your Fakturoid account dashboard opens.",
+          "role": "account",
+          "url": "https://app.fakturoid.cz",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the Fakturoid account that will own the integration, or create one."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "If you do not already have an account, you create a new one before creating an integration.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "If you don't already have an account, create a new one .",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T08:27:47.705Z",
+      "elapsedMs": 172171,
+      "kind": "draft",
+      "message": "Writing step 2: Create the OAuth 2 integration",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth 2 integration"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T08:27:51.774Z",
+      "elapsedMs": 176240,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the OAuth 2 integration",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth 2 integration",
+        "value": {
+          "title": "Create the OAuth 2 integration",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In your account, open **Settings**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Connect other apps**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **OAuth 2 for app developers** and create a new integration.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "In the **URL for redirect** field, enter your own app's callback URL on a domain you control, not localhost.[[2]][[3]]",
+              "paste": null
+            },
+            {
+              "text": "Save the integration.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client ID** and **Client Secret** and store them in your app's server-side configuration; step 3 uses them.[[4]]",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URL must match the one you send in your authorization request.",
+          "finishedWhen": "the integration shows a Client ID and Client Secret.",
+          "role": "create_app",
+          "url": "https://app.fakturoid.cz",
+          "commonMistake": "Using localhost as the redirect URL.[[3]]",
+          "actions": [
+            {
+              "text": "Decide your app's own callback URL, because Fakturoid sends users back to it after they allow access."
+            },
+            {
+              "text": "Create a new integration under OAuth 2 for app developers and save the credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://cdnweb.fakturoid.cz/images/support/automatizace/api-4.png",
+              "caption": "Fakturoid's settings screen for a multi-tenant integration.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The integration is created in Settings -> Connect other apps -> OAuth 2 for app developers.",
+              "sourceUrl": null,
+              "quote": "F11",
+              "endpointUrl": null
+            },
+            {
+              "text": "The redirect URI must match the one from the Fakturoid integration settings.",
+              "sourceUrl": null,
+              "quote": "F18",
+              "endpointUrl": null
+            },
+            {
+              "text": "Fakturoid does not permit localhost as the redirect URL.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "as we do not permit the direct use of localhost as the \"URL for redirect\" for security reasons.",
+              "endpointUrl": null
+            },
+            {
+              "text": "After creating the integration you receive a Client ID and Client Secret.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T08:27:51.890Z",
+      "elapsedMs": 176356,
+      "kind": "draft",
+      "message": "Writing step 3: Add the OAuth flow to your own code",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the OAuth flow to your own code"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T08:27:58.259Z",
+      "elapsedMs": 182725,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the OAuth flow to your own code",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the OAuth flow to your own code",
+        "value": {
+          "title": "Add the OAuth flow to your own code",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Send the user's browser to the authorize URL with the query parameters `client_id`, `redirect_uri`, `response_type=code` and `state`.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Paste this authorize URL:",
+              "paste": "https://app.fakturoid.cz/api/v3/oauth"
+            },
+            {
+              "text": "On your redirect URL, read the `code` and `state` query parameters and check that `state` matches the value you sent.",
+              "paste": null
+            },
+            {
+              "text": "Within 5 minutes, send a POST request with HTTP Basic authentication (`client_id:client_secret`) and a `User-Agent` header such as `YourApplicationName (your.email@example.org)` to the token URL.[[2]][[3]][[4]]",
+              "paste": null
+            },
+            {
+              "text": "Paste this token URL:",
+              "paste": "https://app.fakturoid.cz/api/v3/oauth/token"
+            },
+            {
+              "text": "Send this JSON body, with your own code and redirect URL:",
+              "paste": "{\n  \"grant_type\": \"authorization_code\",\n  \"code\": \"<code from the callback>\",\n  \"redirect_uri\": \"<your URL for redirect>\"\n}"
+            },
+            {
+              "text": "Store the returned `access_token` and `refresh_token`; the access token lasts 2 hours.[[5]]",
+              "paste": null
+            },
+            {
+              "text": "To refresh, send a POST request to the same token URL with this JSON body:",
+              "paste": "{\n  \"grant_type\": \"refresh_token\",\n  \"refresh_token\": \"<stored refresh token>\"\n}"
+            }
+          ],
+          "why": "Composio has no Fakturoid toolkit, so your own code runs the authorize, token and refresh calls.",
+          "finishedWhen": "your code can redirect a user, receive the code and exchange it for an access token and refresh token.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Implement the Authorization Code Flow with the Fakturoid authorize and token URLs."
+            },
+            {
+              "text": "Implement token refresh so users do not have to allow access again."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "45 minutes to 2.5 hours",
+          "time": {
+            "min": 45,
+            "max": 150,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The user is redirected to https://app.fakturoid.cz/api/v3/oauth with query parameters.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "Redirect the user from your application to the following URL with query parameters ... https://app.fakturoid.cz/api/v3 /oauth",
+              "endpointUrl": null
+            },
+            {
+              "text": "The token endpoint is https://app.fakturoid.cz/api/v3/oauth/token and must be called within 5 minutes after getting the code.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "Make sure to call this endpoint within 5 minutes after obtaining the authorization code. ... https://app.fakturoid.cz/api/v3 /oauth/token",
+              "endpointUrl": null
+            },
+            {
+              "text": "The token request uses HTTP Basic authentication.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "Authorization | HTTP Basic authentication",
+              "endpointUrl": null
+            },
+            {
+              "text": "The user agent must be set in the format YourApplicationName (your.email@example.org).",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "Please set your user agent in the format of YourApplicationName (your.email@example.org)",
+              "endpointUrl": null
+            },
+            {
+              "text": "The access token expires after 2 hours and must be refreshed.",
+              "sourceUrl": "https://www.fakturoid.cz/api/v3/authorization",
+              "quote": "Access token expires after 2 hours and will need to be refreshed.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T08:27:58.304Z",
+      "elapsedMs": 182770,
+      "kind": "draft",
+      "message": "Writing step 4: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T08:28:00.227Z",
+      "elapsedMs": 184693,
+      "kind": "draft",
+      "message": "Wrote step 4: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Start the flow from your app so your browser opens the authorize URL.",
+              "paste": null
+            },
+            {
+              "text": "Log in to Fakturoid if asked.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "On the confirmation page, allow the integration access to your account.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Check that your app received the tokens and can call the API.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your app holds an access token and refresh token for your Fakturoid account.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Run the full flow once with your own account to confirm the redirect URL and token exchange work."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A logged-in user sees a confirmation page where they can allow the integration access to their account.",
+              "sourceUrl": null,
+              "quote": "F4",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T08:28:00.287Z",
+      "elapsedMs": 184753,
+      "kind": "draft",
+      "message": "Writing step 5: Create a production integration",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Create a production integration"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T08:28:02.760Z",
+      "elapsedMs": 187226,
+      "kind": "draft",
+      "message": "Wrote step 5: Create a production integration",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Create a production integration",
+        "value": {
+          "title": "Create a production integration",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In **Settings**, click **Connect other apps**, then **OAuth 2 for app developers**, and create a second integration.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "In **URL for redirect**, enter your production callback URL.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Save the new Client ID and Client Secret in your production configuration.",
+              "paste": null
+            }
+          ],
+          "why": "Fakturoid recommends separate integrations for testing and production so tests do not touch production data.",
+          "finishedWhen": "your production app uses its own Client ID and Client Secret and users can allow access.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a separate integration for production and point your live app at it."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 20 minutes",
+          "time": {
+            "min": 10,
+            "max": 20,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Fakturoid recommends at least two integrations, one for testing and one for production.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            },
+            {
+              "text": "The redirect URI must match the one from the Fakturoid integration settings.",
+              "sourceUrl": null,
+              "quote": "F18",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T08:28:02.761Z",
+      "elapsedMs": 187227,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T08:28:02.761Z",
+      "elapsedMs": 187227,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T08:28:02.995Z",
+      "elapsedMs": 187461,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T08:28:03.536Z",
+      "elapsedMs": 188002,
+      "kind": "verify",
+      "message": "Checking 62 quotes against the pages"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T08:28:03.770Z",
+      "elapsedMs": 188236,
+      "kind": "verify",
+      "message": "Quote check: 62 of 62 found",
+      "data": {
+        "found": 62,
+        "total": 62,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T08:28:03.775Z",
+      "elapsedMs": 188241,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 53 claims follow from their quotes (15 behind the difficulty facts and time estimates, 38 others)"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T08:28:18.728Z",
+      "elapsedMs": 203194,
+      "kind": "verify",
+      "message": "Second check: 50 supported, 5 partly supported, 7 not supported",
+      "data": {
+        "supported": 50,
+        "partlySupported": 5,
+        "notSupported": 7
+      }
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T08:28:49.522Z",
+      "elapsedMs": 233988,
+      "kind": "verify",
+      "message": "Correction step: 2 split-off details were found on a page read after all"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T08:28:49.522Z",
+      "elapsedMs": 233988,
+      "kind": "verify",
+      "message": "Repaired 12 claims: 0 got a better quote, 5 were split, 7 were marked unverified or unknown",
+      "data": {
+        "corrected": 12
+      }
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T08:29:00.611Z",
+      "elapsedMs": 245077,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 1 kept as probable"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T08:29:21.817Z",
+      "elapsedMs": 266283,
+      "kind": "verify",
+      "message": "Text check: 39 statements checked against the claims their numbers point to; 6 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T08:29:27.448Z",
+      "elapsedMs": 271914,
+      "kind": "verify",
+      "message": "Proof search: of 6 unproven statements, 0 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T08:29:28.402Z",
+      "elapsedMs": 272868,
+      "kind": "status",
+      "message": "Logo saved from https://cdnweb.fakturoid.cz/images/favicons/180x180.png"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T08:29:28.402Z",
+      "elapsedMs": 272868,
+      "kind": "logo",
+      "message": "Logo saved from https://cdnweb.fakturoid.cz/images/favicons/180x180.png",
+      "data": {
+        "url": "/api/logos/fakturoid?v=mxll1pea",
+        "sourceUrl": "https://cdnweb.fakturoid.cz/images/favicons/180x180.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T08:29:28.403Z",
+      "elapsedMs": 272869,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a password field.",
+      "url": "https://app.fakturoid.cz"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T08:29:28.407Z",
+      "elapsedMs": 272873,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T08:29:36.951Z",
+      "elapsedMs": 281417,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/fakturoid-mxlkvuui"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T08:29:36.951Z",
+      "elapsedMs": 281417,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T08:29:36.627Z",
+          "at": "2026-12-13T08:29:36.948Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://app.fakturoid.cz/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T08:29:40.532Z",
+      "elapsedMs": 284998,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T08:29:38.641Z",
+          "at": "2026-12-13T08:29:40.529Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                688,
+                198
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 688,
+            "y": 198
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T08:29:41.696Z",
+      "elapsedMs": 286162,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T08:29:41.654Z",
+          "at": "2026-12-13T08:29:41.696Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Na hlavní obsah\"\nref_2 a \"\"\nref_3 a \"Switch to English\"\nref_4 a \"Přihlaste se\"\nref_5 input(email) \"Email pro přihlášení\"\nref_6 input(password) \"Heslo\"\nref_7 button(button) \"Zobrazit heslo\"\nref_8 button(button) \"Co když nemám?\"\nref_9 input(text) \"IČO\"\nref_10 select \"Země\"\nref_11 button(button) \"Pokračovat…\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T08:29:44.361Z",
+      "elapsedMs": 288827,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T08:29:43.532Z",
+          "at": "2026-12-13T08:29:44.358Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_5"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 757,
+            "y": 259
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T08:29:45.174Z",
+      "elapsedMs": 289640,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T08:29:44.382Z",
+          "at": "2026-12-13T08:29:45.170Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_6"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s5.jpg",
+          "after": "s5-after.jpg",
+          "point": {
+            "x": 757,
+            "y": 320
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T08:29:45.962Z",
+      "elapsedMs": 290428,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T08:29:45.190Z",
+          "at": "2026-12-13T08:29:45.960Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_8"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 443,
+            "y": 431
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T08:29:47.139Z",
+      "elapsedMs": 291605,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T08:29:47.006Z",
+          "at": "2026-12-13T08:29:47.139Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/new",
+          "screenshot": "s7.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T08:29:49.691Z",
+      "elapsedMs": 294157,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T08:29:48.884Z",
+          "at": "2026-12-13T08:29:49.689Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_11"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 578
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T08:29:50.779Z",
+      "elapsedMs": 295245,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T08:29:50.727Z",
+          "at": "2026-12-13T08:29:50.779Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/new"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T08:29:52.018Z",
+      "elapsedMs": 296484,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T08:29:51.998Z",
+          "at": "2026-12-13T08:29:52.018Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Na hlavní obsah\"\nref_2 a \"\"\nref_3 a \"Switch to English\"\nref_4 a \"Přihlaste se\"\nref_5 input(email) \"Email pro přihlášení\"\nref_6 input(password) \"Heslo\"\nref_7 button(button) \"Zobrazit heslo\"\nref_8 button(button) \"Co když nemám?\"\nref_9 input(text) \"IČO\"\nref_10 button(button) \"Načíst údaje podle IČO\"\nref_11 select \"Země\"\nref_12 input(text) \"Název firmy nebo jméno a příjmení\"\nref_13 input(text) \"Ulice\"\nref_14 input(text) \"Město\"\nref_15 input(text) \"PSČ\"\nref_16 input(text) \"DIČ\"\nref_17 input(text) \"Jak jste se o nás dozvěděli nepovinné\"\nref_18 a \"Souhlasím s Obchodními podmínkami, Ochranou osobních údajů a Zpracovatelskou smlouvou\"\nref_19 a \"Souhlasím s Obchodními podmínkami, Ochranou osobních údajů a Zpracovatelskou smlouvou\"\nref_20 a \"Souhlasím s Obchodními podmínkami, Ochranou osobních údajů a Zpracovatelskou smlouvou\"\nref_21 button(submit) \"Vytvořit účet ve Fakturoidu\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T08:29:54.562Z",
+      "elapsedMs": 299028,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T08:29:53.775Z",
+          "at": "2026-12-13T08:29:54.559Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_12"
+            },
+            "value": "Test Developer",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s11.jpg",
+          "after": "s11-after.jpg",
+          "point": {
+            "x": 757,
+            "y": 188
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T08:29:55.396Z",
+      "elapsedMs": 299862,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T08:29:54.636Z",
+          "at": "2026-12-13T08:29:55.394Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_13"
+            },
+            "value": "Vinohradska 10",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s12.jpg",
+          "after": "s12-after.jpg",
+          "point": {
+            "x": 757,
+            "y": 248
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T08:29:56.148Z",
+      "elapsedMs": 300614,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T08:29:55.415Z",
+          "at": "2026-12-13T08:29:56.146Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_14"
+            },
+            "value": "Praha",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s13.jpg",
+          "after": "s13-after.jpg",
+          "point": {
+            "x": 757,
+            "y": 306
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T08:29:56.959Z",
+      "elapsedMs": 301425,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T08:29:56.164Z",
+          "at": "2026-12-13T08:29:56.957Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_15"
+            },
+            "value": 12000,
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s14.jpg",
+          "after": "s14-after.jpg",
+          "point": {
+            "x": 632,
+            "y": 364
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T08:29:57.685Z",
+      "elapsedMs": 302151,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T08:29:56.988Z",
+          "at": "2026-12-13T08:29:57.683Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                374,
+                639
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s15.jpg",
+          "after": "s15-after.jpg",
+          "point": {
+            "x": 374,
+            "y": 639
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T08:30:00.269Z",
+      "elapsedMs": 304735,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T08:29:59.133Z",
+          "at": "2026-12-13T08:30:00.264Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_21"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s16.jpg",
+          "after": "s16-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 743
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T08:30:01.813Z",
+      "elapsedMs": 306279,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T08:30:01.276Z",
+          "at": "2026-12-13T08:30:01.811Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/new",
+          "screenshot": "s17.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T08:30:03.298Z",
+      "elapsedMs": 307764,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T08:30:03.295Z",
+          "at": "2026-12-13T08:30:03.298Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T08:30:11.591Z",
+      "elapsedMs": 316058,
+      "kind": "walkthrough",
+      "message": "Client credentials for your own account: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Client credentials for your own account",
+        "url": "/api/walkthrough-live/fakturoid-mxlkvuui"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T08:30:11.592Z",
+      "elapsedMs": 316058,
+      "kind": "walkthrough",
+      "message": "Client credentials for your own account: read https://www.fakturoid.cz/api/v3/authorization, looking for \"client_credentials\"",
+      "data": {
+        "type": "call",
+        "player": "Client credentials for your own account",
+        "call": {
+          "id": "s19",
+          "startedAt": "2026-12-13T08:30:04.951Z",
+          "at": "2026-12-13T08:30:11.590Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.fakturoid.cz/api/v3/authorization",
+            "find": "client_credentials",
+            "method": 2
+          },
+          "output": "Method \"Client credentials for your own account\" starts now.\nAsked for: https://www.fakturoid.cz/api/v3/authorization\nEnded at: https://www.fakturoid.cz/api/v3/authorization\nHTTP status: 200\nTitle: Authorization | Fakturoid API\n\n\n| Accept\n| application/json\n\n| Authorization\n| HTTP Basic authentication\n\nExample: Basic [hidden]= where Y2xp…ZXQ= is urlsafe Base64-encoded string of client_id:client_secret\n(replace both client_id and client_secret with tokens obtained from your user settings in Fakturoid).\n\nBody Attributes\n\n|\n| Name\n| Type\n| Description\n\n|\n\n| grant_type\n| String\n| Value must be set to \"client_credentials\"\n\nBody\n\n{\n\"grant_type\": \"client_credentials\"\n}\n\nResponse\n\nHeaders\n\n| Name\n| Value\n\n| Content-Type\n| application/json\n\nStatus\n200 OK\n\nBody\n\n{\n\"access_token\": \"[hidden]\",\n\"token_type\": \"Bearer\",\n\"expires_in\": 7200\n}\n\nHow to use access token\n\nAll requests to Fakturoid API must include the access token in the Au\n---\non\n| HTTP Basic authentication\n\nExample: Basic [hidden]= where Y2xp…ZXQ= is urlsafe Base64-encoded string of client_id:client_secret\n(replace both client_id and client_secret with tokens obtained from your user settings in Fakturoid).\n\nBody Attributes\n\n|\n| Name\n| Type\n| Description\n\n|\n\n| grant_type\n| String\n| Value must be set to \"client_credentials\"\n\nBody\n\n{\n\"grant_type\": \"client_credentials\"\n}\n\nResponse\n\nHeaders\n\n| Name\n| Value\n\n| Content-Type\n| application/json\n\nStatus\n200 OK\n\nBody\n\n{\n\"access_token\": \"[hidden]\",\n\"token_type\": \"Bearer\",\n\"expires_in\": 7200\n}\n\nHow to use access token\n\nAll requests to Fakturoid API must include the access token in the Authorization header in the following format:\n\nCode's verdict on this page: opened.",
+          "screenshot": "s19.jpg",
+          "verdict": "opened",
+          "method": "Client credentials for your own account"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T08:30:13.373Z",
+      "elapsedMs": 317839,
+      "kind": "walkthrough",
+      "message": "Client credentials for your own account: fetched https://app.fakturoid.cz/api/v3/oauth/token",
+      "data": {
+        "type": "call",
+        "player": "Client credentials for your own account",
+        "call": {
+          "id": "s20",
+          "startedAt": "2026-12-13T08:30:11.624Z",
+          "at": "2026-12-13T08:30:13.372Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://app.fakturoid.cz/api/v3/oauth/token",
+            "method": 2
+          },
+          "output": "Asked for: https://app.fakturoid.cz/api/v3/oauth/token\nEnded at: https://app.fakturoid.cz/api/v3/oauth/token\nHTTP status: 404\nContent type: text/html; charset=UTF-8\nStart of the answer:\n<!DOCTYPE html>\n<html lang=\"cs\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Stránka neexistuje (404)</title>\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n    <style>\n      * {\n        box-sizing: border-box;\n        margin: 0;\n      }\n      html {\n        block-size: 100%;\n        font-size: 87.5%; /* 14px */\n        font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\";\n        line-height: 1.5;\n        background: #fff;\n        color: #222;\n      }\n        @media (min-width: 768px) {\n          html {\n            font-size: 112.5%; /* 18px */\n          }\n        }\n      body {\n        min-block-size: 100%;\n        display: grid;\n        place-content: center;\n      }\n      .container {\n        max-width: 800px;\n        padding: 1rem;\n        text-align: center;\n      }\n        @media (min-width: 768px) {\n          .container  {\n            padding: 1rem 2rem;\n          }\n        }\n      img {\n        max-width: 100%;\n        height: auto;\n      }\n      h1 {\n        margin: 1rem 0 0.5rem 0;\n        line-height: 1.25;\n        font-size: 1.5rem;\n      }\n        @media (min-width: 768px) {\n          h1 {\n            font-size: 2rem;\n          }\n        }\n      p {\n        font-size: 1.2rem;\n      }\n      .en {\n        margin-top: .5rem;\n        font-size: 1rem;\n        color: #757575;\n      }\n      a:link, a:visited {\n        color: #0C7BC6;\n      }\n      a:hover {\n        color: #222;\n      }\n      @media (prefers-color-scheme: dark) {\n        html {\n          background: #151719;\n          color: #e3e3e3;\n        }\n        .en {\n          color: #999999;\n        }\n        a:link, a:visited {\n          color: #26a1f2;\n        }\n        a:hover {\n          color: #e3e3e3;\n        }\n      }\n    </style>\n  </head>\n  <body>\n    <div class=\"container\">\n      <div class=\"image\">\n        <picture>\n          <source srcset=\"https://cdn1.fakturoid.cz/images/error-pages/404.dark.svg\" media=\"(prefers-color-scheme: dark)\">\n          <img src=\"https://cdn1.fakturoid.cz/images/error-pages/404.svg\" alt=\"\">\n        </picture>\n      </div>\n      <div class=\"copy\">\n        <h1>Tuhle stránku jsme nenašli</h1>\n        <p>Překontrolujte prosím adresu v&nbsp;prohlížeči, případně se vraťte na&nbsp;<a href=\"http://app.fakturoid.cz\">začátek</a>.</p>\n        <p class=\"en\">\n          We have not found this page. Please, check your browser link, or return to <a href=\"http://app.fakturoid.cz\">home page.</a>\n        </p>\n      </div>\n    </div>\n  </body>\n</html>\n\nCode's verdict on this page: failed.",
+          "screenshot": "s20.jpg",
+          "verdict": "failed",
+          "method": "Client credentials for your own account"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T08:30:14.439Z",
+      "elapsedMs": 318905,
+      "kind": "walkthrough",
+      "message": "Client credentials for your own account: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Client credentials for your own account",
+        "call": {
+          "id": "s21",
+          "startedAt": "2026-12-13T08:30:14.436Z",
+          "at": "2026-12-13T08:30:14.439Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Client credentials for your own account"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T08:30:16.153Z",
+      "elapsedMs": 320619,
+      "kind": "walkthrough",
+      "message": "Fakturoid MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Fakturoid MCP server",
+        "url": "/api/walkthrough-live/fakturoid-mxlkvuui"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T08:30:16.153Z",
+      "elapsedMs": 320619,
+      "kind": "walkthrough",
+      "message": "Fakturoid MCP server: fetched https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+      "data": {
+        "type": "call",
+        "player": "Fakturoid MCP server",
+        "call": {
+          "id": "s22",
+          "startedAt": "2026-12-13T08:30:15.925Z",
+          "at": "2026-12-13T08:30:16.153Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+            "method": 3
+          },
+          "output": "Method \"Fakturoid MCP server\" starts now.\nAsked for: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1\nEnded at: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://app.fakturoid.cz/mcp/v1\",\"authorization_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth\",\"token_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/token\",\"registration_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/register\",\"revocation_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/revoke\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"response_modes_supported\":[\"query\"],\"code_challenge_methods_supported\":[\"S256\"],\"scopes_supported\":[\"mcp\"],\"authorization_response_iss_parameter_supported\":true}",
+          "method": "Fakturoid MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T08:30:16.296Z",
+      "elapsedMs": 320762,
+      "kind": "walkthrough",
+      "message": "3: asked our code to register an app at https://app.fakturoid.cz/mcp/v1/oauth/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s23",
+          "startedAt": "2026-12-13T08:30:16.291Z",
+          "at": "2026-12-13T08:30:16.296Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://app.fakturoid.cz/mcp/v1/oauth/register",
+            "method": 3
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+          "method": "Fakturoid MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T08:30:17.522Z",
+      "elapsedMs": 321988,
+      "kind": "walkthrough",
+      "message": "Fakturoid MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Fakturoid MCP server",
+        "call": {
+          "id": "s24",
+          "startedAt": "2026-12-13T08:30:17.519Z",
+          "at": "2026-12-13T08:30:17.522Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Fakturoid MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T08:30:25.423Z",
+      "elapsedMs": 329889,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T08:30:25.423Z",
+      "elapsedMs": 329889,
+      "kind": "walkthrough",
+      "message": "Client credentials for your own account: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Client credentials for your own account"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T08:30:25.424Z",
+      "elapsedMs": 329890,
+      "kind": "walkthrough",
+      "message": "Fakturoid MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Fakturoid MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T08:30:25.505Z",
+      "elapsedMs": 329971,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/fakturoid/video-signup.mp4",
+        "durationMs": 53250,
+        "bytes": 195930
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T08:30:25.743Z",
+      "elapsedMs": 330209,
+      "kind": "walkthrough",
+      "message": "Client credentials for your own account: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Client credentials for your own account",
+        "url": "/api/walkthrough/fakturoid/video-clientcredentialsforyourownaccount.mp4",
+        "durationMs": 4250,
+        "bytes": 57992
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T08:30:26.210Z",
+      "elapsedMs": 330677,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/fakturoid/video-signup.mp4",
+        "durationMs": 27500,
+        "bytes": 67887
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T08:30:26.242Z",
+      "elapsedMs": 330708,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "fakturoid",
+          "provider": "Fakturoid",
+          "startedAt": "2026-12-13T08:29:28.408Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 57018,
+          "costUsd": 0.1358996,
+          "failure": null,
+          "summary": "I tried to create a Fakturoid account at app.fakturoid.cz with the given email. The sign-up form accepted my details, but submitting it returned \"Robot narazil na problém\" and the account was not created. That blocked the primary method and the account-based alternate. Method 2 could only be read about: the docs confirm the client credentials token request. Method 3 worked without an account: the MCP OAuth settings file loaded and dynamic registration returned a client ID.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to your Fakturoid account",
+              "reached": "refused",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "Sign-up was submitted but the site answered 'Robot narazil na problém: account could not be created', so no account exists.",
+              "difference": "Say that sign-up can be refused for automated browsers with a 'Robot narazil na problém' page, so a person may need to create the account.",
+              "proof": [
+                "s17"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://app.fakturoid.cz/mcp/v1/oauth/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": "An app can be created by code, with no account, for the MCP server only.",
+              "proof": [
+                "s23"
+              ],
+              "reached": "opened",
+              "guide": "adds",
+              "whatHappened": "The provider created an app and returned a client ID. It is for the provider's MCP server only, not its normal API."
+            },
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "Say that the MCP registration address gives a client ID with no Fakturoid account (the MCP server allows public clients with PKCS S256, no client secret).",
+              "proof": [
+                "s22",
+                "s23"
+              ]
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://app.fakturoid.cz",
+            "outcome": "blocked",
+            "stop": null,
+            "label": null,
+            "summary": "I tried to create a Fakturoid account at app.fakturoid.cz with the given email. The sign-up form accepted my details, but submitting it returned \"Robot narazil na problém\" and the account was not created. That blocked the primary method and the account-based alternate. Method 2 could only be read about: the docs confirm the client credentials token request. Method 3 worked without an account: the MCP OAuth settings file loaded and dynamic registration returned a client ID.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://app.fakturoid.cz/api/v3/oauth/token",
+            "costUsd": 0.1358996,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T08:29:36.627Z",
+                "at": "2026-12-13T08:29:36.948Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://app.fakturoid.cz/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T08:29:38.641Z",
+                "at": "2026-12-13T08:29:40.529Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      688,
+                      198
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 688,
+                  "y": 198
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T08:29:41.654Z",
+                "at": "2026-12-13T08:29:41.696Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Na hlavní obsah\"\nref_2 a \"\"\nref_3 a \"Switch to English\"\nref_4 a \"Přihlaste se\"\nref_5 input(email) \"Email pro přihlášení\"\nref_6 input(password) \"Heslo\"\nref_7 button(button) \"Zobrazit heslo\"\nref_8 button(button) \"Co když nemám?\"\nref_9 input(text) \"IČO\"\nref_10 select \"Země\"\nref_11 button(button) \"Pokračovat…\""
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T08:29:43.532Z",
+                "at": "2026-12-13T08:29:44.358Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_5"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 757,
+                  "y": 259
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T08:29:44.382Z",
+                "at": "2026-12-13T08:29:45.170Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_6"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s5.jpg",
+                "after": "s5-after.jpg",
+                "point": {
+                  "x": 757,
+                  "y": 320
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T08:29:45.190Z",
+                "at": "2026-12-13T08:29:45.960Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_8"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s6.jpg",
+                "after": "s6-after.jpg",
+                "point": {
+                  "x": 443,
+                  "y": 431
+                }
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T08:29:47.006Z",
+                "at": "2026-12-13T08:29:47.139Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/new",
+                "screenshot": "s7.jpg"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T08:29:48.884Z",
+                "at": "2026-12-13T08:29:49.689Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_11"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s8.jpg",
+                "after": "s8-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 578
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T08:29:50.727Z",
+                "at": "2026-12-13T08:29:50.779Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/new"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T08:29:51.998Z",
+                "at": "2026-12-13T08:29:52.018Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Na hlavní obsah\"\nref_2 a \"\"\nref_3 a \"Switch to English\"\nref_4 a \"Přihlaste se\"\nref_5 input(email) \"Email pro přihlášení\"\nref_6 input(password) \"Heslo\"\nref_7 button(button) \"Zobrazit heslo\"\nref_8 button(button) \"Co když nemám?\"\nref_9 input(text) \"IČO\"\nref_10 button(button) \"Načíst údaje podle IČO\"\nref_11 select \"Země\"\nref_12 input(text) \"Název firmy nebo jméno a příjmení\"\nref_13 input(text) \"Ulice\"\nref_14 input(text) \"Město\"\nref_15 input(text) \"PSČ\"\nref_16 input(text) \"DIČ\"\nref_17 input(text) \"Jak jste se o nás dozvěděli nepovinné\"\nref_18 a \"Souhlasím s Obchodními podmínkami, Ochranou osobních údajů a Zpracovatelskou smlouvou\"\nref_19 a \"Souhlasím s Obchodními podmínkami, Ochranou osobních údajů a Zpracovatelskou smlouvou\"\nref_20 a \"Souhlasím s Obchodními podmínkami, Ochranou osobních údajů a Zpracovatelskou smlouvou\"\nref_21 button(submit) \"Vytvořit účet ve Fakturoidu\""
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T08:29:53.775Z",
+                "at": "2026-12-13T08:29:54.559Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_12"
+                  },
+                  "value": "Test Developer",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s11.jpg",
+                "after": "s11-after.jpg",
+                "point": {
+                  "x": 757,
+                  "y": 188
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T08:29:54.636Z",
+                "at": "2026-12-13T08:29:55.394Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_13"
+                  },
+                  "value": "Vinohradska 10",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s12.jpg",
+                "after": "s12-after.jpg",
+                "point": {
+                  "x": 757,
+                  "y": 248
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T08:29:55.415Z",
+                "at": "2026-12-13T08:29:56.146Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_14"
+                  },
+                  "value": "Praha",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s13.jpg",
+                "after": "s13-after.jpg",
+                "point": {
+                  "x": 757,
+                  "y": 306
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T08:29:56.164Z",
+                "at": "2026-12-13T08:29:56.957Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_15"
+                  },
+                  "value": 12000,
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s14.jpg",
+                "after": "s14-after.jpg",
+                "point": {
+                  "x": 632,
+                  "y": 364
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T08:29:56.988Z",
+                "at": "2026-12-13T08:29:57.683Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      374,
+                      639
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s15.jpg",
+                "after": "s15-after.jpg",
+                "point": {
+                  "x": 374,
+                  "y": 639
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T08:29:59.133Z",
+                "at": "2026-12-13T08:30:00.264Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_21"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s16.jpg",
+                "after": "s16-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 743
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T08:30:01.276Z",
+                "at": "2026-12-13T08:30:01.811Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://app.fakturoid.cz/pub/accounts/new",
+                "screenshot": "s17.jpg"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T08:30:03.295Z",
+                "at": "2026-12-13T08:30:03.298Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s19",
+                "startedAt": "2026-12-13T08:30:04.951Z",
+                "at": "2026-12-13T08:30:11.590Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://www.fakturoid.cz/api/v3/authorization",
+                  "find": "client_credentials",
+                  "method": 2
+                },
+                "output": "Method \"Client credentials for your own account\" starts now.\nAsked for: https://www.fakturoid.cz/api/v3/authorization\nEnded at: https://www.fakturoid.cz/api/v3/authorization\nHTTP status: 200\nTitle: Authorization | Fakturoid API\n\n\n| Accept\n| application/json\n\n| Authorization\n| HTTP Basic authentication\n\nExample: Basic [hidden]= where Y2xp…ZXQ= is urlsafe Base64-encoded string of client_id:client_secret\n(replace both client_id and client_secret with tokens obtained from your user settings in Fakturoid).\n\nBody Attributes\n\n|\n| Name\n| Type\n| Description\n\n|\n\n| grant_type\n| String\n| Value must be set to \"client_credentials\"\n\nBody\n\n{\n\"grant_type\": \"client_credentials\"\n}\n\nResponse\n\nHeaders\n\n| Name\n| Value\n\n| Content-Type\n| application/json\n\nStatus\n200 OK\n\nBody\n\n{\n\"access_token\": \"[hidden]\",\n\"token_type\": \"Bearer\",\n\"expires_in\": 7200\n}\n\nHow to use access token\n\nAll requests to Fakturoid API must include the access token in the Au\n---\non\n| HTTP Basic authentication\n\nExample: Basic [hidden]= where Y2xp…ZXQ= is urlsafe Base64-encoded string of client_id:client_secret\n(replace both client_id and client_secret with tokens obtained from your user settings in Fakturoid).\n\nBody Attributes\n\n|\n| Name\n| Type\n| Description\n\n|\n\n| grant_type\n| String\n| Value must be set to \"client_credentials\"\n\nBody\n\n{\n\"grant_type\": \"client_credentials\"\n}\n\nResponse\n\nHeaders\n\n| Name\n| Value\n\n| Content-Type\n| application/json\n\nStatus\n200 OK\n\nBody\n\n{\n\"access_token\": \"[hidden]\",\n\"token_type\": \"Bearer\",\n\"expires_in\": 7200\n}\n\nHow to use access token\n\nAll requests to Fakturoid API must include the access token in the Authorization header in the following format:\n\nCode's verdict on this page: opened.",
+                "screenshot": "s19.jpg",
+                "verdict": "opened",
+                "method": "Client credentials for your own account"
+              },
+              {
+                "id": "s20",
+                "startedAt": "2026-12-13T08:30:11.624Z",
+                "at": "2026-12-13T08:30:13.372Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://app.fakturoid.cz/api/v3/oauth/token",
+                  "method": 2
+                },
+                "output": "Asked for: https://app.fakturoid.cz/api/v3/oauth/token\nEnded at: https://app.fakturoid.cz/api/v3/oauth/token\nHTTP status: 404\nContent type: text/html; charset=UTF-8\nStart of the answer:\n<!DOCTYPE html>\n<html lang=\"cs\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Stránka neexistuje (404)</title>\n    <meta name=\"robots\" content=\"noindex, nofollow\">\n    <style>\n      * {\n        box-sizing: border-box;\n        margin: 0;\n      }\n      html {\n        block-size: 100%;\n        font-size: 87.5%; /* 14px */\n        font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\";\n        line-height: 1.5;\n        background: #fff;\n        color: #222;\n      }\n        @media (min-width: 768px) {\n          html {\n            font-size: 112.5%; /* 18px */\n          }\n        }\n      body {\n        min-block-size: 100%;\n        display: grid;\n        place-content: center;\n      }\n      .container {\n        max-width: 800px;\n        padding: 1rem;\n        text-align: center;\n      }\n        @media (min-width: 768px) {\n          .container  {\n            padding: 1rem 2rem;\n          }\n        }\n      img {\n        max-width: 100%;\n        height: auto;\n      }\n      h1 {\n        margin: 1rem 0 0.5rem 0;\n        line-height: 1.25;\n        font-size: 1.5rem;\n      }\n        @media (min-width: 768px) {\n          h1 {\n            font-size: 2rem;\n          }\n        }\n      p {\n        font-size: 1.2rem;\n      }\n      .en {\n        margin-top: .5rem;\n        font-size: 1rem;\n        color: #757575;\n      }\n      a:link, a:visited {\n        color: #0C7BC6;\n      }\n      a:hover {\n        color: #222;\n      }\n      @media (prefers-color-scheme: dark) {\n        html {\n          background: #151719;\n          color: #e3e3e3;\n        }\n        .en {\n          color: #999999;\n        }\n        a:link, a:visited {\n          color: #26a1f2;\n        }\n        a:hover {\n          color: #e3e3e3;\n        }\n      }\n    </style>\n  </head>\n  <body>\n    <div class=\"container\">\n      <div class=\"image\">\n        <picture>\n          <source srcset=\"https://cdn1.fakturoid.cz/images/error-pages/404.dark.svg\" media=\"(prefers-color-scheme: dark)\">\n          <img src=\"https://cdn1.fakturoid.cz/images/error-pages/404.svg\" alt=\"\">\n        </picture>\n      </div>\n      <div class=\"copy\">\n        <h1>Tuhle stránku jsme nenašli</h1>\n        <p>Překontrolujte prosím adresu v&nbsp;prohlížeči, případně se vraťte na&nbsp;<a href=\"http://app.fakturoid.cz\">začátek</a>.</p>\n        <p class=\"en\">\n          We have not found this page. Please, check your browser link, or return to <a href=\"http://app.fakturoid.cz\">home page.</a>\n        </p>\n      </div>\n    </div>\n  </body>\n</html>\n\nCode's verdict on this page: failed.",
+                "screenshot": "s20.jpg",
+                "verdict": "failed",
+                "method": "Client credentials for your own account"
+              },
+              {
+                "id": "s21",
+                "startedAt": "2026-12-13T08:30:14.436Z",
+                "at": "2026-12-13T08:30:14.439Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Client credentials for your own account"
+              },
+              {
+                "id": "s22",
+                "startedAt": "2026-12-13T08:30:15.925Z",
+                "at": "2026-12-13T08:30:16.153Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1",
+                  "method": 3
+                },
+                "output": "Method \"Fakturoid MCP server\" starts now.\nAsked for: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1\nEnded at: https://app.fakturoid.cz/.well-known/oauth-authorization-server/mcp/v1\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"issuer\":\"https://app.fakturoid.cz/mcp/v1\",\"authorization_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth\",\"token_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/token\",\"registration_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/register\",\"revocation_endpoint\":\"https://app.fakturoid.cz/mcp/v1/oauth/revoke\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"none\"],\"response_modes_supported\":[\"query\"],\"code_challenge_methods_supported\":[\"S256\"],\"scopes_supported\":[\"mcp\"],\"authorization_response_iss_parameter_supported\":true}",
+                "method": "Fakturoid MCP server"
+              },
+              {
+                "id": "s23",
+                "startedAt": "2026-12-13T08:30:16.291Z",
+                "at": "2026-12-13T08:30:16.296Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://app.fakturoid.cz/mcp/v1/oauth/register",
+                  "method": 3
+                },
+                "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+                "method": "Fakturoid MCP server"
+              },
+              {
+                "id": "s24",
+                "startedAt": "2026-12-13T08:30:17.519Z",
+                "at": "2026-12-13T08:30:17.522Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Fakturoid MCP server"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "The sign-up form (email, password, company details, terms) was submitted, and Fakturoid refused with 'Robot narazil na problém, účet nebylo možno vytvořit'. Without an account, the Settings and OAuth integration steps could not be reached.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s17"
+              ]
+            },
+            {
+              "name": "Client credentials for your own account",
+              "reason": "The client ID and secret come from user settings, which needs an account I could not create. The docs show a POST with Basic auth and grant_type client_credentials returning a 2 hour token. The token URL returned 404 on a plain GET.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s19",
+                "s20"
+              ]
+            },
+            {
+              "name": "Fakturoid MCP server",
+              "reason": "The MCP OAuth settings file lists authorization code and refresh token, PKCE S256, public clients and scope mcp. Registering at the registration address returned HTTP 201 with a client ID, no account needed. Each user must still approve access in their own account.",
+              "status": "worked",
+              "extras": [
+                {
+                  "label": "Registration needs account",
+                  "type": "yes_no",
+                  "value": "no"
+                },
+                {
+                  "label": "Scopes",
+                  "type": "text",
+                  "value": "mcp"
+                }
+              ],
+              "proof": [
+                "s22",
+                "s23"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "Sign-up was submitted but the site answered 'Robot narazil na problém: account could not be created', so no account exists.",
+            "pageAsked": "refused",
+            "proof": [
+              "s17"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "Say that sign-up can be refused for automated browsers with a 'Robot narazil na problém' page, so a person may need to create the account.",
+              "proof": [
+                "s17"
+              ]
+            },
+            {
+              "method": 3,
+              "step": null,
+              "difference": "Say that the MCP registration address gives a client ID with no Fakturoid account (the MCP server allows public clients with PKCS S256, no client secret).",
+              "proof": [
+                "s22",
+                "s23"
+              ]
+            }
+          ],
+          "stoppedAtStep": null,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 27500,
+              "bytes": 67887,
+              "moments": []
+            },
+            {
+              "method": "Client credentials for your own account",
+              "file": "video-clientcredentialsforyourownaccount.mp4",
+              "durationMs": 4250,
+              "bytes": 57992,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s16",
+              "screenshot": "s16-after.jpg",
+              "method": "Sign up",
+              "atMs": 23000
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s4",
+                "s5",
+                "s8",
+                "s11",
+                "s12",
+                "s13",
+                "s14",
+                "s15",
+                "s16"
+              ],
+              "screenshot": "s16-after.jpg",
+              "method": "Sign up",
+              "atMs": 23000
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T08:30:26.243Z",
+      "elapsedMs": 330709,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: allowed, for the MCP server only (the provider returned a client ID)",
+      "url": "https://app.fakturoid.cz/mcp/v1/oauth/register"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T08:30:26.247Z",
+      "elapsedMs": 330713,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "fakturoid",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.8153,
+        "durationMs": 330713
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.8153,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T08:24:46.687Z",
+        "endedAt": "2026-12-13T08:24:54.962Z",
+        "durationMs": 8275,
+        "costUsd": 0.01331819,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 16350,
+            "outputTokens": 1031,
+            "cacheReadTokens": 4249,
+            "cacheWriteTokens": 5626,
+            "webSearches": 1,
+            "costUsd": 0.01331819
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T08:24:56.735Z",
+        "endedAt": "2026-12-13T08:25:30.817Z",
+        "durationMs": 34082,
+        "costUsd": 0.1500553,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 46078,
+            "outputTokens": 2637,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0359263
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 2070,
+            "cacheReadTokens": 116130,
+            "cacheWriteTokens": 20446,
+            "webSearches": 0,
+            "costUsd": 0.114129
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T08:24:56.725Z",
+        "endedAt": "2026-12-13T08:25:37.135Z",
+        "durationMs": 40410,
+        "costUsd": 0.20172979999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 33221,
+            "outputTokens": 1883,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0242636
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 2603,
+            "cacheReadTokens": 169322,
+            "cacheWriteTokens": 33618,
+            "webSearches": 0,
+            "costUsd": 0.17746619999999996
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T08:24:56.745Z",
+        "endedAt": "2026-12-13T08:25:43.669Z",
+        "durationMs": 46924,
+        "costUsd": 0.2790746,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 34795,
+            "outputTokens": 2685,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.024822
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 18,
+            "outputTokens": 5115,
+            "cacheReadTokens": 245426,
+            "cacheWriteTokens": 44631,
+            "webSearches": 0,
+            "costUsd": 0.25425260000000005
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T08:24:56.714Z",
+        "endedAt": "2026-12-13T08:26:15.557Z",
+        "durationMs": 78843,
+        "costUsd": 0.4294322,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 39855,
+            "outputTokens": 2309,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.035140000000000005
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 34,
+            "outputTokens": 8596,
+            "cacheReadTokens": 717882,
+            "cacheWriteTokens": 59119,
+            "webSearches": 0,
+            "costUsd": 0.39429220000000004
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T08:26:20.609Z",
+        "endedAt": "2026-12-13T08:28:03.065Z",
+        "durationMs": 102456,
+        "costUsd": 0.3189484,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 28468,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0028578
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 17055,
+            "cacheReadTokens": 54846,
+            "cacheWriteTokens": 35012,
+            "webSearches": 0,
+            "costUsd": 0.3160906
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:04.082Z",
+        "endedAt": "2026-12-13T08:28:12.913Z",
+        "durationMs": 8831,
+        "costUsd": 0.0311565,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4583,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00047030000000000005
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 596,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 6165,
+            "webSearches": 0,
+            "costUsd": 0.0306862
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:04.046Z",
+        "endedAt": "2026-12-13T08:28:12.981Z",
+        "durationMs": 8935,
+        "costUsd": 0.0526683,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9381,
+            "outputTokens": 344,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0011101000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 764,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10963,
+            "webSearches": 0,
+            "costUsd": 0.0515582
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:03.907Z",
+        "endedAt": "2026-12-13T08:28:13.211Z",
+        "durationMs": 9304,
+        "costUsd": 0.0509434,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9072,
+            "outputTokens": 28,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009212000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 734,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10654,
+            "webSearches": 0,
+            "costUsd": 0.0500222
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:03.819Z",
+        "endedAt": "2026-12-13T08:28:14.291Z",
+        "durationMs": 10472,
+        "costUsd": 0.051681200000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8850,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.000897
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 899,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10432,
+            "webSearches": 0,
+            "costUsd": 0.0507842
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:03.979Z",
+        "endedAt": "2026-12-13T08:28:17.970Z",
+        "durationMs": 13991,
+        "costUsd": 0.06002300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9738,
+            "outputTokens": 26,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009868000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1369,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 11320,
+            "webSearches": 0,
+            "costUsd": 0.059036200000000004
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:18.855Z",
+        "endedAt": "2026-12-13T08:28:23.186Z",
+        "durationMs": 4331,
+        "costUsd": 0.0009966600000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1850,
+            "outputTokens": 526,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 2703,
+            "webSearches": 0,
+            "costUsd": 0.0009966600000000001
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:24.013Z",
+        "endedAt": "2026-12-13T08:28:31.142Z",
+        "durationMs": 7129,
+        "costUsd": 0.0015510200000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2463,
+            "outputTokens": 1269,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 3316,
+            "webSearches": 0,
+            "costUsd": 0.0015510200000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:31.712Z",
+        "endedAt": "2026-12-13T08:28:37.482Z",
+        "durationMs": 5770,
+        "costUsd": 0.00179203,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3814,
+            "outputTokens": 935,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 4667,
+            "webSearches": 0,
+            "costUsd": 0.00179203
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:38.335Z",
+        "endedAt": "2026-12-13T08:28:41.702Z",
+        "durationMs": 3367,
+        "costUsd": 0.021110900000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3649,
+            "outputTokens": 26,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0003779
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 266,
+            "cacheReadTokens": 1370,
+            "cacheWriteTokens": 4483,
+            "webSearches": 0,
+            "costUsd": 0.020733
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:42.707Z",
+        "endedAt": "2026-12-13T08:28:45.168Z",
+        "durationMs": 2461,
+        "costUsd": 0.0010005,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1546,
+            "outputTokens": 403,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 3222,
+            "webSearches": 0,
+            "costUsd": 0.0010005
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:46.006Z",
+        "endedAt": "2026-12-13T08:28:48.685Z",
+        "durationMs": 2679,
+        "costUsd": 0.011903500000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1750,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00018650000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 124,
+            "cacheReadTokens": 1370,
+            "cacheWriteTokens": 2584,
+            "webSearches": 0,
+            "costUsd": 0.011717
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:49.556Z",
+        "endedAt": "2026-12-13T08:29:00.053Z",
+        "durationMs": 10497,
+        "costUsd": 0.00215503,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3894,
+            "outputTokens": 1616,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4747,
+            "webSearches": 0,
+            "costUsd": 0.00215503
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:49.545Z",
+        "endedAt": "2026-12-13T08:29:03.669Z",
+        "durationMs": 14124,
+        "costUsd": 0.00278952,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3813,
+            "outputTokens": 2924,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 4666,
+            "webSearches": 0,
+            "costUsd": 0.00278952
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:49.534Z",
+        "endedAt": "2026-12-13T08:29:12.378Z",
+        "durationMs": 22844,
+        "costUsd": 0.00420552,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5518,
+            "outputTokens": 4733,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6371,
+            "webSearches": 0,
+            "costUsd": 0.00420552
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:28:49.524Z",
+        "endedAt": "2026-12-13T08:29:21.262Z",
+        "durationMs": 31738,
+        "costUsd": 0.0051283200000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6354,
+            "outputTokens": 6077,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7207,
+            "webSearches": 0,
+            "costUsd": 0.0051283200000000004
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T08:29:22.575Z",
+        "endedAt": "2026-12-13T08:29:26.553Z",
+        "durationMs": 3978,
+        "costUsd": 0.00108673,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1678,
+            "outputTokens": 809,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2531,
+            "webSearches": 0,
+            "costUsd": 0.00108673
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T08:29:33.670Z",
+        "endedAt": "2026-12-13T08:30:24.277Z",
+        "durationMs": 50607,
+        "costUsd": 0.1358996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3390,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0003505
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 34,
+            "outputTokens": 3572,
+            "cacheReadTokens": 318371,
+            "cacheWriteTokens": 16981,
+            "webSearches": 0,
+            "costUsd": 0.1355491
+          }
+        ]
+      }
+    ]
+  }
+}

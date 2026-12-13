@@ -1,0 +1,3698 @@
+{
+  "runId": "stripe-mxlgbpnz",
+  "slug": "stripe",
+  "input": "Stripe",
+  "providerName": "Stripe",
+  "status": "done",
+  "startedAt": "2026-12-13T06:17:17.236Z",
+  "finishedAt": "2026-12-13T06:22:02.296Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T06:17:17.242Z",
+      "elapsedMs": 7,
+      "kind": "status",
+      "message": "Writing a guide for Stripe",
+      "data": {
+        "providerName": "Stripe",
+        "slug": "stripe",
+        "triage": {
+          "reason": "Stripe is a well-known payments platform with user accounts that people sign in to, and Stripe Connect supports OAuth authorization, with official docs at docs.stripe.com. Sources: https://docs.stripe.com/connect/oauth-reference and https://stripe.com/docs/connect/reference",
+          "searches": [
+            "Stripe payments platform developer documentation OAuth Connect"
+          ],
+          "site": null,
+          "website": "https://stripe.com",
+          "docsUrl": "https://docs.stripe.com"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T06:17:17.245Z",
+      "elapsedMs": 10,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T06:17:18.248Z",
+      "elapsedMs": 1013,
+      "kind": "logo",
+      "message": "Logo found early at https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/favicon.png?w=180&h=180",
+      "data": {
+        "url": "/api/logos/stripe?v=mxlgbqg8",
+        "sourceUrl": "https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/favicon.png?w=180&h=180",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T06:17:20.832Z",
+      "elapsedMs": 3597,
+      "kind": "early_answer",
+      "message": "Composio has a shared Stripe app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Stripe rate limits are shared with other Composio customers. Use this guide when you want your own Stripe app. Composio also has: Stripe MCP. Developer docs: https://docs.stripe.com/.",
+      "data": {
+        "providerName": "Stripe",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/stripe",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Stripe",
+          "url": "https://docs.composio.dev/toolkits/stripe",
+          "auth": [
+            "API_KEY",
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://docs.stripe.com/"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T06:17:20.832Z",
+      "elapsedMs": 3597,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T06:17:20.833Z",
+      "elapsedMs": 3598,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T06:17:20.834Z",
+      "elapsedMs": 3599,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T06:17:20.883Z",
+      "elapsedMs": 3648,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T06:17:20.892Z",
+      "elapsedMs": 3657,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T06:17:20.902Z",
+      "elapsedMs": 3667,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T06:17:24.731Z",
+      "elapsedMs": 7496,
+      "kind": "search",
+      "message": "Searching: Stripe Apps marketplace review how long did it take approval developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T06:17:24.734Z",
+      "elapsedMs": 7499,
+      "kind": "search",
+      "message": "Searching: Stripe MCP server remote mcp.stripe.com OAuth authentication restricted API keys",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T06:17:24.780Z",
+      "elapsedMs": 7545,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/connect/oauth-standard-accounts",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "review"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T06:17:24.799Z",
+      "elapsedMs": 7564,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/connect/oauth-standard-accounts",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "app"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T06:17:24.983Z",
+      "elapsedMs": 7748,
+      "kind": "search",
+      "message": "Searching: Stripe Connect OAuth platform application review approval took days",
+      "agent": "reports"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T06:17:25.101Z",
+      "elapsedMs": 7866,
+      "kind": "search",
+      "message": "Searching: Stripe Apps review time marketplace publish app review how long",
+      "agent": "review"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T06:17:25.431Z",
+      "elapsedMs": 8196,
+      "kind": "search",
+      "message": "Searching: Stripe Connect platform profile review OAuth live mode developer support contact",
+      "agent": "review"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T06:17:26.014Z",
+      "elapsedMs": 8779,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/stripe (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/stripe",
+      "agent": "app"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T06:17:27.511Z",
+      "elapsedMs": 10276,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/connect/oauth-reference",
+      "url": "https://docs.stripe.com/connect/oauth-reference",
+      "agent": "app"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T06:17:28.469Z",
+      "elapsedMs": 11234,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/connect/oauth-changes-for-standard-platforms",
+      "url": "https://docs.stripe.com/connect/oauth-changes-for-standard-platforms",
+      "agent": "app"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T06:17:29.592Z",
+      "elapsedMs": 12357,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/stripe-apps/pricing",
+      "url": "https://docs.stripe.com/stripe-apps/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T06:17:29.705Z",
+      "elapsedMs": 12470,
+      "kind": "warning",
+      "message": "No readable text: https://docs.stripe.com/stripe-apps/pricing. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://docs.stripe.com/stripe-apps/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T06:17:29.742Z",
+      "elapsedMs": 12507,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/connect/oauth-standard-accounts",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T06:17:30.596Z",
+      "elapsedMs": 13361,
+      "kind": "search",
+      "message": "Searching stackoverflow.com for: Stripe Connect platform profile review approval how long",
+      "url": "stackoverflow.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T06:17:31.326Z",
+      "elapsedMs": 14091,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/mcp (looking for \"OAuth\")",
+      "url": "https://docs.stripe.com/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T06:17:31.362Z",
+      "elapsedMs": 14127,
+      "kind": "search",
+      "message": "Searching: Stripe Connect OAuth client_id live mode requires activate account platform profile review",
+      "agent": "app"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T06:17:31.874Z",
+      "elapsedMs": 14639,
+      "kind": "search",
+      "message": "Searching: Stripe Connect pricing platform fees Connect standard accounts cost; Stripe Apps publish fee",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T06:17:32.856Z",
+      "elapsedMs": 15621,
+      "kind": "read",
+      "message": "Reading: https://dev.to/lovanaut55/stripe-closed-my-connect-account-heres-what-actually-fixed-it-in-24-hours-66j",
+      "url": "https://dev.to/lovanaut55/stripe-closed-my-connect-account-heres-what-actually-fixed-it-in-24-hours-66j",
+      "agent": "reports"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T06:17:33.144Z",
+      "elapsedMs": 15909,
+      "kind": "read",
+      "message": "Reading: https://sharetribe.com/docs/how-to/stripe-connect-platform-review",
+      "url": "https://sharetribe.com/docs/how-to/stripe-connect-platform-review",
+      "agent": "reports"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T06:17:33.560Z",
+      "elapsedMs": 16325,
+      "kind": "search",
+      "message": "Searching: \"Stripe App Marketplace\" submitted app review waiting weeks rejected reddit OR forum OR github",
+      "agent": "reports"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T06:17:36.249Z",
+      "elapsedMs": 19014,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/stripe-apps/publish-app (looking for \"business days\")",
+      "url": "https://docs.stripe.com/stripe-apps/publish-app",
+      "agent": "review"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T06:17:36.448Z",
+      "elapsedMs": 19213,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/connect/testing (looking for \"OAuth\")",
+      "url": "https://docs.stripe.com/connect/testing",
+      "agent": "app"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T06:17:36.748Z",
+      "elapsedMs": 19513,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://mcp.stripe.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.stripe.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T06:17:37.204Z",
+      "elapsedMs": 19969,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://mcp.stripe.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.stripe.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T06:17:37.293Z",
+      "elapsedMs": 20058,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/stripe-apps/review-requirements",
+      "url": "https://docs.stripe.com/stripe-apps/review-requirements",
+      "agent": "review"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T06:17:38.056Z",
+      "elapsedMs": 20821,
+      "kind": "read",
+      "message": "Reading: https://support.stripe.com/questions/connect-platforms-manage-onboarding-and-risk-requirements-for-connected-accounts?locale=en-GB (looking for \"review\")",
+      "url": "https://support.stripe.com/questions/connect-platforms-manage-onboarding-and-risk-requirements-for-connected-accounts?locale=en-GB",
+      "agent": "review"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T06:17:38.723Z",
+      "elapsedMs": 21488,
+      "kind": "read",
+      "message": "Reading: https://stripe.com/connect/pricing (looking for \"Standard\")",
+      "url": "https://stripe.com/connect/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T06:17:39.026Z",
+      "elapsedMs": 21791,
+      "kind": "status",
+      "message": "Read https://support.stripe.com/questions/connect-platforms-manage-onboarding-and-risk-requirements-for-connected-accounts?locale=en-GB from the site's Markdown copy",
+      "url": "https://support.stripe.com/questions/connect-platforms-manage-onboarding-and-risk-requirements-for-connected-accounts?locale=en-GB",
+      "agent": "review"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T06:17:39.313Z",
+      "elapsedMs": 22078,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/mcp (looking for \"API key\")",
+      "url": "https://docs.stripe.com/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T06:17:41.172Z",
+      "elapsedMs": 23937,
+      "kind": "read",
+      "message": "Reading: https://stripe.com/connect/pricing (looking for \"fee\")",
+      "url": "https://stripe.com/connect/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T06:17:41.455Z",
+      "elapsedMs": 24221,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/keys/restricted-api-keys (looking for \"sandbox\")",
+      "url": "https://docs.stripe.com/keys/restricted-api-keys",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T06:17:41.461Z",
+      "elapsedMs": 24226,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/discord (looking for \"Discord\")",
+      "url": "https://docs.stripe.com/discord",
+      "agent": "review"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T06:17:41.578Z",
+      "elapsedMs": 24343,
+      "kind": "read",
+      "message": "Reading: https://www.sharetribe.com/docs/legacy/how-to/stripe-connect-platform-review/ (looking for \"business day\")",
+      "url": "https://www.sharetribe.com/docs/legacy/how-to/stripe-connect-platform-review/",
+      "agent": "reports"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T06:17:41.912Z",
+      "elapsedMs": 24677,
+      "kind": "search",
+      "message": "Searching: Stripe Connect OAuth only account administrator can authorize connect platform \"Administrator\" role",
+      "agent": "review"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T06:17:42.452Z",
+      "elapsedMs": 25217,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/stripe-apps/publish-app (looking for \"business days\")",
+      "url": "https://docs.stripe.com/stripe-apps/publish-app",
+      "agent": "reports"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T06:17:42.469Z",
+      "elapsedMs": 25234,
+      "kind": "search",
+      "message": "Searching: published my Stripe App in the Stripe App Marketplace review took business days experience",
+      "agent": "reports"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T06:17:44.226Z",
+      "elapsedMs": 26991,
+      "kind": "status",
+      "message": "Found (create_app): Stripe says OAuth is not recommended for new Connect platforms",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "app"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T06:17:44.476Z",
+      "elapsedMs": 27241,
+      "kind": "status",
+      "message": "Found (scopes): Platforms must use read_write; read_only only for registered extensions",
+      "url": "https://docs.stripe.com/connect/oauth-reference",
+      "agent": "app"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T06:17:44.689Z",
+      "elapsedMs": 27454,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio redirect URL for Stripe",
+      "url": "https://docs.composio.dev/toolkits/stripe",
+      "agent": "app"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T06:17:44.905Z",
+      "elapsedMs": 27670,
+      "kind": "status",
+      "message": "Found (scopes): Composio says Stripe has two scopes",
+      "url": "https://docs.composio.dev/toolkits/stripe",
+      "agent": "app"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T06:17:48.419Z",
+      "elapsedMs": 31184,
+      "kind": "status",
+      "message": "Found (create_app): Stripe OAuth setup: enable OAuth onboarding in OAuth settings and copy the client ID",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "app"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T06:17:48.425Z",
+      "elapsedMs": 31190,
+      "kind": "status",
+      "message": "Found (own_account): Each Stripe client ID is live or test; a Sandbox one connects to Sandbox accounts",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "app"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T06:17:50.472Z",
+      "elapsedMs": 33237,
+      "kind": "status",
+      "message": "Found (alternate_methods): Stripe's hosted MCP server supports OAuth (consent page, live accounts or sandboxes) or agent API keys.",
+      "url": "https://docs.stripe.com/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T06:17:50.479Z",
+      "elapsedMs": 33244,
+      "kind": "status",
+      "message": "Found (alternate_methods): Stripe MCP will stop accepting full-access secret keys and non-agent restricted keys on January 11, 2027.",
+      "url": "https://docs.stripe.com/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T06:17:50.489Z",
+      "elapsedMs": 33254,
+      "kind": "status",
+      "message": "Found (alternate_methods): Restricted API keys can be created in the Dashboard (sandbox first) as drop-in replacements for secret keys.",
+      "url": "https://docs.stripe.com/keys/restricted-api-keys",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T06:17:50.497Z",
+      "elapsedMs": 33262,
+      "kind": "status",
+      "message": "Found (cost): Connect: no platform fees if Stripe handles pricing; if platform handles pricing, per monthly active account and per payout fees (India page shown).",
+      "url": "https://stripe.com/connect/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T06:17:50.511Z",
+      "elapsedMs": 33276,
+      "kind": "status",
+      "message": "Found (user_limits): Platforms using OAuth cannot connect to Standard accounts controlled by another platform; before June 2021 multiple platforms could",
+      "url": "https://docs.stripe.com/connect/oauth-changes-for-standard-platforms",
+      "agent": "app"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T06:17:51.260Z",
+      "elapsedMs": 34025,
+      "kind": "status",
+      "message": "Found (review_time_official): Stripe says app marketplace review gives an email in 4 business days.",
+      "url": "https://docs.stripe.com/stripe-apps/publish-app",
+      "agent": "reports"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T06:17:53.099Z",
+      "elapsedMs": 35864,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T06:17:53.099Z",
+      "elapsedMs": 35864,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T06:17:53.100Z",
+      "elapsedMs": 35865,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T06:17:53.767Z",
+      "elapsedMs": 36532,
+      "kind": "status",
+      "message": "Found (alternate_methods): Stripe MCP publishes OAuth server metadata with a dynamic client registration endpoint.",
+      "url": "https://mcp.stripe.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T06:17:53.775Z",
+      "elapsedMs": 36540,
+      "kind": "status",
+      "message": "Found (alternate_methods): Connect Onboarding for Standard accounts is recommended instead of OAuth for new platforms.",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T06:17:54.421Z",
+      "elapsedMs": 37186,
+      "kind": "status",
+      "message": "Found (review_time_reports): Sharetribe legacy guide says that starting February 2019 Stripe reviews new Connect platforms and promised review within one business day.",
+      "url": "https://www.sharetribe.com/docs/legacy/how-to/stripe-connect-platform-review/",
+      "agent": "reports"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T06:17:54.806Z",
+      "elapsedMs": 37571,
+      "kind": "status",
+      "message": "Found (review_time_official): Stripe App Marketplace review gives approval or feedback by email in 4 business days.",
+      "url": "https://docs.stripe.com/stripe-apps/publish-app",
+      "agent": "review"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T06:17:54.815Z",
+      "elapsedMs": 37580,
+      "kind": "status",
+      "message": "Found (review_rules): Marketplace publishing requirements: activated account, one app per account, English listing, not a prohibited business.",
+      "url": "https://docs.stripe.com/stripe-apps/publish-app",
+      "agent": "review"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T06:17:54.819Z",
+      "elapsedMs": 37584,
+      "kind": "status",
+      "message": "Found (review_rules): Stripe's quality requirements checklist covers pricing, secrets storage, legal compliance and embargoed countries; no paid audit mentioned.",
+      "url": "https://docs.stripe.com/stripe-apps/review-requirements",
+      "agent": "review"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T06:17:54.827Z",
+      "elapsedMs": 37592,
+      "kind": "status",
+      "message": "Found (review_rules): Platforms must use read_write scope; read_only is only for extensions.",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "review"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T06:17:54.838Z",
+      "elapsedMs": 37603,
+      "kind": "status",
+      "message": "Found (contacts): Stripe docs footer lists Contact Support, Discord, changelog and Contact Sales.",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "review"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T06:17:55.297Z",
+      "elapsedMs": 38062,
+      "kind": "search",
+      "message": "Searching: Stripe Connect OAuth platform limit number of connected accounts before review",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T06:17:55.798Z",
+      "elapsedMs": 38563,
+      "kind": "search",
+      "message": "Searching: Stripe Connect OAuth live client_id activate account before use own account connect",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T06:17:56.383Z",
+      "elapsedMs": 39148,
+      "kind": "status",
+      "message": "Found (review_time_reports): Developer post dated Mar 25 says the account was re-reviewed and approved the next day.",
+      "url": "https://dev.to/lovanaut55/stripe-closed-my-connect-account-heres-what-actually-fixed-it-in-24-hours-66j",
+      "agent": "reports"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T06:17:56.906Z",
+      "elapsedMs": 39671,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T06:17:58.154Z",
+      "elapsedMs": 40919,
+      "kind": "status",
+      "message": "Found (review_rules): Connect OAuth setup: enable OAuth in settings, copy the client ID, set redirect URLs; no review step is described.",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "review"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T06:17:58.161Z",
+      "elapsedMs": 40926,
+      "kind": "status",
+      "message": "Found (contacts): A Stripe developer joins the Discord help thread within 15 minutes.",
+      "url": "https://docs.stripe.com/discord",
+      "agent": "review"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T06:17:58.444Z",
+      "elapsedMs": 41209,
+      "kind": "search",
+      "message": "Searching: Stripe Connect Standard accounts platform fees no cost to create Connect platform sandbox free",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T06:18:00.086Z",
+      "elapsedMs": 42851,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T06:18:00.086Z",
+      "elapsedMs": 42851,
+      "kind": "status",
+      "message": "Closed review_time_official as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T06:18:00.087Z",
+      "elapsedMs": 42852,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T06:18:00.790Z",
+      "elapsedMs": 43555,
+      "kind": "search",
+      "message": "Searching news.ycombinator.com for: Stripe App Marketplace review",
+      "url": "news.ycombinator.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T06:18:01.445Z",
+      "elapsedMs": 44210,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/connect/oauth-reference (looking for \"admin\")",
+      "url": "https://docs.stripe.com/connect/oauth-reference",
+      "agent": "review"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T06:18:01.769Z",
+      "elapsedMs": 44534,
+      "kind": "search",
+      "message": "Searching github.com/stripe/stripe-apps for: review submitted",
+      "url": "github.com/stripe/stripe-apps",
+      "agent": "reports"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T06:18:03.668Z",
+      "elapsedMs": 46433,
+      "kind": "read",
+      "message": "Reading: https://news.ycombinator.com/item?id=34054394",
+      "url": "https://news.ycombinator.com/item?id=34054394",
+      "agent": "reports"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T06:18:04.792Z",
+      "elapsedMs": 47557,
+      "kind": "search",
+      "message": "Searching: Stripe Connect OAuth non-admin team member connect account to platform permission",
+      "agent": "review"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T06:18:06.246Z",
+      "elapsedMs": 49011,
+      "kind": "status",
+      "message": "Closed own_account as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T06:18:06.246Z",
+      "elapsedMs": 49011,
+      "kind": "status",
+      "message": "Closed user_limits as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T06:18:06.728Z",
+      "elapsedMs": 49493,
+      "kind": "status",
+      "message": "Closed cost as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T06:18:07.640Z",
+      "elapsedMs": 50405,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T06:18:10.746Z",
+      "elapsedMs": 53511,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 49843,
+        "searches": 3,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T06:18:10.842Z",
+      "elapsedMs": 53607,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 50008,
+        "searches": 3,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T06:18:12.558Z",
+      "elapsedMs": 55324,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 51666,
+        "searches": 7,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T06:18:14.257Z",
+      "elapsedMs": 57022,
+      "kind": "search",
+      "message": "Searching: Stripe Connect OAuth who can authorize connection to platform",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T06:18:21.379Z",
+      "elapsedMs": 64144,
+      "kind": "status",
+      "message": "Closed customer_admin as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T06:18:25.868Z",
+      "elapsedMs": 68633,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 64985,
+        "searches": 5,
+        "pages": 6,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T06:18:25.875Z",
+      "elapsedMs": 68640,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T06:18:30.066Z",
+      "elapsedMs": 72831,
+      "kind": "read",
+      "message": "Reading: https://docs.stripe.com/connect/oauth-standard-accounts (looking for \"redirect\")",
+      "url": "https://docs.stripe.com/connect/oauth-standard-accounts",
+      "agent": "writer"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T06:18:50.459Z",
+      "elapsedMs": 93224,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T06:18:50.493Z",
+      "elapsedMs": 93258,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T06:18:50.805Z",
+      "elapsedMs": 93570,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T06:18:50.805Z",
+      "elapsedMs": 93570,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T06:18:51.326Z",
+      "elapsedMs": 94091,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T06:18:51.327Z",
+      "elapsedMs": 94092,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T06:18:51.637Z",
+      "elapsedMs": 94402,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T06:18:51.637Z",
+      "elapsedMs": 94402,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T06:18:53.724Z",
+      "elapsedMs": 96489,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You enable OAuth in your own Stripe Dashboard Connect settings, copy the client ID and register redirect URLs; no review step is described.[[1]]",
+          "surprises": "Stripe says OAuth is not recommended for new Connect platforms, and read_write platforms cannot connect to Standard accounts controlled by another platform.[[2]][[3]]",
+          "decideFirst": "Decide whether you need your own Stripe Connect app at all, because Stripe recommends Connect Onboarding for Standard accounts instead.[[2]]",
+          "claims": [
+            {
+              "text": "Enabling OAuth, copying the client ID and setting redirect URLs is the whole documented setup, with no review step.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            },
+            {
+              "text": "Stripe says OAuth is not recommended for new Connect platforms.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "Platforms using OAuth cannot connect to Standard accounts controlled by another platform.",
+              "sourceUrl": null,
+              "quote": "F11",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T06:18:53.725Z",
+      "elapsedMs": 96490,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T06:18:55.040Z",
+      "elapsedMs": 97805,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T06:18:55.041Z",
+      "elapsedMs": 97806,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T06:19:00.610Z",
+      "elapsedMs": 103375,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T06:19:00.610Z",
+      "elapsedMs": 103375,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T06:19:02.509Z",
+      "elapsedMs": 105274,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T06:19:02.509Z",
+      "elapsedMs": 105274,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T06:19:04.477Z",
+      "elapsedMs": 107242,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T06:19:04.477Z",
+      "elapsedMs": 107242,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T06:19:05.111Z",
+      "elapsedMs": 107876,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T06:19:05.112Z",
+      "elapsedMs": 107877,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T06:19:05.816Z",
+      "elapsedMs": 108581,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T06:19:05.816Z",
+      "elapsedMs": 108581,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T06:19:06.514Z",
+      "elapsedMs": 109279,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T06:19:06.514Z",
+      "elapsedMs": 109279,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T06:19:09.512Z",
+      "elapsedMs": 112277,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T06:19:09.512Z",
+      "elapsedMs": 112277,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T06:19:09.710Z",
+      "elapsedMs": 112475,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T06:19:09.710Z",
+      "elapsedMs": 112475,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T06:19:11.211Z",
+      "elapsedMs": 113976,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T06:19:11.212Z",
+      "elapsedMs": 113977,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T06:19:14.358Z",
+      "elapsedMs": 117123,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Stripe MCP server",
+            "description": "Stripe's hosted MCP server supports OAuth for a user's own Stripe account, or agent API keys.[[1]] It publishes a dynamic client registration endpoint.[[2]] Composio has a Stripe MCP toolkit. Choose it when an AI client needs Stripe tools without your own Connect app.",
+            "where": "https://mcp.stripe.com",
+            "extras": [
+              {
+                "label": "Full-access keys end",
+                "type": "text",
+                "value": "January 11, 2027"
+              }
+            ],
+            "claims": [
+              {
+                "text": "Stripe's MCP server supports OAuth and agent API keys.",
+                "sourceUrl": null,
+                "quote": "F7",
+                "endpointUrl": null
+              },
+              {
+                "text": "The MCP server publishes a dynamic client registration endpoint.",
+                "sourceUrl": null,
+                "quote": "F13",
+                "endpointUrl": "https://mcp.stripe.com/.well-known/oauth-authorization-server"
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Restricted API keys",
+            "description": "Restricted API keys are drop-in replacements for secret API keys and cover your own account.[[1]] Composio's Stripe toolkit lists API_KEY as an auth type.[[2]] Choose it when you only connect your own account.",
+            "where": "https://dashboard.stripe.com/apikeys",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Restricted API keys are drop-in replacements for secret API keys.",
+                "sourceUrl": null,
+                "quote": "F9",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio's Stripe toolkit lists API_KEY and OAUTH2 auth.",
+                "sourceUrl": "https://docs.composio.dev/toolkits/stripe",
+                "quote": "**Auth:** API_KEY, OAUTH2",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T06:19:14.358Z",
+      "elapsedMs": 117123,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T06:19:14.912Z",
+      "elapsedMs": 117677,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Stripe account"
+          ],
+          "claims": [
+            {
+              "text": "Stripe sign-in is the only requirement; Stripe lists Connect OAuth setup in its Dashboard.",
+              "sourceUrl": null,
+              "quote": null,
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T06:19:14.913Z",
+      "elapsedMs": 117678,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T06:19:15.251Z",
+      "elapsedMs": 118016,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T06:19:15.251Z",
+      "elapsedMs": 118016,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T06:19:17.155Z",
+      "elapsedMs": 119920,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "Stripe shows an error telling you to use read_write or contact Stripe Support.[[1]]",
+            "why": "Only applications registered as extensions can use read_only.[[1]]",
+            "fix": "Request the read_write scope in your Composio auth config.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Only extensions can use read_only; otherwise Stripe shows an error directing you to read_write.",
+                "sourceUrl": null,
+                "quote": "F2",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A user's Standard account cannot connect to your platform.",
+            "why": "Platforms using OAuth cannot connect to Standard accounts controlled by another platform.[[1]]",
+            "fix": "Ask the user to connect an account that no other platform controls. For other routes, see Alternate methods.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Platforms cannot connect to Standard accounts controlled by another platform.",
+                "sourceUrl": null,
+                "quote": "F11",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T06:19:17.156Z",
+      "elapsedMs": 119921,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T06:19:18.311Z",
+      "elapsedMs": 121076,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T06:19:18.311Z",
+      "elapsedMs": 121076,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T06:19:19.511Z",
+      "elapsedMs": 122276,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Does a live client_id need account activation, and is there any delay?",
+            "whoToAsk": "Stripe Support",
+            "whereToLook": "Stripe Dashboard Connect OAuth settings and the account activation docs"
+          },
+          {
+            "question": "Which team role can authorize the OAuth connection?",
+            "whoToAsk": "Stripe Support",
+            "whereToLook": "Stripe docs on team roles"
+          },
+          {
+            "question": "Is sandbox free, and what are US Connect prices?",
+            "whoToAsk": "Stripe Sales",
+            "whereToLook": "stripe.com/connect/pricing for your country"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T06:19:19.512Z",
+      "elapsedMs": 122277,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T06:19:20.883Z",
+      "elapsedMs": 123648,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T06:19:20.884Z",
+      "elapsedMs": 123649,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T06:19:20.918Z",
+      "elapsedMs": 123683,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to the Stripe Dashboard",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Stripe Dashboard"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T06:19:21.979Z",
+      "elapsedMs": 124744,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to the Stripe Dashboard",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Stripe Dashboard",
+        "value": {
+          "title": "Sign in to the Stripe Dashboard",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [Stripe Dashboard](https://dashboard.stripe.com/) and sign in or create an account.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the Dashboard home page opens.",
+          "role": "account",
+          "url": "https://dashboard.stripe.com/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the Stripe account that will own the Connect platform."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T06:19:22.094Z",
+      "elapsedMs": 124859,
+      "kind": "draft",
+      "message": "Writing step 2: Enable OAuth and copy the client ID",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Enable OAuth and copy the client ID"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T06:19:24.679Z",
+      "elapsedMs": 127444,
+      "kind": "draft",
+      "message": "Wrote step 2: Enable OAuth and copy the client ID",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Enable OAuth and copy the client ID",
+        "value": {
+          "title": "Enable OAuth and copy the client ID",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [Connect settings](https://dashboard.stripe.com/settings/connect).",
+              "paste": null
+            },
+            {
+              "text": "Open the OAuth settings and turn on onboarding accounts with OAuth.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Copy your **client_id**; you paste it into Composio later.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you have a client ID copied.",
+          "role": "create_app",
+          "url": "https://dashboard.stripe.com/settings/connect",
+          "commonMistake": "Using a live client ID with a Sandbox account; each client ID is either live or test.[[2]]",
+          "actions": [
+            {
+              "text": "Enable OAuth onboarding in the Connect OAuth settings."
+            },
+            {
+              "text": "Copy the client ID that Stripe generates for your platform."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Enable onboarding with OAuth in the OAuth settings and copy your client_id.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "Each client ID is either live or test.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T06:19:24.779Z",
+      "elapsedMs": 127544,
+      "kind": "draft",
+      "message": "Writing step 3: Add the redirect URL",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URL"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T06:19:27.246Z",
+      "elapsedMs": 130011,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the redirect URL",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URL",
+        "value": {
+          "title": "Add the redirect URL",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the OAuth settings, add a redirect URI.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Paste this redirect URI:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Save, and check it matches the redirect URI shown in your Composio auth config.",
+              "paste": null
+            }
+          ],
+          "why": "Stripe needs every redirect URL registered in the platform settings.",
+          "finishedWhen": "the redirect URI is saved in the OAuth settings.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Adding a trailing slash or using http; Composio says it must use https and have no trailing slash.[[2]]",
+          "actions": [
+            {
+              "text": "Register Composio's redirect URI in your platform settings."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 minutes",
+          "time": {
+            "min": 3,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You must specify all redirect URLs in your platform settings.",
+              "sourceUrl": "https://docs.stripe.com/connect/oauth-standard-accounts",
+              "quote": "You must specify all redirect URLs in your platform settings.",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Composio redirect URL must use https and have no trailing slash.",
+              "sourceUrl": null,
+              "quote": "F3",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T06:19:27.278Z",
+      "elapsedMs": 130043,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T06:19:29.470Z",
+      "elapsedMs": 132235,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, go to **Auth Configs**, click **Create Auth Config** and select **Stripe**.",
+              "paste": null
+            },
+            {
+              "text": "Set the authentication type to **OAuth2** and choose **Use your own developer authentication**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the client ID in **Client ID**.",
+              "paste": null
+            },
+            {
+              "text": "Paste your platform's secret API key in **Client Secret**; Composio says Stripe Connect OAuth uses it.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Create Stripe Auth Config**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the Stripe auth config appears in Composio.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create an auth config with your own Stripe client ID and secret key."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "For the client secret, Stripe Connect OAuth uses your platform account's secret API key.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/stripe",
+              "quote": "For the client secret, Stripe Connect OAuth uses your platform account's secret API key.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T06:19:29.513Z",
+      "elapsedMs": 132278,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T06:19:30.533Z",
+      "elapsedMs": 133298,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click **Connect Account**.",
+              "paste": null
+            },
+            {
+              "text": "Approve access in Stripe.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows as **Active** in Composio.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Stripe account through your auth config."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T06:19:30.602Z",
+      "elapsedMs": 133367,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T06:19:31.249Z",
+      "elapsedMs": 134014,
+      "kind": "verify",
+      "message": "Checking 40 quotes against the pages"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T06:19:31.852Z",
+      "elapsedMs": 134617,
+      "kind": "verify",
+      "message": "Quote check: 39 of 40 found",
+      "data": {
+        "found": 39,
+        "total": 40,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T06:19:31.855Z",
+      "elapsedMs": 134620,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to the Stripe Dashboard\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T06:19:31.859Z",
+      "elapsedMs": 134624,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 37 claims follow from their quotes (12 behind the difficulty facts and time estimates, 25 others)"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T06:19:47.273Z",
+      "elapsedMs": 150038,
+      "kind": "verify",
+      "message": "Second check: 35 supported, 1 partly supported, 3 not supported",
+      "data": {
+        "supported": 35,
+        "partlySupported": 1,
+        "notSupported": 3
+      }
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T06:20:14.479Z",
+      "elapsedMs": 177244,
+      "kind": "verify",
+      "message": "Repaired 4 claims: 0 got a better quote, 4 were split, 0 were marked unverified or unknown",
+      "data": {
+        "corrected": 4
+      }
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T06:20:27.879Z",
+      "elapsedMs": 190644,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 5 kept as probable"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T06:20:40.403Z",
+      "elapsedMs": 203168,
+      "kind": "verify",
+      "message": "Text check: 28 statements checked against the claims their numbers point to; 6 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T06:20:50.878Z",
+      "elapsedMs": 213643,
+      "kind": "verify",
+      "message": "Proof search: of 6 unproven statements, 0 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T06:20:52.206Z",
+      "elapsedMs": 214971,
+      "kind": "status",
+      "message": "Logo saved from https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/favicon.png?w=180&h=180"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T06:20:52.207Z",
+      "elapsedMs": 214972,
+      "kind": "logo",
+      "message": "Logo saved from https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/favicon.png?w=180&h=180",
+      "data": {
+        "url": "/api/logos/stripe?v=mxlggbjj",
+        "sourceUrl": "https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/favicon.png?w=180&h=180",
+        "early": false
+      }
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T06:20:52.209Z",
+      "elapsedMs": 214974,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a password field.",
+      "url": "https://dashboard.stripe.com/settings/connect"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T06:20:52.217Z",
+      "elapsedMs": 214982,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T06:21:09.413Z",
+      "elapsedMs": 232178,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/stripe-mxlgbpnz"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T06:21:09.414Z",
+      "elapsedMs": 232179,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T06:21:07.274Z",
+          "at": "2026-12-13T06:21:09.409Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://dashboard.stripe.com/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T06:21:17.210Z",
+      "elapsedMs": 239975,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T06:21:11.131Z",
+          "at": "2026-12-13T06:21:17.203Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                683,
+                780
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 683,
+            "y": 780
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T06:21:18.529Z",
+      "elapsedMs": 241294,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T06:21:18.387Z",
+          "at": "2026-12-13T06:21:18.529Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 input(email) \"Email\"\nref_2 input(text) \"Full name\"\nref_3 input(password) \"Password\"\nref_4 button(button) \"Select country\"\nref_5 button(submit) \"Create account\"\nref_6 a(button) \"Google\"\nref_7 a \"Sign in\"\nref_8 a \"© Stripe\"\nref_9 a \"Privacy & terms\"\nref_10 a(button) \"United States (English)\"\nref_11 a \"cookie policy\"\nref_12 a \"manage cookies\"\nref_13 a(button) \"Accept all\"\nref_14 a(button) \"Reject all\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T06:21:21.146Z",
+      "elapsedMs": 243911,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T06:21:20.137Z",
+          "at": "2026-12-13T06:21:21.143Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_1"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 256
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T06:21:22.297Z",
+      "elapsedMs": 245062,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T06:21:21.175Z",
+          "at": "2026-12-13T06:21:22.291Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_2"
+            },
+            "value": "Test Developer",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s5.jpg",
+          "after": "s5-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 340
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T06:21:23.462Z",
+      "elapsedMs": 246227,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T06:21:22.328Z",
+          "at": "2026-12-13T06:21:23.457Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_3"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 423
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T06:21:25.995Z",
+      "elapsedMs": 248760,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T06:21:24.832Z",
+          "at": "2026-12-13T06:21:25.989Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_5"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s7.jpg",
+          "after": "s7-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 515
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T06:21:27.109Z",
+      "elapsedMs": 249874,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T06:21:26.974Z",
+          "at": "2026-12-13T06:21:27.109Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://dashboard.stripe.com/register"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T06:21:28.954Z",
+      "elapsedMs": 251719,
+      "kind": "walkthrough",
+      "message": "Sign-up: pressed Escape",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T06:21:28.551Z",
+          "at": "2026-12-13T06:21:28.948Z",
+          "tool": "key",
+          "input": {
+            "text": "Escape",
+            "method": 1
+          },
+          "output": "Pressed.",
+          "screenshot": "s9.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T06:21:30.141Z",
+      "elapsedMs": 252906,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T06:21:30.019Z",
+          "at": "2026-12-13T06:21:30.141Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://dashboard.stripe.com/register"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T06:21:32.809Z",
+      "elapsedMs": 255574,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T06:21:31.555Z",
+          "at": "2026-12-13T06:21:32.806Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                639,
+                581
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s11.jpg",
+          "after": "s11-after.jpg",
+          "point": {
+            "x": 639,
+            "y": 581
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T06:21:34.199Z",
+      "elapsedMs": 256964,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T06:21:33.880Z",
+          "at": "2026-12-13T06:21:34.197Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://dashboard.stripe.com/register\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s12.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T06:21:35.624Z",
+      "elapsedMs": 258389,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T06:21:35.586Z",
+          "at": "2026-12-13T06:21:35.624Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T06:21:38.214Z",
+      "elapsedMs": 260979,
+      "kind": "walkthrough",
+      "message": "Stripe MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Stripe MCP server",
+        "url": "/api/walkthrough-live/stripe-mxlgbpnz"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T06:21:38.214Z",
+      "elapsedMs": 260979,
+      "kind": "walkthrough",
+      "message": "Stripe MCP server: fetched https://mcp.stripe.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Stripe MCP server",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T06:21:37.183Z",
+          "at": "2026-12-13T06:21:38.213Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.stripe.com/.well-known/oauth-authorization-server",
+            "method": 2
+          },
+          "output": "Method \"Stripe MCP server\" starts now.\nAsked for: https://mcp.stripe.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.stripe.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\n  \"issuer\": \"https://access.stripe.com/mcp\",\n  \"authorization_endpoint\": \"https://access.stripe.com/mcp/oauth2/authorize\",\n  \"token_endpoint\": \"https://access.stripe.com/mcp/oauth2/token\",\n  \"registration_endpoint\": \"https://access.stripe.com/mcp/oauth2/register\",\n  \"revocation_endpoint\": \"https://access.stripe.com/mcp/oauth2/revoke\",\n  \"response_types_supported\": [\n    \"code\"\n  ],\n  \"scopes_supported\": [\n    \"mcp\"\n  ],\n  \"response_modes_supported\": [\n    \"query\"\n  ],\n  \"grant_types_supported\": [\n    \"authorization_code\",\n    \"refresh_token\"\n  ],\n  \"token_endpoint_auth_methods_supported\": [\n    \"none\"\n  ],\n  \"code_challenge_methods_supported\": [\n    \"S256\"\n  ]\n}",
+          "method": "Stripe MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T06:21:39.655Z",
+      "elapsedMs": 262420,
+      "kind": "walkthrough",
+      "message": "2: asked our code to register an app at https://access.stripe.com/mcp/oauth2/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T06:21:39.611Z",
+          "at": "2026-12-13T06:21:39.654Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://access.stripe.com/mcp/oauth2/register",
+            "method": 2
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+          "method": "Stripe MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T06:21:41.123Z",
+      "elapsedMs": 263888,
+      "kind": "walkthrough",
+      "message": "Stripe MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Stripe MCP server",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T06:21:41.097Z",
+          "at": "2026-12-13T06:21:41.123Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Stripe MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T06:21:50.482Z",
+      "elapsedMs": 273247,
+      "kind": "walkthrough",
+      "message": "Restricted API keys: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Restricted API keys",
+        "url": "/api/walkthrough-live/stripe-mxlgbpnz"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T06:21:50.482Z",
+      "elapsedMs": 273247,
+      "kind": "walkthrough",
+      "message": "Restricted API keys: opened https://dashboard.stripe.com/apikeys",
+      "data": {
+        "type": "call",
+        "player": "Restricted API keys",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T06:21:42.589Z",
+          "at": "2026-12-13T06:21:50.480Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://dashboard.stripe.com/apikeys",
+            "method": 3
+          },
+          "output": "Method \"Restricted API keys\" starts now.\nNavigated to https://dashboard.stripe.com/login\nCode's verdict on this page: sign in.",
+          "screenshot": "s17.jpg",
+          "verdict": "sign_in",
+          "method": "Restricted API keys"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T06:21:51.684Z",
+      "elapsedMs": 274449,
+      "kind": "walkthrough",
+      "message": "Restricted API keys: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Restricted API keys",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T06:21:51.635Z",
+          "at": "2026-12-13T06:21:51.684Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Restricted API keys"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T06:22:00.439Z",
+      "elapsedMs": 283204,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T06:22:00.440Z",
+      "elapsedMs": 283205,
+      "kind": "walkthrough",
+      "message": "Stripe MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Stripe MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T06:22:00.440Z",
+      "elapsedMs": 283205,
+      "kind": "walkthrough",
+      "message": "Restricted API keys: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Restricted API keys"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T06:22:00.563Z",
+      "elapsedMs": 283328,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/stripe/video-signup.mp4",
+        "durationMs": 63250,
+        "bytes": 237845
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T06:22:00.891Z",
+      "elapsedMs": 283656,
+      "kind": "walkthrough",
+      "message": "Restricted API keys: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Restricted API keys",
+        "url": "/api/walkthrough/stripe/video-restrictedapikeys.mp4",
+        "durationMs": 3250,
+        "bytes": 28264
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T06:22:01.728Z",
+      "elapsedMs": 284493,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/stripe/video-signup.mp4",
+        "durationMs": 27000,
+        "bytes": 92870
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T06:22:01.826Z",
+      "elapsedMs": 284591,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "stripe",
+          "provider": "Stripe",
+          "startedAt": "2026-12-13T06:20:52.220Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 68223,
+          "costUsd": 0.1447708,
+          "failure": null,
+          "summary": "I opened the Stripe Dashboard, which sent me to the sign-in page, and started creating an account. After I submitted the sign-up form, Stripe showed a CAPTCHA and the rule closed the primary method. For the Stripe MCP method, I fetched the OAuth metadata and registered a client with Stripe's MCP register endpoint. For restricted API keys, the page redirected to sign-in. With no account, none of the three methods gave a working connection.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to the Stripe Dashboard",
+              "reached": "bot_check",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The dashboard redirected to the sign-in page. After I submitted the Create account form, Stripe showed an image CAPTCHA and I could not go on.",
+              "difference": "Say that creating a Stripe account shows an image CAPTCHA after the sign-up form is submitted, so an agent cannot finish sign-up alone and a person must do it.",
+              "proof": [
+                "s1",
+                "s8",
+                "s12"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://access.stripe.com/mcp/oauth2/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": "An app can be created by code, with no account, for the MCP server only.",
+              "proof": [
+                "s15"
+              ],
+              "reached": "opened",
+              "guide": "adds",
+              "whatHappened": "The provider created an app and returned a client ID. It is for the provider's MCP server only, not its normal API."
+            },
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "Say that the Stripe MCP server needs no account for discovery and client registration: the metadata is public and dynamic registration at https://access.stripe.com/mcp/oauth2/register returned 201. Say the MCP client uses PKCE S256 with no client secret (token auth method none) and the single scope mcp.",
+              "proof": [
+                "s14",
+                "s15"
+              ]
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://dashboard.stripe.com/settings/connect",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "human_check",
+              "text": "a CAPTCHA is on the page"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "human_check",
+                "text": "a CAPTCHA is on the page"
+              }
+            },
+            "label": null,
+            "summary": "I opened the Stripe Dashboard, which sent me to the sign-in page, and started creating an account. After I submitted the sign-up form, Stripe showed a CAPTCHA and the rule closed the primary method. For the Stripe MCP method, I fetched the OAuth metadata and registered a client with Stripe's MCP register endpoint. For restricted API keys, the page redirected to sign-in. With no account, none of the three methods gave a working connection.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://dashboard.stripe.com/login?redirect=%2Fapikeys",
+            "costUsd": 0.1447708,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T06:21:07.274Z",
+                "at": "2026-12-13T06:21:09.409Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://dashboard.stripe.com/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T06:21:11.131Z",
+                "at": "2026-12-13T06:21:17.203Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      683,
+                      780
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 683,
+                  "y": 780
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T06:21:18.387Z",
+                "at": "2026-12-13T06:21:18.529Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 input(email) \"Email\"\nref_2 input(text) \"Full name\"\nref_3 input(password) \"Password\"\nref_4 button(button) \"Select country\"\nref_5 button(submit) \"Create account\"\nref_6 a(button) \"Google\"\nref_7 a \"Sign in\"\nref_8 a \"© Stripe\"\nref_9 a \"Privacy & terms\"\nref_10 a(button) \"United States (English)\"\nref_11 a \"cookie policy\"\nref_12 a \"manage cookies\"\nref_13 a(button) \"Accept all\"\nref_14 a(button) \"Reject all\""
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T06:21:20.137Z",
+                "at": "2026-12-13T06:21:21.143Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_1"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 256
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T06:21:21.175Z",
+                "at": "2026-12-13T06:21:22.291Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_2"
+                  },
+                  "value": "Test Developer",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s5.jpg",
+                "after": "s5-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 340
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T06:21:22.328Z",
+                "at": "2026-12-13T06:21:23.457Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_3"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s6.jpg",
+                "after": "s6-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 423
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T06:21:24.832Z",
+                "at": "2026-12-13T06:21:25.989Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_5"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s7.jpg",
+                "after": "s7-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 515
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T06:21:26.974Z",
+                "at": "2026-12-13T06:21:27.109Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://dashboard.stripe.com/register"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T06:21:28.551Z",
+                "at": "2026-12-13T06:21:28.948Z",
+                "tool": "key",
+                "input": {
+                  "text": "Escape",
+                  "method": 1
+                },
+                "output": "Pressed.",
+                "screenshot": "s9.jpg"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T06:21:30.019Z",
+                "at": "2026-12-13T06:21:30.141Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://dashboard.stripe.com/register"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T06:21:31.555Z",
+                "at": "2026-12-13T06:21:32.806Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      639,
+                      581
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s11.jpg",
+                "after": "s11-after.jpg",
+                "point": {
+                  "x": 639,
+                  "y": 581
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T06:21:33.880Z",
+                "at": "2026-12-13T06:21:34.197Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://dashboard.stripe.com/register\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s12.jpg"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T06:21:35.586Z",
+                "at": "2026-12-13T06:21:35.624Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T06:21:37.183Z",
+                "at": "2026-12-13T06:21:38.213Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.stripe.com/.well-known/oauth-authorization-server",
+                  "method": 2
+                },
+                "output": "Method \"Stripe MCP server\" starts now.\nAsked for: https://mcp.stripe.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.stripe.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\n  \"issuer\": \"https://access.stripe.com/mcp\",\n  \"authorization_endpoint\": \"https://access.stripe.com/mcp/oauth2/authorize\",\n  \"token_endpoint\": \"https://access.stripe.com/mcp/oauth2/token\",\n  \"registration_endpoint\": \"https://access.stripe.com/mcp/oauth2/register\",\n  \"revocation_endpoint\": \"https://access.stripe.com/mcp/oauth2/revoke\",\n  \"response_types_supported\": [\n    \"code\"\n  ],\n  \"scopes_supported\": [\n    \"mcp\"\n  ],\n  \"response_modes_supported\": [\n    \"query\"\n  ],\n  \"grant_types_supported\": [\n    \"authorization_code\",\n    \"refresh_token\"\n  ],\n  \"token_endpoint_auth_methods_supported\": [\n    \"none\"\n  ],\n  \"code_challenge_methods_supported\": [\n    \"S256\"\n  ]\n}",
+                "method": "Stripe MCP server"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T06:21:39.611Z",
+                "at": "2026-12-13T06:21:39.654Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://access.stripe.com/mcp/oauth2/register",
+                  "method": 2
+                },
+                "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+                "method": "Stripe MCP server"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T06:21:41.097Z",
+                "at": "2026-12-13T06:21:41.123Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Stripe MCP server"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T06:21:42.589Z",
+                "at": "2026-12-13T06:21:50.480Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://dashboard.stripe.com/apikeys",
+                  "method": 3
+                },
+                "output": "Method \"Restricted API keys\" starts now.\nNavigated to https://dashboard.stripe.com/login\nCode's verdict on this page: sign in.",
+                "screenshot": "s17.jpg",
+                "verdict": "sign_in",
+                "method": "Restricted API keys"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T06:21:51.635Z",
+                "at": "2026-12-13T06:21:51.684Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Restricted API keys"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Sign-up at the Stripe Dashboard hit an image CAPTCHA after I submitted the form, so I never got to Connect settings, the client ID or the redirect URI.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s8",
+                "s12"
+              ]
+            },
+            {
+              "name": "Stripe MCP server",
+              "reason": "The public metadata loaded and dynamic client registration returned 201 with a client ID, but using it needs a Stripe account to approve access, and I could not make one because of the CAPTCHA.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Registration endpoint",
+                  "type": "link",
+                  "value": "https://access.stripe.com/mcp/oauth2/register"
+                },
+                {
+                  "label": "Authorization endpoint",
+                  "type": "link",
+                  "value": "https://access.stripe.com/mcp/oauth2/authorize"
+                },
+                {
+                  "label": "Token endpoint",
+                  "type": "link",
+                  "value": "https://access.stripe.com/mcp/oauth2/token"
+                },
+                {
+                  "label": "Token auth method",
+                  "type": "text",
+                  "value": "none, PKCE S256, scope mcp"
+                }
+              ],
+              "proof": [
+                "s14",
+                "s15"
+              ]
+            },
+            {
+              "name": "Restricted API keys",
+              "reason": "The API keys page redirected to the sign-in page, and I had no account because the CAPTCHA blocked sign-up.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s17"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The dashboard redirected to the sign-in page. After I submitted the Create account form, Stripe showed an image CAPTCHA and I could not go on.",
+            "pageAsked": "bot_check",
+            "proof": [
+              "s1",
+              "s8",
+              "s12"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "Say that creating a Stripe account shows an image CAPTCHA after the sign-up form is submitted, so an agent cannot finish sign-up alone and a person must do it.",
+              "proof": [
+                "s12"
+              ]
+            },
+            {
+              "method": 2,
+              "step": null,
+              "difference": "Say that the Stripe MCP server needs no account for discovery and client registration: the metadata is public and dynamic registration at https://access.stripe.com/mcp/oauth2/register returned 201. Say the MCP client uses PKCE S256 with no client secret (token auth method none) and the single scope mcp.",
+              "proof": [
+                "s14",
+                "s15"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 27000,
+              "bytes": 92870,
+              "moments": []
+            },
+            {
+              "method": "Restricted API keys",
+              "file": "video-restrictedapikeys.mp4",
+              "durationMs": 3250,
+              "bytes": 28264,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s11",
+              "screenshot": "s11-after.jpg",
+              "method": "Sign up",
+              "atMs": 22500
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s4",
+                "s5",
+                "s6",
+                "s7",
+                "s11"
+              ],
+              "screenshot": "s11-after.jpg",
+              "method": "Sign up",
+              "atMs": 22500
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T06:22:02.276Z",
+      "elapsedMs": 285041,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: allowed, for the MCP server only (the provider returned a client ID)",
+      "url": "https://access.stripe.com/mcp/oauth2/register"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T06:22:02.296Z",
+      "elapsedMs": 285061,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "stripe",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.4642,
+        "durationMs": 285061
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.4642,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T06:17:06.996Z",
+        "endedAt": "2026-12-13T06:17:16.643Z",
+        "durationMs": 9647,
+        "costUsd": 0.0127503,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 15813,
+            "outputTokens": 1474,
+            "cacheReadTokens": 8620,
+            "cacheWriteTokens": 1729,
+            "webSearches": 1,
+            "costUsd": 0.0127503
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T06:17:20.905Z",
+        "endedAt": "2026-12-13T06:18:10.163Z",
+        "durationMs": 49258,
+        "costUsd": 0.16491390000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 49661,
+            "outputTokens": 2656,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0362941
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 4020,
+            "cacheReadTokens": 206198,
+            "cacheWriteTokens": 16940,
+            "webSearches": 0,
+            "costUsd": 0.1286198
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T06:17:20.871Z",
+        "endedAt": "2026-12-13T06:18:10.283Z",
+        "durationMs": 49412,
+        "costUsd": 0.1985211,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 48951,
+            "outputTokens": 2164,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0359771
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 4519,
+            "cacheReadTokens": 244820,
+            "cacheWriteTokens": 23208,
+            "webSearches": 0,
+            "costUsd": 0.162544
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T06:17:20.894Z",
+        "endedAt": "2026-12-13T06:18:12.051Z",
+        "durationMs": 51157,
+        "costUsd": 0.24704509999999993,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 62635,
+            "outputTokens": 3451,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.047989
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 3643,
+            "cacheReadTokens": 340661,
+            "cacheWriteTokens": 32129,
+            "webSearches": 0,
+            "costUsd": 0.19905609999999999
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T06:17:20.885Z",
+        "endedAt": "2026-12-13T06:18:25.281Z",
+        "durationMs": 64396,
+        "costUsd": 0.23695459999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 78038,
+            "outputTokens": 4676,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 5,
+            "costUsd": 0.0601418
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 4429,
+            "cacheReadTokens": 324108,
+            "cacheWriteTokens": 25016,
+            "webSearches": 0,
+            "costUsd": 0.1768128
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T06:18:25.882Z",
+        "endedAt": "2026-12-13T06:19:30.661Z",
+        "durationMs": 64779,
+        "costUsd": 0.24693739999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 30724,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0030829000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 10659,
+            "cacheReadTokens": 57165,
+            "cacheWriteTokens": 32885,
+            "webSearches": 0,
+            "costUsd": 0.24385449999999997
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:19:32.535Z",
+        "endedAt": "2026-12-13T06:19:38.000Z",
+        "durationMs": 5465,
+        "costUsd": 0.017251299999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1851,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0001971
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 302,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 3492,
+            "webSearches": 0,
+            "costUsd": 0.0170542
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:19:32.515Z",
+        "endedAt": "2026-12-13T06:19:40.344Z",
+        "durationMs": 7829,
+        "costUsd": 0.0505947,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8835,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008945000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 773,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10476,
+            "webSearches": 0,
+            "costUsd": 0.0497002
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:19:32.292Z",
+        "endedAt": "2026-12-13T06:19:44.070Z",
+        "durationMs": 11778,
+        "costUsd": 0.0560223,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8551,
+            "outputTokens": 26,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008681
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1432,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10192,
+            "webSearches": 0,
+            "costUsd": 0.0551542
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:19:31.992Z",
+        "endedAt": "2026-12-13T06:19:46.074Z",
+        "durationMs": 14082,
+        "costUsd": 0.0611671,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8779,
+            "outputTokens": 26,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008909
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1853,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10420,
+            "webSearches": 0,
+            "costUsd": 0.0602762
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:19:48.431Z",
+        "endedAt": "2026-12-13T06:19:52.981Z",
+        "durationMs": 4550,
+        "costUsd": 0.00080056,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1421,
+            "outputTokens": 366,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 2337,
+            "webSearches": 0,
+            "costUsd": 0.00080056
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:19:53.838Z",
+        "endedAt": "2026-12-13T06:19:57.449Z",
+        "durationMs": 3611,
+        "costUsd": 0.0008024200000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1309,
+            "outputTokens": 439,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2225,
+            "webSearches": 0,
+            "costUsd": 0.0008024200000000001
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:19:58.363Z",
+        "endedAt": "2026-12-13T06:20:08.437Z",
+        "durationMs": 10074,
+        "costUsd": 0.00239853,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3737,
+            "outputTokens": 2169,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 4653,
+            "webSearches": 0,
+            "costUsd": 0.00239853
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:20:09.031Z",
+        "endedAt": "2026-12-13T06:20:13.612Z",
+        "durationMs": 4581,
+        "costUsd": 0.0234595,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3724,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0003849
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 445,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 4621,
+            "webSearches": 0,
+            "costUsd": 0.0230746
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:20:14.512Z",
+        "endedAt": "2026-12-13T06:20:27.326Z",
+        "durationMs": 12814,
+        "costUsd": 0.00248533,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3358,
+            "outputTokens": 2573,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4274,
+            "webSearches": 0,
+            "costUsd": 0.00248533
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:20:14.486Z",
+        "endedAt": "2026-12-13T06:20:38.816Z",
+        "durationMs": 24330,
+        "costUsd": 0.00481162,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5978,
+            "outputTokens": 5644,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6894,
+            "webSearches": 0,
+            "costUsd": 0.00481162
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:20:14.500Z",
+        "endedAt": "2026-12-13T06:20:39.867Z",
+        "durationMs": 25367,
+        "costUsd": 0.00409882,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4137,
+            "outputTokens": 5323,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5053,
+            "webSearches": 0,
+            "costUsd": 0.00409882
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T06:20:45.099Z",
+        "endedAt": "2026-12-13T06:20:49.957Z",
+        "durationMs": 4858,
+        "costUsd": 0.0011285300000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2067,
+            "outputTokens": 634,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2983,
+            "webSearches": 0,
+            "costUsd": 0.0011285300000000002
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T06:21:03.764Z",
+        "endedAt": "2026-12-13T06:21:59.119Z",
+        "durationMs": 55355,
+        "costUsd": 0.1447708,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2847,
+            "outputTokens": 194,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0003817
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 34,
+            "outputTokens": 2837,
+            "cacheReadTokens": 285311,
+            "cacheWriteTokens": 21855,
+            "webSearches": 0,
+            "costUsd": 0.14438910000000002
+          }
+        ]
+      }
+    ]
+  }
+}

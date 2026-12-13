@@ -1,0 +1,5311 @@
+{
+  "runId": "dingtalk-mxlo0y9u",
+  "slug": "dingtalk",
+  "input": "DingTalk",
+  "providerName": "DingTalk",
+  "status": "done",
+  "startedAt": "2026-12-13T09:52:52.102Z",
+  "finishedAt": "2026-12-13T10:01:58.957Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:52:52.106Z",
+      "elapsedMs": 4,
+      "kind": "status",
+      "message": "Writing a guide for DingTalk",
+      "data": {
+        "providerName": "DingTalk",
+        "slug": "dingtalk",
+        "triage": {
+          "reason": "DingTalk is a real enterprise messaging and collaboration product from Alibaba, with users who sign in. Its official developer platform documents OAuth authorization and app credentials, so a third-party app can access user data with permission.",
+          "searches": [
+            "DingTalk developer open platform OAuth"
+          ],
+          "site": null,
+          "website": "https://www.dingtalk.com",
+          "docsUrl": "https://help.dingtalk.io/open/development/authorization-overview"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:52:52.107Z",
+      "elapsedMs": 5,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:52:54.012Z",
+      "elapsedMs": 1910,
+      "kind": "early_answer",
+      "message": "Composio has no toolkit for DingTalk yet, so you cannot connect it through Composio. Developer docs: https://help.dingtalk.io/open/development/authorization-overview.",
+      "data": {
+        "providerName": "DingTalk",
+        "composioManagedOAuth": "no",
+        "composioToolkitUrl": null,
+        "composioSupport": "not_supported",
+        "composioToolkit": null,
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://help.dingtalk.io/open/development/authorization-overview"
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:52:54.012Z",
+      "elapsedMs": 1910,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:52:54.013Z",
+      "elapsedMs": 1911,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:52:54.013Z",
+      "elapsedMs": 1911,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:52:54.023Z",
+      "elapsedMs": 1921,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:52:54.033Z",
+      "elapsedMs": 1931,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:52:54.045Z",
+      "elapsedMs": 1943,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:52:54.530Z",
+      "elapsedMs": 2428,
+      "kind": "logo",
+      "message": "Logo found early at https://gw.alicdn.com/imgextra/i3/O1CN014ZbI6ZTEhdC0ttN2_!!6000000003783-2-tps-444-444.png",
+      "data": {
+        "url": "/api/logos/dingtalk?v=mxlo105e",
+        "sourceUrl": "https://gw.alicdn.com/imgextra/i3/O1CN014ZbI6ZTEhdC0ttN2_!!6000000003783-2-tps-444-444.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:52:57.162Z",
+      "elapsedMs": 5060,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/authorization-overview",
+      "url": "https://help.dingtalk.io/open/development/authorization-overview",
+      "agent": "review"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:52:57.301Z",
+      "elapsedMs": 5199,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/authorization-overview",
+      "url": "https://help.dingtalk.io/open/development/authorization-overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:52:57.444Z",
+      "elapsedMs": 5342,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/authorization-overview",
+      "url": "https://help.dingtalk.io/open/development/authorization-overview",
+      "agent": "app"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:52:57.524Z",
+      "elapsedMs": 5422,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform create application OAuth login scopes permissions",
+      "agent": "app"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:52:57.561Z",
+      "elapsedMs": 5459,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform app review approval how long days developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:52:57.769Z",
+      "elapsedMs": 5667,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform app publish review time third-party enterprise app listing requirements",
+      "agent": "review"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:52:57.770Z",
+      "elapsedMs": 5668,
+      "kind": "search",
+      "message": "Searching: DingTalk app publish review took days developer forum",
+      "agent": "reports"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:52:57.770Z",
+      "elapsedMs": 5668,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform MCP server developer",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:52:58.034Z",
+      "elapsedMs": 5932,
+      "kind": "search",
+      "message": "Searching: DingTalk developer support contact open platform developer community",
+      "agent": "review"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:52:58.100Z",
+      "elapsedMs": 5998,
+      "kind": "search",
+      "message": "Searching: DingTalk developer open platform free create enterprise internal app cost ISV fee",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:53:05.477Z",
+      "elapsedMs": 13375,
+      "kind": "read",
+      "message": "Reading: https://dingtalk-global.com/news/explain/cong-ti-jiao-dao-shang-jia-yi-ci-gao-dong-260224",
+      "url": "https://dingtalk-global.com/news/explain/cong-ti-jiao-dao-shang-jia-yi-ci-gao-dong-260224",
+      "agent": "review"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:53:05.712Z",
+      "elapsedMs": 13610,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "url": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "agent": "app"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:53:06.164Z",
+      "elapsedMs": 14062,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/llms.txt (looking for \"publish\")",
+      "url": "https://help.dingtalk.io/llms.txt",
+      "agent": "review"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:53:06.198Z",
+      "elapsedMs": 14096,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/llms.txt (looking for \"MCP\")",
+      "url": "https://help.dingtalk.io/llms.txt",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:53:06.632Z",
+      "elapsedMs": 14530,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/llms.txt (looking for \"create\")",
+      "url": "https://help.dingtalk.io/llms.txt",
+      "agent": "app"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:53:06.993Z",
+      "elapsedMs": 14891,
+      "kind": "read",
+      "message": "Reading: https://www.alibabacloud.com/help/en/agentidentity/secure-access-to-dingtalk-in-agent",
+      "url": "https://www.alibabacloud.com/help/en/agentidentity/secure-access-to-dingtalk-in-agent",
+      "agent": "app"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:53:07.057Z",
+      "elapsedMs": 14955,
+      "kind": "read",
+      "message": "Reading: https://github.com/open-dingtalk/dingtalk-mcp",
+      "url": "https://github.com/open-dingtalk/dingtalk-mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:53:07.641Z",
+      "elapsedMs": 15539,
+      "kind": "search",
+      "message": "Searching: 钉钉 应用上架 审核 需要多久 工作日 开发者 提交审核",
+      "agent": "reports"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:53:07.835Z",
+      "elapsedMs": 15733,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://api.dingtalk.com/.well-known/openid-configuration",
+      "url": "https://api.dingtalk.com/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:53:08.859Z",
+      "elapsedMs": 16758,
+      "kind": "search",
+      "message": "Searching: help.dingtalk.io open third-party enterprise app admin authorize install organization before users sign in",
+      "agent": "review"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:53:09.362Z",
+      "elapsedMs": 17260,
+      "kind": "search",
+      "message": "Searching: open.dingtalk.com app release review \"business days\" third-party enterprise app ISV listing application review",
+      "agent": "review"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:53:09.512Z",
+      "elapsedMs": 17410,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://api.dingtalk.com/.well-known/openid-configuration",
+      "url": "https://api.dingtalk.com/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:53:10.397Z",
+      "elapsedMs": 18295,
+      "kind": "read",
+      "message": "Reading: https://www.alibabacloud.com/help/en/agentidentity/dingtalk",
+      "url": "https://www.alibabacloud.com/help/en/agentidentity/dingtalk",
+      "agent": "app"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:53:11.304Z",
+      "elapsedMs": 19202,
+      "kind": "search",
+      "message": "Searching: help.dingtalk.io open developer guide create internal app enterprise admin developer permissions publish version",
+      "agent": "app"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:53:11.354Z",
+      "elapsedMs": 19252,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/server-api-calling-guide (looking for \"permission\")",
+      "url": "https://help.dingtalk.io/open/development/server-api-calling-guide",
+      "agent": "app"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:53:11.478Z",
+      "elapsedMs": 19376,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/llms.txt",
+      "url": "https://help.dingtalk.io/llms.txt",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:53:11.993Z",
+      "elapsedMs": 19891,
+      "kind": "search",
+      "message": "Searching: 钉钉开放平台 开发者 免费 创建企业内部应用 第三方企业应用 上架 收费 技术服务费",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:53:12.715Z",
+      "elapsedMs": 20613,
+      "kind": "read",
+      "message": "Reading: https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094 (looking for \"business days\")",
+      "url": "https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094",
+      "agent": "reports"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:53:14.935Z",
+      "elapsedMs": 22833,
+      "kind": "read",
+      "message": "Reading: https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094",
+      "url": "https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094",
+      "agent": "reports"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:53:15.161Z",
+      "elapsedMs": 23059,
+      "kind": "read",
+      "message": "Reading: https://developer.aliyun.com/ask/606906",
+      "url": "https://developer.aliyun.com/ask/606906",
+      "agent": "reports"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:53:16.568Z",
+      "elapsedMs": 24466,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/obtain-user-token",
+      "url": "https://help.dingtalk.io/open/development/obtain-user-token",
+      "agent": "review"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:53:19.802Z",
+      "elapsedMs": 27700,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/_llms/en/developer-docs.txt (looking for \"MCP\")",
+      "url": "https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:53:19.925Z",
+      "elapsedMs": 27823,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "agent": "review"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:53:20.695Z",
+      "elapsedMs": 28593,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform ISV app listing review requirements enterprise certification privacy policy \"DingTalk\" help.dingtalk.io open",
+      "agent": "review"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:53:20.806Z",
+      "elapsedMs": 28704,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/yida/cool-app/pt3oad31wmsl5rui",
+      "url": "https://help.dingtalk.io/yida/cool-app/pt3oad31wmsl5rui",
+      "agent": "review"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:53:21.392Z",
+      "elapsedMs": 29290,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/dingstart/create-application.md",
+      "url": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "agent": "app"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:53:21.694Z",
+      "elapsedMs": 29592,
+      "kind": "search",
+      "message": "Searching: 钉钉开放平台 应用审核 等了几天 审核通过 企业内部应用 第三方企业应用 上架 经验",
+      "agent": "reports"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:53:21.744Z",
+      "elapsedMs": 29642,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/server-api-calling-guide (looking for \"Sensitive\")",
+      "url": "https://help.dingtalk.io/open/development/server-api-calling-guide",
+      "agent": "app"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:53:21.999Z",
+      "elapsedMs": 29897,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/_llms/en/developer-docs.txt (looking for \"fee\")",
+      "url": "https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:53:22.014Z",
+      "elapsedMs": 29912,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/_llms/en/developer-docs.txt (looking for \"webhook\")",
+      "url": "https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:53:23.525Z",
+      "elapsedMs": 31423,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "url": "https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:53:23.764Z",
+      "elapsedMs": 31662,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/announcements/international-plan-changes-2026.md",
+      "url": "https://help.dingtalk.io/announcements/international-plan-changes-2026.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:53:23.829Z",
+      "elapsedMs": 31727,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/.well-known/search?q=sensitive permissions apply third-party app",
+      "url": "https://help.dingtalk.io/.well-known/search?q=sensitive permissions apply third-party app",
+      "agent": "app"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:53:25.200Z",
+      "elapsedMs": 33098,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/.well-known/search?q=app visibility scope publish internal app limit",
+      "url": "https://help.dingtalk.io/.well-known/search?q=app visibility scope publish internal app limit",
+      "agent": "app"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:53:26.110Z",
+      "elapsedMs": 34008,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/dingstart/create-application.md",
+      "url": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:53:26.468Z",
+      "elapsedMs": 34366,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/dingstart/custom-bot-creation-and-installation.md",
+      "url": "https://help.dingtalk.io/open/dingstart/custom-bot-creation-and-installation.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:53:26.660Z",
+      "elapsedMs": 34558,
+      "kind": "search",
+      "message": "Searching https://stackoverflow.com for: DingTalk app review approval",
+      "url": "https://stackoverflow.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:53:27.321Z",
+      "elapsedMs": 35219,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/dingstart/basic-concepts-beta.md",
+      "url": "https://help.dingtalk.io/open/dingstart/basic-concepts-beta.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:53:28.548Z",
+      "elapsedMs": 36446,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/yida/cool-app/chrmgzrsthf55vp9.md",
+      "url": "https://help.dingtalk.io/yida/cool-app/chrmgzrsthf55vp9.md",
+      "agent": "review"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:53:29.087Z",
+      "elapsedMs": 36985,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform technical support \"contact\" developer feedback open-dev group ticket help.dingtalk.io",
+      "agent": "review"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:53:30.323Z",
+      "elapsedMs": 38221,
+      "kind": "search",
+      "message": "Searching: 钉钉开放平台 API 调用 免费 额度 版本 限制 接口调用次数 套餐",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:53:31.477Z",
+      "elapsedMs": 39375,
+      "kind": "status",
+      "message": "Found (review_time_reports): An article on dingtalk-global.com says each re-review delays launch by an average of 10 days. It is promotional and unverified, not a first-hand developer repor",
+      "url": "https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094",
+      "agent": "reports"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:53:35.655Z",
+      "elapsedMs": 43553,
+      "kind": "search",
+      "message": "Searching https://developer.aliyun.com for: 钉钉 应用审核 多久",
+      "url": "https://developer.aliyun.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:53:36.187Z",
+      "elapsedMs": 44085,
+      "kind": "status",
+      "message": "Found (create_app): Create an internal app in the DingTalk Developer Console: App Development > Internal App > DingTalk App > Create App; fields name, description, optional icon.",
+      "url": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "agent": "app"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:53:36.197Z",
+      "elapsedMs": 44095,
+      "kind": "status",
+      "message": "Found (create_app): Adding developers to an app needs organization admin or app management permissions.",
+      "url": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "agent": "app"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:53:36.300Z",
+      "elapsedMs": 44198,
+      "kind": "status",
+      "message": "Found (own_account): Alibaba Cloud's tutorial says to create a new version and release the app after creating it, and needs a DingTalk Open Platform admin account.",
+      "url": "https://www.alibabacloud.com/help/en/agentidentity/dingtalk",
+      "agent": "app"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:53:37.049Z",
+      "elapsedMs": 44947,
+      "kind": "read",
+      "message": "Reading: https://open.dingtalk.com/document/ai-dev/dingtalk-server-api-mcp-overview",
+      "url": "https://open.dingtalk.com/document/ai-dev/dingtalk-server-api-mcp-overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:53:37.137Z",
+      "elapsedMs": 45035,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/data-faq.md (looking for \"contact\")",
+      "url": "https://help.dingtalk.io/open/development/data-faq.md",
+      "agent": "review"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:53:38.225Z",
+      "elapsedMs": 46123,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/use-sensitive-permissions (looking for \"technical support\")",
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:53:38.538Z",
+      "elapsedMs": 46436,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/sso-overview.md (looking for \"Admin\")",
+      "url": "https://help.dingtalk.io/open/development/sso-overview.md",
+      "agent": "review"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:53:39.258Z",
+      "elapsedMs": 47157,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/data-faq (looking for \"available scope\")",
+      "url": "https://help.dingtalk.io/open/development/data-faq",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:53:39.716Z",
+      "elapsedMs": 47614,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/pagination (looking for \"Internal app\")",
+      "url": "https://help.dingtalk.io/open/development/pagination",
+      "agent": "app"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:53:41.017Z",
+      "elapsedMs": 48915,
+      "kind": "search",
+      "message": "Searching github.com/open-dingtalk/dingtalk-stream-sdk-python for: review",
+      "url": "github.com/open-dingtalk/dingtalk-stream-sdk-python",
+      "agent": "reports"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:53:43.284Z",
+      "elapsedMs": 51182,
+      "kind": "read",
+      "message": "Reading: https://developer.aliyun.com/ask/318247 (looking for \"审核\")",
+      "url": "https://developer.aliyun.com/ask/318247",
+      "agent": "reports"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:53:44.711Z",
+      "elapsedMs": 52609,
+      "kind": "status",
+      "message": "Found (scopes): Sensitive permissions need technical support evaluation before being enabled for the developer organization.",
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:53:44.715Z",
+      "elapsedMs": 52613,
+      "kind": "status",
+      "message": "Found (scopes): Sensitive permissions also require the customer org admin to authorize through the unified authorization suite, else 403.",
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions",
+      "agent": "app"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:53:44.719Z",
+      "elapsedMs": 52617,
+      "kind": "status",
+      "message": "Found (own_account): Internal app users must be developers or in the version's available scope, and a version must be released.",
+      "url": "https://help.dingtalk.io/open/development/data-faq",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:53:44.724Z",
+      "elapsedMs": 52622,
+      "kind": "status",
+      "message": "Found (user_limits): Internal apps are limited to the developer's own organization; third-party enterprise apps serve multiple organizations.",
+      "url": "https://help.dingtalk.io/open/development/pagination",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:53:46.980Z",
+      "elapsedMs": 54879,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:53:46.981Z",
+      "elapsedMs": 54879,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:53:46.982Z",
+      "elapsedMs": 54880,
+      "kind": "status",
+      "message": "Closed composio_redirect as not applicable",
+      "agent": "app"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:53:48.181Z",
+      "elapsedMs": 56079,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:53:49.668Z",
+      "elapsedMs": 57566,
+      "kind": "status",
+      "message": "Closed own_account as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:53:49.668Z",
+      "elapsedMs": 57566,
+      "kind": "status",
+      "message": "Closed user_limits as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:53:51.910Z",
+      "elapsedMs": 59808,
+      "kind": "status",
+      "message": "Found (review_rules): Third-party SaaS apps must be self-tested in a sandbox test organization before submitting for listing",
+      "url": "https://help.dingtalk.io/yida/cool-app/pt3oad31wmsl5rui",
+      "agent": "review"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:53:51.916Z",
+      "elapsedMs": 59814,
+      "kind": "status",
+      "message": "Found (review_rules): App Marketplace listing needs a clear business model, meeting listing standards, and review; Cool App listing goes through the partner organization form reviewe",
+      "url": "https://help.dingtalk.io/yida/cool-app/pt3oad31wmsl5rui",
+      "agent": "review"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:53:51.922Z",
+      "elapsedMs": 59820,
+      "kind": "status",
+      "message": "Found (review_rules): Cool App listing requires joining the DingTalk partner organization and submitting an OA Approval form reviewed by operators",
+      "url": "https://help.dingtalk.io/yida/cool-app/pt3oad31wmsl5rui",
+      "agent": "review"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:53:51.937Z",
+      "elapsedMs": 59835,
+      "kind": "status",
+      "message": "Found (review_rules): SaaS (YiDA) route requires DingTalk product service provider qualification (a partner step) and reading the ISV Help Center",
+      "url": "https://help.dingtalk.io/yida/cool-app/chrmgzrsthf55vp9.md",
+      "agent": "review"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:53:51.949Z",
+      "elapsedMs": 59847,
+      "kind": "status",
+      "message": "Found (review_rules): ISVs must complete an app security self-check (security review) with a security admission guide",
+      "url": "https://help.dingtalk.io/yida/cool-app/chrmgzrsthf55vp9.md",
+      "agent": "review"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:53:51.954Z",
+      "elapsedMs": 59852,
+      "kind": "status",
+      "message": "Found (review_rules): Sensitive permissions are not available by default: developer must contact technical support, pass evaluation, and customer Admin must authorize",
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "agent": "review"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:53:51.962Z",
+      "elapsedMs": 59860,
+      "kind": "status",
+      "message": "Found (review_time_official): Third-party blog (DingTalk reseller site, not official) says standard review is 1-3 business days, attributing it to official docs",
+      "url": "https://dingtalk-global.com/news/explain/cong-ti-jiao-dao-shang-jia-yi-ci-gao-dong-260224",
+      "agent": "review"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:53:51.971Z",
+      "elapsedMs": 59869,
+      "kind": "status",
+      "message": "Found (customer_admin): A 403 means the authorizing organization has not granted or has revoked permissions",
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:53:51.983Z",
+      "elapsedMs": 59881,
+      "kind": "status",
+      "message": "Found (customer_admin): Apps must confirm authorization scopes with users at activation",
+      "url": "https://help.dingtalk.io/yida/cool-app/chrmgzrsthf55vp9.md",
+      "agent": "review"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:53:51.994Z",
+      "elapsedMs": 59892,
+      "kind": "status",
+      "message": "Found (alternate_methods): Apps can be distributed by promotion QR code or link outside the marketplace (self-owned channel)",
+      "url": "https://help.dingtalk.io/yida/cool-app/pt3oad31wmsl5rui",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:53:52.604Z",
+      "elapsedMs": 60502,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 58571,
+        "searches": 7,
+        "pages": 3,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:53:53.978Z",
+      "elapsedMs": 61876,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 59965,
+        "searches": 2,
+        "pages": 12,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:53:55.534Z",
+      "elapsedMs": 63432,
+      "kind": "status",
+      "message": "Found (customer_admin): Third-party app Admin of the authorizing org must authorize manually in the Workbench if the developer has not integrated the authorization suite",
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "agent": "review"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:53:55.537Z",
+      "elapsedMs": 63435,
+      "kind": "status",
+      "message": "Found (contacts): Developer console is open-dev.dingtalk.io",
+      "url": "https://help.dingtalk.io/open/development/data-faq.md",
+      "agent": "review"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:53:55.546Z",
+      "elapsedMs": 63444,
+      "kind": "status",
+      "message": "Found (contacts): For YiDA SaaS issues, developers are told to contact the YiDA team",
+      "url": "https://help.dingtalk.io/yida/cool-app/chrmgzrsthf55vp9.md",
+      "agent": "review"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:53:59.546Z",
+      "elapsedMs": 67444,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:54:01.227Z",
+      "elapsedMs": 69125,
+      "kind": "search",
+      "message": "Searching: DingTalk ISV app listing audit standards security review privacy policy requirements",
+      "agent": "review"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:54:01.695Z",
+      "elapsedMs": 69593,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform app review how long days third-party app online review",
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:54:02.095Z",
+      "elapsedMs": 69993,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform developer forum GitHub open-dingtalk issues",
+      "agent": "review"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:54:08.226Z",
+      "elapsedMs": 76124,
+      "kind": "status",
+      "message": "Read https://open.dingtalk.com/document/ai-dev/dingtalk-server-api-mcp-overview with a headless browser",
+      "url": "https://open.dingtalk.com/document/ai-dev/dingtalk-server-api-mcp-overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:54:08.257Z",
+      "elapsedMs": 76155,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/call-frequency-limit.md",
+      "url": "https://help.dingtalk.io/open/development/call-frequency-limit.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:54:17.430Z",
+      "elapsedMs": 85328,
+      "kind": "status",
+      "message": "Closed review_rules as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:54:17.430Z",
+      "elapsedMs": 85328,
+      "kind": "status",
+      "message": "Closed review_time_official as not found",
+      "agent": "review"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:54:17.431Z",
+      "elapsedMs": 85329,
+      "kind": "status",
+      "message": "Closed contacts as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:54:22.872Z",
+      "elapsedMs": 90770,
+      "kind": "status",
+      "message": "Found (cost): The Free plan covers teams of up to 10 members, so a developer needs an organization (admin) to reach the console.",
+      "url": "https://help.dingtalk.io/announcements/international-plan-changes-2026.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:54:22.875Z",
+      "elapsedMs": 90773,
+      "kind": "status",
+      "message": "Found (cost): Only org admins or sub admins with developer permission can open the Developer Console; no fee is mentioned for creating an app.",
+      "url": "https://help.dingtalk.io/open/dingstart/basic-concepts-beta.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:54:22.879Z",
+      "elapsedMs": 90777,
+      "kind": "status",
+      "message": "Found (cost): API calls are rate limited by default, not metered by price: IP limit 10,000 calls per 20 seconds.",
+      "url": "https://help.dingtalk.io/open/development/call-frequency-limit.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:54:22.887Z",
+      "elapsedMs": 90785,
+      "kind": "status",
+      "message": "Found (alternate_methods): Official MCP docs say it needs enterprise admin or sub admin rights to apply for internal-app API permissions.",
+      "url": "https://open.dingtalk.com/document/ai-dev/dingtalk-server-api-mcp-overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:54:22.891Z",
+      "elapsedMs": 90789,
+      "kind": "status",
+      "message": "Found (alternate_methods): International console: internal apps only list the Bot capability; app is created in open-dev.dingtalk.io under Internal App.",
+      "url": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:54:22.951Z",
+      "elapsedMs": 90849,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 88928,
+        "searches": 9,
+        "pages": 9,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:54:27.626Z",
+      "elapsedMs": 95524,
+      "kind": "status",
+      "message": "Found (cost): DingTalk will offer four plans for international customers: Free, Basic, Standard, and Premium.",
+      "url": "https://help.dingtalk.io/announcements/international-plan-changes-2026.md",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:54:27.633Z",
+      "elapsedMs": 95531,
+      "kind": "status",
+      "message": "Found (alternate_methods): Third-party enterprise apps get a per-organisation token once the organisation authorises the app.",
+      "url": "https://help.dingtalk.io/open/development/authorization-overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:54:30.353Z",
+      "elapsedMs": 98251,
+      "kind": "status",
+      "message": "Found (alternate_methods): The DingTalk MCP server runs locally with npx and uses an app's Client ID and Client Secret.",
+      "url": "https://github.com/open-dingtalk/dingtalk-mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:54:35.183Z",
+      "elapsedMs": 103081,
+      "kind": "search",
+      "message": "Searching: DingTalk open platform ISV third-party enterprise app listing fee commission",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:54:35.583Z",
+      "elapsedMs": 103481,
+      "kind": "search",
+      "message": "Searching: DingTalk OAuth 2.0 dynamic client registration OR CLI OR personal access token developer",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:54:45.757Z",
+      "elapsedMs": 113655,
+      "kind": "read",
+      "message": "Reading: https://pkg.go.dev/github.com/DingTalk-Real-AI/dingtalk-workspace-cli@v1.0.39 (looking for \"CLI Access\")",
+      "url": "https://pkg.go.dev/github.com/DingTalk-Real-AI/dingtalk-workspace-cli@v1.0.39",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:54:47.457Z",
+      "elapsedMs": 115355,
+      "kind": "read",
+      "message": "Reading: https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+      "url": "https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:54:55.483Z",
+      "elapsedMs": 123381,
+      "kind": "status",
+      "message": "Found (alternate_methods): DingTalk Workspace CLI (dws): shared-app login with browser or device flow; the organisation admin must enable CLI access first, otherwise the user sends an acc",
+      "url": "https://pkg.go.dev/github.com/DingTalk-Real-AI/dingtalk-workspace-cli@v1.0.39",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:54:55.508Z",
+      "elapsedMs": 123406,
+      "kind": "status",
+      "message": "Found (alternate_methods): dws CLI custom app mode: create own app, add redirect URLs, publish, then log in with client id and secret.",
+      "url": "https://pkg.go.dev/github.com/DingTalk-Real-AI/dingtalk-workspace-cli@v1.0.39",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:54:55.516Z",
+      "elapsedMs": 123414,
+      "kind": "status",
+      "message": "Found (alternate_methods): Alibaba Cloud Agent Identity can act as an OAuth2 credential provider for a DingTalk app (Beijing region only); a third-party route for agents.",
+      "url": "https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:54:58.236Z",
+      "elapsedMs": 126135,
+      "kind": "status",
+      "message": "Closed cost as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:54:58.237Z",
+      "elapsedMs": 126135,
+      "kind": "status",
+      "message": "Closed alternate_methods as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:55:03.015Z",
+      "elapsedMs": 130913,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 128969,
+        "searches": 6,
+        "pages": 12,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:55:09.252Z",
+      "elapsedMs": 137150,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:55:12.945Z",
+      "elapsedMs": 140844,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/obtain-user-token",
+      "url": "https://help.dingtalk.io/open/development/obtain-user-token",
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:55:13.181Z",
+      "elapsedMs": 141079,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/sso-overview.md",
+      "url": "https://help.dingtalk.io/open/development/sso-overview.md",
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:55:13.398Z",
+      "elapsedMs": 141296,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/dingstart/create-application.md",
+      "url": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:55:15.080Z",
+      "elapsedMs": 142978,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "url": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:55:15.350Z",
+      "elapsedMs": 143248,
+      "kind": "read",
+      "message": "Reading: https://help.dingtalk.io/open/development/authorization-overview (looking for \"openid\")",
+      "url": "https://help.dingtalk.io/open/development/authorization-overview",
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:56:31.405Z",
+      "elapsedMs": 219303,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:56:31.429Z",
+      "elapsedMs": 219327,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:56:31.853Z",
+      "elapsedMs": 219751,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:56:31.853Z",
+      "elapsedMs": 219751,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:56:32.326Z",
+      "elapsedMs": 220224,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:56:32.327Z",
+      "elapsedMs": 220225,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:56:32.952Z",
+      "elapsedMs": 220850,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:56:32.953Z",
+      "elapsedMs": 220851,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:56:35.421Z",
+      "elapsedMs": 223319,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create an internal app yourself in the DingTalk Developer Console, but only an organization admin, or a sub admin with developer permissions, can open the console.[[1]]",
+          "surprises": "An internal app serves only your own organization, and each customer organization must grant permissions to your app or API calls return 403.[[2]][[3]]",
+          "decideFirst": "Decide whether you need sensitive permissions, because they are not on by default and need a technical support evaluation first.[[4]]",
+          "claims": [
+            {
+              "text": "Only organization admins and sub admins with Developer permissions and Workbench Management permissions can open the Developer Console.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            },
+            {
+              "text": "Internal apps are for use only within the developer's organization; third-party enterprise apps serve multiple organizations.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            },
+            {
+              "text": "A 403 from an OpenAPI call means the authorizing organization has not granted or has revoked permissions.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            },
+            {
+              "text": "Sensitive permissions are enabled for your developer organization only after a technical support evaluation.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:56:35.422Z",
+      "elapsedMs": 223320,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:56:37.551Z",
+      "elapsedMs": 225449,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:56:37.552Z",
+      "elapsedMs": 225450,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:56:43.119Z",
+      "elapsedMs": 231017,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:56:43.119Z",
+      "elapsedMs": 231017,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:56:45.992Z",
+      "elapsedMs": 233890,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:56:45.992Z",
+      "elapsedMs": 233890,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:56:46.951Z",
+      "elapsedMs": 234849,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:56:46.952Z",
+      "elapsedMs": 234850,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:56:47.853Z",
+      "elapsedMs": 235751,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:56:47.854Z",
+      "elapsedMs": 235752,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:56:49.246Z",
+      "elapsedMs": 237144,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:56:49.246Z",
+      "elapsedMs": 237144,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:56:50.620Z",
+      "elapsedMs": 238518,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:56:50.621Z",
+      "elapsedMs": 238519,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:56:55.163Z",
+      "elapsedMs": 243061,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:56:55.163Z",
+      "elapsedMs": 243061,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:56:55.403Z",
+      "elapsedMs": 243301,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:56:55.403Z",
+      "elapsedMs": 243301,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:56:57.457Z",
+      "elapsedMs": 245355,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:56:57.458Z",
+      "elapsedMs": 245356,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:57:03.488Z",
+      "elapsedMs": 251386,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Local MCP server",
+            "description": "The DingTalk MCP server runs locally with npx and uses an app's Client ID and Client Secret.[[1]] It needs an app created in the console as in the main route. No hosted OAuth or dynamic client registration was found. Composio has no toolkit for DingTalk.[[2]]",
+            "where": "https://github.com/open-dingtalk/dingtalk-mcp",
+            "extras": [],
+            "claims": [
+              {
+                "text": "The MCP server runs with npx and takes DINGTALK_Client_ID and DINGTALK_Client_Secret.",
+                "sourceUrl": null,
+                "quote": "F29",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio has no DingTalk toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "DingTalk Workspace CLI (dws)",
+            "description": "The dws command-line tool logs in with a shared app through a browser or device flow, and the organization admin must enable CLI access first.[[1]] In custom app mode you create your own app, add redirect URLs, publish it and log in with its client ID and secret.[[2]] Composio has no DingTalk toolkit.[[3]]",
+            "where": "dws auth login",
+            "extras": [],
+            "claims": [
+              {
+                "text": "If the organization has not enabled CLI access, the user is prompted to send an access request to the admin.",
+                "sourceUrl": null,
+                "quote": "F30",
+                "endpointUrl": null
+              },
+              {
+                "text": "Custom app mode: create an app, add redirect URLs, publish the app.",
+                "sourceUrl": null,
+                "quote": "F31",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio has no DingTalk toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Third-party enterprise app and own-channel distribution",
+            "description": "Third-party enterprise apps get a token for each organization that has authorized the app.[[1]] Apps can also be promoted outside the marketplace with QR codes or links through your own channels.[[2]] Composio has no DingTalk toolkit.[[3]]",
+            "where": "https://open-dev.dingtalk.io/",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Third-party enterprise apps obtain the access token of an organization that has authorized the app.",
+                "sourceUrl": null,
+                "quote": "F28",
+                "endpointUrl": null
+              },
+              {
+                "text": "Apps can generate offline promotion QR codes and be promoted through your own channels.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio has no DingTalk toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Alibaba Cloud Agent Identity",
+            "description": "Alibaba Cloud Agent Identity can act as an OAuth2 credential provider for a DingTalk app, and it is available only in the China (Beijing) region.[[1]] This is a third-party route for agents. Composio has no DingTalk toolkit.[[2]]",
+            "where": "https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Agent Identity is currently available only in the China (Beijing) region.",
+                "sourceUrl": null,
+                "quote": "F32",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio has no DingTalk toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:57:03.488Z",
+      "elapsedMs": 251386,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:57:04.261Z",
+      "elapsedMs": 252159,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A DingTalk organization where you are admin, or a sub admin with Developer permissions and Workbench Management permissions.[[1]]",
+            "A callback URL for your own app's OAuth flow."
+          ],
+          "claims": [
+            {
+              "text": "Only Organization Admins and Sub Admins granted Developer permissions and Workbench Management permissions can access the Developer Console.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:57:04.261Z",
+      "elapsedMs": 252159,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:57:05.022Z",
+      "elapsedMs": 252920,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:57:05.022Z",
+      "elapsedMs": 252920,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:57:08.555Z",
+      "elapsedMs": 256453,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "API calls return 403.[[1]]",
+            "why": "The authorizing organization has not granted permissions to the app, or has revoked them.[[1]]",
+            "fix": "Ask the customer's admin to authorize the app in the Workbench, or integrate the DingTalk unified authorization suite.[[2]][[3]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "A 403 means the app's authorizing organization has not granted or has revoked permissions.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              },
+              {
+                "text": "The developer must integrate the DingTalk unified authorization suite to reach the Admin for sensitive permissions, otherwise API calls return 403.",
+                "sourceUrl": null,
+                "quote": "F6",
+                "endpointUrl": null
+              },
+              {
+                "text": "Third-party app developers can guide the Admin of the authorizing organization to complete manual authorization in the Workbench.",
+                "sourceUrl": null,
+                "quote": "F19",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A sensitive permission such as `qyapi_manage_addresslist` is not available in the Developer Backend.[[1]]",
+            "why": "Sensitive permissions are not on by default.[[1]]",
+            "fix": "Contact technical support, explain your business requirements and wait for the evaluation to pass.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "If the sensitive scope qyapi_manage_addresslist is not available, contact technical support; after evaluation the platform enables it.",
+                "sourceUrl": null,
+                "quote": "F14",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A user cannot open the internal app.[[1]]",
+            "why": "No app version was uploaded and released.[[1]]",
+            "fix": "Upload the app version and release it in the Developer Console, and add the user to the app.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The internal app needs a version uploaded and released under Developer Console.",
+                "sourceUrl": null,
+                "quote": "F7",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:57:08.556Z",
+      "elapsedMs": 256454,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:57:11.057Z",
+      "elapsedMs": 258955,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:57:11.058Z",
+      "elapsedMs": 258956,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:57:13.390Z",
+      "elapsedMs": 261288,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Does DingTalk review or approve a third-party enterprise app before other organizations can install it, and how long does it take?",
+            "whoToAsk": "DingTalk Open Platform technical support",
+            "whereToLook": "The ISV Help Center on alidocs.dingtalk.com and the publish and install ISV app page on open.dingtalk.com"
+          },
+          {
+            "question": "What are the exact steps and menu names to create a third-party enterprise app on the international console?",
+            "whoToAsk": "DingTalk Open Platform technical support",
+            "whereToLook": "The Developer Console at open-dev.dingtalk.io, under App Development"
+          },
+          {
+            "question": "Are there numeric caps on users or installs?",
+            "whoToAsk": "DingTalk Open Platform technical support",
+            "whereToLook": "The Developer Console's app visibility and release settings"
+          },
+          {
+            "question": "Do listings require a privacy policy, demo video, business verification or a paid audit?",
+            "whoToAsk": "DingTalk ISV team",
+            "whereToLook": "The ISV Help Center listing criteria"
+          },
+          {
+            "question": "What do the international plans cost, and does any fee apply to developers?",
+            "whoToAsk": "DingTalk sales",
+            "whereToLook": "help.dingtalk.io announcements on international plan changes"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:57:13.391Z",
+      "elapsedMs": 261289,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:57:13.489Z",
+      "elapsedMs": 261387,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:57:13.490Z",
+      "elapsedMs": 261388,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:57:13.689Z",
+      "elapsedMs": 261587,
+      "kind": "draft",
+      "message": "Writing step 1: Get an admin account in a DingTalk organization",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Get an admin account in a DingTalk organization"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:57:15.755Z",
+      "elapsedMs": 263653,
+      "kind": "draft",
+      "message": "Wrote step 1: Get an admin account in a DingTalk organization",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Get an admin account in a DingTalk organization",
+        "value": {
+          "title": "Get an admin account in a DingTalk organization",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Make sure you are an Organization Admin, or a Sub Admin with both **Developer permissions** and **Workbench Management** permissions.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "If you have no organization yet, create one on the Free plan, which covers teams of up to 10 members.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you can sign in to the Developer Console.",
+          "role": "account",
+          "url": "https://open-dev.dingtalk.io/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Confirm that your account has the admin or developer permissions needed to open the Developer Console."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 15 minutes",
+          "time": {
+            "min": 5,
+            "max": 15,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Only Organization Admins and Sub Admins granted both Developer permissions and Workbench Management permissions can access the Developer Console.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Free plan covers teams of up to 10 members.",
+              "sourceUrl": null,
+              "quote": "F22",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:57:15.849Z",
+      "elapsedMs": 263747,
+      "kind": "draft",
+      "message": "Writing step 2: Create the internal app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the internal app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:57:18.356Z",
+      "elapsedMs": 266254,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the internal app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the internal app",
+        "value": {
+          "title": "Create the internal app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [DingTalk Developer Console](https://open-dev.dingtalk.io/) and sign in.",
+              "paste": null
+            },
+            {
+              "text": "Click **App Development** > **Internal App** > **DingTalk App** > **Create App**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "In **App name**, enter the name your users will see; it needs at least 2 characters.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "In **App description**, briefly describe your product, at least 4 characters.",
+              "paste": null
+            },
+            {
+              "text": "Optionally upload an **App icon**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Save**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the app details page opens.",
+          "role": "create_app",
+          "url": "https://open-dev.dingtalk.io/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the app name and description your users will see."
+            },
+            {
+              "text": "Create the internal app in the console."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Create an internal app via App Development > Internal App > DingTalk App > Create App.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            },
+            {
+              "text": "App name is required and needs at least 2 characters.",
+              "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+              "quote": "**App name** | Yes | Enter the app name. The minimum length is 2 characters.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:57:18.438Z",
+      "elapsedMs": 266336,
+      "kind": "draft",
+      "message": "Writing step 3: Add your own app's callback URL",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add your own app's callback URL"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:57:20.789Z",
+      "elapsedMs": 268687,
+      "kind": "draft",
+      "message": "Wrote step 3: Add your own app's callback URL",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add your own app's callback URL",
+        "value": {
+          "title": "Add your own app's callback URL",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "On the app details page, click **Development Configuration** > **Security Settings**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Enter your own app's callback URL as the redirect URI (callback domain). Use your own app's callback URL, not Composio's.",
+              "paste": null
+            },
+            {
+              "text": "Save the settings.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match the domain registered for the app.[[2]]",
+          "finishedWhen": "your callback URL is listed under **Security Settings**.",
+          "role": null,
+          "url": "https://open-dev.dingtalk.io/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Register the callback URL of the code that will receive the authorization code."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "On the app details page, Development Configuration > Security Settings is where the redirect URI is entered.",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+              "quote": "On the app details page, click **Development Configuration** > **Security Settings**, and enter the redirect URI (callback domain).",
+              "endpointUrl": null
+            },
+            {
+              "text": "The redirect_uri must match the domain registered for the app.",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+              "quote": "Must match the domain registered for the app.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:57:20.857Z",
+      "elapsedMs": 268755,
+      "kind": "draft",
+      "message": "Writing step 4: Copy the app credentials",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Copy the app credentials"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:57:23.226Z",
+      "elapsedMs": 271124,
+      "kind": "draft",
+      "message": "Wrote step 4: Copy the app credentials",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Copy the app credentials",
+        "value": {
+          "title": "Copy the app credentials",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **Basic Information** > **Credentials and basic information**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Copy the App Key and the App Secret into your own server's configuration. The App Key is the `client_id` and the App Secret is the `clientSecret` used in the token request.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your code has the App Key and App Secret.",
+          "role": null,
+          "url": "https://open-dev.dingtalk.io/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Store the credentials safely on your server."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The credentials are under Basic Information > Credentials and basic information.",
+              "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+              "quote": "After the app is created, click **Basic Information** > **Credentials and basic information** to view the app credentials and basic information.",
+              "endpointUrl": null
+            },
+            {
+              "text": "For an internal app, client_id is the App Key.",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+              "quote": "Internal app: client\\_id is the App Key of the app.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:57:23.295Z",
+      "elapsedMs": 271193,
+      "kind": "draft",
+      "message": "Writing step 5: Release an app version",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Release an app version"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:57:25.457Z",
+      "elapsedMs": 273355,
+      "kind": "draft",
+      "message": "Wrote step 5: Release an app version",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Release an app version",
+        "value": {
+          "title": "Release an app version",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Developer Console, open your app and go to **App Release** > **Version Management and Release**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Create New Version**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Enter the required information, set who can use the app, and click **Save**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Release the application.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": "A version must be uploaded and released before internal app users can use the app.[[2]]",
+          "finishedWhen": "the version shows as released.",
+          "role": null,
+          "url": "https://open-dev.dingtalk.io/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Release a version so your own account can use the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 20 minutes",
+          "time": {
+            "min": 10,
+            "max": 20,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "After creating the app, create a new version and release it under App Release > Version Management and Release.",
+              "sourceUrl": null,
+              "quote": "F4",
+              "endpointUrl": null
+            },
+            {
+              "text": "The internal app needs a version uploaded and released under Developer Console.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:57:25.535Z",
+      "elapsedMs": 273433,
+      "kind": "draft",
+      "message": "Writing step 6: Run the OAuth flow in your own code",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Run the OAuth flow in your own code"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:57:32.524Z",
+      "elapsedMs": 280422,
+      "kind": "draft",
+      "message": "Wrote step 6: Run the OAuth flow in your own code",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Run the OAuth flow in your own code",
+        "value": {
+          "title": "Run the OAuth flow in your own code",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Send your user to the DingTalk sign-in authorization page. Fill in the placeholders, and URL-encode every value.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Paste this authorize URL:",
+              "paste": "https://login.dingtalk.io/oauth2/auth?redirect_uri=YOUR_URL_ENCODED_CALLBACK_URL&response_type=code&client_id=YOUR_APP_KEY&scope=openid%20corpid&state=YOUR_STATE&prompt=consent"
+            },
+            {
+              "text": "Use only `openid` or `openid corpid` as the scope; no other login scope is supported.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "After the user allows the app, DingTalk redirects to your callback URL with `authCode`.[[3]]",
+              "paste": null
+            },
+            {
+              "text": "Send a POST request with a JSON body to this token URL:",
+              "paste": "https://api.dingtalk.io/v1.0/oauth2/userAccessToken"
+            },
+            {
+              "text": "Send this JSON body, with your App Key, App Secret and the authCode:",
+              "paste": "{\n  \"clientId\": \"YOUR_APP_KEY\",\n  \"clientSecret\": \"YOUR_APP_SECRET\",\n  \"code\": \"AUTH_CODE_FROM_REDIRECT\",\n  \"grantType\": \"authorization_code\"\n}"
+            },
+            {
+              "text": "Cache the returned `accessToken`, valid for 2 hours.[[4]]",
+              "paste": null
+            },
+            {
+              "text": "To renew, send the same request with this JSON body:",
+              "paste": "{\n  \"clientId\": \"YOUR_APP_KEY\",\n  \"clientSecret\": \"YOUR_APP_SECRET\",\n  \"refreshToken\": \"STORED_REFRESH_TOKEN\",\n  \"grantType\": \"refresh_token\"\n}"
+            },
+            {
+              "text": "The refresh token is valid for 30 days.[[5]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the token response returns an `accessToken` for your own account.",
+          "role": null,
+          "url": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "commonMistake": "Sending a scope other than `openid` or `openid corpid` or an unencoded value.",
+          "actions": [
+            {
+              "text": "Build the authorize URL with your own app's callback URL."
+            },
+            {
+              "text": "Exchange the authorization code for a user access token in your own code."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "20 to 40 minutes",
+          "time": {
+            "min": 20,
+            "max": 40,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The sign-in authorization page is constructed with parameters.",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+              "quote": "Construct the sign-in authorization page. The page parameters are as follows: ... https://login.dingtalk.io/oauth2/auth?",
+              "endpointUrl": null
+            },
+            {
+              "text": "Only openid and openid corpid are supported.",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+              "quote": "Currently, only two values are supported: ... **openid**: After authorization, the user ID is obtained.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Authorization returns authCode.",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+              "quote": "Returns authCode after authorization is granted.",
+              "endpointUrl": null
+            },
+            {
+              "text": "The accessToken is valid for 7,200 seconds (2 hours).",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-user-token",
+              "quote": "The accessToken is valid for 7,200 seconds (2 hours).",
+              "endpointUrl": null
+            },
+            {
+              "text": "The refresh token is valid for 30 days.",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-user-token",
+              "quote": "OAuth 2.0 refresh token, obtained from the previous API response. It is valid for 30 days.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:57:32.623Z",
+      "elapsedMs": 280521,
+      "kind": "draft",
+      "message": "Writing step 7: Add colleagues who can use the app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Add colleagues who can use the app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:57:34.630Z",
+      "elapsedMs": 282528,
+      "kind": "draft",
+      "message": "Wrote step 7: Add colleagues who can use the app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Add colleagues who can use the app",
+        "value": {
+          "title": "Add colleagues who can use the app",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the [Developer Console](https://open-dev.dingtalk.io/#/), open your app.",
+              "paste": null
+            },
+            {
+              "text": "Click **User Management** > **Add User**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Select the user and the role, then click **Confirm**.",
+              "paste": null
+            },
+            {
+              "text": "Make sure the user is within the released version's available scope.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the colleague appears under **User Management**.",
+          "role": null,
+          "url": "https://open-dev.dingtalk.io/#/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Add the colleagues who will test the app inside your own organization."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Users are added under the target app's User management.",
+              "sourceUrl": null,
+              "quote": "F20",
+              "endpointUrl": null
+            },
+            {
+              "text": "Internal app users must be developers or in the version's available scope.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:57:34.736Z",
+      "elapsedMs": 282634,
+      "kind": "draft",
+      "message": "Writing step 8: Ask technical support for sensitive permissions",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Ask technical support for sensitive permissions"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:57:37.157Z",
+      "elapsedMs": 285055,
+      "kind": "draft",
+      "message": "Wrote step 8: Ask technical support for sensitive permissions",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Ask technical support for sensitive permissions",
+        "value": {
+          "title": "Ask technical support for sensitive permissions",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Contact DingTalk technical support and explain your business requirements.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Tell support which sensitive permission you need, for example `qyapi_manage_addresslist`.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you have sent the request to technical support.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Calling a sensitive API before the permission is enabled.",
+          "actions": [
+            {
+              "text": "Request the evaluation for each sensitive permission your app needs."
+            }
+          ],
+          "condition": "Only if your app needs sensitive permissions",
+          "costText": null,
+          "timeText": "15 to 30 minutes",
+          "time": {
+            "min": 15,
+            "max": 30,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": {
+            "label": "Request to technical support",
+            "text": "Our app [APP NAME] needs the permission [PERMISSION NAME] to [WHAT THE FEATURE DOES FOR THE USER]. We request evaluation so it can be enabled for our developer organization."
+          },
+          "claims": [
+            {
+              "text": "For a sensitive scope not available in the Developer Backend, contact technical support and explain business requirements.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:57:37.226Z",
+      "elapsedMs": 285124,
+      "kind": "draft",
+      "message": "Writing step 9: Wait for the technical support evaluation",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for the technical support evaluation"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:57:38.324Z",
+      "elapsedMs": 286222,
+      "kind": "draft",
+      "message": "Wrote step 9: Wait for the technical support evaluation",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for the technical support evaluation",
+        "value": {
+          "title": "Wait for the technical support evaluation",
+          "stage": "beta",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "the sensitive permission is enabled for your developer organization.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "DingTalk evaluates your business requirement; no time is published."
+            }
+          ],
+          "condition": "Only if your app needs sensitive permissions",
+          "costText": null,
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "After the evaluation is passed, the platform enables the sensitive permission for your developer organization.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:57:38.423Z",
+      "elapsedMs": 286321,
+      "kind": "draft",
+      "message": "Writing step 10: Create a third-party enterprise app for other organizations",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 10,
+        "title": "Create a third-party enterprise app for other organizations"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:57:41.157Z",
+      "elapsedMs": 289055,
+      "kind": "draft",
+      "message": "Wrote step 10: Create a third-party enterprise app for other organizations",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 10,
+        "title": "Create a third-party enterprise app for other organizations",
+        "value": {
+          "title": "Create a third-party enterprise app for other organizations",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [DingTalk Developer Console](https://open-dev.dingtalk.io/).",
+              "paste": null
+            },
+            {
+              "text": "Create a third-party enterprise app instead of an internal app, because only that type serves multiple organizations.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Use the app's SuiteKey as `client_id` and its SuiteSecret as `clientSecret` in your flow.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "The exact menu path for this app type was not found in the docs.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your third-party enterprise app exists and you have its SuiteKey and SuiteSecret.",
+          "role": null,
+          "url": "https://open-dev.dingtalk.io/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the app type that other organizations can install, and repeat your callback URL setup for it."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "30 to 60 minutes",
+          "time": {
+            "min": 30,
+            "max": 60,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Third-party enterprise apps are made available for multiple organizations to install and use.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            },
+            {
+              "text": "For a third-party enterprise app, client_id is the SuiteKey.",
+              "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+              "quote": "Third-party enterprise app: client\\_id is the SuiteKey of the app.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:57:41.257Z",
+      "elapsedMs": 289155,
+      "kind": "draft",
+      "message": "Writing step 11: Have each customer admin authorize the app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 11,
+        "title": "Have each customer admin authorize the app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:57:43.456Z",
+      "elapsedMs": 291354,
+      "kind": "draft",
+      "message": "Wrote step 11: Have each customer admin authorize the app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 11,
+        "title": "Have each customer admin authorize the app",
+        "value": {
+          "title": "Have each customer admin authorize the app",
+          "stage": "launch",
+          "owner": "customer_admin",
+          "details": "",
+          "clicks": [
+            {
+              "text": "The admin of the authorizing organization completes manual authorization in the Workbench, or you integrate the DingTalk unified authorization suite.[[1]][[2]]",
+              "paste": null
+            },
+            {
+              "text": "The admin confirms authorization scopes at activation.[[3]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "API calls for that organization stop returning 403.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Guide each customer's admin through authorization."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 15 minutes per customer",
+          "time": {
+            "min": 5,
+            "max": 15,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The Admin of the authorizing organization can complete manual authorization in the Workbench.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            },
+            {
+              "text": "Sensitive permissions need the unified authorization suite, otherwise API calls return 403.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "Apps must confirm authorization scopes with users at activation.",
+              "sourceUrl": null,
+              "quote": "F17",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:57:43.555Z",
+      "elapsedMs": 291453,
+      "kind": "draft",
+      "message": "Writing step 12: Apply for an App Marketplace listing",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 12,
+        "title": "Apply for an App Marketplace listing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:57:45.790Z",
+      "elapsedMs": 293688,
+      "kind": "draft",
+      "message": "Wrote step 12: Apply for an App Marketplace listing",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 12,
+        "title": "Apply for an App Marketplace listing",
+        "value": {
+          "title": "Apply for an App Marketplace listing",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Self-test your SaaS app in a sandbox test organization first.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Join the DingTalk partner organization, search for the Cool App listing application in OA Approval, complete the form and submit it.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you have submitted the listing application.",
+          "role": null,
+          "url": "https://help.dingtalk.io/yida/cool-app/pt3oad31wmsl5rui",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Submit the optional listing application, if you want your app in the marketplace."
+            }
+          ],
+          "condition": "Only if you list on the App Marketplace",
+          "costText": null,
+          "timeText": "1 to 3 hours",
+          "time": {
+            "min": 1,
+            "max": 3,
+            "unit": "hours"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "SaaS apps must be self-tested in a sandbox test organization before submitting for listing.",
+              "sourceUrl": null,
+              "quote": "F9",
+              "endpointUrl": null
+            },
+            {
+              "text": "Cool App listing requires joining the partner organization and submitting an OA Approval form reviewed by operators.",
+              "sourceUrl": null,
+              "quote": "F11",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:57:45.857Z",
+      "elapsedMs": 293755,
+      "kind": "draft",
+      "message": "Writing step 13: Wait for the listing review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 13,
+        "title": "Wait for the listing review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:57:46.856Z",
+      "elapsedMs": 294754,
+      "kind": "draft",
+      "message": "Wrote step 13: Wait for the listing review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 13,
+        "title": "Wait for the listing review",
+        "value": {
+          "title": "Wait for the listing review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "DingTalk Open Platform operators finish reviewing your request.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "DingTalk reviews the listing request; no official time is published."
+            }
+          ],
+          "condition": "Only if you list on the App Marketplace",
+          "costText": null,
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "DingTalk Open Platform operators review the Cool App listing request.",
+              "sourceUrl": null,
+              "quote": "F11",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:57:46.925Z",
+      "elapsedMs": 294823,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:57:47.563Z",
+      "elapsedMs": 295461,
+      "kind": "verify",
+      "message": "Checking 69 quotes against the pages"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:57:47.783Z",
+      "elapsedMs": 295682,
+      "kind": "verify",
+      "message": "Quote check: 69 of 69 found",
+      "data": {
+        "found": 69,
+        "total": 69,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:57:47.788Z",
+      "elapsedMs": 295686,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 63 claims follow from their quotes (7 behind the difficulty facts and time estimates, 56 others)"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:57:58.925Z",
+      "elapsedMs": 306823,
+      "kind": "verify",
+      "message": "Second check: 62 supported, 6 partly supported, 0 not supported",
+      "data": {
+        "supported": 62,
+        "partlySupported": 6,
+        "notSupported": 0
+      }
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:58:45.702Z",
+      "elapsedMs": 353600,
+      "kind": "verify",
+      "message": "Correction step: 1 split-off details were found on a page read after all"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:58:45.702Z",
+      "elapsedMs": 353600,
+      "kind": "verify",
+      "message": "Repaired 6 claims: 0 got a better quote, 5 were split, 1 were marked unverified or unknown",
+      "data": {
+        "corrected": 6
+      }
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:58:59.727Z",
+      "elapsedMs": 367625,
+      "kind": "verify",
+      "message": "Answer check: 1 answers set to unknown because their claim does not support them (securityAssessment); 2 kept as probable"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:59:09.405Z",
+      "elapsedMs": 377303,
+      "kind": "verify",
+      "message": "Text check: 61 statements checked against the claims their numbers point to; 10 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:59:28.510Z",
+      "elapsedMs": 396408,
+      "kind": "verify",
+      "message": "Proof search: of 10 unproven statements, 2 were found on a page read and 1 are stated the other way round by one"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:59:32.835Z",
+      "elapsedMs": 400733,
+      "kind": "verify",
+      "message": "Removed 1 claims that a page read states the opposite of; 1 lines of the guide were rewritten without them"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T10:00:22.359Z",
+      "elapsedMs": 450257,
+      "kind": "status",
+      "message": "Logo saved from https://www.alibaba.com/favicon.ico"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T10:00:22.359Z",
+      "elapsedMs": 450257,
+      "kind": "logo",
+      "message": "Logo saved from https://www.alibaba.com/favicon.ico",
+      "data": {
+        "url": "/api/logos/dingtalk?v=mxloalp3",
+        "sourceUrl": "https://www.alibaba.com/favicon.ico",
+        "early": false
+      }
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T10:00:22.360Z",
+      "elapsedMs": 450258,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a sign-in form.",
+      "url": "https://open-dev.dingtalk.io/"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T10:00:22.363Z",
+      "elapsedMs": 450261,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T10:00:37.575Z",
+      "elapsedMs": 465473,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/dingtalk-mxlo0y9u"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T10:00:37.575Z",
+      "elapsedMs": 465473,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T10:00:37.242Z",
+          "at": "2026-12-13T10:00:37.574Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://login.dingtalk.io/oauth2/challenge.htm",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T10:00:38.694Z",
+      "elapsedMs": 466592,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T10:00:38.684Z",
+          "at": "2026-12-13T10:00:38.694Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 input(email) \"Please enter email\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T10:00:45.994Z",
+      "elapsedMs": 473892,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T10:00:40.173Z",
+          "at": "2026-12-13T10:00:45.992Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                489,
+                694
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s3.jpg",
+          "after": "s3-after.jpg",
+          "point": {
+            "x": 489,
+            "y": 694
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T10:00:47.250Z",
+      "elapsedMs": 475148,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T10:00:47.194Z",
+          "at": "2026-12-13T10:00:47.250Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T10:00:51.159Z",
+      "elapsedMs": 479057,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T10:00:48.819Z",
+          "at": "2026-12-13T10:00:51.157Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                639,
+                304
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s5.jpg",
+          "after": "s5-after.jpg",
+          "point": {
+            "x": 639,
+            "y": 304
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T10:00:51.924Z",
+      "elapsedMs": 479822,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T10:00:51.175Z",
+          "at": "2026-12-13T10:00:51.921Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                639,
+                674
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 639,
+            "y": 674
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T10:00:53.280Z",
+      "elapsedMs": 481178,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T10:00:53.218Z",
+          "at": "2026-12-13T10:00:53.280Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T10:00:55.446Z",
+      "elapsedMs": 483344,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T10:00:54.751Z",
+          "at": "2026-12-13T10:00:55.443Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                639,
+                289
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 639,
+            "y": 289
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 228,
+      "at": "2026-12-13T10:00:56.373Z",
+      "elapsedMs": 484271,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed a value",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T10:00:55.467Z",
+          "at": "2026-12-13T10:00:56.372Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s9.jpg",
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 229,
+      "at": "2026-12-13T10:00:57.056Z",
+      "elapsedMs": 484954,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T10:00:56.386Z",
+          "at": "2026-12-13T10:00:57.054Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                448,
+                341
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s10.jpg",
+          "after": "s10-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 341
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 230,
+      "at": "2026-12-13T10:00:57.875Z",
+      "elapsedMs": 485773,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T10:00:57.075Z",
+          "at": "2026-12-13T10:00:57.872Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                639,
+                674
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s11.jpg",
+          "after": "s11-after.jpg",
+          "point": {
+            "x": 639,
+            "y": 674
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 231,
+      "at": "2026-12-13T10:00:59.018Z",
+      "elapsedMs": 486916,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T10:00:58.962Z",
+          "at": "2026-12-13T10:00:59.018Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 232,
+      "at": "2026-12-13T10:01:03.447Z",
+      "elapsedMs": 491345,
+      "kind": "walkthrough",
+      "message": "Sign-up: waited",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T10:01:00.421Z",
+          "at": "2026-12-13T10:01:03.447Z",
+          "tool": "wait",
+          "input": {
+            "duration": 3,
+            "method": 1
+          },
+          "output": "Waited."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 233,
+      "at": "2026-12-13T10:01:03.658Z",
+      "elapsedMs": 491556,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T10:01:03.463Z",
+          "at": "2026-12-13T10:01:03.655Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s14.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 234,
+      "at": "2026-12-13T10:01:05.404Z",
+      "elapsedMs": 493302,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T10:01:05.392Z",
+          "at": "2026-12-13T10:01:05.404Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 235,
+      "at": "2026-12-13T10:01:11.923Z",
+      "elapsedMs": 499821,
+      "kind": "walkthrough",
+      "message": "Local MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Local MCP server",
+        "url": "/api/walkthrough-live/dingtalk-mxlo0y9u"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 236,
+      "at": "2026-12-13T10:01:11.923Z",
+      "elapsedMs": 499821,
+      "kind": "walkthrough",
+      "message": "Local MCP server: read https://github.com/open-dingtalk/dingtalk-mcp",
+      "data": {
+        "type": "call",
+        "player": "Local MCP server",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T10:01:06.829Z",
+          "at": "2026-12-13T10:01:11.922Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://github.com/open-dingtalk/dingtalk-mcp",
+            "method": 2
+          },
+          "output": "Method \"Local MCP server\" starts now.\nAsked for: https://github.com/open-dingtalk/dingtalk-mcp\nEnded at: https://github.com/open-dingtalk/dingtalk-mcp\nHTTP status: 200\nTitle: GitHub - open-dingtalk/dingtalk-mcp: 钉钉MCP服务 · GitHub\nSkip to content\n\nNavigation Menu\n\nSign in\n\n- Products\n- Platform\n-\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\n\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\nGitHub Repository hosting, code review, and collaboration\n\n-\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\n\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\nCopilot AI coding agent for tasks, projects, and automated work\n\n- Build & Ship\n- Actions CI/CD and automation\n\n- Code Quality Quality analysis, fixes, and enforcement\n\n- Codespaces Cloud development environments\n\n- Secure\n- Code Security Vulnerability detection and remediation\n\n- Secret Protection Secret scanning and leak prevention\n\nAll Features\n\n- Developers\n- Learn\n- Documentation\n\n- Training\n\n- Certifications\n\n- Build\n- Build with Copilot\n\n- Customize Copilot\n\n- Integrations\n\n- Explore\n- Trending repos\n\n- GitHub Sponsors\n\n- Developer articles\n\n- Changelog\n-\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\n\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\nChangelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\n\n- Businesses\n- By Stage\n- Enterprises\n\n- Small and medium teams\n\n- Startups\n\n- Nonprofits\n\n- By Industry\n- Healthcare\n\n- Financial services\n\n- Manufacturing\n\n- Government\n\n- See all industries\n\n- Evaluate GitHub\n- Why GitHub\n\n- Customer Stories\n\n- Business insights\n\n- Trust Center\n\n- Add-ons\n- GitHub Advanced Security Enterprise-grade code security\n\n- Copilot for business Enterprise-grade AI features\n\n- Premium Support Enterprise-grade 24/7 support\n\n- Resources\n- Learn & Connect\n- Documentation\n\n- Resource center\n\n- Blog\n\n- Events & webinars\n\n- Community Forum\n\n- Customer Stories\n\n- Integrations\n\n- Support\n- Customer support\n\n- Training\n\n- GitHub Status\n\n- Company\n- About\n\n- Partners\n\n- Changelog\n\n- GitHub Universe\n-\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\n\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\nGitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub.\n\n- Pricing\n\nSearch /\n\nSign in\nSign up Appearance settings\n\nYou signed in with another tab or window. Reload to refresh your session.\nYou signed out in another tab or window. Reload to refresh your session.\nYou switched accounts on another tab or window. Reload to refresh your session.\n\nDismiss alert\n\n- open-dingtalk\n\n- dingtalk-mcp\n\nRepository navigation\n\n-\n\n- Code\n\n- Issues 12 ( 12 )\n\n- Pull requests\n\n- Actions\n\n- Projects\n\n- Security and quality\n\n- Insights\n\nMore items\n\ndingtalk-mcp\nPublic\n\n- Notifications You must be signed in to change notification settings\n\n- Fork 2 ( 2 )\n\n- Star 30 ( 30 ) You must be signed in to star a repository\n\nAbout\n钉钉MCP服务\nResources\nReadme\nActivity\nCustom properties\n\nStars\n30 stars\nWatchers\n0 watching\nForks\n2 forks\n\nReport repository\n\nmain\n\nBranches Tags\n\nGo to file\n\nCode Open more actions menu\n\nLatest commit\n\nHistory\n3 Commits\n3 Commits\n\nFolders and files\n| Name | Name | Last commit message\n| Last commit date\n\n| README.md\n\n| README.md\n\n|\n|\n\n| View all files\n\nRepository files navigation\n\n-\n\n- README\n\nMore items\n\n钉钉MCP Server\n\n🚀 功能特性\n\n- 钉钉通讯录\n\n- 钉钉部门管理\n\n- 钉钉机器人发消息/DING\n\n- 钉钉企业文化荣誉\n\n- 钉钉待办\n\n- 钉钉日程\n\n- 钉钉签到\n\n- 钉钉工作通知\n\n- 钉钉应用管理\n\n- 钉钉服务窗\n\n- 钉钉项目管理\n\n- 钉钉日志\n\n如何使用\n\n{\n\"mcpServers\": {\n\"dingtalk-mcp\": {\n\"command\": \"npx\",\n\"args\": [\n\"-y\",\n\"dingtalk-mcp@latest\"\n],\n\"env\": {\n\"DINGTALK_Client_ID\": \"your dingtalk client id\",\n\"DINGTALK_Client_Secret\": \"your dingtalk client secret\",\n\"ACTIVE_PROFILES\": \"dingtalk-contacts,dingtalk-calendar\"\n}\n}\n}\n}\n\nenv环境变量说明\n\n-",
+          "screenshot": "s16.jpg",
+          "verdict": "opened",
+          "method": "Local MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 237,
+      "at": "2026-12-13T10:01:13.598Z",
+      "elapsedMs": 501496,
+      "kind": "walkthrough",
+      "message": "Local MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Local MCP server",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T10:01:13.592Z",
+          "at": "2026-12-13T10:01:13.598Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Local MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 238,
+      "at": "2026-12-13T10:01:24.918Z",
+      "elapsedMs": 512816,
+      "kind": "walkthrough",
+      "message": "DingTalk Workspace CLI (dws): you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "DingTalk Workspace CLI (dws)",
+        "url": "/api/walkthrough-live/dingtalk-mxlo0y9u"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 239,
+      "at": "2026-12-13T10:01:24.918Z",
+      "elapsedMs": 512816,
+      "kind": "walkthrough",
+      "message": "DingTalk Workspace CLI (dws): fetched https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli",
+      "data": {
+        "type": "call",
+        "player": "DingTalk Workspace CLI (dws)",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T10:01:14.028Z",
+          "at": "2026-12-13T10:01:24.917Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli",
+            "method": 3
+          },
+          "output": "Method \"DingTalk Workspace CLI (dws)\" starts now.\nAsked for: https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli\nEnded at: https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n\n\n\n\n  \n\n<!DOCTYPE html>\n<html\n  lang=\"en\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  [hidden]=\"system\" [hidden]=\"true\"\n  data-css-features=\"site_disable_smooth_scrolling\"\n  >\n\n\n\n\n  <head>\n    <meta charset=\"utf-8\">\n  <link rel=\"dns-prefetch\" href=\"https://github.githubassets.com\">\n  <link rel=\"dns-prefetch\" href=\"https://avatars.githubusercontent.com\">\n  <link rel=\"dns-prefetch\" href=\"https://github-cloud.s3.amazonaws.com\">\n  <link rel=\"dns-prefetch\" href=\"https://user-images.githubusercontent.com/\">\n  <link rel=\"preconnect\" href=\"https://github.githubassets.com\" crossorigin>\n  <link rel=\"preconnect\" href=\"https://avatars.githubusercontent.com\">\n\n<script type=\"importmap\">{\"imports\":{\"react\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-dom\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-dom/client\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-is\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/compiler-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/jsx-dev-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/jsx-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"scheduler\":\"https://github.githubassets.com/assets/[hidden].js\"}}</script>\n<meta name=\"react-profiling\" content=\"0\" data-turbo-transient=\"true\" />\n<meta name=\"react-import-map\" content=\"react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@7ea103372597\" data-turbo-track=\"reload\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n\n  \n  \n\n\n  <link crossorigin=\"anonymous\" media=\"all\" rel=\"stylesheet\" href=\"https://github.githubassets.com/assets/[hidden].css\" /><link crossorigin=\"anonymous\" media=\"all\" rel=\"stylesheet\" href=\"https://github.githubassets.com/assets/[hidden]\nCode's verdict on this page: opened.",
+          "screenshot": "s18.jpg",
+          "verdict": "opened",
+          "method": "DingTalk Workspace CLI (dws)"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 240,
+      "at": "2026-12-13T10:01:26.533Z",
+      "elapsedMs": 514431,
+      "kind": "walkthrough",
+      "message": "DingTalk Workspace CLI (dws): said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "DingTalk Workspace CLI (dws)",
+        "call": {
+          "id": "s19",
+          "startedAt": "2026-12-13T10:01:26.511Z",
+          "at": "2026-12-13T10:01:26.533Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "DingTalk Workspace CLI (dws)"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 241,
+      "at": "2026-12-13T10:01:34.802Z",
+      "elapsedMs": 522700,
+      "kind": "walkthrough",
+      "message": "Third-party enterprise app and own-channel distribution: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Third-party enterprise app and own-channel distribution",
+        "url": "/api/walkthrough-live/dingtalk-mxlo0y9u"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 242,
+      "at": "2026-12-13T10:01:34.802Z",
+      "elapsedMs": 522700,
+      "kind": "walkthrough",
+      "message": "Third-party enterprise app and own-channel distribution: opened https://open-dev.dingtalk.io/",
+      "data": {
+        "type": "call",
+        "player": "Third-party enterprise app and own-channel distribution",
+        "call": {
+          "id": "s20",
+          "startedAt": "2026-12-13T10:01:26.784Z",
+          "at": "2026-12-13T10:01:34.800Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://open-dev.dingtalk.io/",
+            "method": 4
+          },
+          "output": "Method \"Third-party enterprise app and own-channel distribution\" starts now.\nNavigated to https://login.dingtalk.io/oauth2/challenge.htm\nCode's verdict on this page: sign in.",
+          "screenshot": "s20.jpg",
+          "verdict": "sign_in",
+          "method": "Third-party enterprise app and own-channel distribution"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 243,
+      "at": "2026-12-13T10:01:36.056Z",
+      "elapsedMs": 523954,
+      "kind": "walkthrough",
+      "message": "Third-party enterprise app and own-channel distribution: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Third-party enterprise app and own-channel distribution",
+        "call": {
+          "id": "s21",
+          "startedAt": "2026-12-13T10:01:36.053Z",
+          "at": "2026-12-13T10:01:36.056Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 4
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Third-party enterprise app and own-channel distribution"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 244,
+      "at": "2026-12-13T10:01:47.772Z",
+      "elapsedMs": 535670,
+      "kind": "walkthrough",
+      "message": "Alibaba Cloud Agent Identity: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Alibaba Cloud Agent Identity",
+        "url": "/api/walkthrough-live/dingtalk-mxlo0y9u"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 245,
+      "at": "2026-12-13T10:01:47.772Z",
+      "elapsedMs": 535670,
+      "kind": "walkthrough",
+      "message": "Alibaba Cloud Agent Identity: read https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+      "data": {
+        "type": "call",
+        "player": "Alibaba Cloud Agent Identity",
+        "call": {
+          "id": "s22",
+          "startedAt": "2026-12-13T10:01:36.494Z",
+          "at": "2026-12-13T10:01:47.771Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+            "method": 5
+          },
+          "output": "Method \"Alibaba Cloud Agent Identity\" starts now.\nAsked for: https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent\nEnded at: https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent\nHTTP status: 200\nTitle: Use Agent Identity to Securely Write to DingTalk Documents-Agent Identity(AgentIdentity)-阿里云帮助中心\nModels Products Solutions Benefits Pricing AI Marketplace Partners Services About\n\nDocs ICP Filing Console\n\nDocumentation\n\n-\n\nGetting Started\n\n-\n\nAgent Identity Credential\n\n-\n\nUser Pool\n\n-\n\nAgent Permissions\n\n-\n\nTutorials\n\n-\n\nDeveloper Reference\n\nHome Page\n\nAgent Identity\n\nTutorials\n\nSecurely access DingTalk from an agent\n\nSecurely access DingTalk from an agent\nUpdated at:\nCopy as MD\nMy Favorites\n\nUse Agent Identity to enable an agent to call the DingTalk Open Platform and securely write data to DingTalk Docs.\n\nArchitecture\n\n[Image: diagram_agentidentity_dingtalk | https://help-static-aliyun-doc.aliyuncs.com/assets/img/en-US/9157564771/p1041974.png]\n\nPrerequisites\n\nEnvironment requirements\n\nYour local test environment must have Python (version 3.10 or later) and the pip package manager installed.\n\nUser and permission requirements\n\n-\nUser requirements:\n\n-\nA DingTalk Open Platform administrator : To manage applications on the DingTalk Open Platform.\n\n-\nA script execution user (RAM user) : To run the setup script and test the application locally.\n\n-\nRAM permission requirements :\n\nThe script execution user must have the following permissions:\n{\n\"Version\": \"1\",\n\"Statement\": [\n{\n\"Effect\": \"Allow\",\n\"Action\": \"agentidentity:*\",\n\"Resource\": \"*\"\n},\n{\n\"Effect\": \"Allow\",\n\"Action\": \"agentidentitydata:*\",\n\"Resource\": \"*\"\n},\n{\n\"Effect\": \"Allow\",\n\"Action\": \"ram:CreateServiceLinkedRole\",\n\"Resource\": \"*\",\n\"Condition\": {\n\"StringEquals\": {\n\"ram:ServiceName\": [\"agentidentity.aliyuncs.com\"]\n}\n}\n},\n{\n\"Effect\": \"Allow\",\n\"Action\": [\n\"ram:CreateApplication\",\n\"ram:CreateRole\",\n\"ram:CreatePolicy\",\n\"ram:AttachPolicyToRole\",\n\"ram:CreateAppSecret\",\n\"ram:DeleteApplication\"\n],\n\"Resource\": \"*\"\n}\n]\n}\n\nDashScope API key\n\nObtain a DashScope API key with permission to call Model Studio models. If you have not created one, see Create an API Key .\n\nStep 1: Create and configure a DingTalk application\n\nCreate a DingTalk application\n\nFollow the DingTalk OAuth credential provider setup tutorial to create a DingTalk application and configure it as an OAuth2 credential provider for Agent Identity.\n\nConfigure DingTalk application permissions\n\n-\nLog on to the DingTalk Open Platform . Find the DingTalk application that you created and go to its details page.\n\n-\nIn the left-side navigation pane of the application details page, click Permission Management . In the permission search box, enter Document.Document.Write , and click Enable in the Actions column. This permission lets the DingTalk application overwrite the user's DingTalk documents on their behalf.\n\nStep 2: Install and test the application locally\n\nGet and prepare the sample code\n\n-\nGet the sample code . Download and extract the Agent Identity sample code package (ZIP) . In a terminal, go to the directory that contains the extracted agent-identity-dev-kit-main folder. Run the following command to enter the project root for this tutorial.\ncd agent-identity-dev-kit-main/agent_identity_python_samples/end-to-end_sample\n\n-\nInstall dependencies . Create and activate a Python virtual environment, and then install the required dependencies.\npip install -r requirements.txt\n\n-\nConfigure environment variables .\nexport AGENT_IDENTITY_REGION_ID=cn-beijing # Agent Identity is currently available only in the China (Beijing) region\nexport DASHSCOPE_API_KEY=<your-api-key> # Your DashScope API key\n\nPrepare RAM user credentials\n\nConfigure credentials locally for the script execution user mentioned in the User and permission requirements section.\n\nAlibaba Cloud CLI\n\n-\nInstall the Alibaba Cloud CLI (skip if already installed) . For details, see Quick start with CLI .\n\n-\nLog on to the Alibaba Cloud CL",
+          "screenshot": "s22.jpg",
+          "verdict": "opened",
+          "method": "Alibaba Cloud Agent Identity"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 246,
+      "at": "2026-12-13T10:01:48.906Z",
+      "elapsedMs": 536804,
+      "kind": "walkthrough",
+      "message": "Alibaba Cloud Agent Identity: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Alibaba Cloud Agent Identity",
+        "call": {
+          "id": "s23",
+          "startedAt": "2026-12-13T10:01:48.890Z",
+          "at": "2026-12-13T10:01:48.906Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 5
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Alibaba Cloud Agent Identity"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 247,
+      "at": "2026-12-13T10:01:57.902Z",
+      "elapsedMs": 545800,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 248,
+      "at": "2026-12-13T10:01:57.903Z",
+      "elapsedMs": 545801,
+      "kind": "walkthrough",
+      "message": "Local MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Local MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 249,
+      "at": "2026-12-13T10:01:57.903Z",
+      "elapsedMs": 545801,
+      "kind": "walkthrough",
+      "message": "DingTalk Workspace CLI (dws): making the video",
+      "data": {
+        "type": "live_end",
+        "method": "DingTalk Workspace CLI (dws)"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 250,
+      "at": "2026-12-13T10:01:57.903Z",
+      "elapsedMs": 545801,
+      "kind": "walkthrough",
+      "message": "Third-party enterprise app and own-channel distribution: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Third-party enterprise app and own-channel distribution"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 251,
+      "at": "2026-12-13T10:01:57.903Z",
+      "elapsedMs": 545801,
+      "kind": "walkthrough",
+      "message": "Alibaba Cloud Agent Identity: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Alibaba Cloud Agent Identity"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 252,
+      "at": "2026-12-13T10:01:57.957Z",
+      "elapsedMs": 545855,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/dingtalk/video-signup.mp4",
+        "durationMs": 89750,
+        "bytes": 217276
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 253,
+      "at": "2026-12-13T10:01:58.093Z",
+      "elapsedMs": 545991,
+      "kind": "walkthrough",
+      "message": "Local MCP server: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Local MCP server",
+        "url": "/api/walkthrough/dingtalk/video-localmcpserver.mp4",
+        "durationMs": 2000,
+        "bytes": 23163
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 254,
+      "at": "2026-12-13T10:01:58.245Z",
+      "elapsedMs": 546143,
+      "kind": "walkthrough",
+      "message": "DingTalk Workspace CLI (dws): the video is ready",
+      "data": {
+        "type": "video",
+        "method": "DingTalk Workspace CLI (dws)",
+        "url": "/api/walkthrough/dingtalk/video-dingtalkworkspaceclidws.mp4",
+        "durationMs": 1750,
+        "bytes": 39958
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 255,
+      "at": "2026-12-13T10:01:58.386Z",
+      "elapsedMs": 546284,
+      "kind": "walkthrough",
+      "message": "Third-party enterprise app and own-channel distribution: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Third-party enterprise app and own-channel distribution",
+        "url": "/api/walkthrough/dingtalk/video-thirdpartyenterpriseappandownchanneldistribution.mp4",
+        "durationMs": 1750,
+        "bytes": 8669
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 256,
+      "at": "2026-12-13T10:01:58.560Z",
+      "elapsedMs": 546458,
+      "kind": "walkthrough",
+      "message": "Alibaba Cloud Agent Identity: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Alibaba Cloud Agent Identity",
+        "url": "/api/walkthrough/dingtalk/video-alibabacloudagentidentity.mp4",
+        "durationMs": 3000,
+        "bytes": 42196
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 257,
+      "at": "2026-12-13T10:01:58.932Z",
+      "elapsedMs": 546830,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/dingtalk/video-signup.mp4",
+        "durationMs": 28500,
+        "bytes": 42507
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 258,
+      "at": "2026-12-13T10:01:58.953Z",
+      "elapsedMs": 546851,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "dingtalk",
+          "provider": "DingTalk",
+          "startedAt": "2026-12-13T10:00:22.364Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 95540,
+          "costUsd": 0.1629644,
+          "failure": null,
+          "summary": "I opened the DingTalk Developer Console, which sent me to the login page. I chose No account yet, then Create an organization, and entered the test email and accepted the terms. DingTalk then asked for an email code behind a slide-to-verify CAPTCHA, so code closed the primary method. I could not get an account, so I did not reach app creation, callback setup, credentials or the OAuth flow. I read the pages for the alternate methods: the MCP repo, the dws CLI repo, the console login for method 4, and the Alibaba Cloud page. Every one of them needs a DingTalk app, an app key and secret, or a program I cannot run here.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Get an admin account in a DingTalk organization",
+              "reached": "bot_check",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The console redirected to the DingTalk login page. Sign-up by email reached the email verification code screen, and a slide-to-verify CAPTCHA appeared before the code could be requested.",
+              "difference": "Add that the console needs a DingTalk login, and that creating an organization by email shows a slide-to-verify CAPTCHA before the email code is sent, so a person must do this step.",
+              "proof": [
+                "s1",
+                "s14",
+                "s4"
+              ]
+            }
+          ],
+          "tries": [],
+          "signUp": {
+            "startUrl": "https://open-dev.dingtalk.io/",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "human_check",
+              "text": "a CAPTCHA is on the page"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "human_check",
+                "text": "a CAPTCHA is on the page"
+              }
+            },
+            "label": null,
+            "summary": "I opened the DingTalk Developer Console, which sent me to the login page. I chose No account yet, then Create an organization, and entered the test email and accepted the terms. DingTalk then asked for an email code behind a slide-to-verify CAPTCHA, so code closed the primary method. I could not get an account, so I did not reach app creation, callback setup, credentials or the OAuth flow. I read the pages for the alternate methods: the MCP repo, the dws CLI repo, the console login for method 4, and the Alibaba Cloud page. Every one of them needs a DingTalk app, an app key and secret, or a program I cannot run here.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+            "costUsd": 0.1629644,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T10:00:37.242Z",
+                "at": "2026-12-13T10:00:37.574Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://login.dingtalk.io/oauth2/challenge.htm",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T10:00:38.684Z",
+                "at": "2026-12-13T10:00:38.694Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 input(email) \"Please enter email\""
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T10:00:40.173Z",
+                "at": "2026-12-13T10:00:45.992Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      489,
+                      694
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s3.jpg",
+                "after": "s3-after.jpg",
+                "point": {
+                  "x": 489,
+                  "y": 694
+                }
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T10:00:47.194Z",
+                "at": "2026-12-13T10:00:47.250Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T10:00:48.819Z",
+                "at": "2026-12-13T10:00:51.157Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      639,
+                      304
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s5.jpg",
+                "after": "s5-after.jpg",
+                "point": {
+                  "x": 639,
+                  "y": 304
+                }
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T10:00:51.175Z",
+                "at": "2026-12-13T10:00:51.921Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      639,
+                      674
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s6.jpg",
+                "after": "s6-after.jpg",
+                "point": {
+                  "x": 639,
+                  "y": 674
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T10:00:53.218Z",
+                "at": "2026-12-13T10:00:53.280Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T10:00:54.751Z",
+                "at": "2026-12-13T10:00:55.443Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      639,
+                      289
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s8.jpg",
+                "after": "s8-after.jpg",
+                "point": {
+                  "x": 639,
+                  "y": 289
+                }
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T10:00:55.467Z",
+                "at": "2026-12-13T10:00:56.372Z",
+                "tool": "type",
+                "input": {
+                  "text": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s9.jpg",
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T10:00:56.386Z",
+                "at": "2026-12-13T10:00:57.054Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      448,
+                      341
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s10.jpg",
+                "after": "s10-after.jpg",
+                "point": {
+                  "x": 448,
+                  "y": 341
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T10:00:57.075Z",
+                "at": "2026-12-13T10:00:57.872Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      639,
+                      674
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s11.jpg",
+                "after": "s11-after.jpg",
+                "point": {
+                  "x": 639,
+                  "y": 674
+                }
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T10:00:58.962Z",
+                "at": "2026-12-13T10:00:59.018Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T10:01:00.421Z",
+                "at": "2026-12-13T10:01:03.447Z",
+                "tool": "wait",
+                "input": {
+                  "duration": 3,
+                  "method": 1
+                },
+                "output": "Waited."
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T10:01:03.463Z",
+                "at": "2026-12-13T10:01:03.655Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s14.jpg"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T10:01:05.392Z",
+                "at": "2026-12-13T10:01:05.404Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T10:01:06.829Z",
+                "at": "2026-12-13T10:01:11.922Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://github.com/open-dingtalk/dingtalk-mcp",
+                  "method": 2
+                },
+                "output": "Method \"Local MCP server\" starts now.\nAsked for: https://github.com/open-dingtalk/dingtalk-mcp\nEnded at: https://github.com/open-dingtalk/dingtalk-mcp\nHTTP status: 200\nTitle: GitHub - open-dingtalk/dingtalk-mcp: 钉钉MCP服务 · GitHub\nSkip to content\n\nNavigation Menu\n\nSign in\n\n- Products\n- Platform\n-\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\n\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\nGitHub Repository hosting, code review, and collaboration\n\n-\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\n\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\nCopilot AI coding agent for tasks, projects, and automated work\n\n- Build & Ship\n- Actions CI/CD and automation\n\n- Code Quality Quality analysis, fixes, and enforcement\n\n- Codespaces Cloud development environments\n\n- Secure\n- Code Security Vulnerability detection and remediation\n\n- Secret Protection Secret scanning and leak prevention\n\nAll Features\n\n- Developers\n- Learn\n- Documentation\n\n- Training\n\n- Certifications\n\n- Build\n- Build with Copilot\n\n- Customize Copilot\n\n- Integrations\n\n- Explore\n- Trending repos\n\n- GitHub Sponsors\n\n- Developer articles\n\n- Changelog\n-\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\n\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\nChangelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place.\n\n- Businesses\n- By Stage\n- Enterprises\n\n- Small and medium teams\n\n- Startups\n\n- Nonprofits\n\n- By Industry\n- Healthcare\n\n- Financial services\n\n- Manufacturing\n\n- Government\n\n- See all industries\n\n- Evaluate GitHub\n- Why GitHub\n\n- Customer Stories\n\n- Business insights\n\n- Trust Center\n\n- Add-ons\n- GitHub Advanced Security Enterprise-grade code security\n\n- Copilot for business Enterprise-grade AI features\n\n- Premium Support Enterprise-grade 24/7 support\n\n- Resources\n- Learn & Connect\n- Documentation\n\n- Resource center\n\n- Blog\n\n- Events & webinars\n\n- Community Forum\n\n- Customer Stories\n\n- Integrations\n\n- Support\n- Customer support\n\n- Training\n\n- GitHub Status\n\n- Company\n- About\n\n- Partners\n\n- Changelog\n\n- GitHub Universe\n-\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\n\n[Image: no description | https://github.githubassets.com/assets/[hidden].webp]\nGitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub.\n\n- Pricing\n\nSearch /\n\nSign in\nSign up Appearance settings\n\nYou signed in with another tab or window. Reload to refresh your session.\nYou signed out in another tab or window. Reload to refresh your session.\nYou switched accounts on another tab or window. Reload to refresh your session.\n\nDismiss alert\n\n- open-dingtalk\n\n- dingtalk-mcp\n\nRepository navigation\n\n-\n\n- Code\n\n- Issues 12 ( 12 )\n\n- Pull requests\n\n- Actions\n\n- Projects\n\n- Security and quality\n\n- Insights\n\nMore items\n\ndingtalk-mcp\nPublic\n\n- Notifications You must be signed in to change notification settings\n\n- Fork 2 ( 2 )\n\n- Star 30 ( 30 ) You must be signed in to star a repository\n\nAbout\n钉钉MCP服务\nResources\nReadme\nActivity\nCustom properties\n\nStars\n30 stars\nWatchers\n0 watching\nForks\n2 forks\n\nReport repository\n\nmain\n\nBranches Tags\n\nGo to file\n\nCode Open more actions menu\n\nLatest commit\n\nHistory\n3 Commits\n3 Commits\n\nFolders and files\n| Name | Name | Last commit message\n| Last commit date\n\n| README.md\n\n| README.md\n\n|\n|\n\n| View all files\n\nRepository files navigation\n\n-\n\n- README\n\nMore items\n\n钉钉MCP Server\n\n🚀 功能特性\n\n- 钉钉通讯录\n\n- 钉钉部门管理\n\n- 钉钉机器人发消息/DING\n\n- 钉钉企业文化荣誉\n\n- 钉钉待办\n\n- 钉钉日程\n\n- 钉钉签到\n\n- 钉钉工作通知\n\n- 钉钉应用管理\n\n- 钉钉服务窗\n\n- 钉钉项目管理\n\n- 钉钉日志\n\n如何使用\n\n{\n\"mcpServers\": {\n\"dingtalk-mcp\": {\n\"command\": \"npx\",\n\"args\": [\n\"-y\",\n\"dingtalk-mcp@latest\"\n],\n\"env\": {\n\"DINGTALK_Client_ID\": \"your dingtalk client id\",\n\"DINGTALK_Client_Secret\": \"your dingtalk client secret\",\n\"ACTIVE_PROFILES\": \"dingtalk-contacts,dingtalk-calendar\"\n}\n}\n}\n}\n\nenv环境变量说明\n\n-",
+                "screenshot": "s16.jpg",
+                "verdict": "opened",
+                "method": "Local MCP server"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T10:01:13.592Z",
+                "at": "2026-12-13T10:01:13.598Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Local MCP server"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T10:01:14.028Z",
+                "at": "2026-12-13T10:01:24.917Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli",
+                  "method": 3
+                },
+                "output": "Method \"DingTalk Workspace CLI (dws)\" starts now.\nAsked for: https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli\nEnded at: https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n\n\n\n\n  \n\n<!DOCTYPE html>\n<html\n  lang=\"en\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  [hidden]=\"system\" [hidden]=\"true\"\n  data-css-features=\"site_disable_smooth_scrolling\"\n  >\n\n\n\n\n  <head>\n    <meta charset=\"utf-8\">\n  <link rel=\"dns-prefetch\" href=\"https://github.githubassets.com\">\n  <link rel=\"dns-prefetch\" href=\"https://avatars.githubusercontent.com\">\n  <link rel=\"dns-prefetch\" href=\"https://github-cloud.s3.amazonaws.com\">\n  <link rel=\"dns-prefetch\" href=\"https://user-images.githubusercontent.com/\">\n  <link rel=\"preconnect\" href=\"https://github.githubassets.com\" crossorigin>\n  <link rel=\"preconnect\" href=\"https://avatars.githubusercontent.com\">\n\n<script type=\"importmap\">{\"imports\":{\"react\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-dom\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-dom/client\":\"https://github.githubassets.com/assets/[hidden].js\",\"react-is\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/compiler-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/jsx-dev-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"react/jsx-runtime\":\"https://github.githubassets.com/assets/[hidden].js\",\"scheduler\":\"https://github.githubassets.com/assets/[hidden].js\"}}</script>\n<meta name=\"react-profiling\" content=\"0\" data-turbo-transient=\"true\" />\n<meta name=\"react-import-map\" content=\"react,react-dom,react-dom/client,react-dom/profiling,react-is,react/compiler-runtime,react/jsx-dev-runtime,react/jsx-runtime,scheduler@7ea103372597\" data-turbo-track=\"reload\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n<link crossorigin=\"anonymous\" rel=\"modulepreload\" href=\"https://github.githubassets.com/assets/[hidden].js\" />\n\n  \n  \n\n\n  <link crossorigin=\"anonymous\" media=\"all\" rel=\"stylesheet\" href=\"https://github.githubassets.com/assets/[hidden].css\" /><link crossorigin=\"anonymous\" media=\"all\" rel=\"stylesheet\" href=\"https://github.githubassets.com/assets/[hidden]\nCode's verdict on this page: opened.",
+                "screenshot": "s18.jpg",
+                "verdict": "opened",
+                "method": "DingTalk Workspace CLI (dws)"
+              },
+              {
+                "id": "s19",
+                "startedAt": "2026-12-13T10:01:26.511Z",
+                "at": "2026-12-13T10:01:26.533Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "DingTalk Workspace CLI (dws)"
+              },
+              {
+                "id": "s20",
+                "startedAt": "2026-12-13T10:01:26.784Z",
+                "at": "2026-12-13T10:01:34.800Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://open-dev.dingtalk.io/",
+                  "method": 4
+                },
+                "output": "Method \"Third-party enterprise app and own-channel distribution\" starts now.\nNavigated to https://login.dingtalk.io/oauth2/challenge.htm\nCode's verdict on this page: sign in.",
+                "screenshot": "s20.jpg",
+                "verdict": "sign_in",
+                "method": "Third-party enterprise app and own-channel distribution"
+              },
+              {
+                "id": "s21",
+                "startedAt": "2026-12-13T10:01:36.053Z",
+                "at": "2026-12-13T10:01:36.056Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 4
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Third-party enterprise app and own-channel distribution"
+              },
+              {
+                "id": "s22",
+                "startedAt": "2026-12-13T10:01:36.494Z",
+                "at": "2026-12-13T10:01:47.771Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+                  "method": 5
+                },
+                "output": "Method \"Alibaba Cloud Agent Identity\" starts now.\nAsked for: https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent\nEnded at: https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent\nHTTP status: 200\nTitle: Use Agent Identity to Securely Write to DingTalk Documents-Agent Identity(AgentIdentity)-阿里云帮助中心\nModels Products Solutions Benefits Pricing AI Marketplace Partners Services About\n\nDocs ICP Filing Console\n\nDocumentation\n\n-\n\nGetting Started\n\n-\n\nAgent Identity Credential\n\n-\n\nUser Pool\n\n-\n\nAgent Permissions\n\n-\n\nTutorials\n\n-\n\nDeveloper Reference\n\nHome Page\n\nAgent Identity\n\nTutorials\n\nSecurely access DingTalk from an agent\n\nSecurely access DingTalk from an agent\nUpdated at:\nCopy as MD\nMy Favorites\n\nUse Agent Identity to enable an agent to call the DingTalk Open Platform and securely write data to DingTalk Docs.\n\nArchitecture\n\n[Image: diagram_agentidentity_dingtalk | https://help-static-aliyun-doc.aliyuncs.com/assets/img/en-US/9157564771/p1041974.png]\n\nPrerequisites\n\nEnvironment requirements\n\nYour local test environment must have Python (version 3.10 or later) and the pip package manager installed.\n\nUser and permission requirements\n\n-\nUser requirements:\n\n-\nA DingTalk Open Platform administrator : To manage applications on the DingTalk Open Platform.\n\n-\nA script execution user (RAM user) : To run the setup script and test the application locally.\n\n-\nRAM permission requirements :\n\nThe script execution user must have the following permissions:\n{\n\"Version\": \"1\",\n\"Statement\": [\n{\n\"Effect\": \"Allow\",\n\"Action\": \"agentidentity:*\",\n\"Resource\": \"*\"\n},\n{\n\"Effect\": \"Allow\",\n\"Action\": \"agentidentitydata:*\",\n\"Resource\": \"*\"\n},\n{\n\"Effect\": \"Allow\",\n\"Action\": \"ram:CreateServiceLinkedRole\",\n\"Resource\": \"*\",\n\"Condition\": {\n\"StringEquals\": {\n\"ram:ServiceName\": [\"agentidentity.aliyuncs.com\"]\n}\n}\n},\n{\n\"Effect\": \"Allow\",\n\"Action\": [\n\"ram:CreateApplication\",\n\"ram:CreateRole\",\n\"ram:CreatePolicy\",\n\"ram:AttachPolicyToRole\",\n\"ram:CreateAppSecret\",\n\"ram:DeleteApplication\"\n],\n\"Resource\": \"*\"\n}\n]\n}\n\nDashScope API key\n\nObtain a DashScope API key with permission to call Model Studio models. If you have not created one, see Create an API Key .\n\nStep 1: Create and configure a DingTalk application\n\nCreate a DingTalk application\n\nFollow the DingTalk OAuth credential provider setup tutorial to create a DingTalk application and configure it as an OAuth2 credential provider for Agent Identity.\n\nConfigure DingTalk application permissions\n\n-\nLog on to the DingTalk Open Platform . Find the DingTalk application that you created and go to its details page.\n\n-\nIn the left-side navigation pane of the application details page, click Permission Management . In the permission search box, enter Document.Document.Write , and click Enable in the Actions column. This permission lets the DingTalk application overwrite the user's DingTalk documents on their behalf.\n\nStep 2: Install and test the application locally\n\nGet and prepare the sample code\n\n-\nGet the sample code . Download and extract the Agent Identity sample code package (ZIP) . In a terminal, go to the directory that contains the extracted agent-identity-dev-kit-main folder. Run the following command to enter the project root for this tutorial.\ncd agent-identity-dev-kit-main/agent_identity_python_samples/end-to-end_sample\n\n-\nInstall dependencies . Create and activate a Python virtual environment, and then install the required dependencies.\npip install -r requirements.txt\n\n-\nConfigure environment variables .\nexport AGENT_IDENTITY_REGION_ID=cn-beijing # Agent Identity is currently available only in the China (Beijing) region\nexport DASHSCOPE_API_KEY=<your-api-key> # Your DashScope API key\n\nPrepare RAM user credentials\n\nConfigure credentials locally for the script execution user mentioned in the User and permission requirements section.\n\nAlibaba Cloud CLI\n\n-\nInstall the Alibaba Cloud CLI (skip if already installed) . For details, see Quick start with CLI .\n\n-\nLog on to the Alibaba Cloud CL",
+                "screenshot": "s22.jpg",
+                "verdict": "opened",
+                "method": "Alibaba Cloud Agent Identity"
+              },
+              {
+                "id": "s23",
+                "startedAt": "2026-12-13T10:01:48.890Z",
+                "at": "2026-12-13T10:01:48.906Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 5
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Alibaba Cloud Agent Identity"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Sign-up by email (create an organization) reached the email code step, where a slide-to-verify CAPTCHA appeared. Code closed the method, so no app, credentials or token were reached.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s4",
+                "s12",
+                "s14"
+              ]
+            },
+            {
+              "name": "Local MCP server",
+              "reason": "The README says to run it with npx and to set DINGTALK_Client_ID and DINGTALK_Client_Secret from an app made in the console. I had no account to get them, and I cannot run npx here. It lists no hosted OAuth.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Needs",
+                  "type": "list",
+                  "value": "DingTalk app Client ID\nClient Secret\n[hidden]"
+                }
+              ],
+              "proof": [
+                "s16"
+              ]
+            },
+            {
+              "name": "DingTalk Workspace CLI (dws)",
+              "reason": "dws is a command line tool I cannot run here, and its login needs a DingTalk organization account that I could not create. I only opened the repo page, and its content did not load as readable text.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s18"
+              ]
+            },
+            {
+              "name": "Third-party enterprise app and own-channel distribution",
+              "reason": "The console address redirected to the DingTalk login page, and I had no account, so I could not create a third-party enterprise app.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s20"
+              ]
+            },
+            {
+              "name": "Alibaba Cloud Agent Identity",
+              "reason": "The tutorial needs a DingTalk app made in the console, an Alibaba Cloud RAM user, a DashScope key, the Alibaba Cloud CLI and local Python scripts. It works only in the China (Beijing) region. I had none of these.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Region",
+                  "type": "text",
+                  "value": "China (Beijing) only"
+                }
+              ],
+              "proof": [
+                "s22"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The console redirected to the DingTalk login page. Sign-up by email reached the email verification code screen, and a slide-to-verify CAPTCHA appeared before the code could be requested.",
+            "pageAsked": "bot_check",
+            "proof": [
+              "s1",
+              "s14"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "Add that the console needs a DingTalk login, and that creating an organization by email shows a slide-to-verify CAPTCHA before the email code is sent, so a person must do this step.",
+              "proof": [
+                "s1",
+                "s4",
+                "s14"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 28500,
+              "bytes": 42507,
+              "moments": []
+            },
+            {
+              "method": "Local MCP server",
+              "file": "video-localmcpserver.mp4",
+              "durationMs": 2000,
+              "bytes": 23163,
+              "moments": []
+            },
+            {
+              "method": "DingTalk Workspace CLI (dws)",
+              "file": "video-dingtalkworkspaceclidws.mp4",
+              "durationMs": 1750,
+              "bytes": 39958,
+              "moments": []
+            },
+            {
+              "method": "Third-party enterprise app and own-channel distribution",
+              "file": "video-thirdpartyenterpriseappandownchanneldistribution.mp4",
+              "durationMs": 1750,
+              "bytes": 8669,
+              "moments": []
+            },
+            {
+              "method": "Alibaba Cloud Agent Identity",
+              "file": "video-alibabacloudagentidentity.mp4",
+              "durationMs": 3000,
+              "bytes": 42196,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s10",
+              "screenshot": "s10-after.jpg",
+              "method": "Sign up",
+              "atMs": 19000
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s6",
+                "s9",
+                "s10"
+              ],
+              "screenshot": "s10-after.jpg",
+              "method": "Sign up",
+              "atMs": 19000
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 259,
+      "at": "2026-12-13T10:01:58.953Z",
+      "elapsedMs": 546851,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: not checked (our walkthrough agent found no registration address in what it read)"
+    },
+    {
+      "seq": 260,
+      "at": "2026-12-13T10:01:58.957Z",
+      "elapsedMs": 546855,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "dingtalk",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 2.4508,
+        "durationMs": 546855
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 2.4508,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:52:40.825Z",
+        "endedAt": "2026-12-13T09:52:51.522Z",
+        "durationMs": 10697,
+        "costUsd": 0.013292749999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 16641,
+            "outputTokens": 1631,
+            "cacheReadTokens": 6455,
+            "cacheWriteTokens": 3743,
+            "webSearches": 1,
+            "costUsd": 0.013292749999999999
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:52:54.036Z",
+        "endedAt": "2026-12-13T09:53:52.071Z",
+        "durationMs": 58035,
+        "costUsd": 0.2323015,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 58087,
+            "outputTokens": 2963,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.047290200000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 2818,
+            "cacheReadTokens": 264713,
+            "cacheWriteTokens": 32579,
+            "webSearches": 0,
+            "costUsd": 0.18501130000000005
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:52:54.015Z",
+        "endedAt": "2026-12-13T09:53:53.421Z",
+        "durationMs": 59406,
+        "costUsd": 0.27260480000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 34944,
+            "outputTokens": 2331,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0246599
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 5023,
+            "cacheReadTokens": 275229,
+            "cacheWriteTokens": 42538,
+            "webSearches": 0,
+            "costUsd": 0.24794490000000005
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:52:54.025Z",
+        "endedAt": "2026-12-13T09:54:22.393Z",
+        "durationMs": 88368,
+        "costUsd": 0.4855605,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 126075,
+            "outputTokens": 8000,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 10,
+            "costUsd": 0.1166075
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 7030,
+            "cacheReadTokens": 477210,
+            "cacheWriteTokens": 62721,
+            "webSearches": 0,
+            "costUsd": 0.368953
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:52:54.048Z",
+        "endedAt": "2026-12-13T09:55:02.488Z",
+        "durationMs": 128440,
+        "costUsd": 0.46967529999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 84786,
+            "outputTokens": 5775,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 6,
+            "costUsd": 0.0713661
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 28,
+            "outputTokens": 8059,
+            "cacheReadTokens": 555752,
+            "cacheWriteTokens": 65522,
+            "webSearches": 0,
+            "costUsd": 0.3983092
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:55:09.255Z",
+        "endedAt": "2026-12-13T09:57:46.986Z",
+        "durationMs": 157731,
+        "costUsd": 0.4593298,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 30988,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0031103000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 6,
+            "outputTokens": 25514,
+            "cacheReadTokens": 113115,
+            "cacheWriteTokens": 47439,
+            "webSearches": 0,
+            "costUsd": 0.4562195
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:57:48.085Z",
+        "endedAt": "2026-12-13T09:57:55.095Z",
+        "durationMs": 7010,
+        "costUsd": 0.021422599999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3084,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00032040000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 238,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 4664,
+            "webSearches": 0,
+            "costUsd": 0.021102199999999998
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:57:48.058Z",
+        "endedAt": "2026-12-13T09:57:57.393Z",
+        "durationMs": 9335,
+        "costUsd": 0.0532508,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9556,
+            "outputTokens": 30,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009706000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 767,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 11136,
+            "webSearches": 0,
+            "costUsd": 0.0522802
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:57:47.975Z",
+        "endedAt": "2026-12-13T09:57:57.756Z",
+        "durationMs": 9781,
+        "costUsd": 0.048586199999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8390,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008500000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 779,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9970,
+            "webSearches": 0,
+            "costUsd": 0.0477362
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:57:47.931Z",
+        "endedAt": "2026-12-13T09:57:57.891Z",
+        "durationMs": 9960,
+        "costUsd": 0.0501464,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8702,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008822
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 807,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10282,
+            "webSearches": 0,
+            "costUsd": 0.0492642
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:57:47.876Z",
+        "endedAt": "2026-12-13T09:57:58.005Z",
+        "durationMs": 10129,
+        "costUsd": 0.0502806,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8664,
+            "outputTokens": 204,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009684
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 827,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10244,
+            "webSearches": 0,
+            "costUsd": 0.0493122
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:57:47.823Z",
+        "endedAt": "2026-12-13T09:57:58.132Z",
+        "durationMs": 10309,
+        "costUsd": 0.053777900000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9422,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009537
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 875,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 11002,
+            "webSearches": 0,
+            "costUsd": 0.0528242
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:00.793Z",
+        "endedAt": "2026-12-13T09:58:05.429Z",
+        "durationMs": 4636,
+        "costUsd": 0.0012256600000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2320,
+            "outputTokens": 702,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 3173,
+            "webSearches": 0,
+            "costUsd": 0.0012256600000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:06.361Z",
+        "endedAt": "2026-12-13T09:58:14.224Z",
+        "durationMs": 7863,
+        "costUsd": 0.00141302,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1883,
+            "outputTokens": 1341,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2736,
+            "webSearches": 0,
+            "costUsd": 0.00141302
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:14.847Z",
+        "endedAt": "2026-12-13T09:58:26.830Z",
+        "durationMs": 11983,
+        "costUsd": 0.00283843,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4642,
+            "outputTokens": 2531,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 5495,
+            "webSearches": 0,
+            "costUsd": 0.00283843
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:27.411Z",
+        "endedAt": "2026-12-13T09:58:32.653Z",
+        "durationMs": 5242,
+        "costUsd": 0.0263849,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4466,
+            "outputTokens": 275,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0005841
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 446,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 5300,
+            "webSearches": 0,
+            "costUsd": 0.0258008
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:33.899Z",
+        "endedAt": "2026-12-13T09:58:37.700Z",
+        "durationMs": 3801,
+        "costUsd": 0.0009388300000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1530,
+            "outputTokens": 602,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2383,
+            "webSearches": 0,
+            "costUsd": 0.0009388300000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:38.572Z",
+        "endedAt": "2026-12-13T09:58:45.107Z",
+        "durationMs": 6535,
+        "costUsd": 0.016867,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1797,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0001922
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 601,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 2631,
+            "webSearches": 0,
+            "costUsd": 0.0166748
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:45.768Z",
+        "endedAt": "2026-12-13T09:58:52.699Z",
+        "durationMs": 6931,
+        "costUsd": 0.00143532,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3244,
+            "outputTokens": 557,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 4097,
+            "webSearches": 0,
+            "costUsd": 0.00143532
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:45.788Z",
+        "endedAt": "2026-12-13T09:58:59.159Z",
+        "durationMs": 13371,
+        "costUsd": 0.0023220299999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3844,
+            "outputTokens": 1980,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4697,
+            "webSearches": 0,
+            "costUsd": 0.0023220299999999997
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:45.720Z",
+        "endedAt": "2026-12-13T09:59:02.652Z",
+        "durationMs": 16932,
+        "costUsd": 0.0035115199999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5753,
+            "outputTokens": 3204,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6606,
+            "webSearches": 0,
+            "costUsd": 0.0035115199999999997
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:45.734Z",
+        "endedAt": "2026-12-13T09:59:02.752Z",
+        "durationMs": 17018,
+        "costUsd": 0.00348282,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5764,
+            "outputTokens": 3140,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6617,
+            "webSearches": 0,
+            "costUsd": 0.00348282
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:45.749Z",
+        "endedAt": "2026-12-13T09:59:03.077Z",
+        "durationMs": 17328,
+        "costUsd": 0.00356812,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5600,
+            "outputTokens": 3409,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6453,
+            "webSearches": 0,
+            "costUsd": 0.00356812
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:58:45.705Z",
+        "endedAt": "2026-12-13T09:59:08.842Z",
+        "durationMs": 23137,
+        "costUsd": 0.00465922,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6717,
+            "outputTokens": 4921,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7570,
+            "webSearches": 0,
+            "costUsd": 0.00465922
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:59:13.494Z",
+        "endedAt": "2026-12-13T09:59:23.407Z",
+        "durationMs": 9913,
+        "costUsd": 0.00241843,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3582,
+            "outputTokens": 2330,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4435,
+            "webSearches": 0,
+            "costUsd": 0.00241843
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:59:23.994Z",
+        "endedAt": "2026-12-13T09:59:27.640Z",
+        "durationMs": 3646,
+        "costUsd": 0.018765099999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2998,
+            "outputTokens": 193,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00039630000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 290,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 3832,
+            "webSearches": 0,
+            "costUsd": 0.018368799999999998
+          }
+        ]
+      },
+      {
+        "step": "Rewriting lines with removed claims",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:59:28.512Z",
+        "endedAt": "2026-12-13T09:59:31.871Z",
+        "durationMs": 3359,
+        "costUsd": 0.0010353,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1308,
+            "outputTokens": 679,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 2825,
+            "webSearches": 0,
+            "costUsd": 0.0010353
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T10:00:34.487Z",
+        "endedAt": "2026-12-13T10:01:56.929Z",
+        "durationMs": 82442,
+        "costUsd": 0.1629644,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4686,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0004796
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 32,
+            "outputTokens": 3353,
+            "cacheReadTokens": 336148,
+            "cacheWriteTokens": 23819,
+            "webSearches": 0,
+            "costUsd": 0.16248479999999998
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -5,6 +5,21 @@ export function outcomeOf(g: Pick<Guide, "outcome">): GuideOutcome {
   return g.outcome ?? "guide";
 }
 
+/** True when the guide has no OAuth route to follow: the provider has no OAuth, or nobody could find out whether it has. */
+export function hasNoOauthSteps(g: Pick<Guide, "status">): boolean {
+  return g.status === "no_oauth" || g.status === "oauth_unknown";
+}
+
+/**
+ * The status of a finished run's guide, from the writer's OAuth answer. "unknown", or any answer but "no" with no steps
+ * at all, is oauth_unknown: a page with no steps must never read as a normal guide (Goibibo, 13 December 2026).
+ */
+export function finishedStatus(supported: "yes" | "no" | "unknown", steps: number): "complete" | "no_oauth" | "oauth_unknown" {
+  if (supported === "no") return "no_oauth";
+  if (supported === "unknown" || steps === 0) return "oauth_unknown";
+  return "complete";
+}
+
 /**
  * Decide the outcome when a run finishes. The agent's explicit providerFound signal decides when present.
  * Old records have no signal: a result where the agent finished but every answer is unknown and no steps exist

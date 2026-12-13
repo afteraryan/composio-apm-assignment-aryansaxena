@@ -149,14 +149,12 @@ test("code's facts come first, then the agent's own report; the list is ordered 
   assert.equal(view.find((m) => m.name === "Phone sign-up")!.result.reason, "It worked.", "code's stop wins, and the agent's reason stays visible beside it");
 });
 
-test("methods the agent found itself are listed, and the guide's own route never is", () => {
+test("only listed methods are shown: the guide's own route under any of its names, and a name nobody listed, add none", () => {
   const list = methods(writer("API key", "https://acme.example/keys"));
-  const s = signUp({ calls: [{ ...call("s1", "Browser"), input: { url: "https://acme.example/docs" } }, call("s2"), { ...call("s3", "Device flow"), input: { url: "https://auth.acme.example/device" } }, call("s4", "Device flow", undefined, "register_app")] });
-  const view = methodsView({ alternateMethods: list, walkthrough: { signUp: s, methodResults: [{ name: "main", status: "worked", reason: "", extras: [], proof: [] }] } });
-  assert.deepEqual(view.map((m) => [m.name, m.listedBy, m.where, m.result.label]), [
-    ["API key", "docs", "https://acme.example/keys", "Not tried"],
-    ["Device flow", "agent", "https://auth.acme.example", "Tried 1 action"],
-  ]);
+  const s = signUp({ calls: [{ ...call("s1", "Browser"), input: { url: "https://acme.example/docs" } }, call("s2"), { ...call("s3", "Device flow"), input: { url: "https://auth.acme.example/device" } }] });
+  const results = ["main", "primary", "Sign up", "Device flow"].map((name) => ({ name, status: "blocked" as const, reason: "", extras: [], proof: ["s2"] }));
+  const view = methodsView({ alternateMethods: list, walkthrough: { signUp: s, methodResults: results } });
+  assert.deepEqual(view.map((m) => [m.name, m.listedBy, m.result.label]), [["API key", "docs", "Not tried"]]);
 });
 
 test("the walkthrough agent is told about every method: the alternate methods, or the route list of older guides", () => {

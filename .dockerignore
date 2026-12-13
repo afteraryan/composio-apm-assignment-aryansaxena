@@ -6,7 +6,9 @@ node_modules
 .env.*
 !.env.example
 research
-data/runs
+data/runs/*
+!data/runs/*.json
+data/runs/*.findings.json
 data/spend
 data/test-accounts
 data/browser-profiles

@@ -1,0 +1,4517 @@
+{
+  "runId": "intercom-mxln433j",
+  "slug": "intercom",
+  "input": "Intercom",
+  "providerName": "Intercom",
+  "status": "done",
+  "startedAt": "2026-12-13T09:27:18.720Z",
+  "finishedAt": "2026-12-13T09:33:20.717Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:27:18.731Z",
+      "elapsedMs": 11,
+      "kind": "status",
+      "message": "Writing a guide for Intercom",
+      "data": {
+        "providerName": "Intercom",
+        "slug": "intercom",
+        "triage": {
+          "reason": "Intercom is a real customer messaging platform that people sign in to. Search results show it offers OAuth for public apps, with setup documented in its Developer Hub (developers.intercom.com/building-apps/docs/setting-up-oauth). Sources: https://developers.intercom.com/building-apps/docs/setting-up-oauth , https://developers.intercom.com/docs , https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/",
+          "searches": [
+            "Intercom customer messaging platform developer docs OAuth"
+          ],
+          "site": null,
+          "website": "https://www.intercom.com",
+          "docsUrl": "https://developers.intercom.com/docs"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:27:18.732Z",
+      "elapsedMs": 12,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:27:22.399Z",
+      "elapsedMs": 3679,
+      "kind": "early_answer",
+      "message": "Composio has a shared Intercom app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Intercom rate limits are shared with other Composio customers. Use this guide when you want your own Intercom app. Composio also has: Intercom MCP. Developer docs: https://developers.intercom.com/docs.",
+      "data": {
+        "providerName": "Intercom",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/intercom",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Intercom",
+          "url": "https://docs.composio.dev/toolkits/intercom",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://developers.intercom.com/docs"
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:27:22.399Z",
+      "elapsedMs": 3679,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:27:22.424Z",
+      "elapsedMs": 3704,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:27:22.424Z",
+      "elapsedMs": 3704,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:27:22.495Z",
+      "elapsedMs": 3775,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:27:22.523Z",
+      "elapsedMs": 3803,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:27:22.643Z",
+      "elapsedMs": 3923,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:27:23.001Z",
+      "elapsedMs": 4281,
+      "kind": "logo",
+      "message": "Logo found early at https://www.intercom.com/intercom-marketing-site/favicons/favicon-32x32.png",
+      "data": {
+        "url": "/api/logos/intercom?v=mxln46ex",
+        "sourceUrl": "https://www.intercom.com/intercom-marketing-site/favicons/favicon-32x32.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:27:28.971Z",
+      "elapsedMs": 10251,
+      "kind": "search",
+      "message": "Searching: Intercom developer app review publish app Intercom App Store requirements",
+      "agent": "review"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:27:29.283Z",
+      "elapsedMs": 10563,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:27:29.399Z",
+      "elapsedMs": 10679,
+      "kind": "search",
+      "message": "Searching: Intercom app review marketplace approval how long did it take developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:27:29.727Z",
+      "elapsedMs": 11007,
+      "kind": "search",
+      "message": "Searching: Intercom developer support contact community forum developers.intercom.com help",
+      "agent": "review"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:27:29.846Z",
+      "elapsedMs": 11126,
+      "kind": "search",
+      "message": "Searching: Intercom app store submission review weeks \"Intercom\" developer hub app approved waited",
+      "agent": "reports"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:27:29.872Z",
+      "elapsedMs": 11152,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/intercom (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/intercom",
+      "agent": "app"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:27:29.980Z",
+      "elapsedMs": 11260,
+      "kind": "search",
+      "message": "Searching: Intercom developer hub OAuth app create scopes workspace limit unpublished app",
+      "agent": "app"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:27:30.016Z",
+      "elapsedMs": 11296,
+      "kind": "search",
+      "message": "Searching: Intercom developer hub pricing free developer workspace app store partner",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:27:30.045Z",
+      "elapsedMs": 11325,
+      "kind": "search",
+      "message": "Searching: Intercom MCP server remote authentication OAuth docs",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:27:33.615Z",
+      "elapsedMs": 14895,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "agent": "review"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:27:33.620Z",
+      "elapsedMs": 14900,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs",
+      "url": "https://developers.intercom.com/docs",
+      "agent": "reports"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:27:37.299Z",
+      "elapsedMs": 18579,
+      "kind": "read",
+      "message": "Reading: https://community.intercom.com/apps-integrations-25/past-the-14-day-app-submission-review-window-can-t-get-a-response-from-support-can-i-get-my-app-reviewed-1096",
+      "url": "https://community.intercom.com/apps-integrations-25/past-the-14-day-app-submission-review-window-can-t-get-a-response-from-support-can-i-get-my-app-reviewed-1096",
+      "agent": "reports"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:27:37.301Z",
+      "elapsedMs": 18581,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/oauth-scopes",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/oauth-scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:27:37.307Z",
+      "elapsedMs": 18587,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs",
+      "url": "https://developers.intercom.com/docs",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:27:37.569Z",
+      "elapsedMs": 18849,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/intercom.md (looking for \"callback\")",
+      "url": "https://docs.composio.dev/toolkits/intercom.md",
+      "agent": "app"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:27:38.492Z",
+      "elapsedMs": 19772,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:27:38.578Z",
+      "elapsedMs": 19858,
+      "kind": "read",
+      "message": "Reading: https://community.intercom.com/api-webhooks-23/app-review-process-questions-wrt-oauth-and-webflow-3070",
+      "url": "https://community.intercom.com/api-webhooks-23/app-review-process-questions-wrt-oauth-and-webflow-3070",
+      "agent": "reports"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:27:38.769Z",
+      "elapsedMs": 20049,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/guides/mcp",
+      "url": "https://developers.intercom.com/docs/guides/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:27:39.220Z",
+      "elapsedMs": 20500,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "review"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:27:39.406Z",
+      "elapsedMs": 20686,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app (looking for \"business days\")",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "reports"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:27:39.664Z",
+      "elapsedMs": 20944,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/installing-uninstalling-apps",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/installing-uninstalling-apps",
+      "agent": "review"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:27:39.892Z",
+      "elapsedMs": 21172,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs (looking for \"Community\")",
+      "url": "https://developers.intercom.com/docs",
+      "agent": "review"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:27:40.552Z",
+      "elapsedMs": 21832,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/intercom.md (looking for \"composio.dev/api\")",
+      "url": "https://docs.composio.dev/toolkits/intercom.md",
+      "agent": "app"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:27:40.815Z",
+      "elapsedMs": 22095,
+      "kind": "read",
+      "message": "Reading: https://www.intercom.com/help/en/articles/9071694-intercom-developer-faqs",
+      "url": "https://www.intercom.com/help/en/articles/9071694-intercom-developer-faqs",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:27:41.184Z",
+      "elapsedMs": 22464,
+      "kind": "search",
+      "message": "Searching: Composio Intercom auth config custom OAuth redirect URI backend.composio.dev/api/v1/auth-apps/add",
+      "agent": "app"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:27:42.115Z",
+      "elapsedMs": 23395,
+      "kind": "search",
+      "message": "Searching: Intercom help teammate permission \"install apps\" App Store workspace admin permission to install",
+      "agent": "review"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:27:42.569Z",
+      "elapsedMs": 23849,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://mcp.intercom.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.intercom.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:27:42.668Z",
+      "elapsedMs": 23948,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://mcp.intercom.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.intercom.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:27:43.586Z",
+      "elapsedMs": 24866,
+      "kind": "status",
+      "message": "Found (review_time_official): Intercom docs say review can take up to seven business days.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "reports"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:27:44.906Z",
+      "elapsedMs": 26186,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/guides/mcp",
+      "url": "https://developers.intercom.com/docs/guides/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:27:45.319Z",
+      "elapsedMs": 26599,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/publish-to-the-app-store/intercom-developer-terms (looking for \"fee\")",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/intercom-developer-terms",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:27:46.450Z",
+      "elapsedMs": 27730,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app (looking for \"workspace\")",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "app"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:27:46.575Z",
+      "elapsedMs": 27855,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://www.intercomstatus.com",
+      "url": "https://www.intercomstatus.com",
+      "agent": "review"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:27:48.145Z",
+      "elapsedMs": 29425,
+      "kind": "status",
+      "message": "Found (review_time_reports): A developer posted on Mar 25, 2021 that their Intercom app submitted 15 days earlier had not yet been reviewed.",
+      "url": "https://community.intercom.com/apps-integrations-25/past-the-14-day-app-submission-review-window-can-t-get-a-response-from-support-can-i-get-my-app-reviewed-1096",
+      "agent": "reports"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:27:48.165Z",
+      "elapsedMs": 29445,
+      "kind": "read",
+      "message": "Reading: https://composio.dev/auth/intercom (looking for \"redirect\")",
+      "url": "https://composio.dev/auth/intercom",
+      "agent": "app"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:27:48.409Z",
+      "elapsedMs": 29689,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://www.intercomstatus.com",
+      "url": "https://www.intercomstatus.com",
+      "data": {
+        "status": 200
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:27:50.641Z",
+      "elapsedMs": 31921,
+      "kind": "read",
+      "message": "Reading: https://www.intercom.com/help/en/articles/176-teammate-permissions-how-to-control-workspace-access (looking for \"install\")",
+      "url": "https://www.intercom.com/help/en/articles/176-teammate-permissions-how-to-control-workspace-access",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:27:50.910Z",
+      "elapsedMs": 32190,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:27:50.955Z",
+      "elapsedMs": 32235,
+      "kind": "warning",
+      "message": "No readable text: https://composio.dev/auth/intercom. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://composio.dev/auth/intercom",
+      "agent": "app"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:27:50.982Z",
+      "elapsedMs": 32262,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/docs/auth-configuration/custom-auth-configs (looking for \"callback\")",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:27:51.539Z",
+      "elapsedMs": 32819,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "app"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:27:52.244Z",
+      "elapsedMs": 33524,
+      "kind": "read",
+      "message": "Reading: https://www.finstatus.com/ (looking for \"Intercom\")",
+      "url": "https://www.finstatus.com/",
+      "agent": "review"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:27:55.355Z",
+      "elapsedMs": 36635,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 32831,
+        "searches": 2,
+        "pages": 4,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:27:55.634Z",
+      "elapsedMs": 36914,
+      "kind": "status",
+      "message": "Found (cost): Developer workspaces are free and for development only.",
+      "url": "https://www.intercom.com/help/en/articles/9071694-intercom-developer-faqs",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:27:55.671Z",
+      "elapsedMs": 36951,
+      "kind": "status",
+      "message": "Found (cost): Intercom reserves the right to charge fees for listing apps in the App Store; no fee stated.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/intercom-developer-terms",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:27:55.681Z",
+      "elapsedMs": 36961,
+      "kind": "status",
+      "message": "Found (cost): Development workspaces lack full paid features and are US region only; sign-up is free.",
+      "url": "https://developers.intercom.com/docs/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:27:55.714Z",
+      "elapsedMs": 36994,
+      "kind": "status",
+      "message": "Found (cost): Fin Operator MCP tools use credits and may need an add-on; other MCP tools are free of credits.",
+      "url": "https://developers.intercom.com/docs/guides/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:27:55.746Z",
+      "elapsedMs": 37026,
+      "kind": "status",
+      "message": "Found (alternate_methods): Intercom hosted remote MCP server supports OAuth with Dynamic Client Registration, but non-localhost redirect URIs need an allowlist entry from Intercom Support",
+      "url": "https://developers.intercom.com/docs/guides/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:27:55.772Z",
+      "elapsedMs": 37052,
+      "kind": "status",
+      "message": "Found (alternate_methods): Allowlist for non-localhost callbacks is requested through Customer Support Messenger.",
+      "url": "https://developers.intercom.com/docs/guides/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:27:55.806Z",
+      "elapsedMs": 37086,
+      "kind": "status",
+      "message": "Found (alternate_methods): MCP server also accepts a Bearer API token (no Fin Operator tools).",
+      "url": "https://developers.intercom.com/docs/guides/mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:27:55.807Z",
+      "elapsedMs": 37087,
+      "kind": "status",
+      "message": "Found (alternate_methods): MCP server publishes OAuth metadata with a registration endpoint.",
+      "url": "https://mcp.intercom.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:27:58.216Z",
+      "elapsedMs": 39496,
+      "kind": "status",
+      "message": "Found (alternate_methods): Private app access token from Developer Hub, no review, works only on your own workspace data.",
+      "url": "https://developers.intercom.com/docs/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:27:59.286Z",
+      "elapsedMs": 40566,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:27:59.287Z",
+      "elapsedMs": 40567,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:28:00.799Z",
+      "elapsedMs": 42080,
+      "kind": "status",
+      "message": "Found (review_rules): Any public app (listed or unlisted) with access to customer workspace data must be reviewed and approved by Intercom before it can be installed; private apps ne",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "review"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:28:00.811Z",
+      "elapsedMs": 42091,
+      "kind": "status",
+      "message": "Found (review_rules): Submission requires an app description (with test credentials if the app needs an account) and an end-to-end video showing OAuth install, full functionality, an",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "review"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:28:00.840Z",
+      "elapsedMs": 42120,
+      "kind": "status",
+      "message": "Found (review_rules): Requested scopes go up for review and may be changed if beyond functionality.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "review"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:28:00.855Z",
+      "elapsedMs": 42135,
+      "kind": "status",
+      "message": "Found (review_time_official): Review can take up to seven business days, also for resubmissions.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "review"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:28:00.890Z",
+      "elapsedMs": 42170,
+      "kind": "status",
+      "message": "Found (customer_admin): Customers authorize through OAuth; teammates without the 'Can install, configure and delete apps' permission must ask an admin to install an app.",
+      "url": "https://www.intercom.com/help/en/articles/176-teammate-permissions-how-to-control-workspace-access",
+      "agent": "review"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:28:00.900Z",
+      "elapsedMs": 42180,
+      "kind": "status",
+      "message": "Found (customer_admin): Third-party workspaces must install via OAuth, kicked off by a URL the developer hosts.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/installing-uninstalling-apps",
+      "agent": "review"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:28:00.913Z",
+      "elapsedMs": 42193,
+      "kind": "status",
+      "message": "Found (contacts): Intercom directs developers to the Intercom Community and to customer support via the Messenger; doc pages have feedback forms.",
+      "url": "https://developers.intercom.com/docs",
+      "agent": "review"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:28:00.928Z",
+      "elapsedMs": 42208,
+      "kind": "status",
+      "message": "Found (contacts): During review, Intercom contacts developer via in-app Messenger conversation, where questions can be asked.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "review"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:28:03.389Z",
+      "elapsedMs": 44669,
+      "kind": "status",
+      "message": "Found (review_rules): Listed apps must also fill out the App Partner Program form, which asks for company details, target use cases and points of contact.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "review"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:28:03.597Z",
+      "elapsedMs": 44877,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 40954,
+        "searches": 2,
+        "pages": 4,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:28:04.387Z",
+      "elapsedMs": 45667,
+      "kind": "status",
+      "message": "Found (create_app): Anyone can create an app in the Developer Hub via Your apps > New App, naming it and choosing a workspace; it is pre-installed there.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:28:04.394Z",
+      "elapsedMs": 45674,
+      "kind": "status",
+      "message": "Found (create_app): Public app developers must create a free development workspace to develop and publish.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:28:04.425Z",
+      "elapsedMs": 45705,
+      "kind": "status",
+      "message": "Found (create_app): Redirect URLs must be HTTPS.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:28:04.449Z",
+      "elapsedMs": 45729,
+      "kind": "status",
+      "message": "Found (scopes): Scopes chosen in the Developer Hub are reviewed on submission; over-privileged scopes are the most common rejection reason.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/oauth-scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:28:04.464Z",
+      "elapsedMs": 45744,
+      "kind": "status",
+      "message": "Found (scopes): Conversation scopes are also limited by the installing teammate's conversation access.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/oauth-scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:28:04.481Z",
+      "elapsedMs": 45761,
+      "kind": "status",
+      "message": "Found (own_account): Private apps accessing only your own paid workspace need no review and can use an Access Token; app is pre-installed to the chosen workspace on creation.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "app"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:28:04.495Z",
+      "elapsedMs": 45775,
+      "kind": "status",
+      "message": "Found (own_account): While in review the app is private and usable only by you and your team.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "app"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:28:04.506Z",
+      "elapsedMs": 45786,
+      "kind": "status",
+      "message": "Found (user_limits): Public apps (any customer's data) must be reviewed and approved before others can install; unlisted and listed both need review.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "app"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:28:04.514Z",
+      "elapsedMs": 45794,
+      "kind": "status",
+      "message": "Found (user_limits): Development workspaces are limited to 20 users/leads, US only, and cannot become production.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:28:04.529Z",
+      "elapsedMs": 45809,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's callback URL for custom OAuth apps is the v3 URL; some toolkit defaults still use the v1 auth-apps/add URL. (Composio's Intercom toolkit page itself ",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:28:04.539Z",
+      "elapsedMs": 45819,
+      "kind": "status",
+      "message": "Found (review_time_official): Intercom says review can take up to seven business days.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "app"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:28:07.916Z",
+      "elapsedMs": 49196,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:28:07.916Z",
+      "elapsedMs": 49196,
+      "kind": "status",
+      "message": "Closed review_time_official as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:28:07.917Z",
+      "elapsedMs": 49197,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:28:09.028Z",
+      "elapsedMs": 50308,
+      "kind": "status",
+      "message": "Found (create_app): OAuth is enabled by ticking Use OAuth on the Authentication page of the Developer Hub.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:28:09.041Z",
+      "elapsedMs": 50321,
+      "kind": "status",
+      "message": "Found (create_app): Authorization host depends on workspace region (US, EU, Australia).",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:28:09.046Z",
+      "elapsedMs": 50326,
+      "kind": "status",
+      "message": "Found (scopes): Extended scopes include Read admins.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/oauth-scopes",
+      "agent": "app"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:28:09.051Z",
+      "elapsedMs": 50331,
+      "kind": "status",
+      "message": "Found (user_limits): Development workspaces are only available in the US region.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:28:09.058Z",
+      "elapsedMs": 50338,
+      "kind": "status",
+      "message": "Found (review_rules): Review requires an end-to-end video showing OAuth install, the app's functionality and uninstall.",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "app"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:28:09.320Z",
+      "elapsedMs": 50600,
+      "kind": "search",
+      "message": "Searching: Intercom status page developers API outage subscribe",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:28:13.069Z",
+      "elapsedMs": 54349,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:28:13.070Z",
+      "elapsedMs": 54350,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:28:13.070Z",
+      "elapsedMs": 54350,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:28:13.070Z",
+      "elapsedMs": 54350,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:28:13.071Z",
+      "elapsedMs": 54351,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:28:20.019Z",
+      "elapsedMs": 61299,
+      "kind": "status",
+      "message": "Closed contacts as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:28:20.561Z",
+      "elapsedMs": 61841,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 58137,
+        "searches": 2,
+        "pages": 8,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:28:24.684Z",
+      "elapsedMs": 65964,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 62189,
+        "searches": 4,
+        "pages": 6,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:28:24.688Z",
+      "elapsedMs": 65968,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:28:53.933Z",
+      "elapsedMs": 95213,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "agent": "writer"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:28:54.212Z",
+      "elapsedMs": 95492,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+      "agent": "writer"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:29:02.186Z",
+      "elapsedMs": 103466,
+      "kind": "read",
+      "message": "Reading: https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+      "agent": "writer"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:29:50.364Z",
+      "elapsedMs": 151644,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:29:50.365Z",
+      "elapsedMs": 151645,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:29:50.554Z",
+      "elapsedMs": 151834,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:29:50.554Z",
+      "elapsedMs": 151834,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:29:50.923Z",
+      "elapsedMs": 152203,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:29:50.923Z",
+      "elapsedMs": 152203,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:29:51.367Z",
+      "elapsedMs": 152647,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:29:51.367Z",
+      "elapsedMs": 152647,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:29:55.255Z",
+      "elapsedMs": 156535,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the app yourself in the Developer Hub and tick Use OAuth.[[1]] Intercom must review and approve a public app before customers can install it.[[2]]",
+          "surprises": "Unlisted public apps need the same review as listed ones.[[3]] Over-privileged scopes are the most common reason for first rejection,[[4]] and the review needs an end-to-end video of OAuth install, use and uninstall.[[5]]",
+          "decideFirst": "Decide whether the app is public or private: a private app only reaches your own paid workspace and needs no review.[[6]] Also decide the smallest set of scopes you need, because scopes go up for review.[[7]]",
+          "claims": [
+            {
+              "text": "Anyone can create an app in the Developer Hub with New App.",
+              "sourceUrl": null,
+              "quote": "F20",
+              "endpointUrl": null
+            },
+            {
+              "text": "Any public app with access to customer workspace data must be reviewed and approved by Intercom before it can be installed.",
+              "sourceUrl": null,
+              "quote": "F12",
+              "endpointUrl": null
+            },
+            {
+              "text": "Both unlisted and listed public apps must be submitted for review.",
+              "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+              "quote": "Both unlisted and listed apps must be submitted for review.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Over-privileged scopes are the most common reason for initial rejection.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            },
+            {
+              "text": "Review requires a video of OAuth install, the app's functionality and uninstall.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "Private apps that only access your own paid workspace data do not require a review.",
+              "sourceUrl": null,
+              "quote": "F25",
+              "endpointUrl": null
+            },
+            {
+              "text": "Intercom advises specifying only the scopes you definitely need, because they go up for review.",
+              "sourceUrl": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+              "quote": "You should only specify the scopes you definitely need for your use case.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:29:55.256Z",
+      "elapsedMs": 156536,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:29:56.122Z",
+      "elapsedMs": 157402,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:29:56.122Z",
+      "elapsedMs": 157402,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:30:02.726Z",
+      "elapsedMs": 164006,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:30:02.726Z",
+      "elapsedMs": 164006,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:30:04.813Z",
+      "elapsedMs": 166093,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:30:04.814Z",
+      "elapsedMs": 166094,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:30:07.547Z",
+      "elapsedMs": 168827,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:30:07.548Z",
+      "elapsedMs": 168828,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:30:08.478Z",
+      "elapsedMs": 169758,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:30:08.479Z",
+      "elapsedMs": 169759,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:30:09.328Z",
+      "elapsedMs": 170608,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:30:09.329Z",
+      "elapsedMs": 170609,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:30:10.092Z",
+      "elapsedMs": 171372,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:30:10.092Z",
+      "elapsedMs": 171372,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:30:14.093Z",
+      "elapsedMs": 175373,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:30:14.093Z",
+      "elapsedMs": 175373,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:30:14.326Z",
+      "elapsedMs": 175606,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:30:14.327Z",
+      "elapsedMs": 175607,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:30:15.625Z",
+      "elapsedMs": 176905,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:30:15.626Z",
+      "elapsedMs": 176906,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:30:20.366Z",
+      "elapsedMs": 181647,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Private app access token",
+            "description": "A private app uses the Access Token from the Developer Hub and reaches only your own workspace data.[[1]] No review is needed.[[2]] You find the token on the app's Authentication page.[[3]] Choose it only if you never need other customers' workspaces. Composio support for this method was not found.",
+            "where": "Developer Hub, your app, Authentication page",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Private apps are built for your own workspace, access only your own data and use your Access Token.",
+                "sourceUrl": null,
+                "quote": "F11",
+                "endpointUrl": null
+              },
+              {
+                "text": "Private apps need no review.",
+                "sourceUrl": null,
+                "quote": "F25",
+                "endpointUrl": null
+              },
+              {
+                "text": "The Access Token is on the Authentication page.",
+                "sourceUrl": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+                "quote": "Get your Access Token on the Authentication page to use in the next step.",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Intercom MCP server",
+            "description": "Intercom hosts a remote MCP server that supports OAuth with Dynamic Client Registration.[[1]] Any other callback than localhost needs an allowlist entry before the flow completes.[[2]] It also accepts a Bearer API token.[[3]] Its OAuth metadata lists a registration endpoint.[[4]] Composio has an Intercom MCP toolkit.[[5]] Only the Operator message tool uses credits.[[6]]",
+            "where": "https://mcp.intercom.com",
+            "extras": [],
+            "claims": [
+              {
+                "text": "The server supports Dynamic Client Registration with an allowlist check on redirect URIs.",
+                "sourceUrl": null,
+                "quote": "F7",
+                "endpointUrl": null
+              },
+              {
+                "text": "OAuth with any other callback needs an allowlist entry.",
+                "sourceUrl": null,
+                "quote": "F8",
+                "endpointUrl": null
+              },
+              {
+                "text": "The server accepts a Bearer token.",
+                "sourceUrl": null,
+                "quote": "F9",
+                "endpointUrl": null
+              },
+              {
+                "text": "The OAuth metadata has a registration endpoint.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio lists an Intercom MCP toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              },
+              {
+                "text": "Only send_operator_message uses Operator credits; the other four tools are free.",
+                "sourceUrl": null,
+                "quote": "F6",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": {
+              "value": "Free except Operator message tool",
+              "claim": {
+                "text": "Only send_operator_message uses Operator credits; the other four tools are free.",
+                "sourceUrl": null,
+                "quote": "F6",
+                "endpointUrl": null
+              }
+            }
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:30:20.367Z",
+      "elapsedMs": 181647,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:30:21.793Z",
+      "elapsedMs": 183073,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A text description of the app, with test account credentials if it needs an account[[1]]",
+            "A recorded video of OAuth install, full use and uninstall[[2]]"
+          ],
+          "claims": [
+            {
+              "text": "If the app requires an account with your service, provide test credentials or set up instructions in the description.",
+              "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+              "quote": "if your app requires a subscription or account with your service, you'll need to provide us with test account credentials or set up instructions within the description.",
+              "endpointUrl": null
+            },
+            {
+              "text": "The video must show OAuth install, the end-to-end experience and uninstall.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:30:21.794Z",
+      "elapsedMs": 183074,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:30:22.263Z",
+      "elapsedMs": 183543,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:30:22.263Z",
+      "elapsedMs": 183543,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:30:28.437Z",
+      "elapsedMs": 189717,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "Customers cannot install the app until Intercom approves it, and your app stays private to you and your team.[[1]][[2]]",
+            "why": "Every public app must be reviewed and approved.[[3]]",
+            "fix": "Submit the app for review and answer any change requests in the Messenger conversation.[[4]]",
+            "workaround": "See Alternate methods.",
+            "claims": [
+              {
+                "text": "While in review the app is private and usable only by you and your team.",
+                "sourceUrl": null,
+                "quote": "F26",
+                "endpointUrl": null
+              },
+              {
+                "text": "The Intercom team must review and approve the app before it is available to install.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              },
+              {
+                "text": "Any public app with access to customer workspace data must be reviewed and approved.",
+                "sourceUrl": null,
+                "quote": "F12",
+                "endpointUrl": null
+              },
+              {
+                "text": "Intercom reaches out in an in-app Messenger conversation about changes needed.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A request to adjust your scopes and resubmit.[[1]]",
+            "why": "Scopes outside the app's current functionality are rejected, and over-privileged scopes are the most common first rejection.[[1]][[2]]",
+            "fix": "Remove scopes the app does not use and resubmit.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "If you requested scopes outside current functionality, you may be asked to adjust and resubmit.",
+                "sourceUrl": null,
+                "quote": "F14",
+                "endpointUrl": null
+              },
+              {
+                "text": "Over-privileged scopes are the most common reason for initial rejection.",
+                "sourceUrl": null,
+                "quote": "F23",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A request to resubmit your video.[[1]]",
+            "why": "The video did not show all functionality and the OAuth processes.[[1]]",
+            "fix": "Record again showing OAuth install, all functionality and uninstall, with the full client_id and state in the OAuth URL.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "If you do not show all functionality and the OAuth processes, you will have to resubmit your video.",
+                "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+                "quote": "If you do not show all of the functionality of your app as well as the OAuth processes, you will have to resubmit your video.",
+                "endpointUrl": null
+              },
+              {
+                "text": "The video must show the full client_id and state parameter in the OAuth URL.",
+                "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+                "quote": "Please show the full client_id and state parameter in the OAuth URL.",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A customer teammate cannot install the app and can only request an install.[[1]]",
+            "why": "They lack the Can install, configure and delete apps permission.[[1]]",
+            "fix": "Ask a teammate with that permission, or an admin, to install it.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Without the Can install, configure and delete apps permission, teammates must request an app be installed from an admin.",
+                "sourceUrl": null,
+                "quote": "F15",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "The redirect URL is not accepted.[[1]]",
+            "why": "Redirect URLs must use HTTPS.[[1]]",
+            "fix": "Use the HTTPS redirect URI shown in your Composio auth config.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Redirect URLs must use HTTPS.",
+                "sourceUrl": null,
+                "quote": "F22",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:30:28.438Z",
+      "elapsedMs": 189718,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:30:31.334Z",
+      "elapsedMs": 192614,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:30:31.335Z",
+      "elapsedMs": 192615,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:30:33.773Z",
+      "elapsedMs": 195053,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "The exact address of the Developer Hub console",
+            "whoToAsk": "Intercom Community",
+            "whereToLook": "The Developer Hub link in the header of developers.intercom.com"
+          },
+          {
+            "question": "How Intercom's review time compares in practice with seven business days",
+            "whoToAsk": "Intercom Community or the in-app review conversation",
+            "whereToLook": "community.intercom.com Apps & Integrations category"
+          },
+          {
+            "question": "Whether any cap on installs exists before approval",
+            "whoToAsk": "Intercom support via the Messenger",
+            "whereToLook": "App Review and Publishing page of the developer docs"
+          },
+          {
+            "question": "Whether Intercom charges App Store fees",
+            "whoToAsk": "Intercom support via the Messenger",
+            "whereToLook": "Intercom Developer Terms, section 5.1.4"
+          },
+          {
+            "question": "Whether Intercom has an official status page",
+            "whoToAsk": "Intercom support",
+            "whereToLook": "Intercom help centre"
+          },
+          {
+            "question": "Whether Composio supports the private access token method",
+            "whoToAsk": "Composio support",
+            "whereToLook": "Composio Intercom toolkit docs"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:30:33.773Z",
+      "elapsedMs": 195053,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:30:35.180Z",
+      "elapsedMs": 196460,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:30:35.181Z",
+      "elapsedMs": 196461,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:30:35.182Z",
+      "elapsedMs": 196462,
+      "kind": "draft",
+      "message": "Writing step 1: Create a free development workspace",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Create a free development workspace"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:30:36.935Z",
+      "elapsedMs": 198215,
+      "kind": "draft",
+      "message": "Wrote step 1: Create a free development workspace",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Create a free development workspace",
+        "value": {
+          "title": "Create a free development workspace",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [Set up a Workspace guide](https://developers.intercom.com/docs/build-an-integration/getting-started) and read Step 1.",
+              "paste": null
+            },
+            {
+              "text": "Create a new development workspace and sign in to it.",
+              "paste": null
+            }
+          ],
+          "why": "A public app must be built in a development workspace.[[1]]",
+          "finishedWhen": "you are signed in to your new development workspace.",
+          "role": "account",
+          "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a free development workspace to build and publish the public app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A public app must be developed and published from a new development workspace.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:30:36.995Z",
+      "elapsedMs": 198275,
+      "kind": "draft",
+      "message": "Writing step 2: Create the app in the Developer Hub",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the app in the Developer Hub"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:30:40.268Z",
+      "elapsedMs": 201548,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the app in the Developer Hub",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the app in the Developer Hub",
+        "value": {
+          "title": "Create the app in the Developer Hub",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the **Developer Hub** from [developers.intercom.com](https://developers.intercom.com/docs).",
+              "paste": null
+            },
+            {
+              "text": "In **Your apps**, click **New App**.",
+              "paste": null
+            },
+            {
+              "text": "In the modal box, enter the name of your app.",
+              "paste": null
+            },
+            {
+              "text": "Select the development workspace where you want to install it.",
+              "paste": null
+            },
+            {
+              "text": "Click **Create app**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the new app opens in the Developer Hub.",
+          "role": "create_app",
+          "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the app name your customers will see and enter it."
+            },
+            {
+              "text": "Create the app on your development workspace."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://developers.intercom.com/content-assets/create-new-app-screen-c63a81924fef83ec.png",
+              "caption": "The Developer Hub with the Create new app button highlighted.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://developers.intercom.com/content-assets/entering-an-app-name-cb157d4586c6a670.png",
+              "caption": "The app creation modal where you enter the app name.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "In the modal box you enter the app name and select the workspace to install it on.",
+              "sourceUrl": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+              "quote": "In the modal box, put the name of your app and select the workspace where you want to install it.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:30:40.427Z",
+      "elapsedMs": 201707,
+      "kind": "draft",
+      "message": "Writing step 3: Turn on OAuth, choose scopes and copy your credentials",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Turn on OAuth, choose scopes and copy your credentials"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:30:44.695Z",
+      "elapsedMs": 205975,
+      "kind": "draft",
+      "message": "Wrote step 3: Turn on OAuth, choose scopes and copy your credentials",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Turn on OAuth, choose scopes and copy your credentials",
+        "value": {
+          "title": "Turn on OAuth, choose scopes and copy your credentials",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In your app, open the **Authentication** page.",
+              "paste": null
+            },
+            {
+              "text": "Tick **Use OAuth**.",
+              "paste": null
+            },
+            {
+              "text": "Choose only the permissions your agent needs, for example `Read conversations` and `Write conversations`.",
+              "paste": null
+            },
+            {
+              "text": "Open the **Basic Information** page and copy the **Client ID** and **Client secret**.",
+              "paste": null
+            }
+          ],
+          "why": "You paste the client ID and secret into Composio in the next step.",
+          "finishedWhen": "OAuth is ticked, your scopes are selected and you have the client ID and secret.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Selecting more scopes than the app uses, which is the most common cause of rejection.[[2]]",
+          "actions": [
+            {
+              "text": "Decide the smallest set of scopes the app needs and tick them."
+            },
+            {
+              "text": "Copy the client ID and secret from Basic Information."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 15 minutes",
+          "time": {
+            "min": 10,
+            "max": 15,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://developers.intercom.com/content-assets/af3fea5-OAuth_blurred-a3d2e9e81f70893e.png",
+              "caption": "The Authentication page with the Use OAuth option.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://developers.intercom.com/content-assets/8065163-06_-_Basic_information-bf42e21aecc5a83e.png",
+              "caption": "The Basic Information page where the client ID and secret are shown.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Tick Use OAuth on the Authentication page.",
+              "sourceUrl": null,
+              "quote": "F30",
+              "endpointUrl": null
+            },
+            {
+              "text": "Over-privileged scopes are the most common reason for initial rejection.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            },
+            {
+              "text": "The client ID and secret are on the Basic Information page.",
+              "sourceUrl": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+              "quote": "These can be found on the Basic Information page for your app in the Developer Hub.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:30:44.764Z",
+      "elapsedMs": 206044,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:30:46.328Z",
+      "elapsedMs": 207608,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, create an auth config for Intercom with your own credentials.",
+              "paste": null
+            },
+            {
+              "text": "Paste the client ID and client secret from the Developer Hub into the matching fields.",
+              "paste": null
+            },
+            {
+              "text": "Copy the redirect URI shown in the auth config.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI shown there is the one to enter in Intercom.",
+          "finishedWhen": "the auth config is saved and shows a redirect URI.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config and copy its redirect URI."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 15 minutes",
+          "time": {
+            "min": 10,
+            "max": 15,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:30:46.466Z",
+      "elapsedMs": 207746,
+      "kind": "draft",
+      "message": "Writing step 5: Add the Composio redirect URL",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Add the Composio redirect URL"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:30:48.661Z",
+      "elapsedMs": 209941,
+      "kind": "draft",
+      "message": "Wrote step 5: Add the Composio redirect URL",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Add the Composio redirect URL",
+        "value": {
+          "title": "Add the Composio redirect URL",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In your app's Developer Hub **Authentication** page, find **Redirect URLs**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the redirect URI you copied from your Composio auth config and check that it matches character for character.",
+              "paste": null
+            },
+            {
+              "text": "Save your changes.",
+              "paste": null
+            }
+          ],
+          "why": "Redirect URLs must use HTTPS.[[1]]",
+          "finishedWhen": "the redirect URL is saved under **Redirect URLs**.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Add the redirect URI from the Composio auth config to the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://developers.intercom.com/content-assets/2731fa1-Callback_blurred-fb1cf4261a926da9.png",
+              "caption": "The Redirect URLs section of the Authentication page.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Redirect URLs must use HTTPS.",
+              "sourceUrl": null,
+              "quote": "F22",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:30:48.770Z",
+      "elapsedMs": 210050,
+      "kind": "draft",
+      "message": "Writing step 6: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:30:50.334Z",
+      "elapsedMs": 211614,
+      "kind": "draft",
+      "message": "Wrote step 6: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click Connect on the Intercom auth config.",
+              "paste": null
+            },
+            {
+              "text": "Sign in to Intercom and approve the permissions the app requests.",
+              "paste": null
+            }
+          ],
+          "why": "Until review, the app is private and works for you and your team.[[1]]",
+          "finishedWhen": "Composio shows the Intercom account as connected.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Intercom workspace through Composio."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "While in review the app is private and usable only by you and your team.",
+              "sourceUrl": null,
+              "quote": "F26",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:30:50.428Z",
+      "elapsedMs": 211708,
+      "kind": "draft",
+      "message": "Writing step 7: Write the app description and record the video",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Write the app description and record the video"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:30:54.206Z",
+      "elapsedMs": 215486,
+      "kind": "draft",
+      "message": "Wrote step 7: Write the app description and record the video",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Write the app description and record the video",
+        "value": {
+          "title": "Write the app description and record the video",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Write a brief description of the app and how it works with Intercom.",
+              "paste": null
+            },
+            {
+              "text": "If the app needs an account with your service, add test account credentials or set up instructions to the description.",
+              "paste": null
+            },
+            {
+              "text": "Record a video of the OAuth installation working, the end-to-end functionality and the uninstall.",
+              "paste": null
+            },
+            {
+              "text": "Make sure the full client_id and state parameter are visible in the OAuth URL in the video.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you have the description text and the video file ready.",
+          "role": null,
+          "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+          "commonMistake": "Not showing all functionality, which means you must resubmit the video.[[3]]",
+          "actions": [
+            {
+              "text": "Prepare the description and video the review requires."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "1 to 3 hours",
+          "time": {
+            "min": 60,
+            "max": 180,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": {
+            "label": "App description",
+            "text": "<App name> connects your Intercom workspace to <what it does>. It uses the scopes <list> only to <purpose>. Test account: <email> / <password>. To test: install the app via OAuth, <main actions>, then uninstall."
+          },
+          "claims": [
+            {
+              "text": "The video must show OAuth install, the end-to-end experience and uninstall.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            },
+            {
+              "text": "The full client_id and state parameter must show in the OAuth URL.",
+              "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+              "quote": "Please show the full client_id and state parameter in the OAuth URL.",
+              "endpointUrl": null
+            },
+            {
+              "text": "If you do not show all functionality and OAuth processes, you must resubmit your video.",
+              "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+              "quote": "If you do not show all of the functionality of your app as well as the OAuth processes, you will have to resubmit your video.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:30:54.264Z",
+      "elapsedMs": 215544,
+      "kind": "draft",
+      "message": "Writing step 8: Submit the app for review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Submit the app for review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:30:57.129Z",
+      "elapsedMs": 218409,
+      "kind": "draft",
+      "message": "Wrote step 8: Submit the app for review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Submit the app for review",
+        "value": {
+          "title": "Submit the app for review",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Developer Hub, open the **Test and publish** section of your app.",
+              "paste": null
+            },
+            {
+              "text": "Open the **Submit for a review** page.",
+              "paste": null
+            },
+            {
+              "text": "Enter the app description and add the end-to-end video.",
+              "paste": null
+            },
+            {
+              "text": "Click **Submit for Review**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "a yellow banner says the review can take up to seven business days.",
+          "role": null,
+          "url": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Submit the description and video to Intercom."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 20 minutes",
+          "time": {
+            "min": 10,
+            "max": 20,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://developers.intercom.com/content-assets/app_submit_for_review-af58cd1aef16fe2d.png",
+              "caption": "The Submit for a review page in the Developer Hub.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Fill in the app description and end-to-end video on the Submit for a review page.",
+              "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+              "quote": "The final step is to fill in the app description and end-to-end video sections on the \"Submit for a review\" page.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Click Submit for Review to submit the app.",
+              "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+              "quote": "Click \"Submit for Review\" to submit your app to our team.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:30:57.195Z",
+      "elapsedMs": 218475,
+      "kind": "draft",
+      "message": "Writing step 9: Wait for Intercom's review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for Intercom's review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:30:58.808Z",
+      "elapsedMs": 220088,
+      "kind": "draft",
+      "message": "Wrote step 9: Wait for Intercom's review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for Intercom's review",
+        "value": {
+          "title": "Wait for Intercom's review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "you receive an approval notification and the app shows as a public unlisted app.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Intercom reviews the app; answer questions in the Messenger conversation and resubmit if asked."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "Up to seven business days",
+          "time": {
+            "min": null,
+            "max": 7,
+            "unit": "days"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The review banner says review can take up to seven business days.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "When approved, the app becomes a public unlisted app.",
+              "sourceUrl": "https://developers.intercom.com/docs/publish-to-the-app-store/review-publish-your-app",
+              "quote": "When your app is approved, it will become a public unlisted app.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:30:58.809Z",
+      "elapsedMs": 220089,
+      "kind": "draft",
+      "message": "Writing step 10: Let customers install the app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 10,
+        "title": "Let customers install the app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:31:00.565Z",
+      "elapsedMs": 221845,
+      "kind": "draft",
+      "message": "Wrote step 10: Let customers install the app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 10,
+        "title": "Let customers install the app",
+        "value": {
+          "title": "Let customers install the app",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Give customers clear install instructions in your own product, which starts the OAuth flow through Composio.",
+              "paste": null
+            },
+            {
+              "text": "Tell customers that a teammate needs the **Can install, configure and delete apps** permission, or an admin must install it.",
+              "paste": null
+            }
+          ],
+          "why": "Other Intercom workspaces must authenticate via OAuth.[[1]]",
+          "finishedWhen": "a customer workspace is connected in Composio.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Publish install instructions for your customers."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "15 to 30 minutes",
+          "time": {
+            "min": 15,
+            "max": 30,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Third-party workspaces must authenticate via OAuth.",
+              "sourceUrl": null,
+              "quote": "F16",
+              "endpointUrl": null
+            },
+            {
+              "text": "Without the install permission, teammates must request an install from an admin.",
+              "sourceUrl": null,
+              "quote": "F15",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:31:00.603Z",
+      "elapsedMs": 221883,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:31:01.380Z",
+      "elapsedMs": 222660,
+      "kind": "verify",
+      "message": "Checking 79 quotes against the pages"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:31:01.949Z",
+      "elapsedMs": 223229,
+      "kind": "verify",
+      "message": "Quote check: 79 of 79 found",
+      "data": {
+        "found": 79,
+        "total": 79,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:31:01.984Z",
+      "elapsedMs": 223264,
+      "kind": "warning",
+      "message": "Proof number check: Step 2 (\"Create the app in the Developer Hub\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:31:01.984Z",
+      "elapsedMs": 223264,
+      "kind": "warning",
+      "message": "Proof number check: Step 8 (\"Submit the app for review\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:31:01.988Z",
+      "elapsedMs": 223268,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 69 claims follow from their quotes (15 behind the difficulty facts and time estimates, 54 others)"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:31:17.135Z",
+      "elapsedMs": 238415,
+      "kind": "verify",
+      "message": "Second check: 74 supported, 0 partly supported, 5 not supported",
+      "data": {
+        "supported": 74,
+        "partlySupported": 0,
+        "notSupported": 5
+      }
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:31:43.742Z",
+      "elapsedMs": 265022,
+      "kind": "verify",
+      "message": "Repaired 5 claims: 0 got a better quote, 1 were split, 4 were marked unverified or unknown",
+      "data": {
+        "corrected": 5
+      }
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:31:58.940Z",
+      "elapsedMs": 280220,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 2 kept as probable"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:32:14.505Z",
+      "elapsedMs": 295785,
+      "kind": "verify",
+      "message": "Text check: 48 statements checked against the claims their numbers point to; 3 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:32:19.578Z",
+      "elapsedMs": 300858,
+      "kind": "verify",
+      "message": "Proof search: of 3 unproven statements, 0 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:32:21.388Z",
+      "elapsedMs": 302668,
+      "kind": "status",
+      "message": "Logo saved from https://www.intercom.com/intercom-marketing-site/favicons/favicon-32x32.png"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:32:21.389Z",
+      "elapsedMs": 302669,
+      "kind": "logo",
+      "message": "Logo saved from https://www.intercom.com/intercom-marketing-site/favicons/favicon-32x32.png",
+      "data": {
+        "url": "/api/logos/intercom?v=mxlnaknh",
+        "sourceUrl": "https://www.intercom.com/intercom-marketing-site/favicons/favicon-32x32.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:32:21.389Z",
+      "elapsedMs": 302669,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: not checked. The guide has no developer console address."
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:32:21.390Z",
+      "elapsedMs": 302670,
+      "kind": "warning",
+      "message": "Time check: Ready to launch waits up to 0 to 7 days, but this guide quotes a wait of up to 15 days: \"One developer reported on Mar 25, 2021 that an app submitted 15 days earlier had not yet been reviewed.\""
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:32:21.393Z",
+      "elapsedMs": 302673,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:32:34.353Z",
+      "elapsedMs": 315633,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/intercom-mxln433j"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:32:34.354Z",
+      "elapsedMs": 315634,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:32:33.917Z",
+          "at": "2026-12-13T09:32:34.352Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://www.intercom.com/",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:32:41.789Z",
+      "elapsedMs": 323069,
+      "kind": "walkthrough",
+      "message": "Sign-up: opened https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:32:35.938Z",
+          "at": "2026-12-13T09:32:41.787Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+            "stage": "Dev workspace",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Navigated to https://developers.intercom.com/docs/build-an-integration/getting-started\nCode's verdict on this page: opened.",
+          "screenshot": "s2.jpg",
+          "verdict": "opened",
+          "step": 1,
+          "stage": "Dev workspace"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:32:42.855Z",
+      "elapsedMs": 324135,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's text",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:32:42.845Z",
+          "at": "2026-12-13T09:32:42.855Z",
+          "tool": "get_page_text",
+          "input": {
+            "method": 1
+          },
+          "output": "Skip to content\nInstallation\nDocs\nAPI Reference\nDeveloper Hub\nApp Store\nSearch\nCMD+K\nVersion\nAll versions\nGet Started\nOverview\nSet up a Workspace\nAuthentication\nBuild an App\nBuild a Messenger App\nBuild an App using Sheets\nBuild an Inbox App\nDeveloper Guides\nMessenger\nInbox\nContacts\nTickets\nHelp Center\nReporting\nUsing the APIs\nWebhooks\nFin Agent API\nNews Center Domains\nModel Context Protocol (MCP)\nReferences\nObject Model\nREST API Reference\nCanvas Kit Reference\nWebhook Topics\nPublic Apps & App Store\nConfigure OAuth\nBuild and Publish Apps\nApp Store Guidelines\nHome\n/\nSet up a Workspace\nSet up a Workspace\nCopy\n\nYour Intercom workspace is where you and teammates can access all your Intercom products. As a developer, you can create apps that may be installed on one or more workspace.\n\nIn this guide, you will set up your workspace and learn how to create an app in your Developer Hub.\n\nStep 1: Create an Intercom workspace\nFor public app developers\n\nIf you are building a public app to share with multiple customers, you must create a new development workspace to develop and publish the app.\n\nDevelopment workspaces are free and intended for development purposes only.\n\nYou can create as many development workspaces as you would like.\n\nFor private app developers\n\nIf you are building a private app for your paid Intercom workspace, log in through the Intercom app sign in and then go to the Developer Hub to create an app for that workspace, which we will show in the next step.\n\nYou may create a development workspace if you wish for testing purposes. However, this is not recommended if your account is in the Europe or Australia regions because you will not be able to install development workspace apps into your paid workspace.\n\nDevelopment Workspace Limitations\n\nDevelopment workspaces do not have all the functionalities of a paid Intercom production workspace. Limitations include:\n\nCannot be converted into production workspaces.\nOnly available in the US region.\nNo outbound emailing or push notifications.\nHelp Center Sites can never be set live.\nA watermarked Messenger, showing that it's linked to a development workspace.\nA maximum of 20 users/leads (if you have more than 20 users/leads, the oldest extras will be archived automatically on a regular basis).\nStep 2: Create an app\n\nYou can create an app for any of your workspaces (paid or development) in the Your apps section of the Developer Hub.\n\nEverything is an app\n\nTo interact with the Intercom Platform you need an app. Think of apps as containers for various pieces of functionality that you have access to on the Intercom Platform. Apps can be managed and installed in to any of your Intercom workspaces independently as long as the workspaces are in the same region.\n\nIn Your Apps, click New App\n\nIn the modal box, put the name of your app and select the workspace where you want to install it. You can also create a new development workspace from the dropdown.\n\nClick Create app. This will create the app and pre-install it to your selected workspace.\n\nGet your Access Token on the Authentication page to use in the next step.\n\nAuthentication: Access Token vs. OAuth\n\nAn Access Token is used to access your own app data via the API. You should never give your Access Token to a third-party. For private apps, use the Access Token. For public apps, you will need to configure OAuth. See more details on both in the authentication guide.\n\nStep 3: Make your first API Call\n\nNow you can take actions in your new app. Create a new Contact in Intercom. You can do this by making a POST request to https://api.intercom.io/contacts.\n\nCopy the snippet below into your terminal, making sure to swap YOUR_ACCESS_TOKEN for the access token of your app from Step 2, or expand the \"Try It\" section to run it here.\n\nTry Creating a Contact\ncurl -i -X POST \\\n  https://api.intercom.io/contacts \\\n  -H 'Authorization: Bearer <YOUR_TOKEN_HERE>' \\\n  -H 'Content-Type: application/json' \\\n  -H 'Intercom-Version: 2.11' \\\n  -d '{\n    \"email\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:32:49.710Z",
+      "elapsedMs": 330990,
+      "kind": "walkthrough",
+      "message": "Sign-up: opened https://app.intercom.com/admins/sign_up/developer",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:32:44.557Z",
+          "at": "2026-12-13T09:32:49.708Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://app.intercom.com/admins/sign_up/developer",
+            "stage": "Dev workspace",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Navigated to https://www.intercom.com/signup/developer\nCode's verdict on this page: sign in.",
+          "screenshot": "s4.jpg",
+          "verdict": "sign_in",
+          "step": 1,
+          "stage": "Dev workspace"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:32:50.724Z",
+      "elapsedMs": 332004,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:32:50.679Z",
+          "at": "2026-12-13T09:32:50.724Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.intercom.com/signup/developer"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:32:52.027Z",
+      "elapsedMs": 333307,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:32:52.014Z",
+          "at": "2026-12-13T09:32:52.027Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"Intercom\"\nref_2 a \"Sign in\"\nref_3 button(button) \"Continue with Google\"\nref_4 input(text) \"Your company email\"\nref_5 input(text) \"Full name\"\nref_6 input(password) \"Password\"\nref_7 button(button) \"Show password\"\nref_8 input(text) \"Company name\"\nref_9 button(submit) \"Sign up\"\nref_10 a \"Terms of Service\"\nref_11 a \"Developer Terms\"\nref_12 a \"Privacy Policy\"\nref_13 button(button) \"Your Privacy Choices\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:32:54.514Z",
+      "elapsedMs": 335794,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:32:53.755Z",
+          "at": "2026-12-13T09:32:54.512Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_4"
+            },
+            "value": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s7.jpg",
+          "after": "s7-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 343
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:32:55.285Z",
+      "elapsedMs": 336565,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:32:54.545Z",
+          "at": "2026-12-13T09:32:55.283Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_5"
+            },
+            "value": "Test Developer",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s8.jpg",
+          "after": "s8-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 439
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:32:56.042Z",
+      "elapsedMs": 337322,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:32:55.306Z",
+          "at": "2026-12-13T09:32:56.040Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_6"
+            },
+            "value": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s9.jpg",
+          "after": "s9-after.jpg",
+          "point": {
+            "x": 628,
+            "y": 535
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:32:56.782Z",
+      "elapsedMs": 338062,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:32:56.063Z",
+          "at": "2026-12-13T09:32:56.780Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_8"
+            },
+            "value": "Test Co",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s10.jpg",
+          "after": "s10-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 659
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:32:59.103Z",
+      "elapsedMs": 340383,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T09:32:58.123Z",
+          "at": "2026-12-13T09:32:59.100Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_9"
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s11.jpg",
+          "after": "s11-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 725
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:33:00.481Z",
+      "elapsedMs": 341761,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T09:33:00.208Z",
+          "at": "2026-12-13T09:33:00.479Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.intercom.com/signup/developer",
+          "screenshot": "s12.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:33:01.963Z",
+      "elapsedMs": 343243,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T09:33:01.947Z",
+          "at": "2026-12-13T09:33:01.962Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:33:05.855Z",
+      "elapsedMs": 347135,
+      "kind": "walkthrough",
+      "message": "Private app access token: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Private app access token",
+        "url": "/api/walkthrough-live/intercom-mxln433j"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:33:05.855Z",
+      "elapsedMs": 347135,
+      "kind": "walkthrough",
+      "message": "Private app access token: read https://developers.intercom.com/docs/build-an-integration/learn-more/authentication, looking for \"Access Token\"",
+      "data": {
+        "type": "call",
+        "player": "Private app access token",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T09:33:03.510Z",
+          "at": "2026-12-13T09:33:05.854Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+            "find": "Access Token",
+            "method": 2
+          },
+          "output": "Method \"Private app access token\" starts now.\nAsked for: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication\nEnded at: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication\nHTTP status: 200\nTitle: Authentication | Intercom and Fin Developer Platform\nter Domains\n\n- Model Context Protocol (MCP)\n\n- References\n\n- Object Model\n\n-\nREST API Reference\n\n-\nCanvas Kit Reference\n\n- Webhook Topics\n\n- Public Apps & App Store\n\n-\nConfigure OAuth\n\n-\nBuild and Publish Apps\n\n-\nApp Store Guidelines\n\nHome / Authentication\n\nAuthentication\nCopy\n\nTo access the Intercom API, you have two authentication options depending on whether you app is public or private.\n\n- An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app.\n\n- OAuth is for if you're building a public app that accesses other people's Intercom data.\n\nAccess Tokens\n\nAccess Tokens can be used for the following cases:\n\n- You want to use the API to build a private Intercom app\n\n- You want to run scripts to create or get data fr\n---\nuidelines\n\nHome / Authentication\n\nAuthentication\nCopy\n\nTo access the Intercom API, you have two authentication options depending on whether you app is public or private.\n\n- An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app.\n\n- OAuth is for if you're building a public app that accesses other people's Intercom data.\n\nAccess Tokens\n\nAccess Tokens can be used for the following cases:\n\n- You want to use the API to build a private Intercom app\n\n- You want to run scripts to create or get data from your Intercom workspace\n\n- You want to use the API to programmatically automate certain actions in your Intercom workspace\n\nIn all of these cases, the data you are accessing is your own team's customer data.\n\n[Image: A im\n---\n / Authentication\n\nAuthentication\nCopy\n\nTo access the Intercom API, you have two authentication options depending on whether you app is public or private.\n\n- An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app.\n\n- OAuth is for if you're building a public app that accesses other people's Intercom data.\n\nAccess Tokens\n\nAccess Tokens can be used for the following cases:\n\n- You want to use the API to build a private Intercom app\n\n- You want to run scripts to create or get data from your Intercom workspace\n\n- You want to use the API to programmatically automate certain actions in your Intercom workspace\n\nIn all of these cases, the data you are accessing is your own team's customer data.\n\n[Image: A image showing the\n---\ne used for the following cases:\n\n- You want to use the API to build a private Intercom app\n\n- You want to run scripts to create or get data from your Intercom workspace\n\n- You want to use the API to programmatically automate certain actions in your Intercom workspace\n\nIn all of these cases, the data you are accessing is your own team's customer data.\n\n[Image: A image showing the use of a personal access token to work with data on the Intercom API | https://developers.intercom.com/content-assets/[hidden].png]\n\nHow to get your Access Token\n\nWe provide you with an Access Token as soon as you create an app on your workspace.\nYou can find your Access Token in the Configure > Authentication section in your app within the Developer Hub .\n\n[Image: Access Token | https://developers\n---\nr Intercom workspace\n\n- You want to use the API to programmatically automate certain actions in your Intercom workspace\n\nIn all of these cases, the data you are accessing is your own team's customer data.\n\n[Image: A image showing the use of a personal access token to work with data on the Intercom API | https://developers.intercom.com/content-assets/[hidden].png]\n\nHow to get your Access Token\n\nWe provide you with an Access Token as soon as you create an app on your workspace.\nYou ",
+          "screenshot": "s14.jpg",
+          "verdict": "opened",
+          "method": "Private app access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:33:08.038Z",
+      "elapsedMs": 349318,
+      "kind": "walkthrough",
+      "message": "Private app access token: fetched https://api.intercom.io/me",
+      "data": {
+        "type": "call",
+        "player": "Private app access token",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T09:33:07.239Z",
+          "at": "2026-12-13T09:33:08.038Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://api.intercom.io/me",
+            "method": 2
+          },
+          "output": "Asked for: https://api.intercom.io/me\nEnded at: https://api.intercom.io/me\nHTTP status: 401\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"type\":\"error.list\",\"request_id\":\"[hidden]\",\"errors\":[{\"code\":\"missing_authorization\",\"message\":\"No authorization was provided\"}]}",
+          "method": "Private app access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:33:08.997Z",
+      "elapsedMs": 350277,
+      "kind": "walkthrough",
+      "message": "Private app access token: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Private app access token",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T09:33:08.994Z",
+          "at": "2026-12-13T09:33:08.997Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Private app access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:33:10.304Z",
+      "elapsedMs": 351584,
+      "kind": "walkthrough",
+      "message": "Intercom MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Intercom MCP server",
+        "url": "/api/walkthrough-live/intercom-mxln433j"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:33:10.304Z",
+      "elapsedMs": 351584,
+      "kind": "walkthrough",
+      "message": "Intercom MCP server: fetched https://mcp.intercom.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Intercom MCP server",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T09:33:10.197Z",
+          "at": "2026-12-13T09:33:10.304Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.intercom.com/.well-known/oauth-authorization-server",
+            "method": 3
+          },
+          "output": "Method \"Intercom MCP server\" starts now.\nAsked for: https://mcp.intercom.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.intercom.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://mcp.intercom.com\",\"authorization_endpoint\":\"https://mcp.intercom.com/authorize\",\"token_endpoint\":\"https://mcp.intercom.com/token\",\"registration_endpoint\":\"https://mcp.intercom.com/register\",\"scopes_supported\":[\"mcp\",\"operator\"],\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"],\"revocation_endpoint\":\"https://mcp.intercom.com/token\",\"code_challenge_methods_supported\":[\"S256\"]}",
+          "method": "Intercom MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:33:11.500Z",
+      "elapsedMs": 352780,
+      "kind": "walkthrough",
+      "message": "3: asked our code to register an app at https://mcp.intercom.com/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T09:33:11.494Z",
+          "at": "2026-12-13T09:33:11.500Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://mcp.intercom.com/register",
+            "method": 3
+          },
+          "output": "Result: refused. HTTP status 400. The provider said: \"Redirect URI https://backend.composio.dev/api/v3/toolkits/auth/callback is not in the allowlist, reach out to Intercom Customer Support if you believe we should support it\".",
+          "method": "Intercom MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:33:12.407Z",
+      "elapsedMs": 353687,
+      "kind": "walkthrough",
+      "message": "Intercom MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Intercom MCP server",
+        "call": {
+          "id": "s19",
+          "startedAt": "2026-12-13T09:33:12.404Z",
+          "at": "2026-12-13T09:33:12.407Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Intercom MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:33:20.059Z",
+      "elapsedMs": 361339,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:33:20.060Z",
+      "elapsedMs": 361340,
+      "kind": "walkthrough",
+      "message": "Private app access token: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Private app access token"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:33:20.060Z",
+      "elapsedMs": 361340,
+      "kind": "walkthrough",
+      "message": "Intercom MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Intercom MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:33:20.113Z",
+      "elapsedMs": 361393,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/intercom/video-signup.mp4",
+        "durationMs": 54250,
+        "bytes": 216217
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:33:20.283Z",
+      "elapsedMs": 361563,
+      "kind": "walkthrough",
+      "message": "Private app access token: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Private app access token",
+        "url": "/api/walkthrough/intercom/video-privateappaccesstoken.mp4",
+        "durationMs": 4250,
+        "bytes": 41689
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:33:20.689Z",
+      "elapsedMs": 361969,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/intercom/video-signup.mp4",
+        "durationMs": 28500,
+        "bytes": 150060
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:33:20.713Z",
+      "elapsedMs": 361993,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "intercom",
+          "provider": "Intercom",
+          "startedAt": "2026-12-13T09:32:21.394Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 58667,
+          "costUsd": 0.1275515,
+          "failure": null,
+          "summary": "I tried to create an Intercom developer account, and sign-up refused the test email with \"Please use a different email address.\" No second email was available, so the primary method stopped at step 1. For the private token method I only read the docs and fetched an API address. The MCP server's OAuth metadata is public, but its client registration refused the Composio redirect address.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Create a free development workspace",
+              "reached": "refused",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The developer sign-up form rejected the given email with 'Please use a different email address.' No alternate email was available.",
+              "difference": "Say the free development workspace is created at https://www.intercom.com/signup/developer, which asks for company email, full name, password and company name. The setup page itself has no sign-up link. Say that Intercom may reject disposable emails and that a real company email is needed.",
+              "proof": [
+                "s5",
+                "s11",
+                "s12",
+                "s3",
+                "s4"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://mcp.intercom.com/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": null,
+              "proof": [
+                "s18"
+              ],
+              "reached": "refused",
+              "guide": "cannot_tell",
+              "whatHappened": "The provider publishes a registration address, but refused our request (HTTP 400): \"Redirect URI https://backend.composio.dev/api/v3/toolkits/auth/callback is not in the allowlist, reach out to Intercom Customer Support if you believe we should support it\". It is for the provider's MCP server only, not its normal API."
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://www.intercom.com",
+            "outcome": "blocked",
+            "stop": null,
+            "label": null,
+            "summary": "I tried to create an Intercom developer account, and sign-up refused the test email with \"Please use a different email address.\" No second email was available, so the primary method stopped at step 1. For the private token method I only read the docs and fetched an API address. The MCP server's OAuth metadata is public, but its client registration refused the Composio redirect address.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+            "costUsd": 0.1275515,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:32:33.917Z",
+                "at": "2026-12-13T09:32:34.352Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://www.intercom.com/",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:32:35.938Z",
+                "at": "2026-12-13T09:32:41.787Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+                  "stage": "Dev workspace",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Navigated to https://developers.intercom.com/docs/build-an-integration/getting-started\nCode's verdict on this page: opened.",
+                "screenshot": "s2.jpg",
+                "verdict": "opened",
+                "step": 1,
+                "stage": "Dev workspace"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:32:42.845Z",
+                "at": "2026-12-13T09:32:42.855Z",
+                "tool": "get_page_text",
+                "input": {
+                  "method": 1
+                },
+                "output": "Skip to content\nInstallation\nDocs\nAPI Reference\nDeveloper Hub\nApp Store\nSearch\nCMD+K\nVersion\nAll versions\nGet Started\nOverview\nSet up a Workspace\nAuthentication\nBuild an App\nBuild a Messenger App\nBuild an App using Sheets\nBuild an Inbox App\nDeveloper Guides\nMessenger\nInbox\nContacts\nTickets\nHelp Center\nReporting\nUsing the APIs\nWebhooks\nFin Agent API\nNews Center Domains\nModel Context Protocol (MCP)\nReferences\nObject Model\nREST API Reference\nCanvas Kit Reference\nWebhook Topics\nPublic Apps & App Store\nConfigure OAuth\nBuild and Publish Apps\nApp Store Guidelines\nHome\n/\nSet up a Workspace\nSet up a Workspace\nCopy\n\nYour Intercom workspace is where you and teammates can access all your Intercom products. As a developer, you can create apps that may be installed on one or more workspace.\n\nIn this guide, you will set up your workspace and learn how to create an app in your Developer Hub.\n\nStep 1: Create an Intercom workspace\nFor public app developers\n\nIf you are building a public app to share with multiple customers, you must create a new development workspace to develop and publish the app.\n\nDevelopment workspaces are free and intended for development purposes only.\n\nYou can create as many development workspaces as you would like.\n\nFor private app developers\n\nIf you are building a private app for your paid Intercom workspace, log in through the Intercom app sign in and then go to the Developer Hub to create an app for that workspace, which we will show in the next step.\n\nYou may create a development workspace if you wish for testing purposes. However, this is not recommended if your account is in the Europe or Australia regions because you will not be able to install development workspace apps into your paid workspace.\n\nDevelopment Workspace Limitations\n\nDevelopment workspaces do not have all the functionalities of a paid Intercom production workspace. Limitations include:\n\nCannot be converted into production workspaces.\nOnly available in the US region.\nNo outbound emailing or push notifications.\nHelp Center Sites can never be set live.\nA watermarked Messenger, showing that it's linked to a development workspace.\nA maximum of 20 users/leads (if you have more than 20 users/leads, the oldest extras will be archived automatically on a regular basis).\nStep 2: Create an app\n\nYou can create an app for any of your workspaces (paid or development) in the Your apps section of the Developer Hub.\n\nEverything is an app\n\nTo interact with the Intercom Platform you need an app. Think of apps as containers for various pieces of functionality that you have access to on the Intercom Platform. Apps can be managed and installed in to any of your Intercom workspaces independently as long as the workspaces are in the same region.\n\nIn Your Apps, click New App\n\nIn the modal box, put the name of your app and select the workspace where you want to install it. You can also create a new development workspace from the dropdown.\n\nClick Create app. This will create the app and pre-install it to your selected workspace.\n\nGet your Access Token on the Authentication page to use in the next step.\n\nAuthentication: Access Token vs. OAuth\n\nAn Access Token is used to access your own app data via the API. You should never give your Access Token to a third-party. For private apps, use the Access Token. For public apps, you will need to configure OAuth. See more details on both in the authentication guide.\n\nStep 3: Make your first API Call\n\nNow you can take actions in your new app. Create a new Contact in Intercom. You can do this by making a POST request to https://api.intercom.io/contacts.\n\nCopy the snippet below into your terminal, making sure to swap YOUR_ACCESS_TOKEN for the access token of your app from Step 2, or expand the \"Try It\" section to run it here.\n\nTry Creating a Contact\ncurl -i -X POST \\\n  https://api.intercom.io/contacts \\\n  -H 'Authorization: Bearer <YOUR_TOKEN_HERE>' \\\n  -H 'Content-Type: application/json' \\\n  -H 'Intercom-Version: 2.11' \\\n  -d '{\n    \"email\""
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:32:44.557Z",
+                "at": "2026-12-13T09:32:49.708Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://app.intercom.com/admins/sign_up/developer",
+                  "stage": "Dev workspace",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Navigated to https://www.intercom.com/signup/developer\nCode's verdict on this page: sign in.",
+                "screenshot": "s4.jpg",
+                "verdict": "sign_in",
+                "step": 1,
+                "stage": "Dev workspace"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:32:50.679Z",
+                "at": "2026-12-13T09:32:50.724Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.intercom.com/signup/developer"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:32:52.014Z",
+                "at": "2026-12-13T09:32:52.027Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"Intercom\"\nref_2 a \"Sign in\"\nref_3 button(button) \"Continue with Google\"\nref_4 input(text) \"Your company email\"\nref_5 input(text) \"Full name\"\nref_6 input(password) \"Password\"\nref_7 button(button) \"Show password\"\nref_8 input(text) \"Company name\"\nref_9 button(submit) \"Sign up\"\nref_10 a \"Terms of Service\"\nref_11 a \"Developer Terms\"\nref_12 a \"Privacy Policy\"\nref_13 button(button) \"Your Privacy Choices\""
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:32:53.755Z",
+                "at": "2026-12-13T09:32:54.512Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_4"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s7.jpg",
+                "after": "s7-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 343
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:32:54.545Z",
+                "at": "2026-12-13T09:32:55.283Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_5"
+                  },
+                  "value": "Test Developer",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s8.jpg",
+                "after": "s8-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 439
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:32:55.306Z",
+                "at": "2026-12-13T09:32:56.040Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_6"
+                  },
+                  "value": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s9.jpg",
+                "after": "s9-after.jpg",
+                "point": {
+                  "x": 628,
+                  "y": 535
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:32:56.063Z",
+                "at": "2026-12-13T09:32:56.780Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_8"
+                  },
+                  "value": "Test Co",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s10.jpg",
+                "after": "s10-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 659
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T09:32:58.123Z",
+                "at": "2026-12-13T09:32:59.100Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_9"
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s11.jpg",
+                "after": "s11-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 725
+                }
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T09:33:00.208Z",
+                "at": "2026-12-13T09:33:00.479Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.intercom.com/signup/developer",
+                "screenshot": "s12.jpg"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T09:33:01.947Z",
+                "at": "2026-12-13T09:33:01.962Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T09:33:03.510Z",
+                "at": "2026-12-13T09:33:05.854Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+                  "find": "Access Token",
+                  "method": 2
+                },
+                "output": "Method \"Private app access token\" starts now.\nAsked for: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication\nEnded at: https://developers.intercom.com/docs/build-an-integration/learn-more/authentication\nHTTP status: 200\nTitle: Authentication | Intercom and Fin Developer Platform\nter Domains\n\n- Model Context Protocol (MCP)\n\n- References\n\n- Object Model\n\n-\nREST API Reference\n\n-\nCanvas Kit Reference\n\n- Webhook Topics\n\n- Public Apps & App Store\n\n-\nConfigure OAuth\n\n-\nBuild and Publish Apps\n\n-\nApp Store Guidelines\n\nHome / Authentication\n\nAuthentication\nCopy\n\nTo access the Intercom API, you have two authentication options depending on whether you app is public or private.\n\n- An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app.\n\n- OAuth is for if you're building a public app that accesses other people's Intercom data.\n\nAccess Tokens\n\nAccess Tokens can be used for the following cases:\n\n- You want to use the API to build a private Intercom app\n\n- You want to run scripts to create or get data fr\n---\nuidelines\n\nHome / Authentication\n\nAuthentication\nCopy\n\nTo access the Intercom API, you have two authentication options depending on whether you app is public or private.\n\n- An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app.\n\n- OAuth is for if you're building a public app that accesses other people's Intercom data.\n\nAccess Tokens\n\nAccess Tokens can be used for the following cases:\n\n- You want to use the API to build a private Intercom app\n\n- You want to run scripts to create or get data from your Intercom workspace\n\n- You want to use the API to programmatically automate certain actions in your Intercom workspace\n\nIn all of these cases, the data you are accessing is your own team's customer data.\n\n[Image: A im\n---\n / Authentication\n\nAuthentication\nCopy\n\nTo access the Intercom API, you have two authentication options depending on whether you app is public or private.\n\n- An Access Token is for if you're using the API to access data in your own Intercom workspace, in other words, building a private app.\n\n- OAuth is for if you're building a public app that accesses other people's Intercom data.\n\nAccess Tokens\n\nAccess Tokens can be used for the following cases:\n\n- You want to use the API to build a private Intercom app\n\n- You want to run scripts to create or get data from your Intercom workspace\n\n- You want to use the API to programmatically automate certain actions in your Intercom workspace\n\nIn all of these cases, the data you are accessing is your own team's customer data.\n\n[Image: A image showing the\n---\ne used for the following cases:\n\n- You want to use the API to build a private Intercom app\n\n- You want to run scripts to create or get data from your Intercom workspace\n\n- You want to use the API to programmatically automate certain actions in your Intercom workspace\n\nIn all of these cases, the data you are accessing is your own team's customer data.\n\n[Image: A image showing the use of a personal access token to work with data on the Intercom API | https://developers.intercom.com/content-assets/[hidden].png]\n\nHow to get your Access Token\n\nWe provide you with an Access Token as soon as you create an app on your workspace.\nYou can find your Access Token in the Configure > Authentication section in your app within the Developer Hub .\n\n[Image: Access Token | https://developers\n---\nr Intercom workspace\n\n- You want to use the API to programmatically automate certain actions in your Intercom workspace\n\nIn all of these cases, the data you are accessing is your own team's customer data.\n\n[Image: A image showing the use of a personal access token to work with data on the Intercom API | https://developers.intercom.com/content-assets/[hidden].png]\n\nHow to get your Access Token\n\nWe provide you with an Access Token as soon as you create an app on your workspace.\nYou ",
+                "screenshot": "s14.jpg",
+                "verdict": "opened",
+                "method": "Private app access token"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T09:33:07.239Z",
+                "at": "2026-12-13T09:33:08.038Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://api.intercom.io/me",
+                  "method": 2
+                },
+                "output": "Asked for: https://api.intercom.io/me\nEnded at: https://api.intercom.io/me\nHTTP status: 401\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"type\":\"error.list\",\"request_id\":\"[hidden]\",\"errors\":[{\"code\":\"missing_authorization\",\"message\":\"No authorization was provided\"}]}",
+                "method": "Private app access token"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T09:33:08.994Z",
+                "at": "2026-12-13T09:33:08.997Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Private app access token"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T09:33:10.197Z",
+                "at": "2026-12-13T09:33:10.304Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.intercom.com/.well-known/oauth-authorization-server",
+                  "method": 3
+                },
+                "output": "Method \"Intercom MCP server\" starts now.\nAsked for: https://mcp.intercom.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.intercom.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://mcp.intercom.com\",\"authorization_endpoint\":\"https://mcp.intercom.com/authorize\",\"token_endpoint\":\"https://mcp.intercom.com/token\",\"registration_endpoint\":\"https://mcp.intercom.com/register\",\"scopes_supported\":[\"mcp\",\"operator\"],\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"],\"revocation_endpoint\":\"https://mcp.intercom.com/token\",\"code_challenge_methods_supported\":[\"S256\"]}",
+                "method": "Intercom MCP server"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T09:33:11.494Z",
+                "at": "2026-12-13T09:33:11.500Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://mcp.intercom.com/register",
+                  "method": 3
+                },
+                "output": "Result: refused. HTTP status 400. The provider said: \"Redirect URI https://backend.composio.dev/api/v3/toolkits/auth/callback is not in the allowlist, reach out to Intercom Customer Support if you believe we should support it\".",
+                "method": "Intercom MCP server"
+              },
+              {
+                "id": "s19",
+                "startedAt": "2026-12-13T09:33:12.404Z",
+                "at": "2026-12-13T09:33:12.407Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Intercom MCP server"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Sign-up for the development workspace failed because Intercom refused the email with 'Please use a different email address.' No second email was available, so no steps after step 1 could be tried.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s4",
+                "s5",
+                "s11",
+                "s12"
+              ]
+            },
+            {
+              "name": "Private app access token",
+              "reason": "The token is created in the Developer Hub when you create an app, and that needs an account, which I could not make. The API returns 401 missing_authorization without a token. The docs say the token is under Configure > Authentication and reaches only your own workspace.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s14",
+                "s15"
+              ]
+            },
+            {
+              "name": "Intercom MCP server",
+              "reason": "The OAuth metadata is public and lists a registration endpoint, supported scopes mcp and operator, and S256 PKCE. Registering an app with the Composio redirect was refused with HTTP 400 because the redirect is not on the allowlist.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Scopes",
+                  "type": "text",
+                  "value": "mcp, operator"
+                },
+                {
+                  "label": "Registration endpoint",
+                  "type": "link",
+                  "value": "https://mcp.intercom.com/register"
+                }
+              ],
+              "proof": [
+                "s17",
+                "s18"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The developer sign-up form rejected the given email with 'Please use a different email address.' No alternate email was available.",
+            "pageAsked": "refused",
+            "proof": [
+              "s5",
+              "s11",
+              "s12"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "Say the free development workspace is created at https://www.intercom.com/signup/developer, which asks for company email, full name, password and company name. The setup page itself has no sign-up link. Say that Intercom may reject disposable emails and that a real company email is needed.",
+              "proof": [
+                "s3",
+                "s4",
+                "s5",
+                "s12"
+              ]
+            },
+            {
+              "method": 3,
+              "step": null,
+              "difference": "Say that dynamic client registration at https://mcp.intercom.com/register refuses the Composio callback URL because it is not on the allowlist. A developer must ask Intercom support to allowlist it.",
+              "proof": [
+                "s18"
+              ]
+            }
+          ],
+          "stoppedAtStep": null,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 28500,
+              "bytes": 150060,
+              "moments": []
+            },
+            {
+              "method": "Private app access token",
+              "file": "video-privateappaccesstoken.mp4",
+              "durationMs": 4250,
+              "bytes": 41689,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s10",
+              "screenshot": "s10-after.jpg",
+              "method": "Sign up",
+              "atMs": 22000
+            }
+          ],
+          "stages": [
+            {
+              "name": "Dev workspace",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s4"
+              ],
+              "screenshot": "s4.jpg",
+              "method": "Sign up",
+              "atMs": 15000
+            },
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s7",
+                "s8",
+                "s9",
+                "s10"
+              ],
+              "screenshot": "s10-after.jpg",
+              "method": "Sign up",
+              "atMs": 22000
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:33:20.714Z",
+      "elapsedMs": 361994,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: refused, for the MCP server only (the provider answered our request with a 4xx error)",
+      "url": "https://mcp.intercom.com/register"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:33:20.717Z",
+      "elapsedMs": 361997,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "intercom",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.8245,
+        "durationMs": 361997
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.8244,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:26:36.128Z",
+        "endedAt": "2026-12-13T09:27:11.713Z",
+        "durationMs": 35585,
+        "costUsd": 0.01323614,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 16092,
+            "outputTokens": 1528,
+            "cacheReadTokens": 6454,
+            "cacheWriteTokens": 3992,
+            "webSearches": 1,
+            "costUsd": 0.01323614
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:27:22.527Z",
+        "endedAt": "2026-12-13T09:27:54.739Z",
+        "durationMs": 32212,
+        "costUsd": 0.1612435,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 33135,
+            "outputTokens": 1032,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.023829499999999997
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 12,
+            "outputTokens": 2470,
+            "cacheReadTokens": 114340,
+            "cacheWriteTokens": 25314,
+            "webSearches": 0,
+            "costUsd": 0.137414
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:27:22.649Z",
+        "endedAt": "2026-12-13T09:28:02.995Z",
+        "durationMs": 40346,
+        "costUsd": 0.2414907,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 35528,
+            "outputTokens": 1913,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0245093
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 12,
+            "outputTokens": 3351,
+            "cacheReadTokens": 155394,
+            "cacheWriteTokens": 41977,
+            "webSearches": 0,
+            "costUsd": 0.2169814
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:27:22.438Z",
+        "endedAt": "2026-12-13T09:28:20.030Z",
+        "durationMs": 57592,
+        "costUsd": 0.2425819,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 34946,
+            "outputTokens": 1658,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.0243236
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 5400,
+            "cacheReadTokens": 205343,
+            "cacheWriteTokens": 35923,
+            "webSearches": 0,
+            "costUsd": 0.2182583
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:27:22.502Z",
+        "endedAt": "2026-12-13T09:28:24.143Z",
+        "durationMs": 61641,
+        "costUsd": 0.2666786,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 59155,
+            "outputTokens": 3065,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.047448
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 4254,
+            "cacheReadTokens": 291146,
+            "cacheWriteTokens": 36884,
+            "webSearches": 0,
+            "costUsd": 0.2192306
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:28:24.689Z",
+        "endedAt": "2026-12-13T09:31:00.747Z",
+        "durationMs": 156058,
+        "costUsd": 0.4693378,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 32684,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0032784
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 6,
+            "outputTokens": 24643,
+            "cacheReadTokens": 118894,
+            "cacheWriteTokens": 51932,
+            "webSearches": 0,
+            "costUsd": 0.4660594
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:02.614Z",
+        "endedAt": "2026-12-13T09:31:11.439Z",
+        "durationMs": 8825,
+        "costUsd": 0.046309,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8178,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008288000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 639,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9756,
+            "webSearches": 0,
+            "costUsd": 0.045480200000000005
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:02.515Z",
+        "endedAt": "2026-12-13T09:31:11.696Z",
+        "durationMs": 9181,
+        "costUsd": 0.047591,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8298,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008408000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 718,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9876,
+            "webSearches": 0,
+            "costUsd": 0.0467502
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:02.712Z",
+        "endedAt": "2026-12-13T09:31:11.832Z",
+        "durationMs": 9120,
+        "costUsd": 0.04836,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8483,
+            "outputTokens": 223,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009598
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 709,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10061,
+            "webSearches": 0,
+            "costUsd": 0.0474002
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:02.085Z",
+        "endedAt": "2026-12-13T09:31:13.742Z",
+        "durationMs": 11657,
+        "costUsd": 0.049702500000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8028,
+            "outputTokens": 19,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008123000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1040,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9606,
+            "webSearches": 0,
+            "costUsd": 0.0488902
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:02.920Z",
+        "endedAt": "2026-12-13T09:31:13.933Z",
+        "durationMs": 11013,
+        "costUsd": 0.0398798,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5651,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0005776
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1032,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 7229,
+            "webSearches": 0,
+            "costUsd": 0.0393022
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:02.803Z",
+        "endedAt": "2026-12-13T09:31:15.509Z",
+        "durationMs": 12706,
+        "costUsd": 0.051854300000000006,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8011,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008121000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1262,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9589,
+            "webSearches": 0,
+            "costUsd": 0.0510422
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:19.836Z",
+        "endedAt": "2026-12-13T09:31:25.928Z",
+        "durationMs": 6092,
+        "costUsd": 0.00088566,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1605,
+            "outputTokens": 451,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 2458,
+            "webSearches": 0,
+            "costUsd": 0.00088566
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:26.809Z",
+        "endedAt": "2026-12-13T09:31:31.107Z",
+        "durationMs": 4298,
+        "costUsd": 0.00095752,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1658,
+            "outputTokens": 565,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2511,
+            "webSearches": 0,
+            "costUsd": 0.00095752
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:32.500Z",
+        "endedAt": "2026-12-13T09:31:39.155Z",
+        "durationMs": 6655,
+        "costUsd": 0.0009656300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1731,
+            "outputTokens": 532,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 2584,
+            "webSearches": 0,
+            "costUsd": 0.0009656300000000001
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:40.024Z",
+        "endedAt": "2026-12-13T09:31:42.853Z",
+        "durationMs": 2829,
+        "costUsd": 0.011694200000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1726,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00018360000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 113,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 2560,
+            "webSearches": 0,
+            "costUsd": 0.011510600000000001
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:43.780Z",
+        "endedAt": "2026-12-13T09:31:55.365Z",
+        "durationMs": 11585,
+        "costUsd": 0.0020377200000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3187,
+            "outputTokens": 1796,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 4040,
+            "webSearches": 0,
+            "costUsd": 0.0020377200000000002
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:43.758Z",
+        "endedAt": "2026-12-13T09:31:56.653Z",
+        "durationMs": 12895,
+        "costUsd": 0.0031424200000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5701,
+            "outputTokens": 2497,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6554,
+            "webSearches": 0,
+            "costUsd": 0.0031424200000000004
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:43.794Z",
+        "endedAt": "2026-12-13T09:31:58.294Z",
+        "durationMs": 14500,
+        "costUsd": 0.00264263,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3876,
+            "outputTokens": 2602,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4729,
+            "webSearches": 0,
+            "costUsd": 0.00264263
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:43.745Z",
+        "endedAt": "2026-12-13T09:32:03.583Z",
+        "durationMs": 19838,
+        "costUsd": 0.00391662,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6105,
+            "outputTokens": 3803,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6958,
+            "webSearches": 0,
+            "costUsd": 0.00391662
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:31:43.769Z",
+        "endedAt": "2026-12-13T09:32:14.016Z",
+        "durationMs": 30247,
+        "costUsd": 0.00493032,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5229,
+            "outputTokens": 6356,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6082,
+            "webSearches": 0,
+            "costUsd": 0.00493032
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:32:15.079Z",
+        "endedAt": "2026-12-13T09:32:18.698Z",
+        "durationMs": 3619,
+        "costUsd": 0.0006912299999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1443,
+            "outputTokens": 159,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2296,
+            "webSearches": 0,
+            "costUsd": 0.0006912299999999999
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:32:30.600Z",
+        "endedAt": "2026-12-13T09:33:19.166Z",
+        "durationMs": 48566,
+        "costUsd": 0.1275515,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3623,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0003748
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 34,
+            "outputTokens": 2937,
+            "cacheReadTokens": 332667,
+            "cacheWriteTokens": 16118,
+            "webSearches": 0,
+            "costUsd": 0.1271767
+          }
+        ]
+      }
+    ]
+  }
+}

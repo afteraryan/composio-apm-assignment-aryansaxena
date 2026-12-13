@@ -6,7 +6,7 @@
  *    inbox, or a short plain answer (for example a company name "Test"). Never anything about Aryan.
  *  - It never clicks a button that buys, upgrades or subscribes.
  */
-import { PLAYERS, methodName, sameMethod } from "../guide/walkthrough";
+import { PLAYERS, isPrimary, methodName, sameMethod } from "../guide/walkthrough";
 
 /** A field or button on the page, as code reads it. */
 export type Field = {
@@ -25,12 +25,14 @@ export const PERSON_REASONS = {
   phone: "a phone number",
   card: "card or billing details",
   file_upload: "a document upload",
+  site_blocked: "a normal browser (the site blocked our automated browser)",
 } as const;
 export type PersonReason = keyof typeof PERSON_REASONS;
 export type Stop = { reason: PersonReason; text: string };
 
 /** Why code stopped the sign-up, from what is on the page. Null when nothing on it is a reason to stop. */
-export function stopReason(fields: Field[], frames: string[], text: string, botCheckVerdict: boolean): Stop | null {
+export function stopReason(fields: Field[], frames: string[], text: string, botCheckVerdict: boolean, blockedVerdict = false): Stop | null {
+  if (blockedVerdict) return { reason: "site_blocked", text: "the site shows a block page for automated browsers or for visitors from this country" };
   if (botCheckVerdict) return { reason: "human_check", text: "a bot check is on the page" };
   if (frames.some((f) => /recaptcha|hcaptcha|turnstile|challenges\.cloudflare|arkose|funcaptcha|captcha/i.test(f))) return { reason: "human_check", text: "a CAPTCHA is on the page" };
   if (/verify (?:that )?you(?:'re| are) (?:a )?human|are you (?:a )?(?:robot|human)\b|complete the captcha|confirm you(?:'re| are) human/i.test(text)) return { reason: "human_check", text: "the page asks to prove you are human" };
@@ -118,22 +120,17 @@ export function sameSite(url: string, start: string): boolean {
 }
 
 /*
- * Ways (Aryan, 12 December 2026). The agent may try several ways to API access: the main way (the usual sign-up and
+ * Ways (Aryan, 12 December 2026). The agent may try several ways to API access: the primary method (the usual sign-up and
  * app registration, with no route named) and other ways (a route named on its actions). A stop closes only the way it
  * happened on, and the page it happened on: one failure must not stop the other ways. Code refuses any further action
  * on a closed way, and any action on a blocked page except looking at it or leaving it. The agent never solves a
  * CAPTCHA: it cannot act on that page at all.
  */
 
-/** The main way: the usual sign-up and app registration. Its stop is the run's stoppedByRule. */
-export const MAIN_WAY = PLAYERS.sign_up;
-/** The walkthrough's first task: the guide's steps, checked without an account. */
+/** The guide's steps checked without an account, a way of its own in the sign-up agent alone (older runs). */
 export const STEPS_WAY = PLAYERS.browser;
-/** The words the walkthrough agent uses for its first two methods. */
-export const STEPS_WORD = "steps";
-export const MAIN_WORD = "main";
-/** The walkthrough's word for the primary method since 13 December 2026 ("main" before). */
-export const PRIMARY_WORD = "primary";
+/** The sign-up agent's word for that way. */
+const STEPS_WORD = "steps";
 
 /** The way an action names, kept when it is a short name (1 to 4 words), else null. The call's method is this name. */
 export const routeOf = (r: unknown): string | null => (typeof r === "string" && r.trim() && r.trim().split(/\s+/).length <= 4 ? methodName(r) : null);
@@ -143,27 +140,38 @@ const wayKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 export const sameWay = sameMethod;
 
 /**
- * The way an action is on: the listed way its route names (by that way's own name, so a name of more than 4 words
- * still counts), else its own short name (routeOf), else the main way.
+ * The way a sign-up agent's action is on (the sign-up agent alone, not the walkthrough): the listed way its route
+ * names (by that way's own name, so a name of more than 4 words still counts), else its own short name (routeOf),
+ * else the primary method.
  */
 export function wayOf(route: unknown, listed: string[]): string {
-  if (typeof route !== "string" || !route.trim()) return MAIN_WAY;
+  if (typeof route !== "string" || !route.trim()) return PLAYERS.primary;
   if (wayKey(route) === STEPS_WORD || wayKey(route) === wayKey(STEPS_WAY)) return STEPS_WAY;
-  if ([MAIN_WORD, "mainmethod", PRIMARY_WORD, "primarymethod", wayKey(MAIN_WAY)].includes(wayKey(route))) return MAIN_WAY;
+  if (isPrimary(route)) return PLAYERS.primary;
   const hit = listed.find((l) => wayKey(l) === wayKey(route)) ?? listed.find((l) => sameWay(l, route));
-  return (hit ? methodName(hit) : routeOf(route)) ?? MAIN_WAY;
+  return (hit ? methodName(hit) : routeOf(route)) ?? PLAYERS.primary;
 }
 
 /**
- * The method a walkthrough action names by its number (Aryan, 13 December 2026): 1 is the primary method ("Sign up"),
- * 2 and on are the listed alternate methods in order, and a higher number is a method the agent found itself.
+ * The method a walkthrough number names (Aryan, 14 December 2026): 1 is the primary method, 2 and on are the listed
+ * alternate methods in order. Null for any other number: the agent tries only the methods it is given.
  */
-export function wayOfNumber(n: unknown, listed: string[]): string {
+export function wayOfNumber(n: unknown, listed: string[]): string | null {
   const k = typeof n === "number" ? n : Number(n);
-  if (k === 1) return MAIN_WAY;
+  if (k === 1) return PLAYERS.primary;
   if (Number.isInteger(k) && k >= 2 && k <= listed.length + 1) return methodName(listed[k - 2]) ?? `Method ${k}`;
-  return Number.isInteger(k) && k > 0 ? `Method ${k}` : MAIN_WAY;
+  return null;
 }
+
+/** The number of a walkthrough method: 1 for the primary method, 2 and on for the listed alternate methods. */
+export function numberOfWay(way: string, listed: string[]): number | null {
+  if (way === PLAYERS.primary) return 1;
+  const i = listed.findIndex((l) => methodName(l) === way);
+  return i >= 0 ? i + 2 : null;
+}
+
+/** The text the agent gets when an action names a method number that is not in the list. */
+export const noSuchMethodText = (n: unknown, listed: string[]) => `Refused: there is no method ${String(n)}. The methods are numbered 1 to ${listed.length + 1}.`;
 
 /** A page's address without its query and hash (and a last slash): code tells pages apart by it for stops. */
 export function pageOf(u: string): string {
@@ -202,19 +210,25 @@ export const WALK_TOOLS = ["open_address", "read_doc", "register_app", "finish_m
  */
 const whatNext = (otherWays: boolean) => (otherWays ? "Go on with the next method." : "Write your report.");
 
-/** The text the agent gets when code closes a method. */
-export const closedText = (way: string, stop: Stop, otherWays: boolean) =>
-  otherWays ? `STOPPED BY RULE: ${stop.text}. Code closed the method "${way}". This method is finished. ${whatNext(otherWays)}` : `STOPPED BY RULE: ${stop.text}. The way "${way}" is closed. ${whatNext(otherWays)}`;
+/**
+ * How a method is named in what code tells the agent: by its number in the walkthrough ("method 2"), where the agent
+ * names methods by number too; by its name in quotes for the sign-up agent alone.
+ */
+export const wayShown = (way: string, num: number | null) => (num !== null ? `method ${num}` : `the way "${way}"`);
+
+/** The text the agent gets when code closes a method. `shown` is wayShown's answer. */
+export const closedText = (shown: string, stop: Stop, otherWays: boolean) =>
+  otherWays ? `STOPPED BY RULE: ${stop.text}. Code closed ${shown}. This method is finished. ${whatNext(otherWays)}` : `STOPPED BY RULE: ${stop.text}. ${shown.charAt(0).toUpperCase()}${shown.slice(1)} is closed. ${whatNext(otherWays)}`;
 
 /**
  * Why code refuses an action because of an earlier stop, or null when it may go ahead. `target` is the address a
  * leaving tool goes to. Looking and switching tabs are always allowed; a closed way allows nothing else; a blocked page
  * allows only leaving it for a page that is not blocked.
  */
-export function stopRefusal(a: { tool: string; way: string; pageUrl: string; target?: string }, w: WayStops, otherWays: boolean): string | null {
+export function stopRefusal(a: { tool: string; way: string; /** wayShown's answer; the way's name in quotes when missing. */ shown?: string; pageUrl: string; target?: string }, w: WayStops, otherWays: boolean): string | null {
   if (LOOK_TOOLS.includes(a.tool)) return null;
   const closed = w.stops[a.way];
-  if (closed) return `Refused: the ${otherWays ? "method" : "way"} "${a.way}" is closed (${closed.text}). ${whatNext(otherWays)}`;
+  if (closed) return `Refused: ${a.shown ?? `the way "${a.way}"`} is closed (${closed.text}). ${whatNext(otherWays)}`;
   if (FETCH_TOOLS.includes(a.tool)) return null;
   if (LEAVE_TOOLS.includes(a.tool)) return a.target && w.blockedPages.has(pageOf(a.target)) ? `Refused: a person is needed on that page. ${whatNext(otherWays)}` : null;
   if (w.blockedPages.has(pageOf(a.pageUrl))) return "Refused: a person is needed on this page. You may only look at it or leave it (navigate to another address, open an email link, or switch tabs).";
@@ -248,7 +262,7 @@ export function waysNotTried(listed: string[], calls: { method?: string }[], rea
 
 /*
  * Time (Aryan, 12 December 2026): the one walkthrough agent tries its methods one after another, and code gives each a
- * fair share of the time. When a method starts, its share is the time left, weighted: the main method counts three
+ * fair share of the time. When a method starts, its share is the time left, weighted: the primary method counts three
  * times (it signs up and registers the app), every other method once, shared with the methods not started yet. Time
  * spent before an action counts for that action's method. When a method has used its share, code closes it: its
  * further actions are refused and the agent goes on with the next method. Time a method does not use goes to the
@@ -256,7 +270,7 @@ export function waysNotTried(listed: string[], calls: { method?: string }[], rea
  */
 
 /** How much one method counts when the time is shared. */
-export const wayWeight = (way: string) => (way === MAIN_WAY ? 3 : 1);
+export const wayWeight = (way: string) => (way === PLAYERS.primary ? 3 : 1);
 
 /** A method's share of the time left, when it starts: its weight over its own and those of the methods not started yet. */
 export function timeShare(way: string, leftMs: number, notStarted: string[]): number {

@@ -34,7 +34,9 @@ const FORBIDDEN_PATHS = [
   /(^|\/)\.env($|\.(?!example$))/,
   /(^|\/)\.claude\//,
   /(^|\/)research\//,
-  /(^|\/)data\/runs\//,
+  // Run records of library guides (data/runs/<runId>.json) are committed next to their guides; the agent's full
+  // conversation, its notes and every other run file stay out. Their contents are still scanned like any file.
+  /(^|\/)data\/runs\/(?![a-z0-9][a-z0-9-]*\.json$)/,
   /\.(pem|key|p12|pfx|db|sqlite)$/i,
   /(^|\/)(credentials|secrets?)\.[a-z]+$/i,
 ];

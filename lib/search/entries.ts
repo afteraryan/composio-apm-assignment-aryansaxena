@@ -26,6 +26,7 @@ export function libraryEntry(g: Guide, logo: string | null): LibraryEntry {
     host: hostOf(g.provider.website),
     level: g.overallDifficulty?.level ?? null,
     noOauth: g.status === "no_oauth",
+    oauthUnknown: g.status === "oauth_unknown",
     logo,
   };
 }

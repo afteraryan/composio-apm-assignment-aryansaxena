@@ -1,0 +1,3941 @@
+{
+  "runId": "notion-mxlndb49",
+  "slug": "notion",
+  "input": "Notion",
+  "providerName": "Notion",
+  "status": "done",
+  "startedAt": "2026-12-13T09:34:29.005Z",
+  "finishedAt": "2026-12-13T09:39:27.054Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:34:29.009Z",
+      "elapsedMs": 4,
+      "kind": "status",
+      "message": "Writing a guide for Notion",
+      "data": {
+        "providerName": "Notion",
+        "slug": "notion",
+        "triage": {
+          "reason": "Notion is a real workspace product that people sign in to (notion.so/login), and it has official developer docs for OAuth integrations at developers.notion.com, so a third-party app can act with a user's permission.",
+          "searches": [
+            "Notion app login workspace",
+            "Notion developers OAuth integration docs"
+          ],
+          "site": null,
+          "website": "https://www.notion.com",
+          "docsUrl": "https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:34:29.010Z",
+      "elapsedMs": 5,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:34:29.202Z",
+      "elapsedMs": 197,
+      "kind": "logo",
+      "message": "Logo found early at https://www.notion.com/front-static/logo-ios.png",
+      "data": {
+        "url": "/api/logos/notion?v=mxlndb9u",
+        "sourceUrl": "https://www.notion.com/front-static/logo-ios.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:34:31.491Z",
+      "elapsedMs": 2486,
+      "kind": "early_answer",
+      "message": "Composio has a shared Notion app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Notion rate limits are shared with other Composio customers. Use this guide when you want your own Notion app. Composio also has: Notion MCP. Developer console: https://developers.notion.com/docs/create-a-notion-integration. Developer docs: https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview.",
+      "data": {
+        "providerName": "Notion",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/notion",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Notion",
+          "url": "https://docs.composio.dev/toolkits/notion",
+          "auth": [
+            "OAUTH2",
+            "API_KEY"
+          ]
+        },
+        "developerConsoleUrl": "https://developers.notion.com/docs/create-a-notion-integration",
+        "consoleUrlChecked": true,
+        "developerDocsUrl": "https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:34:31.494Z",
+      "elapsedMs": 2489,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:34:31.495Z",
+      "elapsedMs": 2490,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:34:31.495Z",
+      "elapsedMs": 2490,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:34:31.512Z",
+      "elapsedMs": 2507,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:34:31.533Z",
+      "elapsedMs": 2528,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:34:31.552Z",
+      "elapsedMs": 2547,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:34:36.502Z",
+      "elapsedMs": 7497,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:34:36.508Z",
+      "elapsedMs": 7503,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview",
+      "agent": "review"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:34:36.534Z",
+      "elapsedMs": 7529,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:34:36.687Z",
+      "elapsedMs": 7682,
+      "kind": "search",
+      "message": "Searching: Notion public integration approval review how long took",
+      "agent": "reports"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:34:36.878Z",
+      "elapsedMs": 7873,
+      "kind": "search",
+      "message": "Searching: Notion MCP server dynamic client registration OAuth mcp.notion.com",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:34:36.922Z",
+      "elapsedMs": 7917,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/docs/create-a-notion-integration",
+      "url": "https://developers.notion.com/docs/create-a-notion-integration",
+      "agent": "app"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:34:36.973Z",
+      "elapsedMs": 7968,
+      "kind": "search",
+      "message": "Searching: Notion public integration review submit to integration gallery requirements security review",
+      "agent": "review"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:34:37.211Z",
+      "elapsedMs": 8206,
+      "kind": "search",
+      "message": "Searching: Notion public integration submit for review marketplace listing wait weeks developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:34:37.233Z",
+      "elapsedMs": 8228,
+      "kind": "search",
+      "message": "Searching: Notion developers support contact integrations help",
+      "agent": "review"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:34:37.617Z",
+      "elapsedMs": 8612,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/notion (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/notion",
+      "agent": "app"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:34:39.434Z",
+      "elapsedMs": 10429,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:34:39.650Z",
+      "elapsedMs": 10645,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/authorization/overview",
+      "url": "https://developers.notion.com/guides/authorization/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:34:41.843Z",
+      "elapsedMs": 12838,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/reference/capabilities",
+      "url": "https://developers.notion.com/reference/capabilities",
+      "agent": "app"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:34:42.026Z",
+      "elapsedMs": 13021,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://mcp.notion.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.notion.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:34:42.117Z",
+      "elapsedMs": 13112,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://mcp.notion.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.notion.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:34:42.573Z",
+      "elapsedMs": 13568,
+      "kind": "search",
+      "message": "Searching github.com/makenotion/notion-sdk-js for: public integration review",
+      "url": "github.com/makenotion/notion-sdk-js",
+      "agent": "reports"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:34:43.854Z",
+      "elapsedMs": 14849,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:34:44.276Z",
+      "elapsedMs": 15271,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/mcp/build-mcp-client (looking for \"registration\")",
+      "url": "https://developers.notion.com/guides/mcp/build-mcp-client",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:34:44.394Z",
+      "elapsedMs": 15389,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "review"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:34:44.670Z",
+      "elapsedMs": 15665,
+      "kind": "search",
+      "message": "Searching: Notion API pricing free plan integrations cost public integration marketplace fee",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:34:44.694Z",
+      "elapsedMs": 15689,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "review"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:34:44.911Z",
+      "elapsedMs": 15906,
+      "kind": "read",
+      "message": "Reading: https://www.notion.com/technology-partner-program",
+      "url": "https://www.notion.com/technology-partner-program",
+      "agent": "review"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:34:45.094Z",
+      "elapsedMs": 16089,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing (looking for \"business days\")",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "reports"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:34:45.560Z",
+      "elapsedMs": 16555,
+      "kind": "search",
+      "message": "Searching: Notion marketplace connection submitted review \"Notion\" security review waiting months developer experience integration listing",
+      "agent": "reports"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:34:46.232Z",
+      "elapsedMs": 17227,
+      "kind": "warning",
+      "message": "No readable text: https://www.notion.com/technology-partner-program. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://www.notion.com/technology-partner-program",
+      "agent": "review"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:34:48.133Z",
+      "elapsedMs": 19128,
+      "kind": "read",
+      "message": "Reading: https://notiondevs.notion.site/Notion-Integration-Gallery-Best-Practices-997825927fd6473e89617ce0c329145c",
+      "url": "https://notiondevs.notion.site/Notion-Integration-Gallery-Best-Practices-997825927fd6473e89617ce0c329145c",
+      "agent": "review"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:34:48.681Z",
+      "elapsedMs": 19676,
+      "kind": "search",
+      "message": "Searching: Notion developers Slack community \"developers.notion.com\" help contact support API questions",
+      "agent": "review"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:34:50.348Z",
+      "elapsedMs": 21343,
+      "kind": "read",
+      "message": "Reading: https://www.community.whoop.com/t/api-approval-for-notion-sync-tool/2820",
+      "url": "https://www.community.whoop.com/t/api-approval-for-notion-sync-tool/2820",
+      "agent": "reports"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:34:51.240Z",
+      "elapsedMs": 22235,
+      "kind": "read",
+      "message": "Reading: https://www.notion.com/pricing (looking for \"API\")",
+      "url": "https://www.notion.com/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:34:51.590Z",
+      "elapsedMs": 22585,
+      "kind": "status",
+      "message": "Read https://www.community.whoop.com/t/api-approval-for-notion-sync-tool/2820 through the site's plain-data form",
+      "url": "https://www.community.whoop.com/t/api-approval-for-notion-sync-tool/2820",
+      "agent": "reports"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:34:51.675Z",
+      "elapsedMs": 22670,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/mcp/overview (looking for \"plan\")",
+      "url": "https://developers.notion.com/guides/mcp/overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:34:52.119Z",
+      "elapsedMs": 23114,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/changelog/hello-world-notion-api-is-now-in-public-beta (looking for \"free\")",
+      "url": "https://developers.notion.com/changelog/hello-world-notion-api-is-now-in-public-beta",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:34:52.850Z",
+      "elapsedMs": 23845,
+      "kind": "status",
+      "message": "Found (create_app): Create a public OAuth connection in the Notion Developer portal: New connection, choose OAuth, add redirect URIs, set Installable in to Any workspace.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:34:52.857Z",
+      "elapsedMs": 23852,
+      "kind": "status",
+      "message": "Found (create_app): Installation scope cannot be changed after creation, so a new connection is needed to switch to public.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:34:52.865Z",
+      "elapsedMs": 23860,
+      "kind": "status",
+      "message": "Found (create_app): Client ID and secret are copied from the Configuration tab after choosing capabilities.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:34:52.994Z",
+      "elapsedMs": 23989,
+      "kind": "status",
+      "message": "Found (create_app): Composio's guide: create at notion.so/profile/integrations, type Public, add the Composio redirect URI.",
+      "url": "https://docs.composio.dev/toolkits/notion",
+      "agent": "app"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:34:53.017Z",
+      "elapsedMs": 24012,
+      "kind": "status",
+      "message": "Found (own_account): Authorization can start right after credentials and redirect URI are set; no review needed.",
+      "url": "https://developers.notion.com/guides/authorization/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:34:53.024Z",
+      "elapsedMs": 24019,
+      "kind": "status",
+      "message": "Found (user_limits): A public connection can be created and used without listing; security review is only for Marketplace listing. Scoped OAuth connections are limited to chosen wor",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:34:53.029Z",
+      "elapsedMs": 24024,
+      "kind": "status",
+      "message": "Found (user_limits): Scoped OAuth integrations can be installed only in the selected workspaces and cannot be listed on the Marketplace.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview",
+      "agent": "app"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:34:53.041Z",
+      "elapsedMs": 24036,
+      "kind": "status",
+      "message": "Found (scopes): Requesting fewer capabilities makes admin install more likely.",
+      "url": "https://developers.notion.com/reference/capabilities",
+      "agent": "app"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:34:53.137Z",
+      "elapsedMs": 24132,
+      "kind": "status",
+      "message": "Found (scopes): Notion has no OAuth scopes; leave scopes empty in Composio.",
+      "url": "https://docs.composio.dev/toolkits/notion",
+      "agent": "app"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:34:53.245Z",
+      "elapsedMs": 24240,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio redirect URI for Notion.",
+      "url": "https://docs.composio.dev/toolkits/notion",
+      "agent": "app"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:34:53.602Z",
+      "elapsedMs": 24597,
+      "kind": "search",
+      "message": "Searching: Notion marketplace connection listing approved after weeks \"submitted\" my Notion integration approval took",
+      "agent": "reports"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:34:53.885Z",
+      "elapsedMs": 24880,
+      "kind": "status",
+      "message": "Read https://notiondevs.notion.site/Notion-Integration-Gallery-Best-Practices-997825927fd6473e89617ce0c329145c with a headless browser",
+      "url": "https://notiondevs.notion.site/Notion-Integration-Gallery-Best-Practices-997825927fd6473e89617ce0c329145c",
+      "agent": "review"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:34:54.004Z",
+      "elapsedMs": 24999,
+      "kind": "warning",
+      "message": "No readable text: https://developers.notion.com/changelog/hello-world-notion-api-is-now-in-public-beta. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://developers.notion.com/changelog/hello-world-notion-api-is-now-in-public-beta",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:34:56.292Z",
+      "elapsedMs": 27287,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview (looking for \"Marketplace\")",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:34:56.720Z",
+      "elapsedMs": 27715,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/connections-and-tokens/internal-connections (looking for \"secret\")",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/internal-connections",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:34:57.331Z",
+      "elapsedMs": 28326,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/guides/mcp/build-mcp-client (looking for \"Dynamic client registration\")",
+      "url": "https://developers.notion.com/guides/mcp/build-mcp-client",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:34:57.967Z",
+      "elapsedMs": 28962,
+      "kind": "status",
+      "message": "Found (scopes): Notion offers content capabilities including Read content.",
+      "url": "https://developers.notion.com/reference/capabilities",
+      "agent": "app"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:34:57.970Z",
+      "elapsedMs": 28965,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal access token acts as the user, no OAuth flow.",
+      "url": "https://developers.notion.com/guides/notion-api/quick-start",
+      "agent": "app"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:34:58.038Z",
+      "elapsedMs": 29033,
+      "kind": "status",
+      "message": "Found (alternate_methods): Internal integration secret works with Composio API Key auth, only for internal integrations.",
+      "url": "https://docs.composio.dev/toolkits/notion",
+      "agent": "app"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:34:58.541Z",
+      "elapsedMs": 29536,
+      "kind": "read",
+      "message": "Reading: https://www.notion.com/help/add-and-manage-connections-with-the-api (looking for \"admin\")",
+      "url": "https://www.notion.com/help/add-and-manage-connections-with-the-api",
+      "agent": "review"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:34:59.692Z",
+      "elapsedMs": 30687,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:34:59.693Z",
+      "elapsedMs": 30688,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:34:59.693Z",
+      "elapsedMs": 30688,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:34:59.693Z",
+      "elapsedMs": 30688,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:34:59.694Z",
+      "elapsedMs": 30689,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:35:01.760Z",
+      "elapsedMs": 32755,
+      "kind": "search",
+      "message": "Searching news.ycombinator.com for: Notion integration gallery approval",
+      "url": "news.ycombinator.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:35:02.119Z",
+      "elapsedMs": 33114,
+      "kind": "read",
+      "message": "Reading: https://developers.notion.com/llms.txt (looking for \"support\")",
+      "url": "https://developers.notion.com/llms.txt",
+      "agent": "review"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:35:02.471Z",
+      "elapsedMs": 33466,
+      "kind": "search",
+      "message": "Searching: Notion API developer support \"Notion Developers\" Slack community join help request form",
+      "agent": "review"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:35:03.973Z",
+      "elapsedMs": 34968,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 32478,
+        "searches": 0,
+        "pages": 6,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:35:04.851Z",
+      "elapsedMs": 35846,
+      "kind": "status",
+      "message": "Found (review_time_official): Notion says to expect a reply within 5-10 business days after submitting a Marketplace connection listing.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "reports"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:35:06.197Z",
+      "elapsedMs": 37192,
+      "kind": "status",
+      "message": "Closed review_time_reports as not found",
+      "agent": "reports"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:35:07.891Z",
+      "elapsedMs": 38886,
+      "kind": "status",
+      "message": "Found (cost): Notion's pricing page lists Public API under API automations and connections as a plan feature (no separate API fee stated); Free plan exists",
+      "url": "https://www.notion.com/pricing",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:35:07.894Z",
+      "elapsedMs": 38889,
+      "kind": "status",
+      "message": "Found (cost): Creating and using a public connection is allowed without listing; Marketplace listing needs a Notion security review (no fee stated)",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:35:07.898Z",
+      "elapsedMs": 38893,
+      "kind": "status",
+      "message": "Found (cost): Personal access token creation depends on plan: on Free only workspace owners can create; Plus all members",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:35:07.915Z",
+      "elapsedMs": 38910,
+      "kind": "status",
+      "message": "Found (alternate_methods): Notion docs say MCP clients without existing registration should use dynamic client registration; CIMD also supported",
+      "url": "https://developers.notion.com/guides/mcp/build-mcp-client",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:35:07.920Z",
+      "elapsedMs": 38915,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal access tokens let one user call the API with own permissions; created in Developer portal; not for products used by many users",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:35:07.989Z",
+      "elapsedMs": 38984,
+      "kind": "status",
+      "message": "Found (alternate_methods): Internal connection gives an API token for one workspace; Composio supports it via API key auth type",
+      "url": "https://docs.composio.dev/toolkits/notion",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:35:07.993Z",
+      "elapsedMs": 38988,
+      "kind": "status",
+      "message": "Found (alternate_methods): OAuth integration limited to selected workspaces can be created without public listing",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/oauth-integrations/overview",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:35:09.490Z",
+      "elapsedMs": 40485,
+      "kind": "read",
+      "message": "Reading: https://www.notion.com/technology-partner-program",
+      "url": "https://www.notion.com/technology-partner-program",
+      "agent": "review"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:35:10.456Z",
+      "elapsedMs": 41451,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 38923,
+        "searches": 6,
+        "pages": 2,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:35:11.095Z",
+      "elapsedMs": 42090,
+      "kind": "status",
+      "message": "Found (alternate_methods): Notion MCP server's OAuth metadata lists a registration endpoint at mcp.notion.com/register",
+      "url": "https://mcp.notion.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:35:11.155Z",
+      "elapsedMs": 42150,
+      "kind": "status",
+      "message": "Found (alternate_methods): Composio lists a Notion toolkit with Composio-managed OAuth (shared app)",
+      "url": "https://docs.composio.dev/toolkits/notion",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:35:14.342Z",
+      "elapsedMs": 45337,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:35:15.904Z",
+      "elapsedMs": 46899,
+      "kind": "search",
+      "message": "Searching: Notion developer marketplace listing security review fee free to list connections",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:35:21.449Z",
+      "elapsedMs": 52444,
+      "kind": "status",
+      "message": "Found (review_rules): Only public connections with installation scope Any workspace can be listed on the Marketplace; internal and selected-workspace connections are not eligible.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "review"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:35:21.453Z",
+      "elapsedMs": 52448,
+      "kind": "status",
+      "message": "Found (review_rules): Public connections need a Notion security review only to be listed on the Marketplace; creating and using one unlisted needs no review.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "review"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:35:21.456Z",
+      "elapsedMs": 52451,
+      "kind": "status",
+      "message": "Found (review_rules): Listing is optional; the OAuth flow works without a listing.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "review"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:35:21.460Z",
+      "elapsedMs": 52455,
+      "kind": "status",
+      "message": "Found (review_rules): Notion's list of listing details to fill in before submitting for review.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "review"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:35:21.464Z",
+      "elapsedMs": 52459,
+      "kind": "status",
+      "message": "Found (review_rules): Rejection reasons include brand/trademark, quality, and baseline criteria; developers can resubmit.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "review"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:35:21.466Z",
+      "elapsedMs": 52461,
+      "kind": "status",
+      "message": "Found (review_rules): Gallery best practices publishing criteria (older guide): built on public API or Link Preview API, generally available, does what it says.",
+      "url": "https://notiondevs.notion.site/Notion-Integration-Gallery-Best-Practices-997825927fd6473e89617ce0c329145c",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:35:21.470Z",
+      "elapsedMs": 52465,
+      "kind": "status",
+      "message": "Found (review_rules): To publish, you must be a connection owner and an owner or admin of your Marketplace profile.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "review"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:35:21.475Z",
+      "elapsedMs": 52470,
+      "kind": "status",
+      "message": "Found (review_time_official): Notion says to expect a response within 5-10 business days of Marketplace submission.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:35:21.486Z",
+      "elapsedMs": 52481,
+      "kind": "status",
+      "message": "Found (customer_admin): Members and workspace owners can add connections; admins may need to complete setup for some; Enterprise owners can restrict which connections members install.",
+      "url": "https://www.notion.com/help/add-and-manage-connections-with-the-api",
+      "agent": "review"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:35:21.496Z",
+      "elapsedMs": 52491,
+      "kind": "status",
+      "message": "Found (customer_admin): On Enterprise plans, workspace owners can restrict which connections members can install.",
+      "url": "https://www.notion.com/help/add-and-manage-connections-with-the-api",
+      "agent": "review"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:35:21.508Z",
+      "elapsedMs": 52503,
+      "kind": "status",
+      "message": "Found (contacts): Marketplace submission status is tracked in the Marketplace listing dashboard; Notion team emails feedback.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+      "agent": "review"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:35:21.517Z",
+      "elapsedMs": 52512,
+      "kind": "status",
+      "message": "Found (contacts): Notion help center lists support options: chat, community, sales.",
+      "url": "https://www.notion.com/help/add-and-manage-connections-with-the-api",
+      "agent": "review"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:35:21.528Z",
+      "elapsedMs": 52523,
+      "kind": "status",
+      "message": "Found (contacts): For connections limited to certain workspaces, contact the developer, not Notion support.",
+      "url": "https://www.notion.com/help/add-and-manage-connections-with-the-api",
+      "agent": "review"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:35:24.006Z",
+      "elapsedMs": 55001,
+      "kind": "status",
+      "message": "Found (customer_admin): Each user must complete the authorization flow individually for an OAuth integration.",
+      "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/overview",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:35:24.235Z",
+      "elapsedMs": 55230,
+      "kind": "status",
+      "message": "Closed cost as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:35:26.184Z",
+      "elapsedMs": 57179,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:35:26.184Z",
+      "elapsedMs": 57179,
+      "kind": "status",
+      "message": "Closed review_time_official as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:35:26.185Z",
+      "elapsedMs": 57180,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:35:26.185Z",
+      "elapsedMs": 57180,
+      "kind": "status",
+      "message": "Closed contacts as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:35:29.078Z",
+      "elapsedMs": 60073,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 57526,
+        "searches": 3,
+        "pages": 8,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:35:30.715Z",
+      "elapsedMs": 61711,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 59203,
+        "searches": 4,
+        "pages": 7,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:35:30.718Z",
+      "elapsedMs": 61713,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:36:25.100Z",
+      "elapsedMs": 116095,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:36:25.121Z",
+      "elapsedMs": 116116,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:36:25.566Z",
+      "elapsedMs": 116561,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:36:25.566Z",
+      "elapsedMs": 116561,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:36:26.021Z",
+      "elapsedMs": 117016,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:36:26.021Z",
+      "elapsedMs": 117016,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:36:26.421Z",
+      "elapsedMs": 117416,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:36:26.421Z",
+      "elapsedMs": 117416,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:36:29.660Z",
+      "elapsedMs": 120655,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create a public OAuth connection yourself in Notion's Developer portal, and it can be used without any review.[[1]][[2]]",
+          "surprises": "Notion has no OAuth scopes, and the installation scope is set once at creation and cannot be changed afterward.[[3]][[4]]",
+          "decideFirst": "Decide whether you want the optional Marketplace listing, because only that needs a Notion security review.[[5]]",
+          "claims": [
+            {
+              "text": "A public OAuth connection is created in the Notion Developer portal by the developer.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "A public connection can be created and used without listing it.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "Notion controls access by granting access to specific pages and databases, not through scopes.",
+              "sourceUrl": null,
+              "quote": "F9",
+              "endpointUrl": null
+            },
+            {
+              "text": "Installation scope is set once at creation and cannot be changed.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            },
+            {
+              "text": "Marketplace listing is optional and the OAuth flow works without it.",
+              "sourceUrl": null,
+              "quote": "F25",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:36:29.661Z",
+      "elapsedMs": 120656,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:36:29.661Z",
+      "elapsedMs": 120656,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:36:29.661Z",
+      "elapsedMs": 120656,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:36:34.509Z",
+      "elapsedMs": 125504,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:36:34.509Z",
+      "elapsedMs": 125504,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:36:36.197Z",
+      "elapsedMs": 127192,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:36:36.197Z",
+      "elapsedMs": 127192,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:36:38.168Z",
+      "elapsedMs": 129163,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:36:38.168Z",
+      "elapsedMs": 129163,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:36:39.023Z",
+      "elapsedMs": 130018,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:36:39.024Z",
+      "elapsedMs": 130019,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:36:40.026Z",
+      "elapsedMs": 131021,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:36:40.026Z",
+      "elapsedMs": 131021,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:36:41.013Z",
+      "elapsedMs": 132008,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:36:41.013Z",
+      "elapsedMs": 132008,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:36:42.630Z",
+      "elapsedMs": 133625,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:36:42.631Z",
+      "elapsedMs": 133626,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:36:42.858Z",
+      "elapsedMs": 133853,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:36:42.859Z",
+      "elapsedMs": 133854,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:36:44.029Z",
+      "elapsedMs": 135024,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:36:44.030Z",
+      "elapsedMs": 135025,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:36:47.176Z",
+      "elapsedMs": 138171,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Notion MCP server",
+            "description": "Notion runs an MCP server whose OAuth metadata lists a registration endpoint.[[1]] Clients with no existing registration should use dynamic client registration.[[2]] Composio has a Notion MCP toolkit. Choose it when your client speaks MCP.",
+            "where": "https://mcp.notion.com",
+            "extras": [],
+            "claims": [
+              {
+                "text": "The Notion MCP server's OAuth metadata lists a registration endpoint.",
+                "sourceUrl": null,
+                "quote": "F21",
+                "endpointUrl": null
+              },
+              {
+                "text": "MCP clients without a registration should use dynamic client registration.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Personal access token",
+            "description": "A personal access token lets you call the API as yourself with no OAuth flow.[[1]] It is not for a product used by many users.[[2]]",
+            "where": "https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens",
+            "extras": [],
+            "claims": [
+              {
+                "text": "A personal access token authenticates API requests as yourself without an OAuth flow.",
+                "sourceUrl": null,
+                "quote": "F12",
+                "endpointUrl": null
+              },
+              {
+                "text": "Do not use a PAT for a product used by many Notion users.",
+                "sourceUrl": null,
+                "quote": "F19",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Internal integration secret",
+            "description": "An internal integration secret only works with internal integrations.[[1]] It suits your own workspace.",
+            "where": "https://www.notion.so/profile/integrations",
+            "extras": [],
+            "claims": [
+              {
+                "text": "API keys only work with internal integrations; public integrations must use OAuth.",
+                "sourceUrl": null,
+                "quote": "F13",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:36:47.177Z",
+      "elapsedMs": 138172,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:36:47.328Z",
+      "elapsedMs": 138323,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [],
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:36:47.328Z",
+      "elapsedMs": 138323,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:36:48.059Z",
+      "elapsedMs": 139054,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:36:48.060Z",
+      "elapsedMs": 139055,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:36:51.138Z",
+      "elapsedMs": 142133,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "A user on an Enterprise workspace cannot install your connection.",
+            "why": "On Enterprise plans, workspace owners can restrict which connections members are allowed to install.[[1]]",
+            "fix": "Ask the workspace owner to allow your connection, and request fewer capabilities.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "On Enterprise plans, workspace owners can restrict which connections members can install.",
+                "sourceUrl": null,
+                "quote": "F31",
+                "endpointUrl": null
+              },
+              {
+                "text": "The fewer capabilities you request, the more likely a workspace admin can install your connection.",
+                "sourceUrl": null,
+                "quote": "F8",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Your connection cannot be installed in other workspaces or cannot be listed.",
+            "why": "Installation scope is set once at creation and cannot be changed.[[1]]",
+            "fix": "Create a new connection with Installable in set to Any workspace.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Installation scope is set once at creation and cannot be changed afterward.",
+                "sourceUrl": null,
+                "quote": "F2",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "An email says your Marketplace listing was not approved.",
+            "why": "Connections are rejected for reasons from brand or trademark issues to quality concerns.[[1]]",
+            "fix": "Read the email and resubmit; check status on the Listings > Connections page.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Connections are rejected for various reasons.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              },
+              {
+                "text": "Notion emails why a listing was not approved; status is on the Listings > Connections page.",
+                "sourceUrl": null,
+                "quote": "F32",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:36:51.139Z",
+      "elapsedMs": 142134,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:36:52.599Z",
+      "elapsedMs": 143594,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:36:52.600Z",
+      "elapsedMs": 143595,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:36:53.927Z",
+      "elapsedMs": 144922,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Is a paid Notion plan needed to serve real customers?",
+            "whoToAsk": "Notion sales or support",
+            "whereToLook": "https://www.notion.com/pricing"
+          },
+          {
+            "question": "What does the Marketplace security review require (paid audit, business verification, privacy policy, demo video)?",
+            "whoToAsk": "Notion's Marketplace review team",
+            "whereToLook": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing"
+          },
+          {
+            "question": "How long does Marketplace review take in practice?",
+            "whoToAsk": "Other developers who have listed connections",
+            "whereToLook": "The Notion Devs community"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:36:53.927Z",
+      "elapsedMs": 144922,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:36:55.224Z",
+      "elapsedMs": 146219,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:36:55.225Z",
+      "elapsedMs": 146220,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:36:55.299Z",
+      "elapsedMs": 146294,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to Notion",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to Notion"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:36:56.360Z",
+      "elapsedMs": 147355,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to Notion",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to Notion",
+        "value": {
+          "title": "Sign in to Notion",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [Notion integrations](https://www.notion.so/profile/integrations) and sign in with the account that will own the connection.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the integrations page opens.",
+          "role": "account",
+          "url": "https://www.notion.so/profile/integrations",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with the Notion account that will own the connection."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 to 5 minutes",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:36:56.428Z",
+      "elapsedMs": 147423,
+      "kind": "draft",
+      "message": "Writing step 2: Create the public OAuth connection",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the public OAuth connection"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:36:59.460Z",
+      "elapsedMs": 150455,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the public OAuth connection",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the public OAuth connection",
+        "value": {
+          "title": "Create the public OAuth connection",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **New connection**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Enter a connection name.",
+              "paste": null
+            },
+            {
+              "text": "Under **Authentication method**, choose **OAuth**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Add a redirect URI.",
+              "paste": null
+            },
+            {
+              "text": "Paste this redirect URI:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Set **Installable in** to **Any workspace**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Select **Create connection**.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match the one in your Composio auth config exactly.[[2]]",
+          "finishedWhen": "the new connection opens in the Developer portal.",
+          "role": "create_app",
+          "url": "https://www.notion.so/profile/integrations",
+          "commonMistake": "Choosing a narrower installation scope: it cannot be changed afterward, so you would need a new connection.[[3]]",
+          "actions": [
+            {
+              "text": "Create a public OAuth connection with installation scope Any workspace."
+            },
+            {
+              "text": "Add the Composio redirect URI and check it matches your Composio auth config."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Create a connection: choose OAuth, add redirect URIs, set Installable in to Any workspace, select Create connection.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "Composio's redirect URI must be used exactly as shown.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            },
+            {
+              "text": "Installation scope cannot be changed after creation.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:36:59.560Z",
+      "elapsedMs": 150555,
+      "kind": "draft",
+      "message": "Writing step 3: Choose capabilities and copy credentials",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Choose capabilities and copy credentials"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:37:02.329Z",
+      "elapsedMs": 153324,
+      "kind": "draft",
+      "message": "Wrote step 3: Choose capabilities and copy credentials",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Choose capabilities and copy credentials",
+        "value": {
+          "title": "Choose capabilities and copy credentials",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the connection's **Configuration** tab.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Select only the capabilities your app needs, for example `Read content`, `Update content` and `Insert content`.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Copy the **OAuth client ID** and **OAuth client secret** from the same tab; they go into your Composio auth config in the next step.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": "Fewer capabilities make it more likely a workspace admin can install the connection.[[3]]",
+          "finishedWhen": "you have the client ID and client secret copied.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Pick the least capabilities your app needs and copy the client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 to 5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/notion/capabilities.webp",
+              "caption": "The Notion integration Capabilities section with content and user capabilities.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Choose capabilities on the Configuration tab, then copy the client ID and secret from the same tab.",
+              "sourceUrl": null,
+              "quote": "F3",
+              "endpointUrl": null
+            },
+            {
+              "text": "Notion offers Read content, Update content and Insert content capabilities.",
+              "sourceUrl": null,
+              "quote": "F11",
+              "endpointUrl": null
+            },
+            {
+              "text": "The fewer capabilities you request, the more likely an admin can install.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:37:02.392Z",
+      "elapsedMs": 153387,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:37:04.787Z",
+      "elapsedMs": 155782,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Composio dashboard, open **Auth Configs** and click **Create Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Select **Notion**.",
+              "paste": null
+            },
+            {
+              "text": "Set the authentication type to **OAuth2** and choose **Use your own developer authentication**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the **Client ID** and **Client Secret** you copied from Notion.",
+              "paste": null
+            },
+            {
+              "text": "Leave scopes empty.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Create Notion Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the one you added in Notion.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the Notion auth config appears in your list.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a Notion auth config with your own client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 to 5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/notion/oauth2-auth-config.webp",
+              "caption": "Notion auth config with OAuth2 selected and the own-credentials toggle.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Notion has no OAuth scopes.",
+              "sourceUrl": null,
+              "quote": "F9",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:37:04.826Z",
+      "elapsedMs": 155821,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:37:07.028Z",
+      "elapsedMs": 158023,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click **Connect Account**.",
+              "paste": null
+            },
+            {
+              "text": "On Notion's screen, choose the pages to share and approve the connection.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows **Active** in Composio.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Notion account and share some pages."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 to 5 minutes",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://mintcdn.com/notion-demo/9OFhQspLr8njnajd/images/docs/a4009ce-Screen_Shot_2021-07-22_at_3.09.51_PM.png?fit=max&auto=format&n=9OFhQspLr8njnajd&q=85&s=94186f31f22938dc1c7d850e227e061a",
+              "caption": "Checkboxes let the user choose which pages to share.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:37:07.154Z",
+      "elapsedMs": 158149,
+      "kind": "draft",
+      "message": "Writing step 6: Let outside users connect",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Let outside users connect"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:37:08.887Z",
+      "elapsedMs": 159882,
+      "kind": "draft",
+      "message": "Wrote step 6: Let outside users connect",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Let outside users connect",
+        "value": {
+          "title": "Let outside users connect",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Ask each person to start the Notion connection from your app.",
+              "paste": null
+            },
+            {
+              "text": "Each person completes the authorization flow themselves.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "On Enterprise workspaces, ask the workspace owner to allow your connection if installs are restricted.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "an outside user's account shows **Active** in Composio.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Invite your first outside users and let each authorize the connection."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Each user needs to complete the authorization flow individually.",
+              "sourceUrl": null,
+              "quote": "F35",
+              "endpointUrl": null
+            },
+            {
+              "text": "On Enterprise plans, owners can restrict which connections members install.",
+              "sourceUrl": null,
+              "quote": "F31",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:37:08.968Z",
+      "elapsedMs": 159963,
+      "kind": "draft",
+      "message": "Writing step 7: Prepare the Marketplace listing",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Prepare the Marketplace listing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:37:11.673Z",
+      "elapsedMs": 162668,
+      "kind": "draft",
+      "message": "Wrote step 7: Prepare the Marketplace listing",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Prepare the Marketplace listing",
+        "value": {
+          "title": "Prepare the Marketplace listing",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [Marketplace listing guide](https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing).",
+              "paste": null
+            },
+            {
+              "text": "Fill in the listing name and description, category and tags, listing images and logo, and the public connection to associate.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Make sure you are a connection owner and an owner or admin of your Marketplace profile.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the listing details are filled in.",
+          "role": null,
+          "url": "https://developers.notion.com/guides/connections-and-tokens/public-integrations/marketplace-listing",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Complete the listing details."
+            }
+          ],
+          "condition": "Only if you list on the Marketplace",
+          "costText": null,
+          "timeText": "1 to 2 hours",
+          "time": {
+            "min": 1,
+            "max": 2,
+            "unit": "hours"
+          },
+          "images": [],
+          "draft": {
+            "label": "Listing description",
+            "text": "[App name] lets you [what it does] with your Notion pages. It asks only for the capabilities it needs: [list]."
+          },
+          "claims": [
+            {
+              "text": "Listing details include name, description, category, tags, images, logo and the associated connection.",
+              "sourceUrl": null,
+              "quote": "F26",
+              "endpointUrl": null
+            },
+            {
+              "text": "To publish you must be a connection owner and an owner or admin of your Marketplace profile.",
+              "sourceUrl": null,
+              "quote": "F29",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:37:11.674Z",
+      "elapsedMs": 162669,
+      "kind": "draft",
+      "message": "Writing step 8: Wait for Notion's Marketplace review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for Notion's Marketplace review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:37:12.740Z",
+      "elapsedMs": 163735,
+      "kind": "draft",
+      "message": "Wrote step 8: Wait for Notion's Marketplace review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for Notion's Marketplace review",
+        "value": {
+          "title": "Wait for Notion's Marketplace review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "an email from Notion says whether the listing is approved.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Notion reviews the listing and replies by email."
+            }
+          ],
+          "condition": "Only if you list on the Marketplace",
+          "costText": null,
+          "timeText": "5 to 10 business days",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "days"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Expect to hear back within 5-10 business days via email.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:37:12.851Z",
+      "elapsedMs": 163846,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:37:13.836Z",
+      "elapsedMs": 164831,
+      "kind": "verify",
+      "message": "Checking 53 quotes against the pages"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:37:14.417Z",
+      "elapsedMs": 165412,
+      "kind": "verify",
+      "message": "Quote check: 53 of 53 found",
+      "data": {
+        "found": 53,
+        "total": 53,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:37:14.419Z",
+      "elapsedMs": 165414,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to Notion\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:37:14.420Z",
+      "elapsedMs": 165415,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 50 claims follow from their quotes (10 behind the difficulty facts and time estimates, 40 others)"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:37:27.866Z",
+      "elapsedMs": 178861,
+      "kind": "verify",
+      "message": "Second check: 50 supported, 3 partly supported, 0 not supported",
+      "data": {
+        "supported": 50,
+        "partlySupported": 3,
+        "notSupported": 0
+      }
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:37:52.260Z",
+      "elapsedMs": 203255,
+      "kind": "verify",
+      "message": "Repaired 2 claims: 0 got a better quote, 2 were split, 0 were marked unverified or unknown",
+      "data": {
+        "corrected": 2
+      }
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:38:05.836Z",
+      "elapsedMs": 216831,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 4 kept as probable"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:38:14.649Z",
+      "elapsedMs": 225644,
+      "kind": "verify",
+      "message": "Text check: 39 statements checked against the claims their numbers point to; 5 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:38:22.954Z",
+      "elapsedMs": 233949,
+      "kind": "verify",
+      "message": "Proof search: of 5 unproven statements, 0 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:38:23.110Z",
+      "elapsedMs": 234105,
+      "kind": "status",
+      "message": "Logo saved from https://www.notion.com/front-static/logo-ios.png"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:38:23.110Z",
+      "elapsedMs": 234105,
+      "kind": "logo",
+      "message": "Logo saved from https://www.notion.com/front-static/logo-ios.png",
+      "data": {
+        "url": "/api/logos/notion?v=mxlnibra",
+        "sourceUrl": "https://www.notion.com/front-static/logo-ios.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:38:23.112Z",
+      "elapsedMs": 234107,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page shows a sign-in form.",
+      "url": "https://www.notion.so/profile/integrations"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:38:23.120Z",
+      "elapsedMs": 234115,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:38:35.690Z",
+      "elapsedMs": 246685,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/notion-mxlndb49"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:38:35.691Z",
+      "elapsedMs": 246686,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:38:35.100Z",
+          "at": "2026-12-13T09:38:35.688Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://app.notion.com/login",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:38:44.250Z",
+      "elapsedMs": 255245,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:38:37.573Z",
+          "at": "2026-12-13T09:38:44.239Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                276
+              ]
+            },
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 276
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:38:50.684Z",
+      "elapsedMs": 261679,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed a value",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:38:44.320Z",
+          "at": "2026-12-13T09:38:50.682Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s3.jpg",
+          "step": 1,
+          "stage": "Sign in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:38:56.140Z",
+      "elapsedMs": 267135,
+      "kind": "walkthrough",
+      "message": "Sign-up: pressed Enter",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:38:50.717Z",
+          "at": "2026-12-13T09:38:56.138Z",
+          "tool": "key",
+          "input": {
+            "text": "Enter",
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Pressed.",
+          "screenshot": "s4.jpg",
+          "step": 1,
+          "stage": "Sign in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:38:57.383Z",
+      "elapsedMs": 268378,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:38:57.183Z",
+          "at": "2026-12-13T09:38:57.382Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://app.notion.com/login",
+          "screenshot": "s5.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:38:58.826Z",
+      "elapsedMs": 269821,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:38:58.809Z",
+          "at": "2026-12-13T09:38:58.826Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:39:00.215Z",
+      "elapsedMs": 271210,
+      "kind": "walkthrough",
+      "message": "Notion MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Notion MCP server",
+        "url": "/api/walkthrough-live/notion-mxlndb49"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:39:00.216Z",
+      "elapsedMs": 271211,
+      "kind": "walkthrough",
+      "message": "Notion MCP server: fetched https://mcp.notion.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Notion MCP server",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:39:00.143Z",
+          "at": "2026-12-13T09:39:00.215Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.notion.com/.well-known/oauth-authorization-server",
+            "method": 2
+          },
+          "output": "Method \"Notion MCP server\" starts now.\nAsked for: https://mcp.notion.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.notion.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://mcp.notion.com\",\"authorization_endpoint\":\"https://mcp.notion.com/authorize\",\"token_endpoint\":\"https://mcp.notion.com/token\",\"protected_resources\":[\"https://mcp.notion.com\",\"https://mcp.notion.com/mcp\",\"https://mcp.notion.com/sse\"],\"registration_endpoint\":\"https://mcp.notion.com/register\",\"scopes_supported\":[\"default\",\"ema_issuer:manage\"],\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\",\"urn:ietf:params:oauth:grant-type:jwt-bearer\"],\"authorization_grant_profiles_supported\":[\"urn:ietf:params:oauth:grant-profile:id-jag\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\",\"private_key_jwt\"],\"token_endpoint_auth_signing_alg_values_supported\":[\"RS256\",\"ES256\"],\"revocation_endpoint\":\"https://mcp.notion.com/token\",\"code_challenge_methods_supported\":[\"S256\"],\"authorization_response_iss_parameter_supported\":true,\"client_id_metadata_document_supported\":true,\"introspection_endpoint\":\"https://mcp.notion.com/introspect\",\"introspection_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"]}",
+          "method": "Notion MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:39:01.909Z",
+      "elapsedMs": 272904,
+      "kind": "walkthrough",
+      "message": "2: asked our code to register an app at https://mcp.notion.com/register",
+      "data": {
+        "type": "call",
+        "player": "Create by code",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:39:01.888Z",
+          "at": "2026-12-13T09:39:01.908Z",
+          "tool": "register_app",
+          "input": {
+            "address": "https://mcp.notion.com/register",
+            "method": 2
+          },
+          "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+          "method": "Notion MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:39:02.886Z",
+      "elapsedMs": 273881,
+      "kind": "walkthrough",
+      "message": "Notion MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Notion MCP server",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:39:02.870Z",
+          "at": "2026-12-13T09:39:02.886Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Notion MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:39:08.344Z",
+      "elapsedMs": 279339,
+      "kind": "walkthrough",
+      "message": "Personal access token: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Personal access token",
+        "url": "/api/walkthrough-live/notion-mxlndb49"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:39:08.345Z",
+      "elapsedMs": 279340,
+      "kind": "walkthrough",
+      "message": "Personal access token: read https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens",
+      "data": {
+        "type": "call",
+        "player": "Personal access token",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:39:04.150Z",
+          "at": "2026-12-13T09:39:08.343Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens",
+            "method": 3
+          },
+          "output": "Method \"Personal access token\" starts now.\nAsked for: https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens\nEnded at: https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens\nHTTP status: 200\nTitle: Create and manage Notion personal access tokens\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nUse this file to discover all available pages before exploring further.\n\nSkip to main content\nAssistant\n\nResponses are generated using AI and may contain mistakes.\n\nNotion Docs home page\n\nSearch...\n\n⌘ K Ask Assistant ⌘ I\n\n- Log in\n\n- Developer portal\n\n- Developer portal\n\nSearch...\n\nNavigation\nConnections and tokens\nPersonal access tokens\n\n[hidden]\nAPI Reference\nCLI Reference\nWorkers\nCustom blocks\nAdmin API\nChangelog\nExamples\n\nNotion API\n\n- Quickstart\n\n- Connections and tokens\n\n- Personal access tokens\n\n- Internal connections\n\n- Token rotation\n\n- Rotate API tokens\n\n- OAuth integrations\n\n- Public integrations\n\n- Share a connection\n\n- Authorization\n\n- Developer tools\n\nNotion MCP\n\n- Overview\n\n- Connect to Notion MCP\n\n- Supported tools\n\n- Skills via MCP\n\n- Enterprise-managed authorization\n\n- Security best practices\n\nAgent APIs\n\n- Notion Agent APIs\n\n- Agent Skills API\n\nAPI versions\n\n- Upgrading to 2026-12-01\n\n- Upgrading to 2026-03-11\n\n- Upgrading to 2025-09-03\n\nData APIs\n\n- Working with page content\n\n- Read page properties\n\n- Working with databases\n\n- Working with views\n\n- Working with comments\n\n- Working with markdown content\n\n- Working with files and media\n\nResources\n\n- Example code\n\n- Postman workspace\n\n- Historical changelog\n\nCompliance\n\n- Overview\n\n- Event reference\n\nLink previews\n\n- Introduction\n\nOn this page\nBack to top\n- When to use a PAT\n\n- How PATs work\n\n- Permissions and content access\n\n- Workspace admin controls\n- Who can create PATs\n\n- Create a PAT\n\n- Revoke a PAT\n\n- Security best practices\n\nConnections and tokens\nPersonal access tokens\nCopy page Copy page\n\nCreate and manage personal access tokens for Notion API requests, scripts, and Workers using your own permissions.\n\nCopy page Copy page\n\nPersonal access tokens (PATs) let one Notion user call the Notion API or work with Notion Workers. A PAT belongs to one workspace. For Notion API requests, it uses the workspace membership and page permissions of the person who created it.\nUse a PAT when API requests should act as you and you don’t need an internal connection or the OAuth flow for a public connection .\nWhen to use a PAT\n\nUse a PAT for personal or developer-owned workflows that one Notion user should own:\n\n- Local scripts, notebooks, and command-line tools that automate work in your own workspace.\n\n- Development and testing against the Notion API before you create a shared connection.\n\n- Third-party tools that ask you to paste a Notion token and should act with your Notion permissions.\n\n- Notion Workers development and deployment with the Notion CLI.\n\nDon’t use a PAT to authenticate a product used by many Notion users. Create a public connection so each user can authorize access with OAuth. For a team-owned automation that should not depend on one person’s permissions, use an internal connection .\nHow PATs work\n\nCreate PATs in the Developer portal . For each PAT, you choose:\n\n- A token name.\n\n- The workspace the token belongs to.\n\n- Capabilities for the token.\n\nYou can give a PAT either or both of these capabilities:\n| Capability | What it allows\n| Notion API | Read, create, update, and search content; read and create comments; and read supported user information through Notion’s REST API.\n| Workers | Deploy and manage Notion Workers with the Notion CLI.\n\nThe workspace’s PAT creation policy controls who can use the Notion API capability. Workspace members can receive the Workers capability when Notion Workers is available to the workspace.\nPATs authenticate requests the same way other credentials for the Notion API do:\nHTTP\n\nJavaScript\n\nGET /v1/users/me HTTP / 1.1\nAuthorization : Bearer {PERSONAL_A",
+          "screenshot": "s10.jpg",
+          "verdict": "opened",
+          "method": "Personal access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:39:10.226Z",
+      "elapsedMs": 281221,
+      "kind": "walkthrough",
+      "message": "Personal access token: fetched https://api.notion.com/v1/users/me",
+      "data": {
+        "type": "call",
+        "player": "Personal access token",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T09:39:09.861Z",
+          "at": "2026-12-13T09:39:10.226Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://api.notion.com/v1/users/me",
+            "method": 3
+          },
+          "output": "Asked for: https://api.notion.com/v1/users/me\nEnded at: https://api.notion.com/v1/users/me\nHTTP status: 401\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"object\":\"error\",\"status\":401,\"code\":\"unauthorized\",\"message\":\"Authorization header must use the format \\\"Bearer <token>\\\".\",\"request_id\":\"[hidden]\"}",
+          "method": "Personal access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:39:11.409Z",
+      "elapsedMs": 282404,
+      "kind": "walkthrough",
+      "message": "Personal access token: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Personal access token",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T09:39:11.394Z",
+          "at": "2026-12-13T09:39:11.409Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Personal access token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:39:17.235Z",
+      "elapsedMs": 288230,
+      "kind": "walkthrough",
+      "message": "Internal integration secret: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Internal integration secret",
+        "url": "/api/walkthrough-live/notion-mxlndb49"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:39:17.235Z",
+      "elapsedMs": 288230,
+      "kind": "walkthrough",
+      "message": "Internal integration secret: opened https://www.notion.so/profile/integrations",
+      "data": {
+        "type": "call",
+        "player": "Internal integration secret",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T09:39:11.622Z",
+          "at": "2026-12-13T09:39:17.233Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://www.notion.so/profile/integrations",
+            "method": 4
+          },
+          "output": "Method \"Internal integration secret\" starts now.\nNavigated to https://app.notion.com/profile/integrations\nCode's verdict on this page: sign in.",
+          "screenshot": "s13.jpg",
+          "verdict": "sign_in",
+          "method": "Internal integration secret"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:39:18.275Z",
+      "elapsedMs": 289270,
+      "kind": "walkthrough",
+      "message": "Internal integration secret: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Internal integration secret",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T09:39:18.268Z",
+          "at": "2026-12-13T09:39:18.275Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 4
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Internal integration secret"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:39:25.670Z",
+      "elapsedMs": 296665,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:39:25.670Z",
+      "elapsedMs": 296665,
+      "kind": "walkthrough",
+      "message": "Notion MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Notion MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:39:25.670Z",
+      "elapsedMs": 296665,
+      "kind": "walkthrough",
+      "message": "Personal access token: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Personal access token"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:39:25.670Z",
+      "elapsedMs": 296665,
+      "kind": "walkthrough",
+      "message": "Internal integration secret: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Internal integration secret"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:39:25.770Z",
+      "elapsedMs": 296765,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/notion/video-signup.mp4",
+        "durationMs": 57500,
+        "bytes": 100705
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:39:26.006Z",
+      "elapsedMs": 297001,
+      "kind": "walkthrough",
+      "message": "Personal access token: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Personal access token",
+        "url": "/api/walkthrough/notion/video-personalaccesstoken.mp4",
+        "durationMs": 3250,
+        "bytes": 38985
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:39:26.213Z",
+      "elapsedMs": 297208,
+      "kind": "walkthrough",
+      "message": "Internal integration secret: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Internal integration secret",
+        "url": "/api/walkthrough/notion/video-internalintegrationsecret.mp4",
+        "durationMs": 3000,
+        "bytes": 10576
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:39:26.630Z",
+      "elapsedMs": 297625,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/notion/video-signup.mp4",
+        "durationMs": 24000,
+        "bytes": 19975
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:39:26.643Z",
+      "elapsedMs": 297638,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "notion",
+          "provider": "Notion",
+          "startedAt": "2026-12-13T09:38:23.124Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 62548,
+          "costUsd": 0.09446529999999999,
+          "failure": null,
+          "summary": "Notion's login page rejected the test email with \"Invalid email domain\", so I could not sign in or create an account. The primary method stopped at step 1. Method 2 (Notion MCP) worked with no account: the OAuth metadata listed a registration endpoint, and registering an app there returned a client ID. Methods 3 and 4 need a signed-in account to create a token or secret. I confirmed the API returns 401 without a token and that the integrations page asks for sign-in.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to Notion",
+              "reached": "refused",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "Notion's login page showed 'Invalid email domain' for the test email, and no second email was available.",
+              "difference": "Say that Notion rejects some email domains, such as disposable ones, with 'Invalid email domain', so the developer needs a real organization email, or Google, Apple or Microsoft sign-in.",
+              "proof": [
+                "s5"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "create_by_code",
+              "target": "https://mcp.notion.com/register",
+              "whatWasTried": "Our code asked the provider to create an app, with no account (open registration). It asks each provider once, ever.",
+              "difference": "An app can be created by code, with no account, for the MCP server only.",
+              "proof": [
+                "s8"
+              ],
+              "reached": "opened",
+              "guide": "adds",
+              "whatHappened": "The provider created an app and returned a client ID. It is for the provider's MCP server only, not its normal API."
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://www.notion.so/profile/integrations",
+            "outcome": "blocked",
+            "stop": null,
+            "label": null,
+            "summary": "Notion's login page rejected the test email with \"Invalid email domain\", so I could not sign in or create an account. The primary method stopped at step 1. Method 2 (Notion MCP) worked with no account: the OAuth metadata listed a registration endpoint, and registering an app there returned a client ID. Methods 3 and 4 need a signed-in account to create a token or secret. I confirmed the API returns 401 without a token and that the integrations page asks for sign-in.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://app.notion.com/login?redirectURL=%2Fprofile%2Fintegrations",
+            "costUsd": 0.09446529999999999,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:38:35.100Z",
+                "at": "2026-12-13T09:38:35.688Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://app.notion.com/login",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:38:37.573Z",
+                "at": "2026-12-13T09:38:44.239Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      276
+                    ]
+                  },
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 276
+                }
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:38:44.320Z",
+                "at": "2026-12-13T09:38:50.682Z",
+                "tool": "type",
+                "input": {
+                  "text": "[hidden]",
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s3.jpg",
+                "step": 1,
+                "stage": "Sign in"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:38:50.717Z",
+                "at": "2026-12-13T09:38:56.138Z",
+                "tool": "key",
+                "input": {
+                  "text": "Enter",
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Pressed.",
+                "screenshot": "s4.jpg",
+                "step": 1,
+                "stage": "Sign in"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:38:57.183Z",
+                "at": "2026-12-13T09:38:57.382Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://app.notion.com/login",
+                "screenshot": "s5.jpg"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:38:58.809Z",
+                "at": "2026-12-13T09:38:58.826Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:39:00.143Z",
+                "at": "2026-12-13T09:39:00.215Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.notion.com/.well-known/oauth-authorization-server",
+                  "method": 2
+                },
+                "output": "Method \"Notion MCP server\" starts now.\nAsked for: https://mcp.notion.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.notion.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https://mcp.notion.com\",\"authorization_endpoint\":\"https://mcp.notion.com/authorize\",\"token_endpoint\":\"https://mcp.notion.com/token\",\"protected_resources\":[\"https://mcp.notion.com\",\"https://mcp.notion.com/mcp\",\"https://mcp.notion.com/sse\"],\"registration_endpoint\":\"https://mcp.notion.com/register\",\"scopes_supported\":[\"default\",\"ema_issuer:manage\"],\"response_types_supported\":[\"code\"],\"response_modes_supported\":[\"query\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\",\"urn:ietf:params:oauth:grant-type:jwt-bearer\"],\"authorization_grant_profiles_supported\":[\"urn:ietf:params:oauth:grant-profile:id-jag\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\",\"private_key_jwt\"],\"token_endpoint_auth_signing_alg_values_supported\":[\"RS256\",\"ES256\"],\"revocation_endpoint\":\"https://mcp.notion.com/token\",\"code_challenge_methods_supported\":[\"S256\"],\"authorization_response_iss_parameter_supported\":true,\"client_id_metadata_document_supported\":true,\"introspection_endpoint\":\"https://mcp.notion.com/introspect\",\"introspection_endpoint_auth_methods_supported\":[\"client_secret_basic\",\"client_secret_post\",\"none\"]}",
+                "method": "Notion MCP server"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:39:01.888Z",
+                "at": "2026-12-13T09:39:01.908Z",
+                "tool": "register_app",
+                "input": {
+                  "address": "https://mcp.notion.com/register",
+                  "method": 2
+                },
+                "output": "Result: allowed. HTTP status 201. The provider returned a client ID (hidden), for its MCP server only.",
+                "method": "Notion MCP server"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:39:02.870Z",
+                "at": "2026-12-13T09:39:02.886Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Notion MCP server"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:39:04.150Z",
+                "at": "2026-12-13T09:39:08.343Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens",
+                  "method": 3
+                },
+                "output": "Method \"Personal access token\" starts now.\nAsked for: https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens\nEnded at: https://developers.notion.com/guides/connections-and-tokens/personal-access-tokens\nHTTP status: 200\nTitle: Create and manage Notion personal access tokens\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nUse this file to discover all available pages before exploring further.\n\nSkip to main content\nAssistant\n\nResponses are generated using AI and may contain mistakes.\n\nNotion Docs home page\n\nSearch...\n\n⌘ K Ask Assistant ⌘ I\n\n- Log in\n\n- Developer portal\n\n- Developer portal\n\nSearch...\n\nNavigation\nConnections and tokens\nPersonal access tokens\n\n[hidden]\nAPI Reference\nCLI Reference\nWorkers\nCustom blocks\nAdmin API\nChangelog\nExamples\n\nNotion API\n\n- Quickstart\n\n- Connections and tokens\n\n- Personal access tokens\n\n- Internal connections\n\n- Token rotation\n\n- Rotate API tokens\n\n- OAuth integrations\n\n- Public integrations\n\n- Share a connection\n\n- Authorization\n\n- Developer tools\n\nNotion MCP\n\n- Overview\n\n- Connect to Notion MCP\n\n- Supported tools\n\n- Skills via MCP\n\n- Enterprise-managed authorization\n\n- Security best practices\n\nAgent APIs\n\n- Notion Agent APIs\n\n- Agent Skills API\n\nAPI versions\n\n- Upgrading to 2026-12-01\n\n- Upgrading to 2026-03-11\n\n- Upgrading to 2025-09-03\n\nData APIs\n\n- Working with page content\n\n- Read page properties\n\n- Working with databases\n\n- Working with views\n\n- Working with comments\n\n- Working with markdown content\n\n- Working with files and media\n\nResources\n\n- Example code\n\n- Postman workspace\n\n- Historical changelog\n\nCompliance\n\n- Overview\n\n- Event reference\n\nLink previews\n\n- Introduction\n\nOn this page\nBack to top\n- When to use a PAT\n\n- How PATs work\n\n- Permissions and content access\n\n- Workspace admin controls\n- Who can create PATs\n\n- Create a PAT\n\n- Revoke a PAT\n\n- Security best practices\n\nConnections and tokens\nPersonal access tokens\nCopy page Copy page\n\nCreate and manage personal access tokens for Notion API requests, scripts, and Workers using your own permissions.\n\nCopy page Copy page\n\nPersonal access tokens (PATs) let one Notion user call the Notion API or work with Notion Workers. A PAT belongs to one workspace. For Notion API requests, it uses the workspace membership and page permissions of the person who created it.\nUse a PAT when API requests should act as you and you don’t need an internal connection or the OAuth flow for a public connection .\nWhen to use a PAT\n\nUse a PAT for personal or developer-owned workflows that one Notion user should own:\n\n- Local scripts, notebooks, and command-line tools that automate work in your own workspace.\n\n- Development and testing against the Notion API before you create a shared connection.\n\n- Third-party tools that ask you to paste a Notion token and should act with your Notion permissions.\n\n- Notion Workers development and deployment with the Notion CLI.\n\nDon’t use a PAT to authenticate a product used by many Notion users. Create a public connection so each user can authorize access with OAuth. For a team-owned automation that should not depend on one person’s permissions, use an internal connection .\nHow PATs work\n\nCreate PATs in the Developer portal . For each PAT, you choose:\n\n- A token name.\n\n- The workspace the token belongs to.\n\n- Capabilities for the token.\n\nYou can give a PAT either or both of these capabilities:\n| Capability | What it allows\n| Notion API | Read, create, update, and search content; read and create comments; and read supported user information through Notion’s REST API.\n| Workers | Deploy and manage Notion Workers with the Notion CLI.\n\nThe workspace’s PAT creation policy controls who can use the Notion API capability. Workspace members can receive the Workers capability when Notion Workers is available to the workspace.\nPATs authenticate requests the same way other credentials for the Notion API do:\nHTTP\n\nJavaScript\n\nGET /v1/users/me HTTP / 1.1\nAuthorization : Bearer {PERSONAL_A",
+                "screenshot": "s10.jpg",
+                "verdict": "opened",
+                "method": "Personal access token"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T09:39:09.861Z",
+                "at": "2026-12-13T09:39:10.226Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://api.notion.com/v1/users/me",
+                  "method": 3
+                },
+                "output": "Asked for: https://api.notion.com/v1/users/me\nEnded at: https://api.notion.com/v1/users/me\nHTTP status: 401\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"object\":\"error\",\"status\":401,\"code\":\"unauthorized\",\"message\":\"Authorization header must use the format \\\"Bearer <token>\\\".\",\"request_id\":\"[hidden]\"}",
+                "method": "Personal access token"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T09:39:11.394Z",
+                "at": "2026-12-13T09:39:11.409Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Personal access token"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T09:39:11.622Z",
+                "at": "2026-12-13T09:39:17.233Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://www.notion.so/profile/integrations",
+                  "method": 4
+                },
+                "output": "Method \"Internal integration secret\" starts now.\nNavigated to https://app.notion.com/profile/integrations\nCode's verdict on this page: sign in.",
+                "screenshot": "s13.jpg",
+                "verdict": "sign_in",
+                "method": "Internal integration secret"
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T09:39:18.268Z",
+                "at": "2026-12-13T09:39:18.275Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 4
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Internal integration secret"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Sign-in at step 1 failed: Notion showed 'Invalid email domain' for the test email, so no account was made and steps 2 to 9 were not reached.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s5"
+              ]
+            },
+            {
+              "name": "Notion MCP server",
+              "reason": "The OAuth metadata at mcp.notion.com lists a registration endpoint, and dynamic registration there returned HTTP 201 with a client ID, which works for the MCP server only.",
+              "status": "worked",
+              "extras": [
+                {
+                  "label": "Registration endpoint",
+                  "type": "link",
+                  "value": "https://mcp.notion.com/register"
+                },
+                {
+                  "label": "Needs account",
+                  "type": "yes_no",
+                  "value": "no"
+                },
+                {
+                  "label": "Token auth methods",
+                  "type": "text",
+                  "value": "client_secret_basic, client_secret_post, none, private_key_jwt; S256 PKCE required"
+                }
+              ],
+              "proof": [
+                "s7",
+                "s8"
+              ]
+            },
+            {
+              "name": "Personal access token",
+              "reason": "Creating a token needs a signed-in Notion account in the Developer portal, which I could not get. The docs say a PAT is for personal use, and on Free workspaces only owners can create one. The API returns 401 with no token.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Not for many users",
+                  "type": "yes_no",
+                  "value": "yes"
+                }
+              ],
+              "proof": [
+                "s10",
+                "s11"
+              ]
+            },
+            {
+              "name": "Internal integration secret",
+              "reason": "The integrations page asks for sign-in, and I had no working account to create an internal integration.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s13"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "Notion's login page showed 'Invalid email domain' for the test email, and no second email was available.",
+            "pageAsked": "refused",
+            "proof": [
+              "s5"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "Say that Notion rejects some email domains, such as disposable ones, with 'Invalid email domain', so the developer needs a real organization email, or Google, Apple or Microsoft sign-in.",
+              "proof": [
+                "s5"
+              ]
+            }
+          ],
+          "stoppedAtStep": null,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 24000,
+              "bytes": 19975,
+              "moments": []
+            },
+            {
+              "method": "Personal access token",
+              "file": "video-personalaccesstoken.mp4",
+              "durationMs": 3250,
+              "bytes": 38985,
+              "moments": []
+            },
+            {
+              "method": "Internal integration secret",
+              "file": "video-internalintegrationsecret.mp4",
+              "durationMs": 3000,
+              "bytes": 10576,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s4",
+              "screenshot": "s4.jpg",
+              "method": "Sign up",
+              "atMs": 20000
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign in",
+              "step": 1,
+              "callIds": [
+                "s3",
+                "s4"
+              ],
+              "screenshot": "s4.jpg",
+              "method": "Sign up",
+              "atMs": 20000
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:39:27.046Z",
+      "elapsedMs": 298041,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: allowed, for the MCP server only (the provider returned a client ID)",
+      "url": "https://mcp.notion.com/register"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:39:27.053Z",
+      "elapsedMs": 298048,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "notion",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.4484,
+        "durationMs": 298048
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.4484,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:34:17.498Z",
+        "endedAt": "2026-12-13T09:34:28.426Z",
+        "durationMs": 10928,
+        "costUsd": 0.025372729999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 30206,
+            "outputTokens": 2558,
+            "cacheReadTokens": 6453,
+            "cacheWriteTokens": 5043,
+            "webSearches": 2,
+            "costUsd": 0.025372729999999996
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:34:31.498Z",
+        "endedAt": "2026-12-13T09:35:03.345Z",
+        "durationMs": 31847,
+        "costUsd": 0.1895324,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6422,
+            "outputTokens": 19,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0006517
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 12,
+            "outputTokens": 3948,
+            "cacheReadTokens": 133727,
+            "cacheWriteTokens": 34001,
+            "webSearches": 0,
+            "costUsd": 0.18888069999999996
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:34:31.537Z",
+        "endedAt": "2026-12-13T09:35:09.994Z",
+        "durationMs": 38457,
+        "costUsd": 0.1462716,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 59928,
+            "outputTokens": 3128,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.0475568
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 10,
+            "outputTokens": 1706,
+            "cacheReadTokens": 72148,
+            "cacheWriteTokens": 18605,
+            "webSearches": 0,
+            "costUsd": 0.0987148
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:34:31.556Z",
+        "endedAt": "2026-12-13T09:35:28.438Z",
+        "durationMs": 56882,
+        "costUsd": 0.23467290000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 49205,
+            "outputTokens": 2731,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.036286
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 4924,
+            "cacheReadTokens": 239989,
+            "cacheWriteTokens": 31277,
+            "webSearches": 0,
+            "costUsd": 0.1983869
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:34:31.517Z",
+        "endedAt": "2026-12-13T09:35:30.229Z",
+        "durationMs": 58712,
+        "costUsd": 0.24256940000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 60247,
+            "outputTokens": 2994,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.0475217
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 4463,
+            "cacheReadTokens": 183697,
+            "cacheWriteTokens": 33004,
+            "webSearches": 0,
+            "costUsd": 0.19504770000000002
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:35:30.720Z",
+        "endedAt": "2026-12-13T09:37:13.077Z",
+        "durationMs": 102357,
+        "costUsd": 0.304527,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 32611,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0032716000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 16621,
+            "cacheReadTokens": 12774,
+            "cacheWriteTokens": 33441,
+            "webSearches": 0,
+            "costUsd": 0.3012554
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:14.997Z",
+        "endedAt": "2026-12-13T09:37:25.162Z",
+        "durationMs": 10165,
+        "costUsd": 0.0196159,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2262,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00023770000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 396,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 3838,
+            "webSearches": 0,
+            "costUsd": 0.019378199999999998
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:14.685Z",
+        "endedAt": "2026-12-13T09:37:25.980Z",
+        "durationMs": 11295,
+        "costUsd": 0.0453266,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7979,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008104000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 623,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9555,
+            "webSearches": 0,
+            "costUsd": 0.0445162
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:14.962Z",
+        "endedAt": "2026-12-13T09:37:26.563Z",
+        "durationMs": 11601,
+        "costUsd": 0.0461706,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8039,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008144
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 683,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9615,
+            "webSearches": 0,
+            "costUsd": 0.0453562
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:14.748Z",
+        "endedAt": "2026-12-13T09:37:26.646Z",
+        "durationMs": 11898,
+        "costUsd": 0.0481023,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8456,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008581000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 705,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10032,
+            "webSearches": 0,
+            "costUsd": 0.0472442
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:14.492Z",
+        "endedAt": "2026-12-13T09:37:26.715Z",
+        "durationMs": 12223,
+        "costUsd": 0.0444668,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7521,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0007626
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 725,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9097,
+            "webSearches": 0,
+            "costUsd": 0.0437042
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:27.868Z",
+        "endedAt": "2026-12-13T09:37:38.616Z",
+        "durationMs": 10748,
+        "costUsd": 0.0012130200000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1473,
+            "outputTokens": 1187,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2326,
+            "webSearches": 0,
+            "costUsd": 0.0012130200000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:39.238Z",
+        "endedAt": "2026-12-13T09:37:46.887Z",
+        "durationMs": 7649,
+        "costUsd": 0.00150433,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2780,
+            "outputTokens": 980,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 3633,
+            "webSearches": 0,
+            "costUsd": 0.00150433
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:47.577Z",
+        "endedAt": "2026-12-13T09:37:51.284Z",
+        "durationMs": 3707,
+        "costUsd": 0.016757400000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2695,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.000281
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 222,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 3529,
+            "webSearches": 0,
+            "costUsd": 0.016476400000000002
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:52.310Z",
+        "endedAt": "2026-12-13T09:38:05.216Z",
+        "durationMs": 12906,
+        "costUsd": 0.0023444299999999998,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3222,
+            "outputTokens": 2398,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4075,
+            "webSearches": 0,
+            "costUsd": 0.0023444299999999998
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:52.276Z",
+        "endedAt": "2026-12-13T09:38:05.502Z",
+        "durationMs": 13226,
+        "costUsd": 0.00293232,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4869,
+            "outputTokens": 2576,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5722,
+            "webSearches": 0,
+            "costUsd": 0.00293232
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:52.294Z",
+        "endedAt": "2026-12-13T09:38:10.042Z",
+        "durationMs": 17748,
+        "costUsd": 0.00292922,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3497,
+            "outputTokens": 3393,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 4350,
+            "webSearches": 0,
+            "costUsd": 0.00292922
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:37:52.262Z",
+        "endedAt": "2026-12-13T09:38:13.843Z",
+        "durationMs": 21581,
+        "costUsd": 0.00391262,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5180,
+            "outputTokens": 4350,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6033,
+            "webSearches": 0,
+            "costUsd": 0.00391262
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:38:16.465Z",
+        "endedAt": "2026-12-13T09:38:21.633Z",
+        "durationMs": 5168,
+        "costUsd": 0.00107163,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1816,
+            "outputTokens": 696,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2669,
+            "webSearches": 0,
+            "costUsd": 0.00107163
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:38:31.543Z",
+        "endedAt": "2026-12-13T09:39:24.401Z",
+        "durationMs": 52858,
+        "costUsd": 0.09446529999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3311,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00034110000000000005
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 2279,
+            "cacheReadTokens": 202102,
+            "cacheWriteTokens": 12769,
+            "webSearches": 0,
+            "costUsd": 0.09412419999999999
+          }
+        ]
+      }
+    ]
+  }
+}

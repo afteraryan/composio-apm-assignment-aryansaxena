@@ -5,14 +5,14 @@
  *  - the walkthrough agent, from trying the method: its result and extra fields it chose (walkthrough.methodResults).
  * Code attaches a result to each method from its own facts first: code's registration request (guide.registration,
  * on the method the agent named when it asked for it), the stops code made, the app code saw created, the methods
- * whose time ran out. Then the agent's own report. Methods the agent found itself, and an MCP-only registration that
- * matches no listed method, become methods of their own.
+ * whose time ran out. Then the agent's own report. An MCP-only registration that matches no listed method becomes a
+ * method of its own. The agent tries only the methods it is given (14 December 2026), so it adds none.
  * Pure: no network, no model. The pages read methodsView.
  */
 import type { Claim, Guide, TimeRange } from "./schema";
 import { cleanExtras, extraText, type Extra } from "./extras";
 import { providerDomain, REGISTRATION_REASONS, type RegistrationCheck } from "./registration";
-import { methodName, PERSON_REASONS, PLAYERS, playerOf, sameMethod, TIME_UP_LABEL, type AgentMethodResult, type SignUp } from "./walkthrough";
+import { isPrimary, methodName, PERSON_REASONS, PLAYERS, playerOf, sameMethod, TIME_UP_LABEL, type AgentMethodResult, type SignUp } from "./walkthrough";
 import { stripMarks } from "./references";
 
 /** A method's own time and cost: a simple value each, with its claim (missing in older guides). */
@@ -58,8 +58,8 @@ export function sameSite(where: string, address: string | null | undefined): boo
   return d !== null && d === providerDomain(`https://${b}`);
 }
 
-/** The main method and the step check are the guide's own route, never an alternate method. */
-const isOwnRoute = (name: string) => sameMethod(name, PLAYERS.sign_up) || sameMethod(name, PLAYERS.browser) || /^main(?: method)?$/i.test(name.trim());
+/** The primary method and the older step check are the guide's own route, never an alternate method. */
+const isOwnRoute = (name: string) => isPrimary(name) || name === PLAYERS.browser;
 
 /** The listed method a name means: the same name, the method's id, or a name that holds the other (sameMethod). */
 function listedMethod<M extends { id: string; name: string }>(methods: M[], name: string | null | undefined): M | undefined {
@@ -107,7 +107,7 @@ export type MethodResult = {
   createByCode?: CreateByCode;
 };
 /** A method for the pages: what the docs say (extras), and what our code and agent found (result). */
-export type MethodView = Omit<StoredMethod, "claims" | "readyToTest" | "cost"> & { result: MethodResult; /** Who listed the method: the writer from the docs, our agent, or our code. */ listedBy: "docs" | "agent" | "code" };
+export type MethodView = Omit<StoredMethod, "claims" | "readyToTest" | "cost"> & { result: MethodResult; /** Who listed the method: the writer from the docs, or our code. */ listedBy: "docs" | "code" };
 
 const RANK: Record<MethodResult["status"], number> = { worked: 0, blocked: 1, not_tried: 2, neutral: 3 };
 
@@ -142,7 +142,7 @@ export function agentResult(m: Pick<StoredMethod<unknown>, "id" | "name">, s: Ag
   if ((s.appCreatedAt && calls.some((c) => c.id === s.appCreatedAt)) || calls.some((c) => c.key === "App registered")) return { status: "worked", label: "App registered", by: "agent" };
   if (calls.some((c) => c.key === "Account created")) return { status: "worked", label: "Account created", by: "agent" };
   const stop = Object.entries(s.wayStops ?? {}).find(([name]) => mine(name))?.[1];
-  if (stop) return { status: "blocked", label: `Blocked: needs ${PERSON_REASONS[stop.reason].replace(/ \(.*\)$/, "")}`, by: "agent" };
+  if (stop) return { status: "blocked", label: stop.reason === "site_blocked" ? "Blocked: the site blocked our browser" : `Blocked: needs ${PERSON_REASONS[stop.reason].replace(/ \(.*\)$/, "")}`, by: "agent" };
   if (calls.some((c) => c.key === "A person is needed here")) return { status: "blocked", label: "Blocked: a person is needed", by: "agent" };
   if ((s.timeUp ?? []).some((n) => mine(n))) return { status: "not_tried", label: TIME_UP_LABEL, by: "agent" };
   const notTried = (s.notTried ?? []).find((n) => mine(n.name));
@@ -201,14 +201,6 @@ export function methodsView(g: {
       extras: [{ label: "Registration address", type: "link", value: r.endpoint }, ...(r.mcpOnly ? [{ label: "For the MCP server only", type: "yes_no", value: "yes" }] : [])],
       listedBy: "code",
     });
-  }
-
-  // Methods the agent found itself: named on its actions or in its report, matching no listed method and not the guide's own route.
-  const named = [...(s?.calls ?? []).filter((c) => playerOf(c) !== PLAYERS.create_by_code).map((c) => methodName(c.method)), ...reports.map((x) => methodName(x.name))];
-  for (const n of named) {
-    if (!n || isOwnRoute(n) || listedMethod(methods, n)) continue;
-    const first = (s?.calls ?? []).find((c) => c.method && sameMethod(c.method, n) && typeof c.input.url === "string");
-    methods.push({ id: methodId(n, taken), name: n, description: "Our agent found this method itself; the guide's sources do not list it.", where: first ? origin(String(first.input.url)) : "", extras: [], listedBy: "agent" });
   }
 
   const code = r ? codeResult(r) : null;

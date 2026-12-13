@@ -1,0 +1,4403 @@
+{
+  "runId": "figma-mxlmvv55",
+  "slug": "figma",
+  "input": "Figma",
+  "providerName": "Figma",
+  "status": "done",
+  "startedAt": "2026-12-13T09:20:55.150Z",
+  "finishedAt": "2026-12-13T09:26:33.845Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:20:55.153Z",
+      "elapsedMs": 3,
+      "kind": "status",
+      "message": "Writing a guide for Figma",
+      "data": {
+        "providerName": "Figma",
+        "slug": "figma",
+        "triage": {
+          "reason": "Figma is a real, widely used cloud design platform that users sign in to, so a third-party app could access their data with their permission. Search results linked the official site (figma.com) and a Wikipedia entry; the developer docs are at developers.figma.com from my existing knowledge.",
+          "searches": [
+            "Figma"
+          ],
+          "site": null,
+          "website": "https://www.figma.com",
+          "docsUrl": "https://developers.figma.com/docs/rest-api/"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:20:55.154Z",
+      "elapsedMs": 5,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:20:56.696Z",
+      "elapsedMs": 1546,
+      "kind": "logo",
+      "message": "Logo found early at https://static.figma.com/app/icon/2/touch-180.png",
+      "data": {
+        "url": "/api/logos/figma?v=mxlmvwc8",
+        "sourceUrl": "https://static.figma.com/app/icon/2/touch-180.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:20:56.921Z",
+      "elapsedMs": 1771,
+      "kind": "early_answer",
+      "message": "Composio has a shared Figma app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Figma rate limits are shared with other Composio customers. Use this guide when you want your own Figma app. Developer docs: https://developers.figma.com/docs/rest-api/.",
+      "data": {
+        "providerName": "Figma",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/figma",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Figma",
+          "url": "https://docs.composio.dev/toolkits/figma",
+          "auth": [
+            "OAUTH2",
+            "API_KEY"
+          ]
+        },
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://developers.figma.com/docs/rest-api/"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:20:56.922Z",
+      "elapsedMs": 1772,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:20:56.923Z",
+      "elapsedMs": 1773,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:20:56.923Z",
+      "elapsedMs": 1773,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:20:56.944Z",
+      "elapsedMs": 1794,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:20:56.955Z",
+      "elapsedMs": 1805,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:20:56.966Z",
+      "elapsedMs": 1816,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:21:00.174Z",
+      "elapsedMs": 5024,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/authentication/",
+      "url": "https://developers.figma.com/docs/rest-api/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:21:00.516Z",
+      "elapsedMs": 5366,
+      "kind": "search",
+      "message": "Searching: Figma OAuth app publish review public app approval Figma developers",
+      "agent": "review"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:21:00.622Z",
+      "elapsedMs": 5472,
+      "kind": "search",
+      "message": "Searching: Figma OAuth app publish review how long did it take approval",
+      "agent": "reports"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:21:00.812Z",
+      "elapsedMs": 5662,
+      "kind": "search",
+      "message": "Searching: Figma MCP server remote OAuth dynamic client registration developers",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:21:00.955Z",
+      "elapsedMs": 5805,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/figma (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/figma",
+      "agent": "app"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:21:00.978Z",
+      "elapsedMs": 5828,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/scopes/",
+      "url": "https://developers.figma.com/docs/rest-api/scopes/",
+      "agent": "app"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:21:01.085Z",
+      "elapsedMs": 5935,
+      "kind": "search",
+      "message": "Searching: Figma personal access token REST API plan seat rate limits pricing developer",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:21:02.838Z",
+      "elapsedMs": 7688,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:21:04.145Z",
+      "elapsedMs": 8995,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/figma (looking for \"callback\")",
+      "url": "https://docs.composio.dev/toolkits/figma",
+      "agent": "app"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:21:05.886Z",
+      "elapsedMs": 10736,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/authentication/",
+      "url": "https://developers.figma.com/docs/rest-api/authentication/",
+      "agent": "review"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:21:06.007Z",
+      "elapsedMs": 10857,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/figma (looking for \"composio.dev/api\")",
+      "url": "https://docs.composio.dev/toolkits/figma",
+      "agent": "app"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:21:06.019Z",
+      "elapsedMs": 10869,
+      "kind": "search",
+      "message": "Searching https://forum.figma.com for: OAuth app review",
+      "url": "https://forum.figma.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:21:06.219Z",
+      "elapsedMs": 11069,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/republish-oauth-apps/",
+      "url": "https://developers.figma.com/docs/rest-api/republish-oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:21:06.548Z",
+      "elapsedMs": 11398,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/",
+      "url": "https://developers.figma.com/docs/rest-api/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:21:07.460Z",
+      "elapsedMs": 12310,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:21:07.785Z",
+      "elapsedMs": 12635,
+      "kind": "read",
+      "message": "Reading: https://forum.figma.com/ask-the-community-7/oauth-app-review-testing-clarification-54037",
+      "url": "https://forum.figma.com/ask-the-community-7/oauth-app-review-testing-clarification-54037",
+      "agent": "review"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:21:08.857Z",
+      "elapsedMs": 13707,
+      "kind": "search",
+      "message": "Searching: Composio Figma auth config custom OAuth redirect URI backend.composio.dev/api/v1/auth-apps/add",
+      "agent": "app"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:21:09.826Z",
+      "elapsedMs": 14676,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/authentication/ (looking for \"review\")",
+      "url": "https://developers.figma.com/docs/rest-api/authentication/",
+      "agent": "reports"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:21:11.222Z",
+      "elapsedMs": 16072,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/republish-oauth-apps",
+      "url": "https://developers.figma.com/docs/rest-api/republish-oauth-apps",
+      "agent": "review"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:21:11.481Z",
+      "elapsedMs": 16331,
+      "kind": "read",
+      "message": "Reading: https://help.figma.com/hc/en-us/articles/35074258201495",
+      "url": "https://help.figma.com/hc/en-us/articles/35074258201495",
+      "agent": "review"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:21:11.827Z",
+      "elapsedMs": 16677,
+      "kind": "read",
+      "message": "Reading: https://forum.figma.com/report-a-problem-6/oauth-app-review-pending-for-over-5-weeks-request-for-help-frameparcel-60429",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-review-pending-for-over-5-weeks-request-for-help-frameparcel-60429",
+      "agent": "reports"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:21:11.861Z",
+      "elapsedMs": 16711,
+      "kind": "status",
+      "message": "Read https://help.figma.com/hc/en-us/articles/35074258201495 through the site's plain-data form",
+      "url": "https://help.figma.com/hc/en-us/articles/35074258201495",
+      "agent": "review"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:21:11.863Z",
+      "elapsedMs": 16713,
+      "kind": "search",
+      "message": "Searching: Figma Community Apps Review Guidelines OAuth app review privacy policy requirements",
+      "agent": "review"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:21:12.643Z",
+      "elapsedMs": 17493,
+      "kind": "read",
+      "message": "Reading: https://forum.figma.com/report-a-problem-6/oauth-app-review-time-59362",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-review-time-59362",
+      "agent": "reports"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:21:14.164Z",
+      "elapsedMs": 19014,
+      "kind": "read",
+      "message": "Reading: https://forum.figma.com/report-a-problem-6/oauth-app-creative-studio-pending-review-since-nov-25-status-check-follow-up-60781",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-creative-studio-pending-review-since-nov-25-status-check-follow-up-60781",
+      "agent": "reports"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:21:14.182Z",
+      "elapsedMs": 19032,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/authentication/",
+      "url": "https://developers.figma.com/docs/rest-api/authentication/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:21:14.536Z",
+      "elapsedMs": 19386,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/figma-mcp-server/remote-server-installation",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:21:14.803Z",
+      "elapsedMs": 19653,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/updates-to-figmas-developer-platform/",
+      "url": "https://developers.figma.com/docs/updates-to-figmas-developer-platform/",
+      "agent": "app"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:21:16.435Z",
+      "elapsedMs": 21285,
+      "kind": "search",
+      "message": "Searching: forum.figma.com OAuth app approved after days public app approved review",
+      "agent": "reports"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:21:16.651Z",
+      "elapsedMs": 21501,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/plan-access-tokens/",
+      "url": "https://developers.figma.com/docs/rest-api/plan-access-tokens/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:21:17.008Z",
+      "elapsedMs": 21858,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/kb/guide/toolkits-figma.md",
+      "url": "https://docs.composio.dev/kb/guide/toolkits-figma.md",
+      "agent": "app"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:21:17.909Z",
+      "elapsedMs": 22759,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/docs/authentication/white-labeling-authentication (looking for \"callback\")",
+      "url": "https://docs.composio.dev/docs/authentication/white-labeling-authentication",
+      "agent": "app"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:21:17.922Z",
+      "elapsedMs": 22772,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/rate-limits",
+      "url": "https://developers.figma.com/docs/rest-api/rate-limits",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:21:19.090Z",
+      "elapsedMs": 23940,
+      "kind": "read",
+      "message": "Reading: https://help.figma.com/hc/en-us/articles/34963247780247",
+      "url": "https://help.figma.com/hc/en-us/articles/34963247780247",
+      "agent": "review"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:21:19.939Z",
+      "elapsedMs": 24789,
+      "kind": "status",
+      "message": "Read https://help.figma.com/hc/en-us/articles/34963247780247 through the site's plain-data form",
+      "url": "https://help.figma.com/hc/en-us/articles/34963247780247",
+      "agent": "review"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:21:19.974Z",
+      "elapsedMs": 24824,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/updates-to-figmas-developer-platform",
+      "url": "https://developers.figma.com/docs/updates-to-figmas-developer-platform",
+      "agent": "review"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:21:20.003Z",
+      "elapsedMs": 24853,
+      "kind": "read",
+      "message": "Reading: https://forum.figma.com/report-a-problem-6/oauth-app-koda-first-awaiting-review-for-a-few-weeks-status-and-requirements-60049",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-koda-first-awaiting-review-for-a-few-weeks-status-and-requirements-60049",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:21:20.500Z",
+      "elapsedMs": 25350,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/kb/guide/toolkits-figma",
+      "url": "https://docs.composio.dev/kb/guide/toolkits-figma",
+      "agent": "app"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:21:21.015Z",
+      "elapsedMs": 25865,
+      "kind": "search",
+      "message": "Searching: Figma OAuth app draft private public review \"app review guidelines\" developers",
+      "agent": "app"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:21:23.541Z",
+      "elapsedMs": 28391,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/oauth-apps/ (looking for \"publish\")",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:21:24.706Z",
+      "elapsedMs": 29556,
+      "kind": "search",
+      "message": "Searching: Figma developer support form contact developer platform team Discord status.figma.com",
+      "agent": "review"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:21:24.719Z",
+      "elapsedMs": 29569,
+      "kind": "read",
+      "message": "Reading: https://forum.figma.com/ask-the-community-7/understanding-oauth-requirements-for-mcp-clients-connecting-to-figma-mcp-server-52216",
+      "url": "https://forum.figma.com/ask-the-community-7/understanding-oauth-requirements-for-mcp-clients-connecting-to-figma-mcp-server-52216",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:21:26.286Z",
+      "elapsedMs": 31136,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:21:26.491Z",
+      "elapsedMs": 31341,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "agent": "app"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:21:26.842Z",
+      "elapsedMs": 31692,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:21:27.103Z",
+      "elapsedMs": 31953,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/personal-access-tokens/ (looking for \"expir\")",
+      "url": "https://developers.figma.com/docs/rest-api/personal-access-tokens/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:21:29.189Z",
+      "elapsedMs": 34039,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/docs/authentication/white-labeling-authentication (looking for \"toolkits/auth/callback\")",
+      "url": "https://docs.composio.dev/docs/authentication/white-labeling-authentication",
+      "agent": "app"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:21:29.485Z",
+      "elapsedMs": 34335,
+      "kind": "read",
+      "message": "Reading: https://forum.figma.com/ask-the-community-7/oauth-app-review-testing-clarification-54037",
+      "url": "https://forum.figma.com/ask-the-community-7/oauth-app-review-testing-clarification-54037",
+      "agent": "app"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:21:30.172Z",
+      "elapsedMs": 35022,
+      "kind": "read",
+      "message": "Reading: https://forum.figma.com/report-a-problem-6/remote-mcp-server-oauth-client-registration-issue-45936",
+      "url": "https://forum.figma.com/report-a-problem-6/remote-mcp-server-oauth-client-registration-issue-45936",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:21:30.873Z",
+      "elapsedMs": 35723,
+      "kind": "search",
+      "message": "Searching: Figma pricing Full seat Dev seat per month Professional Organization Enterprise 2026",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:21:31.259Z",
+      "elapsedMs": 36109,
+      "kind": "status",
+      "message": "Found (review_time_reports): Developer submitted Oct 15, 2026; still pending after more than 5 weeks (post dated Nov 23, 2026).",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-review-pending-for-over-5-weeks-request-for-help-frameparcel-60429",
+      "agent": "reports"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:21:31.261Z",
+      "elapsedMs": 36111,
+      "kind": "status",
+      "message": "Found (review_time_reports): Figma support (Nov 23, 2026) said high volume impacts review timelines; no estimate or queue position.",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-review-pending-for-over-5-weeks-request-for-help-frameparcel-60429",
+      "agent": "reports"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:21:31.716Z",
+      "elapsedMs": 36566,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:21:31.981Z",
+      "elapsedMs": 36831,
+      "kind": "search",
+      "message": "Searching: Figma organization admin approve OAuth apps connected apps restrict third-party apps admin settings",
+      "agent": "review"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:21:31.999Z",
+      "elapsedMs": 36849,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "url": "https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:21:34.644Z",
+      "elapsedMs": 39494,
+      "kind": "status",
+      "message": "Found (review_time_reports): Developer posted Oct 27, 2026 that a review submitted in early October, expected to take 5-10 days, had no response yet.",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-review-time-59362",
+      "agent": "reports"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:21:34.645Z",
+      "elapsedMs": 39495,
+      "kind": "status",
+      "message": "Found (review_time_reports): Developer posted Dec 8, 2026 that a public app was pending review and had heard nothing since the confirmation email.",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-creative-studio-pending-review-since-nov-25-status-check-follow-up-60781",
+      "agent": "reports"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:21:35.556Z",
+      "elapsedMs": 40406,
+      "kind": "status",
+      "message": "Closed review_time_reports as answered",
+      "agent": "reports"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:21:39.115Z",
+      "elapsedMs": 43965,
+      "kind": "read",
+      "message": "Reading: https://help.figma.com/hc/en-us/articles/4404228724759 (looking for \"OAuth\")",
+      "url": "https://help.figma.com/hc/en-us/articles/4404228724759",
+      "agent": "review"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:21:39.443Z",
+      "elapsedMs": 44293,
+      "kind": "status",
+      "message": "Read https://help.figma.com/hc/en-us/articles/4404228724759 through the site's plain-data form",
+      "url": "https://help.figma.com/hc/en-us/articles/4404228724759",
+      "agent": "review"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:21:39.676Z",
+      "elapsedMs": 44526,
+      "kind": "read",
+      "message": "Reading: https://help.figma.com/hc/en-us/articles/27468498501527 (looking for \"Dev seat\")",
+      "url": "https://help.figma.com/hc/en-us/articles/27468498501527",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:21:40.868Z",
+      "elapsedMs": 45718,
+      "kind": "read",
+      "message": "Reading: https://help.figma.com/hc/en-us/articles/360039829474 (looking for \"OAuth apps\")",
+      "url": "https://help.figma.com/hc/en-us/articles/360039829474",
+      "agent": "review"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:21:41.590Z",
+      "elapsedMs": 46440,
+      "kind": "status",
+      "message": "Read https://help.figma.com/hc/en-us/articles/360039829474 through the site's plain-data form",
+      "url": "https://help.figma.com/hc/en-us/articles/360039829474",
+      "agent": "review"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:21:41.948Z",
+      "elapsedMs": 46798,
+      "kind": "warning",
+      "message": "No readable text: https://help.figma.com/hc/en-us/articles/27468498501527. No readable text was found. Tried: the site's plain-data form (none); the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://help.figma.com/hc/en-us/articles/27468498501527",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:21:42.652Z",
+      "elapsedMs": 47502,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 45697,
+        "searches": 3,
+        "pages": 4,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:21:43.612Z",
+      "elapsedMs": 48462,
+      "kind": "read",
+      "message": "Reading: https://www.figma.com/pricing-faq/ (looking for \"$\")",
+      "url": "https://www.figma.com/pricing-faq/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:21:44.660Z",
+      "elapsedMs": 49510,
+      "kind": "status",
+      "message": "Found (create_app): Anyone creates an OAuth app at figma.com/developers/apps via Create a new app; it must be tied to a team or organization; users of the app need not be in that t",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:21:44.670Z",
+      "elapsedMs": 49520,
+      "kind": "status",
+      "message": "Found (create_app): Configuration steps: add redirect URLs on OAuth credentials page, select scopes, choose private or public, describe app, testing instructions for public apps.",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:21:44.681Z",
+      "elapsedMs": 49531,
+      "kind": "status",
+      "message": "Found (create_app): Client secret is shown only once at creation.",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:21:44.695Z",
+      "elapsedMs": 49545,
+      "kind": "status",
+      "message": "Found (own_account): New apps start in draft; the owner and plan admins can test in draft, but it cannot act for other users.",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:21:44.705Z",
+      "elapsedMs": 49555,
+      "kind": "status",
+      "message": "Found (user_limits): Private apps work for users in the associated team or org without review; public apps work for any user only after Figma approval.",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:21:44.716Z",
+      "elapsedMs": 49566,
+      "kind": "status",
+      "message": "Found (user_limits): Public apps can serve any Figma user once published and approved.",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:21:44.724Z",
+      "elapsedMs": 49574,
+      "kind": "status",
+      "message": "Found (scopes): Figma scope list; some are Enterprise-only (file_variables:*, library_analytics:read, org:*) and some only for private apps in paid plans (teams:read, file_dupl",
+      "url": "https://developers.figma.com/docs/rest-api/scopes/",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:21:44.768Z",
+      "elapsedMs": 49618,
+      "kind": "status",
+      "message": "Found (scopes): Composio notes file_variables:read is exposed only for Enterprise org members.",
+      "url": "https://docs.composio.dev/toolkits/figma",
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:21:44.792Z",
+      "elapsedMs": 49642,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's Figma toolkit page does not state a redirect URI; Composio's general docs give the callback to register as the provider redirect URI.",
+      "url": "https://docs.composio.dev/docs/authentication/white-labeling-authentication",
+      "agent": "app"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:21:44.793Z",
+      "elapsedMs": 49643,
+      "kind": "status",
+      "message": "Found (alternate_methods): Figma MCP server publishes OAuth metadata with a dynamic registration endpoint; access limited to catalogued clients.",
+      "url": "https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "agent": "app"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:21:44.807Z",
+      "elapsedMs": 49657,
+      "kind": "status",
+      "message": "Found (review_time_reports): Developer reported public OAuth review rejected repeatedly over testing flow; Figma staff said reviewer uses a service account, test credentials are for the dev",
+      "url": "https://forum.figma.com/ask-the-community-7/oauth-app-review-testing-clarification-54037",
+      "agent": "app"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:21:46.442Z",
+      "elapsedMs": 51292,
+      "kind": "read",
+      "message": "Reading: https://www.figma.com/pricing/ (looking for \"Dev\")",
+      "url": "https://www.figma.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:21:51.507Z",
+      "elapsedMs": 56357,
+      "kind": "status",
+      "message": "Found (create_app): Apps must designate an owner team or org and declare scopes; public apps need Figma review.",
+      "url": "https://developers.figma.com/docs/updates-to-figmas-developer-platform/",
+      "agent": "app"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:21:51.510Z",
+      "elapsedMs": 56360,
+      "kind": "status",
+      "message": "Found (scopes): files:read is deprecated and replaced by granular scopes.",
+      "url": "https://developers.figma.com/docs/rest-api/scopes/",
+      "agent": "app"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:21:51.513Z",
+      "elapsedMs": 56363,
+      "kind": "status",
+      "message": "Found (scopes): file_comments:write posts and deletes comments and reactions.",
+      "url": "https://developers.figma.com/docs/rest-api/scopes/",
+      "agent": "app"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:21:51.516Z",
+      "elapsedMs": 56366,
+      "kind": "status",
+      "message": "Found (scopes): files:read and file_read are being removed; granular scopes needed.",
+      "url": "https://developers.figma.com/docs/rest-api/republish-oauth-apps/",
+      "agent": "app"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:21:51.523Z",
+      "elapsedMs": 56373,
+      "kind": "status",
+      "message": "Found (alternate_methods): MCP server limited to catalogued clients.",
+      "url": "https://developers.figma.com/docs/rest-api/scopes/",
+      "agent": "app"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:21:54.473Z",
+      "elapsedMs": 59323,
+      "kind": "status",
+      "message": "Found (alternate_methods): Plan access tokens for Organization and Enterprise plans, not tied to a user.",
+      "url": "https://developers.figma.com/docs/rest-api/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:21:54.475Z",
+      "elapsedMs": 59326,
+      "kind": "status",
+      "message": "Found (alternate_methods): Personal access token gives account-level API access.",
+      "url": "https://developers.figma.com/docs/rest-api/authentication/",
+      "agent": "app"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:21:54.699Z",
+      "elapsedMs": 59549,
+      "kind": "status",
+      "message": "Found (review_rules): Public OAuth apps are reviewed by Figma; private apps skip review",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:21:54.708Z",
+      "elapsedMs": 59558,
+      "kind": "status",
+      "message": "Found (review_rules): Public submission needs testing instructions, optional video, trial URL or login credentials",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:21:54.711Z",
+      "elapsedMs": 59561,
+      "kind": "status",
+      "message": "Found (review_rules): Figma's pre-submit list includes support contact and prepared legal documents like a privacy policy; no paid audit or sales contact is mentioned",
+      "url": "https://help.figma.com/hc/en-us/articles/34963247780247",
+      "agent": "review"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:21:54.715Z",
+      "elapsedMs": 59565,
+      "kind": "status",
+      "message": "Found (review_rules): Provider's own list of what review checks: quality, trust and safety, Figma and community fit, legal",
+      "url": "https://help.figma.com/hc/en-us/articles/34963247780247",
+      "agent": "review"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:21:54.719Z",
+      "elapsedMs": 59569,
+      "kind": "status",
+      "message": "Found (review_rules): Review rejects apps that bulk index or export file content, or enumerate files via projects endpoints",
+      "url": "https://help.figma.com/hc/en-us/articles/34963247780247",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:21:54.721Z",
+      "elapsedMs": 59571,
+      "kind": "status",
+      "message": "Found (review_rules): Each scope needs a written reason; app must have a Figma team or org as owner",
+      "url": "https://developers.figma.com/docs/updates-to-figmas-developer-platform/",
+      "agent": "review"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:21:54.726Z",
+      "elapsedMs": 59576,
+      "kind": "status",
+      "message": "Found (review_rules): Reviewer uses a dedicated Figma service account; provide login for your own app, not a Figma account; none needed if free signup (staff)",
+      "url": "https://forum.figma.com/ask-the-community-7/oauth-app-review-testing-clarification-54037",
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:21:54.730Z",
+      "elapsedMs": 59580,
+      "kind": "status",
+      "message": "Found (review_time_official): Official wording: no number, 'reasonably prompt', varies with volume",
+      "url": "https://help.figma.com/hc/en-us/articles/34963247780247",
+      "agent": "review"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:21:54.733Z",
+      "elapsedMs": 59583,
+      "kind": "status",
+      "message": "Found (review_time_official): Figma staff, Nov 13 2026: high volume, no estimate or queue position given",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-koda-first-awaiting-review-for-a-few-weeks-status-and-requirements-60049",
+      "agent": "review"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:21:54.743Z",
+      "elapsedMs": 59593,
+      "kind": "status",
+      "message": "Found (customer_admin): Public apps work for any user who authorizes; users need not be in your team or org",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:21:54.747Z",
+      "elapsedMs": 59597,
+      "kind": "status",
+      "message": "Found (customer_admin): Customer org admins can optionally require approval of OAuth apps and permissions",
+      "url": "https://help.figma.com/hc/en-us/articles/360039829474",
+      "agent": "review"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:21:54.754Z",
+      "elapsedMs": 59604,
+      "kind": "status",
+      "message": "Found (contacts): Developer platform team support form",
+      "url": "https://developers.figma.com/docs/updates-to-figmas-developer-platform/",
+      "agent": "review"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:21:54.761Z",
+      "elapsedMs": 59611,
+      "kind": "status",
+      "message": "Found (contacts): Review guidelines point to a contact form for questions",
+      "url": "https://help.figma.com/hc/en-us/articles/34963247780247",
+      "agent": "review"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:21:57.132Z",
+      "elapsedMs": 61982,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:21:57.132Z",
+      "elapsedMs": 61982,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:21:57.132Z",
+      "elapsedMs": 61982,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:21:57.133Z",
+      "elapsedMs": 61983,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:21:57.436Z",
+      "elapsedMs": 62286,
+      "kind": "status",
+      "message": "Found (customer_admin): Staff: ordinary members cannot authorize an unapproved draft; only app owner or plan admins can test it",
+      "url": "https://forum.figma.com/report-a-problem-6/oauth-app-koda-first-awaiting-review-for-a-few-weeks-status-and-requirements-60049",
+      "agent": "review"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:21:57.440Z",
+      "elapsedMs": 62290,
+      "kind": "status",
+      "message": "Found (contacts): Developer docs footer links to a Community Forum and a Discord Server",
+      "url": "https://developers.figma.com/docs/rest-api/authentication/",
+      "agent": "review"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:21:58.592Z",
+      "elapsedMs": 63442,
+      "kind": "search",
+      "message": "Searching: Composio Figma toolkit own OAuth app redirect URL callback",
+      "agent": "app"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:22:00.759Z",
+      "elapsedMs": 65609,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:22:00.759Z",
+      "elapsedMs": 65609,
+      "kind": "status",
+      "message": "Closed review_time_official as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:22:00.760Z",
+      "elapsedMs": 65610,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:22:00.760Z",
+      "elapsedMs": 65610,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:22:01.179Z",
+      "elapsedMs": 66029,
+      "kind": "status",
+      "message": "Found (cost): Private OAuth apps need no Figma review; public apps are reviewed by Figma. No fee for the OAuth app itself is stated on this page.",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:22:01.186Z",
+      "elapsedMs": 66036,
+      "kind": "status",
+      "message": "Found (cost): Plan access tokens require Organization or Enterprise plan, and Figma may change their pricing",
+      "url": "https://developers.figma.com/docs/rest-api/plan-access-tokens/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:22:01.199Z",
+      "elapsedMs": 66049,
+      "kind": "status",
+      "message": "Found (alternate_methods): Figma remote MCP server at mcp.figma.com/mcp is limited to clients in Figma's MCP catalog; new clients join a waitlist",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:22:01.204Z",
+      "elapsedMs": 66054,
+      "kind": "status",
+      "message": "Found (alternate_methods): Figma staff said in Oct 2025 that MCP client registration is not available outside approved clients and the request form does not guarantee approval",
+      "url": "https://forum.figma.com/report-a-problem-6/remote-mcp-server-oauth-client-registration-issue-45936",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:22:01.207Z",
+      "elapsedMs": 66057,
+      "kind": "status",
+      "message": "Found (alternate_methods): Figma staff: submitting the MCP client access form does not guarantee approval (beta)",
+      "url": "https://forum.figma.com/report-a-problem-6/remote-mcp-server-oauth-client-registration-issue-45936",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:22:01.210Z",
+      "elapsedMs": 66060,
+      "kind": "status",
+      "message": "Found (alternate_methods): Figma MCP supports enterprise-managed auth for Claude via Okta Cross App Access",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:22:05.716Z",
+      "elapsedMs": 70566,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 68772,
+        "searches": 4,
+        "pages": 10,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:22:06.289Z",
+      "elapsedMs": 71139,
+      "kind": "status",
+      "message": "Closed composio_redirect as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:22:08.048Z",
+      "elapsedMs": 72898,
+      "kind": "status",
+      "message": "Found (cost): Figma pricing page: Organization plan Dev seat price",
+      "url": "https://www.figma.com/pricing/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:22:08.061Z",
+      "elapsedMs": 72911,
+      "kind": "status",
+      "message": "Found (cost): MCP server Full or Dev seats get no access on Starter",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:22:08.067Z",
+      "elapsedMs": 72917,
+      "kind": "status",
+      "message": "Found (alternate_methods): Plan access tokens are made by org admins at the developer hub",
+      "url": "https://developers.figma.com/docs/rest-api/plan-access-tokens/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:22:08.069Z",
+      "elapsedMs": 72919,
+      "kind": "status",
+      "message": "Found (alternate_methods): Figma publishes OAuth authorization server metadata for MCP including a registration endpoint",
+      "url": "https://mcp.figma.com/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:22:11.329Z",
+      "elapsedMs": 76179,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 74406,
+        "searches": 3,
+        "pages": 10,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:22:12.636Z",
+      "elapsedMs": 77486,
+      "kind": "status",
+      "message": "Closed cost as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:22:12.637Z",
+      "elapsedMs": 77487,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:22:17.550Z",
+      "elapsedMs": 82400,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 80584,
+        "searches": 3,
+        "pages": 13,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:22:17.578Z",
+      "elapsedMs": 82428,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:22:37.051Z",
+      "elapsedMs": 101901,
+      "kind": "read",
+      "message": "Reading: https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "url": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:23:08.278Z",
+      "elapsedMs": 133128,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:23:08.305Z",
+      "elapsedMs": 133155,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:23:08.675Z",
+      "elapsedMs": 133525,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:23:08.676Z",
+      "elapsedMs": 133526,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:23:09.140Z",
+      "elapsedMs": 133990,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:23:09.140Z",
+      "elapsedMs": 133990,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:23:09.604Z",
+      "elapsedMs": 134454,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:23:09.605Z",
+      "elapsedMs": 134455,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:23:12.988Z",
+      "elapsedMs": 137838,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the OAuth app yourself in Figma's developer console, and a public app that any Figma user can authorize must be reviewed by Figma first.[[1]][[2]]",
+          "surprises": "Public app reviews have recently been pending for weeks with no estimate from Figma, and in draft or before approval only the app owner or plan admins can authorize the app.[[3]][[4]]",
+          "decideFirst": "Decide whether the app is private (only users of the team or organization that owns it) or public (any Figma user), because only public apps need review.[[5]][[6]]",
+          "claims": [
+            {
+              "text": "Anyone can create an OAuth app at figma.com/developers/apps and it must be tied to a team or organization.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "Figma reviews public OAuth apps, and private apps skip review.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            },
+            {
+              "text": "Figma staff said on Nov 13, 2026 that high volume of submissions is impacting review timelines and gave no estimate.",
+              "sourceUrl": null,
+              "quote": "F31",
+              "endpointUrl": null
+            },
+            {
+              "text": "Figma staff said ordinary members cannot authorize an unapproved draft; only the app owner or plan admins can test it.",
+              "sourceUrl": null,
+              "quote": "F36",
+              "endpointUrl": null
+            },
+            {
+              "text": "Private apps work for users in the associated team or organization without review.",
+              "sourceUrl": null,
+              "quote": "F9",
+              "endpointUrl": null
+            },
+            {
+              "text": "Public apps can be used for any user that authorizes, and Figma reviews them when published.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:23:12.988Z",
+      "elapsedMs": 137838,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:23:13.973Z",
+      "elapsedMs": 138823,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:23:13.973Z",
+      "elapsedMs": 138823,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:23:19.214Z",
+      "elapsedMs": 144064,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:23:19.214Z",
+      "elapsedMs": 144064,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:23:21.381Z",
+      "elapsedMs": 146231,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:23:21.381Z",
+      "elapsedMs": 146231,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:23:24.680Z",
+      "elapsedMs": 149530,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:23:24.680Z",
+      "elapsedMs": 149530,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:23:25.679Z",
+      "elapsedMs": 150530,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:23:25.680Z",
+      "elapsedMs": 150530,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:23:26.612Z",
+      "elapsedMs": 151462,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:23:26.613Z",
+      "elapsedMs": 151463,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:23:27.479Z",
+      "elapsedMs": 152329,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:23:27.480Z",
+      "elapsedMs": 152330,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:23:31.647Z",
+      "elapsedMs": 156497,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:23:31.647Z",
+      "elapsedMs": 156497,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:23:31.912Z",
+      "elapsedMs": 156762,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:23:31.913Z",
+      "elapsedMs": 156763,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:23:33.581Z",
+      "elapsedMs": 158431,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:23:33.581Z",
+      "elapsedMs": 158431,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:23:38.447Z",
+      "elapsedMs": 163297,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Personal access token",
+            "description": "A personal access token gives the holder API access as the user who made it.[[1]] It is for your own account, not for your users' accounts. Composio lists API key auth for Figma.[[2]]",
+            "where": "https://developers.figma.com/docs/rest-api/personal-access-tokens/",
+            "extras": [],
+            "claims": [
+              {
+                "text": "A personal access token gives the holder access to an account through the API as if they were the user who generated it.",
+                "sourceUrl": null,
+                "quote": "F22",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio's Figma toolkit lists OAUTH2 and API_KEY as auth.",
+                "sourceUrl": "https://docs.composio.dev/toolkits/figma",
+                "quote": "**Auth:** OAUTH2, API_KEY",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Plan access token",
+            "description": "Plan access tokens are available for Organization and Enterprise plans.[[1]] Organization administrators create them on the developer hub.[[2]] Figma may change how they are priced.[[3]]",
+            "where": "https://www.figma.com/developers/tokens",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Plan access tokens are available for Organization and Enterprise plans.",
+                "sourceUrl": null,
+                "quote": "F21",
+                "endpointUrl": null
+              },
+              {
+                "text": "Organization administrators create plan access tokens at figma.com/developers/tokens.",
+                "sourceUrl": null,
+                "quote": "F46",
+                "endpointUrl": null
+              },
+              {
+                "text": "Figma reserves the right to change how plan access tokens are supported, which may affect pricing.",
+                "sourceUrl": null,
+                "quote": "F39",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Figma remote MCP server",
+            "description": "The remote MCP server at mcp.figma.com/mcp accepts only clients in the Figma MCP catalog; new clients join a waitlist.[[1]] It publishes OAuth metadata with a registration endpoint.[[2]] Figma staff said submitting the access form does not guarantee approval.[[3]] Whether Composio supports this route was not confirmed.",
+            "where": "https://mcp.figma.com/mcp",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Only clients listed in the Figma MCP catalog can connect; new clients join a waitlist.",
+                "sourceUrl": null,
+                "quote": "F40",
+                "endpointUrl": null
+              },
+              {
+                "text": "Figma's MCP OAuth metadata lists a registration endpoint.",
+                "sourceUrl": null,
+                "quote": "F14",
+                "endpointUrl": null
+              },
+              {
+                "text": "Figma staff said submitting the form does not guarantee approval.",
+                "sourceUrl": null,
+                "quote": "F42",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:23:38.447Z",
+      "elapsedMs": 163297,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:23:40.686Z",
+      "elapsedMs": 165536,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Figma team or organization to own the app.[[1]]",
+            "A logo and a description for the app.[[2]]",
+            "Written testing steps for Figma's reviewer, if the app will be public.[[3]]",
+            "A reason for each scope you ask for.[[4]]",
+            "A way for users to contact you for support.[[5]]"
+          ],
+          "claims": [
+            {
+              "text": "The OAuth app must be associated with a team or organization.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Describe your app page requires a logo and description.",
+              "sourceUrl": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+              "quote": "On the Describe your app page, add the required logo and description for your OAuth app.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Public submissions need testing steps for the reviewer.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            },
+            {
+              "text": "Apps need to choose and explain which scopes they plan to use.",
+              "sourceUrl": null,
+              "quote": "F28",
+              "endpointUrl": null
+            },
+            {
+              "text": "Figma's pre-submission list includes a way for users to contact you for support.",
+              "sourceUrl": null,
+              "quote": "F25",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:23:40.686Z",
+      "elapsedMs": 165536,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:23:41.350Z",
+      "elapsedMs": 166200,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:23:41.351Z",
+      "elapsedMs": 166201,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:23:46.651Z",
+      "elapsedMs": 171501,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "The app shows \"Pending review by Figma\" for weeks after you submit a public app.[[1]]",
+            "why": "Figma says high submission volume is affecting review times and gives no estimate or queue position.[[2]]",
+            "fix": "Wait, and use the support form or the forum to ask for a status check; Figma gives no estimate.",
+            "workaround": "A private app works for users of the owning team or organization with no review.[[3]]",
+            "claims": [
+              {
+                "text": "One developer reported an app still showing Pending review by Figma after more than 5 weeks.",
+                "sourceUrl": null,
+                "quote": "F1",
+                "endpointUrl": null
+              },
+              {
+                "text": "Figma support said high volume affects review timelines and it cannot give an estimate or queue position.",
+                "sourceUrl": null,
+                "quote": "F2",
+                "endpointUrl": null
+              },
+              {
+                "text": "Private apps do not require Figma review.",
+                "sourceUrl": null,
+                "quote": "F9",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A teammate cannot authorize your app and the connection fails.[[1]]",
+            "why": "Ordinary members cannot authorize an unapproved draft; only the app owner or plan admins can.[[1]]",
+            "fix": "Publish the app as private, or test with the app owner or a plan admin.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Ordinary members cannot authorize an unapproved draft; only the app owner or plan admins can test it.",
+                "sourceUrl": null,
+                "quote": "F36",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A review rejection for a public app that reads file content in bulk.",
+            "why": "Figma does not permit Community Apps to index file content or to use the projects endpoints to enumerate files in an organization or team.[[1]]",
+            "fix": "Remove bulk indexing or file enumeration from the app before you resubmit.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Figma does not permit Community Apps to index file content or enumerate files with the projects endpoints.",
+                "sourceUrl": null,
+                "quote": "F27",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A 403 error that says an endpoint requires file_variables:read.",
+            "why": "The file_variables scopes are for the Enterprise plan only.[[1]]",
+            "fix": "Connect with an Enterprise organization member, or do not request variables.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "file_variables:read is noted as Enterprise plan only.",
+                "sourceUrl": null,
+                "quote": "F11",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "You lost the client secret after closing the creation dialog.",
+            "why": "The client secret is shown only once at creation.[[1]]",
+            "fix": "Store the secret at once, and paste it into the Composio auth config.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The creation dialog is the only opportunity to obtain the Client Secret.",
+                "sourceUrl": null,
+                "quote": "F7",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:23:46.652Z",
+      "elapsedMs": 171502,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:23:50.667Z",
+      "elapsedMs": 175517,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:23:50.667Z",
+      "elapsedMs": 175517,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:23:52.584Z",
+      "elapsedMs": 177434,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "How long does Figma's public OAuth app review take?",
+            "whoToAsk": "Figma's developer platform team",
+            "whereToLook": "Figma developer support form or the Figma community forum review threads"
+          },
+          {
+            "question": "Is a privacy policy URL required for public review?",
+            "whoToAsk": "Figma's developer platform team",
+            "whereToLook": "The Review and submit page in the app configuration modal and the Figma Community Apps review guidelines"
+          },
+          {
+            "question": "Is a paid Figma plan or seat needed to serve real customers?",
+            "whoToAsk": "Figma sales or support",
+            "whereToLook": "Figma pricing page and the REST API rate limits page"
+          },
+          {
+            "question": "Which redirect URI does Composio use for Figma?",
+            "whoToAsk": "Composio support",
+            "whereToLook": "The auth config page in your Composio dashboard"
+          },
+          {
+            "question": "Does Composio support the Figma remote MCP route?",
+            "whoToAsk": "Composio support",
+            "whereToLook": "Composio documentation for Figma"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:23:52.584Z",
+      "elapsedMs": 177434,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:23:53.885Z",
+      "elapsedMs": 178735,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:23:53.886Z",
+      "elapsedMs": 178736,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:23:54.049Z",
+      "elapsedMs": 178899,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to Figma and open the developer console",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to Figma and open the developer console"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:23:55.783Z",
+      "elapsedMs": 180633,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to Figma and open the developer console",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to Figma and open the developer console",
+        "value": {
+          "title": "Sign in to Figma and open the developer console",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [figma.com/developers/apps](https://www.figma.com/developers/apps) and sign in with the Figma account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": "The app must belong to a team or organization of this account.",
+          "finishedWhen": "the **My Apps** page opens.",
+          "role": "account",
+          "url": "https://www.figma.com/developers/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in to Figma with the account that will own the OAuth app."
+            },
+            {
+              "text": "Make sure you belong to the team or organization that will own it."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Click My Apps in the top toolbar, or go to figma.com/developers/apps.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:23:55.851Z",
+      "elapsedMs": 180701,
+      "kind": "draft",
+      "message": "Writing step 2: Create the OAuth app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:23:58.267Z",
+      "elapsedMs": 183117,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the OAuth app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the OAuth app",
+        "value": {
+          "title": "Create the OAuth app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the upper-right corner of the page, click **Create a new app**.",
+              "paste": null
+            },
+            {
+              "text": "Enter the app name your users will see, and select a team or organization.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Create**.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client ID** and **Client Secret** and store them securely, because the secret is shown only once.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Click **Done**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the configuration modal opens and the app is in a draft state.",
+          "role": "create_app",
+          "url": "https://www.figma.com/developers/apps",
+          "commonMistake": "Closing the dialog before copying the client secret.",
+          "actions": [
+            {
+              "text": "Decide the app name your users will see and the team or organization that owns the app."
+            },
+            {
+              "text": "Create the app and store the client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You enter a name and select a team or organization; the app must be associated with one.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "The client secret can be obtained only at creation.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:23:58.361Z",
+      "elapsedMs": 183211,
+      "kind": "draft",
+      "message": "Writing step 3: Add the redirect URL and scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URL and scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:24:01.400Z",
+      "elapsedMs": 186250,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the redirect URL and scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URL and scopes",
+        "value": {
+          "title": "Add the redirect URL and scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, start creating a Figma auth config with your own credentials and copy the redirect URI it shows.",
+              "paste": null
+            },
+            {
+              "text": "In the configuration modal, go to the **OAuth credentials** page and click **Add a redirect URL**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Paste the redirect URI from your Composio auth config.",
+              "paste": null
+            },
+            {
+              "text": "Go to the **OAuth scopes** page and select only the scopes your app needs, for example `file_content:read` and `file_comments:write`.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URL must match the redirect URI your Composio auth config shows, character for character.",
+          "finishedWhen": "the redirect URL is listed on **OAuth credentials** and your scopes are selected on **OAuth scopes**.",
+          "role": null,
+          "url": "https://www.figma.com/developers/apps",
+          "commonMistake": "Selecting scopes that do not match the endpoints you call.",
+          "actions": [
+            {
+              "text": "Add the Composio redirect URI as a redirect URL in the app."
+            },
+            {
+              "text": "Select the scopes that match the endpoints your app calls."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "On the OAuth credentials page, click Add a redirect URL.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            },
+            {
+              "text": "On the OAuth scopes page, you select the scopes for your app.",
+              "sourceUrl": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+              "quote": "On the OAuth scopes page, select one or more scopes that you want to use for your OAuth app.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:24:01.486Z",
+      "elapsedMs": 186336,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:24:02.766Z",
+      "elapsedMs": 187616,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, create an auth config for Figma with your own OAuth credentials.",
+              "paste": null
+            },
+            {
+              "text": "Paste the Client ID in the client ID field and the Client Secret in the client secret field.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown matches the one you added in Figma, then save.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is saved in Composio.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config and paste the Figma client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:24:02.816Z",
+      "elapsedMs": 187666,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own Figma account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own Figma account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:24:04.416Z",
+      "elapsedMs": 189266,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own Figma account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own Figma account",
+        "value": {
+          "title": "Connect your own Figma account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click **Connect** for the Figma auth config.",
+              "paste": null
+            },
+            {
+              "text": "Sign in to Figma as the app owner or a plan admin, then click **Allow access**.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": "A draft app can only be authorized by the owner or plan admins.",
+          "finishedWhen": "Composio shows the Figma account as connected.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": "Trying to connect with a regular team member while the app is a draft.",
+          "actions": [
+            {
+              "text": "Connect your own account as the app owner or a plan admin."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Only the app owner or plan admins can test an unapproved draft.",
+              "sourceUrl": null,
+              "quote": "F36",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:24:04.486Z",
+      "elapsedMs": 189336,
+      "kind": "draft",
+      "message": "Writing step 6: Publish the app as private",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Publish the app as private"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:24:08.009Z",
+      "elapsedMs": 192859,
+      "kind": "draft",
+      "message": "Wrote step 6: Publish the app as private",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Publish the app as private",
+        "value": {
+          "title": "Publish the app as private",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [figma.com/developers/apps](https://www.figma.com/developers/apps) and click your app.",
+              "paste": null
+            },
+            {
+              "text": "On the **Publish** page, select **Private**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "On the **Describe your app** page, add the logo and description.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "On the **Review scopes** page, check the scopes.",
+              "paste": null
+            },
+            {
+              "text": "Click **Publish** in the lower-right corner.[[3]]",
+              "paste": null
+            }
+          ],
+          "why": "A private app lets users of the owning team or organization connect without Figma review.",
+          "finishedWhen": "the app shows as published and private in **My Apps**.",
+          "role": null,
+          "url": "https://www.figma.com/developers/apps",
+          "commonMistake": "An organization admin may need to approve the app if the organization requires admin approval for OAuth apps.",
+          "actions": [
+            {
+              "text": "Choose private, add the logo and description, and publish."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 20 minutes",
+          "time": {
+            "min": 10,
+            "max": 20,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "On the Publish page you select public or private.",
+              "sourceUrl": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+              "quote": "On the Publish page, select whether you want your app to be public or private.",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Describe your app page requires a logo and description.",
+              "sourceUrl": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+              "quote": "On the Describe your app page, add the required logo and description for your OAuth app.",
+              "endpointUrl": null
+            },
+            {
+              "text": "Private apps are published with the Publish button and are available in your team or organization.",
+              "sourceUrl": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+              "quote": "For private OAuth apps, click the Publish button in the lower-right corner of the configuration modal.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:24:08.091Z",
+      "elapsedMs": 192941,
+      "kind": "draft",
+      "message": "Writing step 7: Write the testing instructions and scope reasons",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Write the testing instructions and scope reasons"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:24:11.749Z",
+      "elapsedMs": 196599,
+      "kind": "draft",
+      "message": "Wrote step 7: Write the testing instructions and scope reasons",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Write the testing instructions and scope reasons",
+        "value": {
+          "title": "Write the testing instructions and scope reasons",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Write the steps Figma's reviewer follows to test your app and understand its features.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Write one reason for each scope.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Optionally prepare a link to a testing video, and a free trial URL or login credentials for your own app.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": "Figma's reviewer uses a dedicated Figma service account for the OAuth flow, so the credentials are for your own app, not for Figma.",
+          "finishedWhen": "your testing steps and scope reasons are ready to paste into the form.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Giving a Figma account login instead of access to your own app.",
+          "actions": [
+            {
+              "text": "Prepare the testing steps and scope reasons before you submit."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "1 to 2 hours",
+          "time": {
+            "min": 60,
+            "max": 120,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": {
+            "label": "Testing instructions",
+            "text": "1. Open our app and sign up for a free account.\n2. Click Connect Figma and click Allow access.\n3. Select a Figma file and use the main feature.\n4. Confirm the result appears in our app.\nScope reasons: file_content:read to read the layers of the file the user selects; file_comments:write to post comments the user asks for."
+          },
+          "claims": [
+            {
+              "text": "Public submissions need the steps for the reviewer, an optional video and optional login credentials.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            },
+            {
+              "text": "Apps need to choose and explain which scopes they plan to use.",
+              "sourceUrl": null,
+              "quote": "F28",
+              "endpointUrl": null
+            },
+            {
+              "text": "The reviewer uses a dedicated Figma service account to complete the OAuth flow.",
+              "sourceUrl": null,
+              "quote": "F29",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:24:11.954Z",
+      "elapsedMs": 196804,
+      "kind": "draft",
+      "message": "Writing step 8: Submit the app as public",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Submit the app as public"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:24:14.628Z",
+      "elapsedMs": 199478,
+      "kind": "draft",
+      "message": "Wrote step 8: Submit the app as public",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Submit the app as public",
+        "value": {
+          "title": "Submit the app as public",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [figma.com/developers/apps](https://www.figma.com/developers/apps) and click your app.",
+              "paste": null
+            },
+            {
+              "text": "On the **Publish** page, select **Public**.",
+              "paste": null
+            },
+            {
+              "text": "On the **Testing instructions** page, enter your testing steps.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "On the **Review and submit** page, read the summary and the Figma Community Apps Review Guidelines.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Tick the checkbox that starts **By submitting my app for review**, then click **Submit for review**.",
+              "paste": null
+            }
+          ],
+          "why": "Changes to a published public app's configuration need re-review.",
+          "finishedWhen": "the app shows **Pending review by Figma** and a confirmation email arrives.",
+          "role": null,
+          "url": "https://www.figma.com/developers/apps",
+          "commonMistake": "A published public app needs re-review after any configuration change.",
+          "actions": [
+            {
+              "text": "Choose public, enter testing instructions and submit for review."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "15 to 30 minutes",
+          "time": {
+            "min": 15,
+            "max": 30,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The Testing instructions page asks for the steps the reviewer needs.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Review and submit page summarises what to expect during review.",
+              "sourceUrl": "https://developers.figma.com/docs/rest-api/oauth-apps/",
+              "quote": "On the Review and submit page (public OAuth apps only), read the summary of what to expect during the review process.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:24:14.689Z",
+      "elapsedMs": 199539,
+      "kind": "draft",
+      "message": "Writing step 9: Wait for Figma's review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for Figma's review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:24:15.984Z",
+      "elapsedMs": 200834,
+      "kind": "draft",
+      "message": "Wrote step 9: Wait for Figma's review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Wait for Figma's review",
+        "value": {
+          "title": "Wait for Figma's review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Figma emails that the app is approved, and the app can authorize any Figma user.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Figma reviews the app; no review time is published."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Figma says its goal is to be reasonably prompt and that approval times vary.",
+              "sourceUrl": null,
+              "quote": "F30",
+              "endpointUrl": null
+            },
+            {
+              "text": "Figma staff said on Nov 13, 2026 that high volume affects review timelines and gave no estimate.",
+              "sourceUrl": null,
+              "quote": "F31",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:24:16.118Z",
+      "elapsedMs": 200968,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:24:16.118Z",
+      "elapsedMs": 200968,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:24:16.186Z",
+      "elapsedMs": 201036,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": []
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:24:16.794Z",
+      "elapsedMs": 201644,
+      "kind": "verify",
+      "message": "Checking 73 quotes against the pages"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:24:17.039Z",
+      "elapsedMs": 201889,
+      "kind": "verify",
+      "message": "Quote check: 73 of 73 found",
+      "data": {
+        "found": 73,
+        "total": 73,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:24:17.041Z",
+      "elapsedMs": 201891,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to Figma and open the developer console\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:24:17.043Z",
+      "elapsedMs": 201893,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 67 claims follow from their quotes (16 behind the difficulty facts and time estimates, 51 others)"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:24:36.508Z",
+      "elapsedMs": 221358,
+      "kind": "verify",
+      "message": "Second check: 59 supported, 9 partly supported, 5 not supported",
+      "data": {
+        "supported": 59,
+        "partlySupported": 9,
+        "notSupported": 5
+      }
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:25:19.580Z",
+      "elapsedMs": 264430,
+      "kind": "verify",
+      "message": "Repaired 14 claims: 0 got a better quote, 9 were split, 5 were marked unverified or unknown",
+      "data": {
+        "corrected": 14
+      }
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:25:34.466Z",
+      "elapsedMs": 279316,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 3 kept as probable"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:25:44.275Z",
+      "elapsedMs": 289125,
+      "kind": "verify",
+      "message": "Text check: 41 statements checked against the claims their numbers point to; 4 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:25:54.556Z",
+      "elapsedMs": 299406,
+      "kind": "verify",
+      "message": "Proof search: of 4 unproven statements, 1 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:25:56.596Z",
+      "elapsedMs": 301446,
+      "kind": "status",
+      "message": "Logo saved from https://static.figma.com/app/icon/2/touch-180.png"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:25:56.596Z",
+      "elapsedMs": 301446,
+      "kind": "logo",
+      "message": "Logo saved from https://static.figma.com/app/icon/2/touch-180.png",
+      "data": {
+        "url": "/api/logos/figma?v=mxln2bqs",
+        "sourceUrl": "https://static.figma.com/app/icon/2/touch-180.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:25:56.597Z",
+      "elapsedMs": 301447,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: opened. The page opened and does not ask for sign-in.",
+      "url": "https://www.figma.com/developers/apps"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:25:56.604Z",
+      "elapsedMs": 301454,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:26:05.859Z",
+      "elapsedMs": 310710,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/figma-mxlmvv55"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:26:05.860Z",
+      "elapsedMs": 310710,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:26:05.631Z",
+          "at": "2026-12-13T09:26:05.858Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://www.figma.com/developers/apps",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T09:26:09.261Z",
+      "elapsedMs": 314111,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:26:07.420Z",
+          "at": "2026-12-13T09:26:09.256Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                1234,
+                30
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 1234,
+            "y": 30
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T09:26:10.475Z",
+      "elapsedMs": 315325,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:26:10.339Z",
+          "at": "2026-12-13T09:26:10.474Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.figma.com/signup",
+          "screenshot": "s3.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T09:26:16.907Z",
+      "elapsedMs": 321757,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:26:16.127Z",
+          "at": "2026-12-13T09:26:16.905Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                1038,
+                827
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 1038,
+            "y": 827
+          },
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T09:26:17.703Z",
+      "elapsedMs": 322553,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:26:16.933Z",
+          "at": "2026-12-13T09:26:17.701Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                438
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s5.jpg",
+          "after": "s5-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 438
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T09:26:18.692Z",
+      "elapsedMs": 323542,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed a value",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:26:17.732Z",
+          "at": "2026-12-13T09:26:18.691Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s6.jpg",
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T09:26:18.849Z",
+      "elapsedMs": 323699,
+      "kind": "walkthrough",
+      "message": "Sign-up: pressed Enter",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:26:18.711Z",
+          "at": "2026-12-13T09:26:18.847Z",
+          "tool": "key",
+          "input": {
+            "text": "Enter",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Pressed.",
+          "screenshot": "s7.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T09:26:20.008Z",
+      "elapsedMs": 324858,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:26:19.828Z",
+          "at": "2026-12-13T09:26:20.006Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.figma.com/signup",
+          "screenshot": "s8.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T09:26:22.582Z",
+      "elapsedMs": 327432,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:26:21.692Z",
+          "at": "2026-12-13T09:26:22.564Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                475
+              ]
+            },
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s9.jpg",
+          "after": "s9-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 475
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T09:26:23.238Z",
+      "elapsedMs": 328088,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed the password",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:26:22.631Z",
+          "at": "2026-12-13T09:26:23.237Z",
+          "tool": "type",
+          "input": {
+            "text": "{{PASSWORD}}",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s10.jpg",
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T09:26:27.415Z",
+      "elapsedMs": 332265,
+      "kind": "walkthrough",
+      "message": "Sign-up: pressed Enter, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T09:26:23.252Z",
+          "at": "2026-12-13T09:26:27.410Z",
+          "tool": "key",
+          "input": {
+            "text": "Enter",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Pressed.\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s11.jpg",
+          "key": "A person is needed here",
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 228,
+      "at": "2026-12-13T09:26:28.532Z",
+      "elapsedMs": 333382,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T09:26:28.515Z",
+          "at": "2026-12-13T09:26:28.531Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 229,
+      "at": "2026-12-13T09:26:33.400Z",
+      "elapsedMs": 338250,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 230,
+      "at": "2026-12-13T09:26:33.485Z",
+      "elapsedMs": 338335,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/figma/video-signup.mp4",
+        "durationMs": 28000,
+        "bytes": 40986
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 231,
+      "at": "2026-12-13T09:26:33.830Z",
+      "elapsedMs": 338680,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/figma/video-signup.mp4",
+        "durationMs": 19250,
+        "bytes": 35896
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 232,
+      "at": "2026-12-13T09:26:33.841Z",
+      "elapsedMs": 338691,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "figma",
+          "provider": "Figma",
+          "startedAt": "2026-12-13T09:25:56.606Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 36795,
+          "costUsd": 0.0725385,
+          "failure": null,
+          "summary": "I opened the Figma developer console, which showed Apps with a disabled Create a new app button and Log in and Sign up links. I declined cookies and went to sign up with the test email and password. A CAPTCHA appeared after I submitted the form, and code closed the method. I could not make an account, so steps 2 to 10 were not reached.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to Figma and open the developer console",
+              "reached": "bot_check",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The developer console needs a Figma login, and the sign-up form showed a CAPTCHA after the email and password were submitted.",
+              "difference": "Say that the Create a new app button is disabled until you log in, and that email sign-up can hit a CAPTCHA, so a person may need to make the account or use Google sign-in.",
+              "proof": [
+                "s1",
+                "s3",
+                "s8",
+                "s11"
+              ]
+            }
+          ],
+          "tries": [],
+          "signUp": {
+            "startUrl": "https://www.figma.com/developers/apps",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "human_check",
+              "text": "a CAPTCHA is on the page"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "human_check",
+                "text": "a CAPTCHA is on the page"
+              }
+            },
+            "label": null,
+            "summary": "I opened the Figma developer console, which showed Apps with a disabled Create a new app button and Log in and Sign up links. I declined cookies and went to sign up with the test email and password. A CAPTCHA appeared after I submitted the form, and code closed the method. I could not make an account, so steps 2 to 10 were not reached.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://www.figma.com/signup?cont=/developers/apps",
+            "costUsd": 0.0725385,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:26:05.631Z",
+                "at": "2026-12-13T09:26:05.858Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://www.figma.com/developers/apps",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:26:07.420Z",
+                "at": "2026-12-13T09:26:09.256Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      1234,
+                      30
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 1234,
+                  "y": 30
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:26:10.339Z",
+                "at": "2026-12-13T09:26:10.474Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.figma.com/signup",
+                "screenshot": "s3.jpg"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:26:16.127Z",
+                "at": "2026-12-13T09:26:16.905Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      1038,
+                      827
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s4.jpg",
+                "after": "s4-after.jpg",
+                "point": {
+                  "x": 1038,
+                  "y": 827
+                },
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:26:16.933Z",
+                "at": "2026-12-13T09:26:17.701Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      438
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s5.jpg",
+                "after": "s5-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 438
+                }
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:26:17.732Z",
+                "at": "2026-12-13T09:26:18.691Z",
+                "tool": "type",
+                "input": {
+                  "text": "[hidden]",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s6.jpg",
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:26:18.711Z",
+                "at": "2026-12-13T09:26:18.847Z",
+                "tool": "key",
+                "input": {
+                  "text": "Enter",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Pressed.",
+                "screenshot": "s7.jpg"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:26:19.828Z",
+                "at": "2026-12-13T09:26:20.006Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.figma.com/signup",
+                "screenshot": "s8.jpg"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:26:21.692Z",
+                "at": "2026-12-13T09:26:22.564Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      475
+                    ]
+                  },
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s9.jpg",
+                "after": "s9-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 475
+                }
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:26:22.631Z",
+                "at": "2026-12-13T09:26:23.237Z",
+                "tool": "type",
+                "input": {
+                  "text": "{{PASSWORD}}",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s10.jpg",
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T09:26:23.252Z",
+                "at": "2026-12-13T09:26:27.410Z",
+                "tool": "key",
+                "input": {
+                  "text": "Enter",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Pressed.\nSTOPPED BY RULE: a CAPTCHA is on the page. Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s11.jpg",
+                "key": "A person is needed here",
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T09:26:28.515Z",
+                "at": "2026-12-13T09:26:28.531Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Signing up for Figma with email and password triggered a CAPTCHA, so code closed the method before I could reach the console or create an app.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s3",
+                "s8",
+                "s11"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The developer console needs a Figma login, and the sign-up form showed a CAPTCHA after the email and password were submitted.",
+            "pageAsked": "bot_check",
+            "proof": [
+              "s1",
+              "s3",
+              "s8",
+              "s11"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "Say that the Create a new app button is disabled until you log in, and that email sign-up can hit a CAPTCHA, so a person may need to make the account or use Google sign-in.",
+              "proof": [
+                "s1",
+                "s11"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 19250,
+              "bytes": 35896,
+              "moments": [
+                {
+                  "callId": "s11",
+                  "key": "A person is needed here",
+                  "atMs": 16000,
+                  "step": null
+                }
+              ]
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s11",
+              "screenshot": "s11.jpg",
+              "method": "Sign up",
+              "atMs": 16000
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s4",
+                "s6",
+                "s10",
+                "s11"
+              ],
+              "screenshot": "s11.jpg",
+              "method": "Sign up",
+              "atMs": 16000
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 233,
+      "at": "2026-12-13T09:26:33.841Z",
+      "elapsedMs": 338691,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: refused, for the MCP server only (the provider answered our request with a 4xx error)",
+      "url": "https://api.figma.com/v1/oauth/mcp/register"
+    },
+    {
+      "seq": 234,
+      "at": "2026-12-13T09:26:33.845Z",
+      "elapsedMs": 338695,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "figma",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 2.0802,
+        "durationMs": 338695
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 2.0803,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:20:46.310Z",
+        "endedAt": "2026-12-13T09:20:54.571Z",
+        "durationMs": 8261,
+        "costUsd": 0.01274163,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 14968,
+            "outputTokens": 1041,
+            "cacheReadTokens": 6453,
+            "cacheWriteTokens": 3299,
+            "webSearches": 1,
+            "costUsd": 0.01274163
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:20:56.957Z",
+        "endedAt": "2026-12-13T09:21:42.125Z",
+        "durationMs": 45168,
+        "costUsd": 0.1584643,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 33982,
+            "outputTokens": 1659,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.024227699999999998
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 14,
+            "outputTokens": 3544,
+            "cacheReadTokens": 118046,
+            "cacheWriteTokens": 21741,
+            "webSearches": 0,
+            "costUsd": 0.13423659999999998
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:20:56.946Z",
+        "endedAt": "2026-12-13T09:22:05.165Z",
+        "durationMs": 68219,
+        "costUsd": 0.3242818,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 62180,
+            "outputTokens": 3426,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.047931
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 5093,
+            "cacheReadTokens": 409328,
+            "cacheWriteTokens": 46110,
+            "webSearches": 0,
+            "costUsd": 0.2763508
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:20:56.936Z",
+        "endedAt": "2026-12-13T09:22:10.759Z",
+        "durationMs": 73823,
+        "costUsd": 0.40355889999999994,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 49312,
+            "outputTokens": 3066,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0364642
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 26,
+            "outputTokens": 7507,
+            "cacheReadTokens": 504367,
+            "cacheWriteTokens": 60384,
+            "webSearches": 0,
+            "costUsd": 0.3670947
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:20:56.969Z",
+        "endedAt": "2026-12-13T09:22:17.017Z",
+        "durationMs": 80048,
+        "costUsd": 0.35637880000000005,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 50350,
+            "outputTokens": 3328,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.036698999999999996
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 6125,
+            "cacheReadTokens": 430458,
+            "cacheWriteTokens": 53835,
+            "webSearches": 0,
+            "costUsd": 0.31967979999999996
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:22:17.581Z",
+        "endedAt": "2026-12-13T09:24:16.225Z",
+        "durationMs": 118644,
+        "costUsd": 0.3750221,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 33124,
+            "outputTokens": 19,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0033219
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 19529,
+            "cacheReadTokens": 59502,
+            "cacheWriteTokens": 42613,
+            "webSearches": 0,
+            "costUsd": 0.37170020000000004
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:17.431Z",
+        "endedAt": "2026-12-13T09:24:24.479Z",
+        "durationMs": 7048,
+        "costUsd": 0.0335156,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5599,
+            "outputTokens": 19,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0005694
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 418,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 7175,
+            "webSearches": 0,
+            "costUsd": 0.0329462
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:17.284Z",
+        "endedAt": "2026-12-13T09:24:25.286Z",
+        "durationMs": 8002,
+        "costUsd": 0.0470998,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8456,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008556000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 605,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10032,
+            "webSearches": 0,
+            "costUsd": 0.0462442
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:17.140Z",
+        "endedAt": "2026-12-13T09:24:26.332Z",
+        "durationMs": 9192,
+        "costUsd": 0.060337600000000005,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 11104,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0011213999999999998
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 843,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 12680,
+            "webSearches": 0,
+            "costUsd": 0.059216200000000004
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:17.374Z",
+        "endedAt": "2026-12-13T09:24:26.641Z",
+        "durationMs": 9267,
+        "costUsd": 0.04930180000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8466,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008576
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 821,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10042,
+            "webSearches": 0,
+            "costUsd": 0.04844420000000001
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:17.205Z",
+        "endedAt": "2026-12-13T09:24:27.456Z",
+        "durationMs": 10251,
+        "costUsd": 0.0566747,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 10235,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0010344999999999998
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 833,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 11811,
+            "webSearches": 0,
+            "costUsd": 0.0556402
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:17.083Z",
+        "endedAt": "2026-12-13T09:24:35.708Z",
+        "durationMs": 18625,
+        "costUsd": 0.0641716,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8739,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008854
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 2196,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10315,
+            "webSearches": 0,
+            "costUsd": 0.0632862
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:36.760Z",
+        "endedAt": "2026-12-13T09:24:40.116Z",
+        "durationMs": 3356,
+        "costUsd": 0.0007665600000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1473,
+            "outputTokens": 292,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 2326,
+            "webSearches": 0,
+            "costUsd": 0.0007665600000000001
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:40.978Z",
+        "endedAt": "2026-12-13T09:24:45.854Z",
+        "durationMs": 4876,
+        "costUsd": 0.0009326200000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1345,
+            "outputTokens": 703,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2198,
+            "webSearches": 0,
+            "costUsd": 0.0009326200000000001
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:40.970Z",
+        "endedAt": "2026-12-13T09:24:49.882Z",
+        "durationMs": 8912,
+        "costUsd": 0.0018284200000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2651,
+            "outputTokens": 1711,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 3504,
+            "webSearches": 0,
+            "costUsd": 0.0018284200000000003
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:50.508Z",
+        "endedAt": "2026-12-13T09:24:56.688Z",
+        "durationMs": 6180,
+        "costUsd": 0.0019660299999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4104,
+            "outputTokens": 1109,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 4957,
+            "webSearches": 0,
+            "costUsd": 0.0019660299999999997
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:24:50.484Z",
+        "endedAt": "2026-12-13T09:25:03.653Z",
+        "durationMs": 13169,
+        "costUsd": 0.00399593,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7667,
+            "outputTokens": 3031,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 8520,
+            "webSearches": 0,
+            "costUsd": 0.00399593
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:04.246Z",
+        "endedAt": "2026-12-13T09:25:13.350Z",
+        "durationMs": 9104,
+        "costUsd": 0.0427993,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8064,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008169000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 625,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 8898,
+            "webSearches": 0,
+            "costUsd": 0.041982399999999996
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:14.705Z",
+        "endedAt": "2026-12-13T09:25:18.588Z",
+        "durationMs": 3883,
+        "costUsd": 0.0008573300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1385,
+            "outputTokens": 526,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2238,
+            "webSearches": 0,
+            "costUsd": 0.0008573300000000001
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:19.630Z",
+        "endedAt": "2026-12-13T09:25:33.870Z",
+        "durationMs": 14240,
+        "costUsd": 0.0024167299999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4113,
+            "outputTokens": 2008,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4966,
+            "webSearches": 0,
+            "costUsd": 0.0024167299999999997
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:19.597Z",
+        "endedAt": "2026-12-13T09:25:33.896Z",
+        "durationMs": 14299,
+        "costUsd": 0.00314722,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5487,
+            "outputTokens": 2635,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6340,
+            "webSearches": 0,
+            "costUsd": 0.00314722
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:19.612Z",
+        "endedAt": "2026-12-13T09:25:34.655Z",
+        "durationMs": 15043,
+        "costUsd": 0.00307092,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4741,
+            "outputTokens": 2930,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5594,
+            "webSearches": 0,
+            "costUsd": 0.00307092
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:19.584Z",
+        "endedAt": "2026-12-13T09:25:43.724Z",
+        "durationMs": 24140,
+        "costUsd": 0.00472572,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6837,
+            "outputTokens": 4982,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7690,
+            "webSearches": 0,
+            "costUsd": 0.00472572
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:45.506Z",
+        "endedAt": "2026-12-13T09:25:49.734Z",
+        "durationMs": 4228,
+        "costUsd": 0.00108763,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1806,
+            "outputTokens": 734,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2659,
+            "webSearches": 0,
+            "costUsd": 0.00108763
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:25:50.622Z",
+        "endedAt": "2026-12-13T09:25:53.473Z",
+        "durationMs": 2851,
+        "costUsd": 0.011320899999999998,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1635,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0001745
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 113,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 2469,
+            "webSearches": 0,
+            "costUsd": 0.011146399999999999
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:26:02.255Z",
+        "endedAt": "2026-12-13T09:26:32.349Z",
+        "durationMs": 30094,
+        "costUsd": 0.0725385,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3396,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0003501
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 1760,
+            "cacheReadTokens": 123084,
+            "cacheWriteTokens": 10562,
+            "webSearches": 0,
+            "costUsd": 0.0721884
+          }
+        ]
+      }
+    ]
+  }
+}

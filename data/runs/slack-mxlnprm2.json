@@ -1,0 +1,4381 @@
+{
+  "runId": "slack-mxlnprm2",
+  "slug": "slack",
+  "input": "Slack",
+  "providerName": "Slack",
+  "status": "done",
+  "startedAt": "2026-12-13T09:44:10.254Z",
+  "finishedAt": "2026-12-13T09:51:02.938Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:44:10.258Z",
+      "elapsedMs": 4,
+      "kind": "status",
+      "message": "Writing a guide for Slack",
+      "data": {
+        "providerName": "Slack",
+        "slug": "slack",
+        "triage": {
+          "reason": "\"Slack\" is a well-known real workplace messaging product that people sign in to, so third-party apps can access their data with permission. Its developer documentation is at api.slack.com.",
+          "searches": [],
+          "site": null,
+          "website": "https://slack.com",
+          "docsUrl": "https://docs.slack.dev"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:44:10.259Z",
+      "elapsedMs": 5,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:44:10.962Z",
+      "elapsedMs": 708,
+      "kind": "logo",
+      "message": "Logo found early at https://a.slack-edge.com/9cc0056/img/icons/favicon-32.png",
+      "data": {
+        "url": "/api/logos/slack?v=mxlnps5u",
+        "sourceUrl": "https://a.slack-edge.com/9cc0056/img/icons/favicon-32.png",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:44:13.573Z",
+      "elapsedMs": 3319,
+      "kind": "early_answer",
+      "message": "Composio has a shared Slack app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Slack rate limits are shared with other Composio customers. Use this guide when you want your own Slack app. Developer console: https://api.slack.com/apps. Developer docs: https://docs.slack.dev/.",
+      "data": {
+        "providerName": "Slack",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/slack",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Slack",
+          "url": "https://docs.composio.dev/toolkits/slack",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": "https://api.slack.com/apps",
+        "consoleUrlChecked": true,
+        "developerDocsUrl": "https://docs.slack.dev/"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:44:13.573Z",
+      "elapsedMs": 3319,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:44:13.574Z",
+      "elapsedMs": 3320,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:44:13.578Z",
+      "elapsedMs": 3324,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:44:13.588Z",
+      "elapsedMs": 3334,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:44:13.601Z",
+      "elapsedMs": 3347,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:44:13.618Z",
+      "elapsedMs": 3364,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:44:16.878Z",
+      "elapsedMs": 6624,
+      "kind": "search",
+      "message": "Searching: Slack Marketplace app review guidelines requirements approval time",
+      "agent": "review"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:44:16.920Z",
+      "elapsedMs": 6666,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/authentication/installing-with-oauth",
+      "url": "https://docs.slack.dev/authentication/installing-with-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:44:17.203Z",
+      "elapsedMs": 6949,
+      "kind": "search",
+      "message": "Searching: Slack Marketplace app review how long did it take approval weeks",
+      "agent": "reports"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:44:17.250Z",
+      "elapsedMs": 6996,
+      "kind": "search",
+      "message": "Searching: Slack MCP server docs.slack.dev OAuth dynamic client registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:44:17.341Z",
+      "elapsedMs": 7087,
+      "kind": "search",
+      "message": "Searching: docs.slack.dev distributing apps workspace admin approval install app",
+      "agent": "review"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:44:17.354Z",
+      "elapsedMs": 7100,
+      "kind": "search",
+      "message": "Searching: Slack app directory submission review waiting weeks developer experience 2025",
+      "agent": "reports"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:44:17.683Z",
+      "elapsedMs": 7429,
+      "kind": "search",
+      "message": "Searching: docs.slack.dev developer support contact community",
+      "agent": "review"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:44:17.690Z",
+      "elapsedMs": 7436,
+      "kind": "search",
+      "message": "Searching: Slack app manifest API apps.manifest.create app configuration token",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:44:17.720Z",
+      "elapsedMs": 7466,
+      "kind": "search",
+      "message": "Searching: Slack non-Marketplace apps rate limits conversations.history 1 request per minute distribution",
+      "agent": "app"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:44:17.990Z",
+      "elapsedMs": 7736,
+      "kind": "search",
+      "message": "Searching: Slack developer program sandbox free pricing Marketplace app review cost",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:44:19.013Z",
+      "elapsedMs": 8759,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/distribution/distributing-apps-in-the-slack-marketplace",
+      "url": "https://docs.slack.dev/distribution/distributing-apps-in-the-slack-marketplace",
+      "agent": "app"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:44:20.779Z",
+      "elapsedMs": 10525,
+      "kind": "warning",
+      "message": "No readable text: https://docs.slack.dev/distribution/distributing-apps-in-the-slack-marketplace. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://docs.slack.dev/distribution/distributing-apps-in-the-slack-marketplace",
+      "agent": "app"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:44:23.662Z",
+      "elapsedMs": 13408,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:44:23.868Z",
+      "elapsedMs": 13614,
+      "kind": "search",
+      "message": "Searching: \"Slack Marketplace\" submitted app \"weeks\" review still waiting no response developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:44:25.613Z",
+      "elapsedMs": 15359,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/developer-support",
+      "url": "https://docs.slack.dev/developer-support",
+      "agent": "review"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:44:26.213Z",
+      "elapsedMs": 15959,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/ai/slack-mcp-server/ (looking for \"Dynamic Client\")",
+      "url": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:44:26.736Z",
+      "elapsedMs": 16482,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/app-management/distribution/",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "review"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:44:27.404Z",
+      "elapsedMs": 17150,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/tools/developer-sandboxes/ (looking for \"cost\")",
+      "url": "https://docs.slack.dev/tools/developer-sandboxes/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:44:28.482Z",
+      "elapsedMs": 18228,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/app-manifests/configuring-apps-with-app-manifests (looking for \"configuration token\")",
+      "url": "https://docs.slack.dev/app-manifests/configuring-apps-with-app-manifests",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:44:28.719Z",
+      "elapsedMs": 18465,
+      "kind": "search",
+      "message": "Searching github.com/slackapi/bolt-js for: marketplace review submission weeks",
+      "url": "github.com/slackapi/bolt-js",
+      "agent": "reports"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:44:28.810Z",
+      "elapsedMs": 18556,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:44:29.211Z",
+      "elapsedMs": 18957,
+      "kind": "search",
+      "message": "Searching news.ycombinator.com for: Slack app directory review",
+      "url": "news.ycombinator.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:44:29.414Z",
+      "elapsedMs": 19160,
+      "kind": "search",
+      "message": "Searching: Slack app unlisted distribution activate public distribution install other workspaces no review scopes sensitive",
+      "agent": "app"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:44:29.981Z",
+      "elapsedMs": 19727,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/ (looking for \"privacy policy\")",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/",
+      "agent": "review"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:44:31.238Z",
+      "elapsedMs": 20984,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/admins/managing-app-approvals (looking for \"approv\")",
+      "url": "https://docs.slack.dev/admins/managing-app-approvals",
+      "agent": "review"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:44:31.820Z",
+      "elapsedMs": 21566,
+      "kind": "read",
+      "message": "Reading: https://news.ycombinator.com/item?id=18013472",
+      "url": "https://news.ycombinator.com/item?id=18013472",
+      "agent": "reports"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:44:32.518Z",
+      "elapsedMs": 22264,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/faq (looking for \"fee\")",
+      "url": "https://docs.slack.dev/faq",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:44:32.832Z",
+      "elapsedMs": 22578,
+      "kind": "search",
+      "message": "Searching: \"Slack\" marketplace approval took months \"our app\" listed Slack Marketplace blog lessons submission review",
+      "agent": "reports"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:44:32.842Z",
+      "elapsedMs": 22588,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide (looking for \"weeks\")",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "reports"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:44:33.585Z",
+      "elapsedMs": 23331,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/app-management/add-to-slack/getting-started",
+      "url": "https://docs.slack.dev/app-management/add-to-slack/getting-started",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:44:33.712Z",
+      "elapsedMs": 23458,
+      "kind": "search",
+      "message": "Searching: Slack Marketplace listing free to submit no fee commercial distribution internal apps unlisted distribution",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:44:34.719Z",
+      "elapsedMs": 24465,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://slack.com/.well-known/openid-configuration",
+      "url": "https://slack.com/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:44:34.952Z",
+      "elapsedMs": 24698,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://slack.com/.well-known/openid-configuration",
+      "url": "https://slack.com/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:44:38.408Z",
+      "elapsedMs": 28154,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/app-management/quickstart-app-settings",
+      "url": "https://docs.slack.dev/app-management/quickstart-app-settings",
+      "agent": "app"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:44:40.484Z",
+      "elapsedMs": 30230,
+      "kind": "read",
+      "message": "Reading: https://www.getqevo.com/blog/slack-app-review (looking for \"month\")",
+      "url": "https://www.getqevo.com/blog/slack-app-review",
+      "agent": "reports"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:44:41.166Z",
+      "elapsedMs": 30912,
+      "kind": "status",
+      "message": "Found (review_rules): Marketplace submission requires the app to be installed on 10+ active workspaces, otherwise blocked from submitting",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:44:41.212Z",
+      "elapsedMs": 30958,
+      "kind": "status",
+      "message": "Found (review_rules): Short demo video required for new submissions; test account credentials needed",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:44:41.236Z",
+      "elapsedMs": 30982,
+      "kind": "status",
+      "message": "Found (review_rules): Provider's list of what review requires (prerequisites)",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:44:41.330Z",
+      "elapsedMs": 31076,
+      "kind": "status",
+      "message": "Found (review_rules): Marketplace apps may not request restricted scopes such as search:read, admin.*, identity.*",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:44:41.364Z",
+      "elapsedMs": 31110,
+      "kind": "status",
+      "message": "Found (review_rules): Unlisted distribution needs no review; commercial apps should be listed",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "review"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:44:41.393Z",
+      "elapsedMs": 31139,
+      "kind": "status",
+      "message": "Found (review_time_official): Official review times: preliminary up to 10 business days, functional up to 10 weeks new, 6 weeks resubmission",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "review"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:44:41.421Z",
+      "elapsedMs": 31167,
+      "kind": "status",
+      "message": "Found (customer_admin): Some workspaces restrict installs to admins, Marketplace-only apps, or require admin approval of requests",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "review"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:44:41.452Z",
+      "elapsedMs": 31198,
+      "kind": "status",
+      "message": "Found (customer_admin): Some workspaces only allow Marketplace-listed apps or admin-only installs",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "review"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:44:41.459Z",
+      "elapsedMs": 31205,
+      "kind": "status",
+      "message": "Found (contacts): Developer Support team via support system; GitHub org for SDK bugs; Trailblazer Community; Stack Overflow slack-api tag",
+      "url": "https://docs.slack.dev/developer-support",
+      "agent": "review"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:44:41.467Z",
+      "elapsedMs": 31213,
+      "kind": "status",
+      "message": "Found (contacts): Stack Overflow slack-api tag and Trailblazer Community are community channels",
+      "url": "https://docs.slack.dev/developer-support",
+      "agent": "review"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:44:41.478Z",
+      "elapsedMs": 31224,
+      "kind": "status",
+      "message": "Found (contacts): Slack API GitHub org for tools and SDK bug reports",
+      "url": "https://docs.slack.dev/developer-support",
+      "agent": "review"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:44:41.523Z",
+      "elapsedMs": 31269,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/app-management/distribution/",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "app"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:44:41.645Z",
+      "elapsedMs": 31391,
+      "kind": "read",
+      "message": "Reading: https://levelup.gitconnected.com/how-i-published-my-own-app-in-the-slack-marketplace-and-what-the-docs-didnt-tell-me-776e365d0426?gi=c2397aeb67a8 (looking for \"month\")",
+      "url": "https://levelup.gitconnected.com/how-i-published-my-own-app-in-the-slack-marketplace-and-what-the-docs-didnt-tell-me-776e365d0426?gi=c2397aeb67a8",
+      "agent": "reports"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:44:41.794Z",
+      "elapsedMs": 31540,
+      "kind": "search",
+      "message": "Searching: Slack Marketplace app guidelines scopes restricted search:read admin scopes minimum active installations 5 workspaces",
+      "agent": "app"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:44:43.396Z",
+      "elapsedMs": 33142,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide (looking for \"fee\")",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:44:43.827Z",
+      "elapsedMs": 33573,
+      "kind": "read",
+      "message": "Reading: https://slack.com/intl/en-ie/terms-of-service/slack-marketplace (looking for \"fee\")",
+      "url": "https://slack.com/intl/en-ie/terms-of-service/slack-marketplace",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:44:44.310Z",
+      "elapsedMs": 34056,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:44:44.310Z",
+      "elapsedMs": 34056,
+      "kind": "status",
+      "message": "Closed review_time_official as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:44:44.311Z",
+      "elapsedMs": 34057,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:44:44.311Z",
+      "elapsedMs": 34057,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:44:44.318Z",
+      "elapsedMs": 34064,
+      "kind": "search",
+      "message": "Searching: Slack rate limits non-Marketplace apps conversations.history 1 request per minute 15 messages commercial distribution",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:44:48.430Z",
+      "elapsedMs": 38176,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 34842,
+        "searches": 3,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:44:48.645Z",
+      "elapsedMs": 38391,
+      "kind": "status",
+      "message": "Read https://levelup.gitconnected.com/how-i-published-my-own-app-in-the-slack-marketplace-and-what-the-docs-didnt-tell-me-776e365d0426?gi=c2397aeb67a8 with a headless browser",
+      "url": "https://levelup.gitconnected.com/how-i-published-my-own-app-in-the-slack-marketplace-and-what-the-docs-didnt-tell-me-776e365d0426?gi=c2397aeb67a8",
+      "agent": "reports"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:44:48.683Z",
+      "elapsedMs": 38429,
+      "kind": "read",
+      "message": "Reading: https://viktor.com/blog/slack-marketplace-ai-agent (looking for \"weeks\")",
+      "url": "https://viktor.com/blog/slack-marketplace-ai-agent",
+      "agent": "reports"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:44:49.549Z",
+      "elapsedMs": 39295,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/ (looking for \"installations\")",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:44:49.951Z",
+      "elapsedMs": 39697,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/ (looking for \"search:read\")",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:44:51.208Z",
+      "elapsedMs": 40954,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps (looking for \"March 3\")",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:44:51.643Z",
+      "elapsedMs": 41389,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/ai/slack-mcp-server/ (looking for \"confidential\")",
+      "url": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:44:51.991Z",
+      "elapsedMs": 41737,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/authentication/tokens (looking for \"legacy\")",
+      "url": "https://docs.slack.dev/authentication/tokens",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:44:52.109Z",
+      "elapsedMs": 41855,
+      "kind": "search",
+      "message": "Searching: Slack changelog \"Updated installation requirement for Slack Marketplace apps\" active workspaces",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:44:53.744Z",
+      "elapsedMs": 43490,
+      "kind": "status",
+      "message": "Found (review_time_reports): Qevo team (post dated 2026-08-19) took 4 months and 4 rounds of rejections to get listed.",
+      "url": "https://www.getqevo.com/blog/slack-app-review",
+      "agent": "reports"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:44:53.765Z",
+      "elapsedMs": 43511,
+      "kind": "status",
+      "message": "Found (review_time_official): Slack docs: preliminary review up to 10 business days, functional review up to 10 weeks for new apps, 6 weeks for resubmissions of published apps.",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide",
+      "agent": "reports"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:44:55.613Z",
+      "elapsedMs": 45359,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps/ (looking for \"1 request per minute\")",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:44:56.328Z",
+      "elapsedMs": 46074,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/slack (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/slack",
+      "agent": "app"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:44:57.148Z",
+      "elapsedMs": 46894,
+      "kind": "status",
+      "message": "Closed review_time_reports as answered",
+      "agent": "reports"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:44:57.790Z",
+      "elapsedMs": 47536,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/changelog/2026/09/01/slack-marketplace-install-requirement (looking for \"installation\")",
+      "url": "https://docs.slack.dev/changelog/2026/09/01/slack-marketplace-install-requirement",
+      "agent": "app"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:45:02.487Z",
+      "elapsedMs": 52233,
+      "kind": "status",
+      "message": "Found (review_time_reports): Developer says he submitted at the beginning of January and got approval in May.",
+      "url": "https://levelup.gitconnected.com/how-i-published-my-own-app-in-the-slack-marketplace-and-what-the-docs-didnt-tell-me-776e365d0426",
+      "agent": "reports"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:45:07.260Z",
+      "elapsedMs": 57006,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 53659,
+        "searches": 6,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:45:08.546Z",
+      "elapsedMs": 58292,
+      "kind": "status",
+      "message": "Found (cost): Slack Developer Program membership is free and sandboxes carry no extra cost",
+      "url": "https://docs.slack.dev/tools/developer-sandboxes/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:45:08.565Z",
+      "elapsedMs": 58311,
+      "kind": "status",
+      "message": "Found (cost): Developer sandbox is an Enterprise org usable without additional cost; extra features need a paid plan or payment method",
+      "url": "https://docs.slack.dev/tools/developer-sandboxes/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:45:08.656Z",
+      "elapsedMs": 58402,
+      "kind": "status",
+      "message": "Found (alternate_methods): Slack's official MCP server at mcp.slack.com/mcp does not support Dynamic Client Registration; needs a registered Slack app with fixed app ID",
+      "url": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:45:08.678Z",
+      "elapsedMs": 58424,
+      "kind": "status",
+      "message": "Found (alternate_methods): Slack MCP server is limited to Marketplace and internal apps; unlisted apps cannot use it",
+      "url": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:45:08.794Z",
+      "elapsedMs": 58540,
+      "kind": "status",
+      "message": "Found (alternate_methods): Partner programme: pre-release features need a Slack partner contact",
+      "url": "https://docs.slack.dev/faq",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:45:13.662Z",
+      "elapsedMs": 63408,
+      "kind": "status",
+      "message": "Found (create_app): Anyone can create a Slack app from the apps page (Create New App), choosing a workspace to develop in.",
+      "url": "https://docs.slack.dev/app-management/quickstart-app-settings/",
+      "agent": "app"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:45:14.073Z",
+      "elapsedMs": 63819,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's redirect URL for Slack is https://backend.composio.dev/api/v1/auth-apps/add, added under OAuth & Permissions > Redirect URLs.",
+      "url": "https://docs.composio.dev/toolkits/slack",
+      "agent": "app"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:45:14.269Z",
+      "elapsedMs": 64015,
+      "kind": "status",
+      "message": "Found (scopes): Composio's Slack toolkit uses user token scopes; example scopes are channels:history, chat:write, users:read; search:read is user-only.",
+      "url": "https://docs.composio.dev/toolkits/slack",
+      "agent": "app"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:45:14.305Z",
+      "elapsedMs": 64051,
+      "kind": "status",
+      "message": "Found (scopes): Marketplace review: scopes giving extensive workspace data access trigger enhanced review.",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/",
+      "agent": "app"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:45:14.348Z",
+      "elapsedMs": 64094,
+      "kind": "status",
+      "message": "Found (scopes): Enhanced-review scope list: search:read.*, *:history, files:read, canvases:read, some write scopes, admin.*",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/",
+      "agent": "app"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:45:14.395Z",
+      "elapsedMs": 64141,
+      "kind": "status",
+      "message": "Found (scopes): Apps using legacy/restricted scopes such as admin.*, identity.*, search:read are unsuitable for the Marketplace.",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/",
+      "agent": "app"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:45:14.413Z",
+      "elapsedMs": 64159,
+      "kind": "status",
+      "message": "Found (own_account): A new app is installed in its associated workspace at once with Install App; no Slack action needed.",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "app"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:45:14.438Z",
+      "elapsedMs": 64184,
+      "kind": "status",
+      "message": "Found (user_limits): Unlisted distributed apps are for pilots; commercial distribution should go through Marketplace.",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "app"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:45:14.463Z",
+      "elapsedMs": 64209,
+      "kind": "status",
+      "message": "Found (user_limits): Marketplace submission needs at least 10 installations on active workspaces, kept throughout review (as of July 2026).",
+      "url": "https://docs.slack.dev/changelog/2026/09/01/slack-marketplace-install-requirement/",
+      "agent": "app"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:45:14.479Z",
+      "elapsedMs": 64225,
+      "kind": "status",
+      "message": "Found (user_limits): Workspaces may restrict installs to admins or Marketplace-only apps.",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "app"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:45:14.499Z",
+      "elapsedMs": 64245,
+      "kind": "status",
+      "message": "Found (alternate_methods): Slack publishes a Slack MCP server and a user-token OAuth endpoint for MCP clients; MCP server not available to unlisted apps.",
+      "url": "https://docs.slack.dev/authentication/installing-with-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:45:14.533Z",
+      "elapsedMs": 64279,
+      "kind": "status",
+      "message": "Found (alternate_methods): App configuration tokens expire 12 hours after generation",
+      "url": "https://docs.slack.dev/app-manifests/configuring-apps-with-app-manifests/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:45:18.698Z",
+      "elapsedMs": 68444,
+      "kind": "status",
+      "message": "Found (cost): Non-Marketplace commercially distributed apps get tier 1 limits on conversations.history and replies",
+      "url": "https://docs.slack.dev/changelog/2025/05/29/rate-limit-changes-for-non-marketplace-apps/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:45:18.702Z",
+      "elapsedMs": 68448,
+      "kind": "status",
+      "message": "Found (alternate_methods): Add to Slack manager app creates apps via apps.manifest.create",
+      "url": "https://docs.slack.dev/app-management/add-to-slack/getting-started/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:45:18.715Z",
+      "elapsedMs": 68461,
+      "kind": "status",
+      "message": "Found (alternate_methods): Marketplace review functional part takes up to 10 weeks",
+      "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:45:19.880Z",
+      "elapsedMs": 69626,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's redirect URL for Slack is https://backend.composio.dev/api/v1/auth-apps/add, added under OAuth & Permissions > Redirect URLs.",
+      "url": "https://docs.composio.dev/toolkits/slack",
+      "agent": "app"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:45:19.893Z",
+      "elapsedMs": 69639,
+      "kind": "status",
+      "message": "Found (user_limits): By default a new Slack app can only be installed in its own workspace.",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "app"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:45:19.909Z",
+      "elapsedMs": 69655,
+      "kind": "status",
+      "message": "Found (user_limits): Distribution to other workspaces is turned on by a checklist and the Activate Public Distribution button, with no review step.",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "app"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:45:19.939Z",
+      "elapsedMs": 69685,
+      "kind": "status",
+      "message": "Found (alternate_methods): oauth.v2.user.access gives a user token and works with MCP authorization flows.",
+      "url": "https://docs.slack.dev/authentication/installing-with-oauth",
+      "agent": "app"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:45:21.912Z",
+      "elapsedMs": 71658,
+      "kind": "status",
+      "message": "Closed cost as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:45:21.912Z",
+      "elapsedMs": 71658,
+      "kind": "status",
+      "message": "Closed alternate_methods as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:45:23.534Z",
+      "elapsedMs": 73280,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:45:23.535Z",
+      "elapsedMs": 73281,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:45:23.535Z",
+      "elapsedMs": 73281,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:45:23.535Z",
+      "elapsedMs": 73281,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:45:23.535Z",
+      "elapsedMs": 73281,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:45:26.685Z",
+      "elapsedMs": 76431,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 73067,
+        "searches": 5,
+        "pages": 9,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:45:27.855Z",
+      "elapsedMs": 77601,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 74277,
+        "searches": 4,
+        "pages": 8,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:45:27.857Z",
+      "elapsedMs": 77603,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:45:47.710Z",
+      "elapsedMs": 97456,
+      "kind": "read",
+      "message": "Reading: https://docs.slack.dev/app-management/distribution/",
+      "url": "https://docs.slack.dev/app-management/distribution/",
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:46:41.242Z",
+      "elapsedMs": 150988,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:46:41.242Z",
+      "elapsedMs": 150988,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:46:41.242Z",
+      "elapsedMs": 150988,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:46:41.242Z",
+      "elapsedMs": 150988,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:46:41.243Z",
+      "elapsedMs": 150989,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:46:41.243Z",
+      "elapsedMs": 150989,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:46:41.243Z",
+      "elapsedMs": 150989,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:46:41.243Z",
+      "elapsedMs": 150989,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:46:41.651Z",
+      "elapsedMs": 151397,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the app yourself at api.slack.com/apps.[[1]] To let other workspaces install it you complete a checklist and click a button, with no review.[[2]]",
+          "surprises": "Slack says apps meant for commercial distribution should be listed in the Marketplace,[[3]] and some workspaces only allow listed apps or admin-approved installs.[[4]]",
+          "decideFirst": "Decide whether you will stay unlisted or seek a Marketplace listing, because unlisted apps get much lower rate limits on conversations.history and conversations.replies.[[5]]",
+          "claims": [
+            {
+              "text": "Anyone can create a Slack app from the apps page.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            },
+            {
+              "text": "Distribution to other workspaces is turned on by completing a checklist and clicking Activate Public Distribution.",
+              "sourceUrl": null,
+              "quote": "F35",
+              "endpointUrl": null
+            },
+            {
+              "text": "Slack says apps intended for commercial distribution should be submitted and approved for listing in the Marketplace.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "Some workspaces restrict installs to administrators or to Marketplace-listed apps.",
+              "sourceUrl": null,
+              "quote": "F28",
+              "endpointUrl": null
+            },
+            {
+              "text": "Commercially distributed apps not approved for the Marketplace get Tier 1 limits on conversations.history and conversations.replies.",
+              "sourceUrl": null,
+              "quote": "F31",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:46:41.651Z",
+      "elapsedMs": 151397,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:46:43.887Z",
+      "elapsedMs": 153633,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:46:43.887Z",
+      "elapsedMs": 153633,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:46:47.673Z",
+      "elapsedMs": 157419,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:46:47.674Z",
+      "elapsedMs": 157420,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:46:49.777Z",
+      "elapsedMs": 159523,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:46:49.777Z",
+      "elapsedMs": 159523,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:46:52.021Z",
+      "elapsedMs": 161767,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:46:52.022Z",
+      "elapsedMs": 161768,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:46:53.196Z",
+      "elapsedMs": 162942,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:46:53.197Z",
+      "elapsedMs": 162943,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:46:54.440Z",
+      "elapsedMs": 164186,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:46:54.441Z",
+      "elapsedMs": 164187,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:46:55.440Z",
+      "elapsedMs": 165186,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:46:55.440Z",
+      "elapsedMs": 165186,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:46:58.394Z",
+      "elapsedMs": 168140,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:46:58.395Z",
+      "elapsedMs": 168141,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:46:58.630Z",
+      "elapsedMs": 168376,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:46:58.631Z",
+      "elapsedMs": 168377,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:46:59.975Z",
+      "elapsedMs": 169721,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:46:59.976Z",
+      "elapsedMs": 169722,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:47:03.609Z",
+      "elapsedMs": 173355,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Slack MCP server",
+            "description": "Slack runs an MCP server for MCP clients.[[1]] It does not support Dynamic Client Registration, so it needs a registered Slack app.[[2]] Only Marketplace apps and internal apps can use it; unlisted apps cannot.[[3]] Whether Composio supports it was not checked.",
+            "where": "mcp.slack.com/mcp",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Slack's oauth.v2.user.access method works with MCP authorization flows.",
+                "sourceUrl": null,
+                "quote": "F29",
+                "endpointUrl": null
+              },
+              {
+                "text": "The Slack MCP server does not support Dynamic Client Registration.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              },
+              {
+                "text": "Only Marketplace apps and internal apps can use the Slack MCP server.",
+                "sourceUrl": null,
+                "quote": "F17",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Create the app by API",
+            "description": "You can register the same kind of app with the apps.manifest.create API method.[[1]] It needs an app configuration token, which expires 12 hours after generation.[[2]]",
+            "where": "apps.manifest.create",
+            "extras": [],
+            "claims": [
+              {
+                "text": "The manager app's user token is used to create a managed app with apps.manifest.create.",
+                "sourceUrl": null,
+                "quote": "F32",
+                "endpointUrl": null
+              },
+              {
+                "text": "Each app configuration token expires 12 hours after it is generated.",
+                "sourceUrl": null,
+                "quote": "F30",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Slack partner programme",
+            "description": "Pre-release features need a Slack partner contact: tell them which program you want to join and what you are building.[[1]]",
+            "where": "https://docs.slack.dev/faq",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Slack's FAQ says to contact your Slack partner contact and say which program you want to join.",
+                "sourceUrl": null,
+                "quote": "F18",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:47:03.609Z",
+      "elapsedMs": 173355,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:47:04.914Z",
+      "elapsedMs": 174660,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Slack workspace to develop the app in.[[1]]",
+            "For a Marketplace listing only: at least 10 active-workspace installs.[[2]]",
+            "For a Marketplace listing only: a short demo video of the app.[[3]]"
+          ],
+          "claims": [
+            {
+              "text": "You choose a workspace to develop the app in when you create it.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            },
+            {
+              "text": "Marketplace submission needs 10 or more active workspace installs.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "A short video demo is required for new Marketplace submissions.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:47:04.915Z",
+      "elapsedMs": 174661,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:47:05.550Z",
+      "elapsedMs": 175296,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:47:05.550Z",
+      "elapsedMs": 175296,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:47:09.676Z",
+      "elapsedMs": 179422,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "A user in a customer workspace cannot install the app and is asked to request approval instead.[[1]]",
+            "why": "Some workspaces restrict installs to admins or to Marketplace-listed apps.[[2]]",
+            "fix": "Ask the customer's workspace admin to approve the request or allow the app; a Marketplace listing is the other route.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Workspaces can require admin approval so users request installation instead of installing directly.",
+                "sourceUrl": null,
+                "quote": "F7",
+                "endpointUrl": null
+              },
+              {
+                "text": "Some workspaces restrict installs to administrators or to Marketplace-listed apps.",
+                "sourceUrl": null,
+                "quote": "F8",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Message history calls return few messages and are heavily rate limited for installs after May 29, 2025.[[1]]",
+            "why": "Unlisted apps get Tier 1 limits on conversations.history and conversations.replies.[[2]]",
+            "fix": "Get the app approved for the Slack Marketplace, which keeps Tier 3.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Unlisted apps get Tier 1 and up to 15 messages per request on those methods for installs after May 29, 2025.",
+                "sourceUrl": "https://docs.slack.dev/app-management/distribution/",
+                "quote": "conversations.history and conversations.replies | Tier 3 | Tier 1 and up to 15 messages per request, for installs after May 29, 2025",
+                "endpointUrl": null
+              },
+              {
+                "text": "The change applies to commercially distributed apps not approved for the Marketplace.",
+                "sourceUrl": null,
+                "quote": "F31",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Marketplace submission is blocked or rejected.[[1]]",
+            "why": "The app needs 10 or more active installs and must not request restricted scopes such as search:read or admin.*.[[2]]",
+            "fix": "Reach 10 active workspace installs and remove restricted scopes before submitting.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Marketplace submission requires the app to be installed on 10 or more active workspaces.",
+                "sourceUrl": null,
+                "quote": "F1",
+                "endpointUrl": null
+              },
+              {
+                "text": "Marketplace apps may not request legacy or restricted scopes.",
+                "sourceUrl": null,
+                "quote": "F4",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:47:09.677Z",
+      "elapsedMs": 179423,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:47:12.013Z",
+      "elapsedMs": 181759,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:47:12.013Z",
+      "elapsedMs": 181759,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:47:13.943Z",
+      "elapsedMs": 183689,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Is a privacy policy URL required for the Marketplace listing?",
+            "whoToAsk": "Slack Developer Support",
+            "whereToLook": "https://docs.slack.dev/slack-marketplace/slack-marketplace-app-guidelines-and-requirements/"
+          },
+          {
+            "question": "Is there a cap on installs for unlisted distributed apps?",
+            "whoToAsk": "Slack Developer Support",
+            "whereToLook": "https://docs.slack.dev/app-management/distribution/"
+          },
+          {
+            "question": "Does Composio support Slack's MCP server?",
+            "whoToAsk": "Composio support",
+            "whereToLook": "Composio's Slack toolkit documentation"
+          },
+          {
+            "question": "How long does it take to reach 10 active installs, and is there a Marketplace review fee?",
+            "whoToAsk": "Slack Developer Support",
+            "whereToLook": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide/"
+          },
+          {
+            "question": "What is the exact name of the Marketplace submit button?",
+            "whoToAsk": "Slack Developer Support",
+            "whereToLook": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide/"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:47:13.944Z",
+      "elapsedMs": 183690,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:47:15.911Z",
+      "elapsedMs": 185657,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:47:15.911Z",
+      "elapsedMs": 185657,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:47:16.010Z",
+      "elapsedMs": 185756,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to Slack's app console",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to Slack's app console"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:47:17.477Z",
+      "elapsedMs": 187223,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to Slack's app console",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to Slack's app console",
+        "value": {
+          "title": "Sign in to Slack's app console",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [api.slack.com/apps](https://api.slack.com/apps).",
+              "paste": null
+            },
+            {
+              "text": "Sign in with the Slack account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the **Your Apps** page opens.",
+          "role": "account",
+          "url": "https://api.slack.com/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in to the Slack app console with the account that will own the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 to 5 minutes",
+          "time": {
+            "min": 2,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/slack/create-an-app.webp",
+              "caption": "The Slack Your Apps page with the Create an App button.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:47:17.563Z",
+      "elapsedMs": 187309,
+      "kind": "draft",
+      "message": "Writing step 2: Create the Slack app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the Slack app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:47:19.843Z",
+      "elapsedMs": 189589,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the Slack app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the Slack app",
+        "value": {
+          "title": "Create the Slack app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **Create New App**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Click **From scratch**.",
+              "paste": null
+            },
+            {
+              "text": "In **App Name**, enter the name your users will see on the consent screen.",
+              "paste": null
+            },
+            {
+              "text": "Select the workspace to develop the app in.",
+              "paste": null
+            },
+            {
+              "text": "Click **Create App**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the app's **Basic Information** page opens.",
+          "role": "create_app",
+          "url": "https://api.slack.com/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the app name your users will see and create the app from scratch in your own workspace."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 to 5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/slack/from-scratch.webp",
+              "caption": "The Create an app dialog with the From scratch option.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://docs.composio.dev/images/toolkits/slack/name-and-workspace.webp",
+              "caption": "The dialog to name the app and choose a workspace.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A Slack app is created from the apps page with Create New App.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:47:19.911Z",
+      "elapsedMs": 189657,
+      "kind": "draft",
+      "message": "Writing step 3: Add the redirect URL and scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URL and scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:47:28.850Z",
+      "elapsedMs": 198596,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the redirect URL and scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URL and scopes",
+        "value": {
+          "title": "Add the redirect URL and scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the left menu, click **OAuth & Permissions**.",
+              "paste": null
+            },
+            {
+              "text": "Under **Redirect URLs**, click **Add New Redirect URL**.",
+              "paste": null
+            },
+            {
+              "text": "Paste this redirect URL:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Click **Add**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Save URLs**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Under **Scopes**, in **User Token Scopes**, add only what your agent needs, for example `channels:history`, `chat:write` and `users:read`.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URL must match the redirect URI your Composio auth config shows, character for character.",
+          "finishedWhen": "the redirect URL is saved and your scopes are listed under **Scopes**.",
+          "role": null,
+          "url": "https://api.slack.com/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Add Composio's redirect URL and save it."
+            },
+            {
+              "text": "Decide which user token scopes your agent needs and add them."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/slack/redirect-urls.webp",
+              "caption": "OAuth & Permissions with the Composio redirect URL and the Save URLs button.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The redirect URL is added under Redirect URLs, then Add and Save URLs.",
+              "sourceUrl": null,
+              "quote": "F20",
+              "endpointUrl": null
+            },
+            {
+              "text": "Example scopes are channels:history, chat:write and users:read, which are user token scopes.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:47:28.851Z",
+      "elapsedMs": 198597,
+      "kind": "draft",
+      "message": "Writing step 4: Copy the client ID and client secret",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Copy the client ID and client secret"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:47:28.854Z",
+      "elapsedMs": 198600,
+      "kind": "draft",
+      "message": "Wrote step 4: Copy the client ID and client secret",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Copy the client ID and client secret",
+        "value": {
+          "title": "Copy the client ID and client secret",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the left menu, click **Basic Information**.",
+              "paste": null
+            },
+            {
+              "text": "Scroll to **App Credentials**.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client ID**; you paste it into Composio in the next step.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client Secret**; you paste it into Composio in the next step.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you have the client ID and client secret copied.",
+          "role": null,
+          "url": "https://api.slack.com/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Copy the client ID and client secret from the app credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 to 3 minutes",
+          "time": {
+            "min": 2,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/slack/app-credentials.webp",
+              "caption": "Basic Information App Credentials with Client ID and Client Secret.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:47:28.854Z",
+      "elapsedMs": 198600,
+      "kind": "draft",
+      "message": "Writing step 5: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:47:28.857Z",
+      "elapsedMs": 198603,
+      "kind": "draft",
+      "message": "Wrote step 5: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [Composio dashboard](https://dashboard.composio.dev/~/project/auth-configs) and click **Auth Configs**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Create** and select **Slack**.",
+              "paste": null
+            },
+            {
+              "text": "Under **Credentials**, choose **Your Own Credentials**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the Client ID in **Client id** and the Client Secret in **Client secret**.",
+              "paste": null
+            },
+            {
+              "text": "If you use triggers, paste the Verification Token from your Slack app in **Verification Token**.",
+              "paste": null
+            },
+            {
+              "text": "Choose the same scopes you added in Slack.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown matches the one you added in Slack, then click **Create Auth Config**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the new Slack auth config appears under **Auth Configs**.",
+          "role": "auth_config",
+          "url": "https://dashboard.composio.dev/~/project/auth-configs",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a Composio auth config for Slack with your own credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/slack/own-credentials.webp",
+              "caption": "Composio Slack auth config with Your Own Credentials selected.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:47:28.857Z",
+      "elapsedMs": 198603,
+      "kind": "draft",
+      "message": "Writing step 6: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:47:29.379Z",
+      "elapsedMs": 199125,
+      "kind": "draft",
+      "message": "Wrote step 6: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the auth config, click **Connect Account**.",
+              "paste": null
+            },
+            {
+              "text": "Select your workspace on the Slack page and review the permissions.",
+              "paste": null
+            },
+            {
+              "text": "Click **Allow**.",
+              "paste": null
+            },
+            {
+              "text": "Open the **Accounts** tab and check the account shows **Active**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows **Active** under **Accounts**.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Slack account through Composio."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 to 5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/slack/consent-screen.webp",
+              "caption": "The Slack authorization page with the Allow button.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://docs.composio.dev/images/toolkits/slack/active-account.webp",
+              "caption": "The Accounts tab with a connected account showing Active.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:47:29.412Z",
+      "elapsedMs": 199158,
+      "kind": "draft",
+      "message": "Writing step 7: Activate public distribution",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Activate public distribution"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:47:31.912Z",
+      "elapsedMs": 201658,
+      "kind": "draft",
+      "message": "Wrote step 7: Activate public distribution",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Activate public distribution",
+        "value": {
+          "title": "Activate public distribution",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open your app's dashboard at [api.slack.com/apps](https://api.slack.com/apps).",
+              "paste": null
+            },
+            {
+              "text": "In the **Manage Distribution** section, scroll to **Share Your App with Other Workspaces**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Make sure all items in the checklist are completed.",
+              "paste": null
+            },
+            {
+              "text": "Click **Activate Public Distribution**.",
+              "paste": null
+            }
+          ],
+          "why": "By default a new app can only be installed in its own workspace.[[2]]",
+          "finishedWhen": "Slack shows an **Add to Slack** button and a shareable install URL.",
+          "role": null,
+          "url": "https://api.slack.com/apps",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Complete the distribution checklist and activate public distribution so other workspaces can install."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 20 minutes",
+          "time": {
+            "min": 10,
+            "max": 20,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The distribution section is called Share Your App with Other Workspaces within Manage Distribution.",
+              "sourceUrl": "https://docs.slack.dev/app-management/distribution/",
+              "quote": "Scroll to Share Your App with Other Workspaces within the Manage Distribution section.",
+              "endpointUrl": null
+            },
+            {
+              "text": "By default a new Slack app can only be installed in its associated workspace.",
+              "sourceUrl": null,
+              "quote": "F34",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:47:32.012Z",
+      "elapsedMs": 201758,
+      "kind": "draft",
+      "message": "Writing step 8: Get workspace admin approval",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Get workspace admin approval"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:47:33.644Z",
+      "elapsedMs": 203390,
+      "kind": "draft",
+      "message": "Wrote step 8: Get workspace admin approval",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Get workspace admin approval",
+        "value": {
+          "title": "Get workspace admin approval",
+          "stage": "beta",
+          "owner": "customer_admin",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Ask the user to request installation when Slack shows the approval prompt.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "The workspace admin reviews the request and approves the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the admin approves and the user can finish connecting.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Workspace admins approve the install request where the workspace requires it."
+            }
+          ],
+          "condition": "Only for workspaces that require admin approval",
+          "costText": null,
+          "timeText": "Depends on the customer's admin",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Admins can screen installation requests and approve apps.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:47:33.747Z",
+      "elapsedMs": 203493,
+      "kind": "draft",
+      "message": "Writing step 9: Reach 10 active workspace installs",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Reach 10 active workspace installs"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:47:35.044Z",
+      "elapsedMs": 204790,
+      "kind": "draft",
+      "message": "Wrote step 9: Reach 10 active workspace installs",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Reach 10 active workspace installs",
+        "value": {
+          "title": "Reach 10 active workspace installs",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Get the app installed on at least 10 active workspaces and keep them active.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your app has 10 or more installs on active workspaces.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Collect 10 active workspace installs before you submit to the Marketplace."
+            }
+          ],
+          "condition": "Only if you list on the Slack Marketplace",
+          "costText": null,
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Slack requires at least 10 installations on active workspaces to submit to the Marketplace.",
+              "sourceUrl": null,
+              "quote": "F27",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:47:35.180Z",
+      "elapsedMs": 204926,
+      "kind": "draft",
+      "message": "Writing step 10: Prepare and submit the Marketplace listing",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 10,
+        "title": "Prepare and submit the Marketplace listing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:47:38.047Z",
+      "elapsedMs": 207793,
+      "kind": "draft",
+      "message": "Wrote step 10: Prepare and submit the Marketplace listing",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 10,
+        "title": "Prepare and submit the Marketplace listing",
+        "value": {
+          "title": "Prepare and submit the Marketplace listing",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Remove restricted scopes such as `search:read` or `admin.*` from the app.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Record a short demo video and prepare test account credentials.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Open the [Slack Marketplace review guide](https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide/) and follow its submission process; the name of the submit button was not found.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your submission is sent to Slack.",
+          "role": null,
+          "url": "https://docs.slack.dev/slack-marketplace/slack-marketplace-review-guide/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Prepare the demo video and submit the app for Marketplace review."
+            }
+          ],
+          "condition": "Only if you list on the Slack Marketplace",
+          "costText": null,
+          "timeText": "2 to 4 hours",
+          "time": {
+            "min": 2,
+            "max": 4,
+            "unit": "hours"
+          },
+          "images": [],
+          "draft": {
+            "label": "Demo video outline",
+            "text": "1. Install the app from the Add to Slack button. 2. Show the consent screen and each permission it asks for. 3. Show each main feature working in a Slack workspace. 4. Explain why each scope is needed."
+          },
+          "claims": [
+            {
+              "text": "Marketplace apps may not request restricted scopes.",
+              "sourceUrl": null,
+              "quote": "F4",
+              "endpointUrl": null
+            },
+            {
+              "text": "A short video demo is required for new submissions.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:47:38.145Z",
+      "elapsedMs": 207891,
+      "kind": "draft",
+      "message": "Writing step 11: Wait for the Marketplace review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 11,
+        "title": "Wait for the Marketplace review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:47:39.381Z",
+      "elapsedMs": 209127,
+      "kind": "draft",
+      "message": "Wrote step 11: Wait for the Marketplace review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 11,
+        "title": "Wait for the Marketplace review",
+        "value": {
+          "title": "Wait for the Marketplace review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Slack tells you the app is approved or sends feedback.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Slack runs a preliminary review, then a functional review."
+            }
+          ],
+          "condition": "Only if you list on the Slack Marketplace",
+          "costText": null,
+          "timeText": "Up to 10 business days, then up to 10 weeks",
+          "time": {
+            "min": null,
+            "max": 12,
+            "unit": "weeks"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The preliminary review takes up to 10 business days and the functional review up to 10 weeks for new submissions.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:47:39.509Z",
+      "elapsedMs": 209255,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:47:40.238Z",
+      "elapsedMs": 209984,
+      "kind": "verify",
+      "message": "Checking 64 quotes against the pages"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:47:41.384Z",
+      "elapsedMs": 211130,
+      "kind": "verify",
+      "message": "Quote check: 64 of 64 found",
+      "data": {
+        "found": 64,
+        "total": 64,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:47:41.387Z",
+      "elapsedMs": 211133,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to Slack's app console\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:47:41.388Z",
+      "elapsedMs": 211134,
+      "kind": "warning",
+      "message": "Proof number check: Step 4 (\"Copy the client ID and client secret\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:47:41.389Z",
+      "elapsedMs": 211135,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 62 claims follow from their quotes (14 behind the difficulty facts and time estimates, 48 others)"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:48:06.710Z",
+      "elapsedMs": 236456,
+      "kind": "verify",
+      "message": "Second check: 54 supported, 6 partly supported, 4 not supported",
+      "data": {
+        "supported": 54,
+        "partlySupported": 6,
+        "notSupported": 4
+      }
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:48:50.320Z",
+      "elapsedMs": 280066,
+      "kind": "verify",
+      "message": "Repaired 10 claims: 0 got a better quote, 5 were split, 5 were marked unverified or unknown",
+      "data": {
+        "corrected": 10
+      }
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:49:09.687Z",
+      "elapsedMs": 299433,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 2 kept as probable"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:49:27.244Z",
+      "elapsedMs": 316990,
+      "kind": "verify",
+      "message": "Text check: 42 statements checked against the claims their numbers point to; 7 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:49:48.638Z",
+      "elapsedMs": 338384,
+      "kind": "verify",
+      "message": "Proof search: of 7 unproven statements, 1 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:49:50.474Z",
+      "elapsedMs": 340221,
+      "kind": "status",
+      "message": "Logo saved from https://a.slack-edge.com/9cc0056/img/icons/favicon-32.png"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:49:50.475Z",
+      "elapsedMs": 340221,
+      "kind": "logo",
+      "message": "Logo saved from https://a.slack-edge.com/9cc0056/img/icons/favicon-32.png",
+      "data": {
+        "url": "/api/logos/slack?v=mxlnx24r",
+        "sourceUrl": "https://a.slack-edge.com/9cc0056/img/icons/favicon-32.png",
+        "early": false
+      }
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:49:50.476Z",
+      "elapsedMs": 340222,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. The page says that sign-in is needed.",
+      "url": "https://api.slack.com/apps"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:49:50.482Z",
+      "elapsedMs": 340228,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:50:04.189Z",
+      "elapsedMs": 353935,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/slack-mxlnprm2"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:50:04.189Z",
+      "elapsedMs": 353935,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:50:03.878Z",
+          "at": "2026-12-13T09:50:04.187Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://api.slack.com/apps",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:50:06.753Z",
+      "elapsedMs": 356499,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:50:05.705Z",
+          "at": "2026-12-13T09:50:06.751Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                358,
+                229
+              ]
+            },
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 358,
+            "y": 229
+          },
+          "step": 1,
+          "stage": "Sign in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:50:08.331Z",
+      "elapsedMs": 358077,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:50:07.860Z",
+          "at": "2026-12-13T09:50:08.330Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://slack.com/signin",
+          "screenshot": "s3.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:50:09.672Z",
+      "elapsedMs": 359418,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:50:09.606Z",
+          "at": "2026-12-13T09:50:09.672Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"\"\nref_2 a \"Create an account\"\nref_3 input(email) \"Enter your email address\"\nref_4 button(submit) \"Sign In With Email\"\nref_5 button(button) \"Google\"\nref_6 a \"Microsoft\"\nref_7 a \"Apple\"\nref_8 a \"Try entering a workspace URL\"\nref_9 a \"Privacy & Terms\"\nref_10 a \"Contact Us\"\nref_11 a \"Change region\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:50:17.734Z",
+      "elapsedMs": 367481,
+      "kind": "walkthrough",
+      "message": "Sign-up: filled a field",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:50:11.575Z",
+          "at": "2026-12-13T09:50:17.731Z",
+          "tool": "form_input",
+          "input": {
+            "target": {
+              "ref": "ref_3"
+            },
+            "value": "[hidden]",
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Set.",
+          "screenshot": "s5.jpg",
+          "after": "s5-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 264
+          },
+          "step": 1,
+          "stage": "Sign in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:50:24.166Z",
+      "elapsedMs": 373912,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:50:17.766Z",
+          "at": "2026-12-13T09:50:24.163Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "ref": "ref_4"
+            },
+            "stage": "Sign in",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s6.jpg",
+          "after": "s6-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 328
+          },
+          "step": 1,
+          "stage": "Sign in"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:50:25.657Z",
+      "elapsedMs": 375403,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:50:25.492Z",
+          "at": "2026-12-13T09:50:25.657Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://slack.com/signin"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:50:27.255Z",
+      "elapsedMs": 377001,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:50:27.167Z",
+          "at": "2026-12-13T09:50:27.255Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:50:29.200Z",
+      "elapsedMs": 378946,
+      "kind": "walkthrough",
+      "message": "Slack MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Slack MCP server",
+        "url": "/api/walkthrough-live/slack-mxlnprm2"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:50:29.200Z",
+      "elapsedMs": 378946,
+      "kind": "walkthrough",
+      "message": "Slack MCP server: fetched https://mcp.slack.com/.well-known/oauth-authorization-server",
+      "data": {
+        "type": "call",
+        "player": "Slack MCP server",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:50:28.698Z",
+          "at": "2026-12-13T09:50:29.200Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://mcp.slack.com/.well-known/oauth-authorization-server",
+            "method": 2
+          },
+          "output": "Method \"Slack MCP server\" starts now.\nAsked for: https://mcp.slack.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.slack.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https:\\/\\/mcp.slack.com\",\"authorization_endpoint\":\"https:\\/\\/slack.com\\/oauth\\/v2_user\\/authorize\",\"token_endpoint\":\"https:\\/\\/slack.com\\/api\\/oauth.v2.user.access\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\",\"urn:ietf:params:oauth:grant-type:jwt-bearer\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_post\"],\"code_challenge_methods_supported\":[\"S256\"],\"scopes_supported\":[\"canvases:read\",\"canvases:write\",\"channels:history\",\"channels:read\",\"channels:write\",\"chat:write\",\"emoji:read\",\"files:read\",\"files:write\",\"groups:history\",\"groups:read\",\"groups:write\",\"im:history\",\"im:read\",\"im:write\",\"lists:read\",\"lists:write\",\"mpim:history\",\"mpim:read\",\"mpim:write\",\"pins:read\",\"pins:write\",\"reactions:read\",\"reactions:write\",\"search:read.files\",\"search:read.im\",\"search:read.mpim\",\"search:read.private\",\"search:read.public\",\"search:read.users\",\"todos:read\",\"todos:write\",\"users:read\",\"users:read.email\"],\"authorization_grant_profiles_supported\":[\"urn:ietf:params:oauth:grant-profile:id-jag\"]}",
+          "method": "Slack MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:50:30.626Z",
+      "elapsedMs": 380372,
+      "kind": "walkthrough",
+      "message": "Slack MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Slack MCP server",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:50:30.576Z",
+          "at": "2026-12-13T09:50:30.626Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Slack MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:50:33.022Z",
+      "elapsedMs": 382768,
+      "kind": "walkthrough",
+      "message": "Create the app by API: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Create the app by API",
+        "url": "/api/walkthrough-live/slack-mxlnprm2"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:50:33.023Z",
+      "elapsedMs": 382769,
+      "kind": "walkthrough",
+      "message": "Create the app by API: fetched https://slack.com/api/apps.manifest.create",
+      "data": {
+        "type": "call",
+        "player": "Create the app by API",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T09:50:31.849Z",
+          "at": "2026-12-13T09:50:33.022Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://slack.com/api/apps.manifest.create",
+            "method": 3
+          },
+          "output": "Method \"Create the app by API\" starts now.\nAsked for: https://slack.com/api/apps.manifest.create\nEnded at: https://slack.com/api/apps.manifest.create\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"ok\":false,\"error\":\"not_authed\"}",
+          "method": "Create the app by API"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:50:34.160Z",
+      "elapsedMs": 383906,
+      "kind": "walkthrough",
+      "message": "Create the app by API: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Create the app by API",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T09:50:34.129Z",
+          "at": "2026-12-13T09:50:34.160Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Create the app by API"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:50:53.377Z",
+      "elapsedMs": 403123,
+      "kind": "walkthrough",
+      "message": "Slack partner programme: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Slack partner programme",
+        "url": "/api/walkthrough-live/slack-mxlnprm2"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:50:53.377Z",
+      "elapsedMs": 403123,
+      "kind": "walkthrough",
+      "message": "Slack partner programme: read https://docs.slack.dev/faq, looking for \"partner\"",
+      "data": {
+        "type": "call",
+        "player": "Slack partner programme",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T09:50:34.528Z",
+          "at": "2026-12-13T09:50:53.375Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://docs.slack.dev/faq",
+            "find": "partner",
+            "method": 4
+          },
+          "output": "Method \"Slack partner programme\" starts now.\nAsked for: https://docs.slack.dev/faq\nEnded at: https://docs.slack.dev/faq/\nHTTP status: 200\nTitle: Slack developer FAQ | Slack Developer Docs\neady to deploy your app, distributing the app will allow you to install it in other workspaces.\n\nStart by building a Slack app to contain all of your work; by default, it can only be installed on your own workspace. Follow the instructions in the UI to add features; most require that you provide a HTTP server Slack can reach.\n\nHave more questions? Check out our developer sandbox FAQs !\n\nAre you a partner with us? The Slack Partner Developer Program offers partner sandboxes .\n\nIs Slack down? ​\n\nOf course we want Slack to be fully functional for users and developers at all times. Here are some tips in the unfortunate event you're having trouble and need to determine the cause of a Slack-related issue.\n\nWhen possible, we report current status promptly on status.slack.com with any service disr\n---\nstributing the app will allow you to install it in other workspaces.\n\nStart by building a Slack app to contain all of your work; by default, it can only be installed on your own workspace. Follow the instructions in the UI to add features; most require that you provide a HTTP server Slack can reach.\n\nHave more questions? Check out our developer sandbox FAQs !\n\nAre you a partner with us? The Slack Partner Developer Program offers partner sandboxes .\n\nIs Slack down? ​\n\nOf course we want Slack to be fully functional for users and developers at all times. Here are some tips in the unfortunate event you're having trouble and need to determine the cause of a Slack-related issue.\n\nWhen possible, we report current status promptly on status.slack.com with any service disruption advisories, but you \n---\n to install it in other workspaces.\n\nStart by building a Slack app to contain all of your work; by default, it can only be installed on your own workspace. Follow the instructions in the UI to add features; most require that you provide a HTTP server Slack can reach.\n\nHave more questions? Check out our developer sandbox FAQs !\n\nAre you a partner with us? The Slack Partner Developer Program offers partner sandboxes .\n\nIs Slack down? ​\n\nOf course we want Slack to be fully functional for users and developers at all times. Here are some tips in the unfortunate event you're having trouble and need to determine the cause of a Slack-related issue.\n\nWhen possible, we report current status promptly on status.slack.com with any service disruption advisories, but you can also use the following method\n---\n as needed, without requesting further review.\n\nDo I need to submit my Slack App to the Slack Marketplace if I don't want to? ​\n\nNo, only submit your app to the Slack Marketplace if you want your app to be discoverable and installable from the Slack Marketplace. If you don't submit your app, we won't display it there, but it will be installable by any workspace you give the authorization URL to.\n\nPartners ​\n\nHow can partners get enabled for pilot and beta features, and how do we get access to the private documentation? ​\n\nGetting access to pilots ​\n\nSome Slack platform features are still in pilot, beta, or limited release. You can’t turn these on yourself. Slack enables them for each partner, and the same goes for the pre-release docs.\n\nHow to request access ​\n\n- Contact your Slack partner\n---\nrequesting further review.\n\nDo I need to submit my Slack App to the Slack Marketplace if I don't want to? ​\n\nNo, only submit your app to the Slack Marketplace if you want your app to be discoverable and installable from the Slack Marketplace. If you don't submit your app, we won't display it there, but it will be installable by any workspace you give the authorization URL to.\n\nPartners ​\n\nHow can partners get enabled for pilot and beta features, and how do we get access to the private documentation? ​\n\nGetting access to pilots ​\n\nSome Slack platform features are still in pilot, beta, o",
+          "screenshot": "s13.jpg",
+          "verdict": "unclear",
+          "method": "Slack partner programme"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:50:54.509Z",
+      "elapsedMs": 404255,
+      "kind": "walkthrough",
+      "message": "Slack partner programme: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Slack partner programme",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T09:50:54.494Z",
+          "at": "2026-12-13T09:50:54.509Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 4
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Slack partner programme"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T09:51:02.173Z",
+      "elapsedMs": 411919,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T09:51:02.174Z",
+      "elapsedMs": 411920,
+      "kind": "walkthrough",
+      "message": "Slack MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Slack MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T09:51:02.174Z",
+      "elapsedMs": 411920,
+      "kind": "walkthrough",
+      "message": "Create the app by API: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Create the app by API"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T09:51:02.174Z",
+      "elapsedMs": 411920,
+      "kind": "walkthrough",
+      "message": "Slack partner programme: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Slack partner programme"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T09:51:02.268Z",
+      "elapsedMs": 412014,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/slack/video-signup.mp4",
+        "durationMs": 57750,
+        "bytes": 149061
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T09:51:02.530Z",
+      "elapsedMs": 412276,
+      "kind": "walkthrough",
+      "message": "Slack partner programme: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Slack partner programme",
+        "url": "/api/walkthrough/slack/video-slackpartnerprogramme.mp4",
+        "durationMs": 3250,
+        "bytes": 50648
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T09:51:02.922Z",
+      "elapsedMs": 412668,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/slack/video-signup.mp4",
+        "durationMs": 23500,
+        "bytes": 38603
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T09:51:02.933Z",
+      "elapsedMs": 412679,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "slack",
+          "provider": "Slack",
+          "startedAt": "2026-12-13T09:49:50.484Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 71691,
+          "costUsd": 0.0972627,
+          "failure": null,
+          "summary": "I opened the Slack app console, which asked me to sign in. I entered the test email on Slack's sign-in page, and Slack refused it because it does not allow @euploading.com signups. No other email was given, so I could not make an account. Only Google, Microsoft and Apple sign-in remained, and I did not try them. I then did the no-account parts of methods 2 to 4. The MCP server's settings file shows no registration address, and the manifest API answers not_authed without a token. The FAQ describes the partner route as contacting a Slack partner contact.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to Slack's app console",
+              "reached": "refused",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "Slack's sign-in page refused the test email with 'we do not allow signups from @euploading.com'. No other email was available.",
+              "difference": "The guide should say Slack rejects disposable email domains such as euploading.com, so the developer needs a real work or personal email, or Google, Microsoft or Apple sign-in.",
+              "proof": [
+                "s1",
+                "s3",
+                "s7"
+              ]
+            }
+          ],
+          "tries": [
+            {
+              "kind": "guide_link",
+              "target": "the guide",
+              "reached": "opened",
+              "guide": "differs",
+              "whatWasTried": "",
+              "whatHappened": "",
+              "difference": "The guide can add that Slack's MCP authorization server settings list no registration endpoint, which confirms Dynamic Client Registration is not supported. They also list the authorization endpoint, token endpoint and S256 PKCE.",
+              "proof": [
+                "s9"
+              ]
+            }
+          ],
+          "signUp": {
+            "startUrl": "https://api.slack.com/apps",
+            "outcome": "blocked",
+            "stop": null,
+            "label": null,
+            "summary": "I opened the Slack app console, which asked me to sign in. I entered the test email on Slack's sign-in page, and Slack refused it because it does not allow @euploading.com signups. No other email was given, so I could not make an account. Only Google, Microsoft and Apple sign-in remained, and I did not try them. I then did the no-account parts of methods 2 to 4. The MCP server's settings file shows no registration address, and the manifest API answers not_authed without a token. The FAQ describes the partner route as contacting a Slack partner contact.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://docs.slack.dev/faq/",
+            "costUsd": 0.0972627,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:50:03.878Z",
+                "at": "2026-12-13T09:50:04.187Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://api.slack.com/apps",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:50:05.705Z",
+                "at": "2026-12-13T09:50:06.751Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      358,
+                      229
+                    ]
+                  },
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 358,
+                  "y": 229
+                },
+                "step": 1,
+                "stage": "Sign in"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:50:07.860Z",
+                "at": "2026-12-13T09:50:08.330Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://slack.com/signin",
+                "screenshot": "s3.jpg"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:50:09.606Z",
+                "at": "2026-12-13T09:50:09.672Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"\"\nref_2 a \"Create an account\"\nref_3 input(email) \"Enter your email address\"\nref_4 button(submit) \"Sign In With Email\"\nref_5 button(button) \"Google\"\nref_6 a \"Microsoft\"\nref_7 a \"Apple\"\nref_8 a \"Try entering a workspace URL\"\nref_9 a \"Privacy & Terms\"\nref_10 a \"Contact Us\"\nref_11 a \"Change region\""
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:50:11.575Z",
+                "at": "2026-12-13T09:50:17.731Z",
+                "tool": "form_input",
+                "input": {
+                  "target": {
+                    "ref": "ref_3"
+                  },
+                  "value": "[hidden]",
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Set.",
+                "screenshot": "s5.jpg",
+                "after": "s5-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 264
+                },
+                "step": 1,
+                "stage": "Sign in"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:50:17.766Z",
+                "at": "2026-12-13T09:50:24.163Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "ref": "ref_4"
+                  },
+                  "stage": "Sign in",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s6.jpg",
+                "after": "s6-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 328
+                },
+                "step": 1,
+                "stage": "Sign in"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:50:25.492Z",
+                "at": "2026-12-13T09:50:25.657Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://slack.com/signin"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:50:27.167Z",
+                "at": "2026-12-13T09:50:27.255Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:50:28.698Z",
+                "at": "2026-12-13T09:50:29.200Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://mcp.slack.com/.well-known/oauth-authorization-server",
+                  "method": 2
+                },
+                "output": "Method \"Slack MCP server\" starts now.\nAsked for: https://mcp.slack.com/.well-known/oauth-authorization-server\nEnded at: https://mcp.slack.com/.well-known/oauth-authorization-server\nHTTP status: 200\nContent type: application/json\nStart of the answer:\n{\"issuer\":\"https:\\/\\/mcp.slack.com\",\"authorization_endpoint\":\"https:\\/\\/slack.com\\/oauth\\/v2_user\\/authorize\",\"token_endpoint\":\"https:\\/\\/slack.com\\/api\\/oauth.v2.user.access\",\"response_types_supported\":[\"code\"],\"grant_types_supported\":[\"authorization_code\",\"refresh_token\",\"urn:ietf:params:oauth:grant-type:jwt-bearer\"],\"token_endpoint_auth_methods_supported\":[\"client_secret_post\"],\"code_challenge_methods_supported\":[\"S256\"],\"scopes_supported\":[\"canvases:read\",\"canvases:write\",\"channels:history\",\"channels:read\",\"channels:write\",\"chat:write\",\"emoji:read\",\"files:read\",\"files:write\",\"groups:history\",\"groups:read\",\"groups:write\",\"im:history\",\"im:read\",\"im:write\",\"lists:read\",\"lists:write\",\"mpim:history\",\"mpim:read\",\"mpim:write\",\"pins:read\",\"pins:write\",\"reactions:read\",\"reactions:write\",\"search:read.files\",\"search:read.im\",\"search:read.mpim\",\"search:read.private\",\"search:read.public\",\"search:read.users\",\"todos:read\",\"todos:write\",\"users:read\",\"users:read.email\"],\"authorization_grant_profiles_supported\":[\"urn:ietf:params:oauth:grant-profile:id-jag\"]}",
+                "method": "Slack MCP server"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:50:30.576Z",
+                "at": "2026-12-13T09:50:30.626Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Slack MCP server"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T09:50:31.849Z",
+                "at": "2026-12-13T09:50:33.022Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://slack.com/api/apps.manifest.create",
+                  "method": 3
+                },
+                "output": "Method \"Create the app by API\" starts now.\nAsked for: https://slack.com/api/apps.manifest.create\nEnded at: https://slack.com/api/apps.manifest.create\nHTTP status: 200\nContent type: application/json; charset=utf-8\nStart of the answer:\n{\"ok\":false,\"error\":\"not_authed\"}",
+                "method": "Create the app by API"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T09:50:34.129Z",
+                "at": "2026-12-13T09:50:34.160Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Create the app by API"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T09:50:34.528Z",
+                "at": "2026-12-13T09:50:53.375Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://docs.slack.dev/faq",
+                  "find": "partner",
+                  "method": 4
+                },
+                "output": "Method \"Slack partner programme\" starts now.\nAsked for: https://docs.slack.dev/faq\nEnded at: https://docs.slack.dev/faq/\nHTTP status: 200\nTitle: Slack developer FAQ | Slack Developer Docs\neady to deploy your app, distributing the app will allow you to install it in other workspaces.\n\nStart by building a Slack app to contain all of your work; by default, it can only be installed on your own workspace. Follow the instructions in the UI to add features; most require that you provide a HTTP server Slack can reach.\n\nHave more questions? Check out our developer sandbox FAQs !\n\nAre you a partner with us? The Slack Partner Developer Program offers partner sandboxes .\n\nIs Slack down? ​\n\nOf course we want Slack to be fully functional for users and developers at all times. Here are some tips in the unfortunate event you're having trouble and need to determine the cause of a Slack-related issue.\n\nWhen possible, we report current status promptly on status.slack.com with any service disr\n---\nstributing the app will allow you to install it in other workspaces.\n\nStart by building a Slack app to contain all of your work; by default, it can only be installed on your own workspace. Follow the instructions in the UI to add features; most require that you provide a HTTP server Slack can reach.\n\nHave more questions? Check out our developer sandbox FAQs !\n\nAre you a partner with us? The Slack Partner Developer Program offers partner sandboxes .\n\nIs Slack down? ​\n\nOf course we want Slack to be fully functional for users and developers at all times. Here are some tips in the unfortunate event you're having trouble and need to determine the cause of a Slack-related issue.\n\nWhen possible, we report current status promptly on status.slack.com with any service disruption advisories, but you \n---\n to install it in other workspaces.\n\nStart by building a Slack app to contain all of your work; by default, it can only be installed on your own workspace. Follow the instructions in the UI to add features; most require that you provide a HTTP server Slack can reach.\n\nHave more questions? Check out our developer sandbox FAQs !\n\nAre you a partner with us? The Slack Partner Developer Program offers partner sandboxes .\n\nIs Slack down? ​\n\nOf course we want Slack to be fully functional for users and developers at all times. Here are some tips in the unfortunate event you're having trouble and need to determine the cause of a Slack-related issue.\n\nWhen possible, we report current status promptly on status.slack.com with any service disruption advisories, but you can also use the following method\n---\n as needed, without requesting further review.\n\nDo I need to submit my Slack App to the Slack Marketplace if I don't want to? ​\n\nNo, only submit your app to the Slack Marketplace if you want your app to be discoverable and installable from the Slack Marketplace. If you don't submit your app, we won't display it there, but it will be installable by any workspace you give the authorization URL to.\n\nPartners ​\n\nHow can partners get enabled for pilot and beta features, and how do we get access to the private documentation? ​\n\nGetting access to pilots ​\n\nSome Slack platform features are still in pilot, beta, or limited release. You can’t turn these on yourself. Slack enables them for each partner, and the same goes for the pre-release docs.\n\nHow to request access ​\n\n- Contact your Slack partner\n---\nrequesting further review.\n\nDo I need to submit my Slack App to the Slack Marketplace if I don't want to? ​\n\nNo, only submit your app to the Slack Marketplace if you want your app to be discoverable and installable from the Slack Marketplace. If you don't submit your app, we won't display it there, but it will be installable by any workspace you give the authorization URL to.\n\nPartners ​\n\nHow can partners get enabled for pilot and beta features, and how do we get access to the private documentation? ​\n\nGetting access to pilots ​\n\nSome Slack platform features are still in pilot, beta, o",
+                "screenshot": "s13.jpg",
+                "verdict": "unclear",
+                "method": "Slack partner programme"
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T09:50:54.494Z",
+                "at": "2026-12-13T09:50:54.509Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 4
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Slack partner programme"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Step 1 needed a Slack account. Slack refused the test email domain euploading.com on the sign-in page, so I could not create an account or reach Your Apps.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s3",
+                "s7"
+              ]
+            },
+            {
+              "name": "Slack MCP server",
+              "reason": "The settings file at mcp.slack.com has no registration endpoint, so a Slack app is needed first. I had no account to create one.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Token endpoint",
+                  "type": "link",
+                  "value": "https://slack.com/api/oauth.v2.user.access"
+                },
+                {
+                  "label": "Auth endpoint",
+                  "type": "link",
+                  "value": "https://slack.com/oauth/v2_user/authorize"
+                }
+              ],
+              "proof": [
+                "s9"
+              ]
+            },
+            {
+              "name": "Create the app by API",
+              "reason": "apps.manifest.create answered ok:false, error not_authed. It needs an app configuration token, which needs a Slack account.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s11"
+              ]
+            },
+            {
+              "name": "Slack partner programme",
+              "reason": "The FAQ says pilot and beta features cannot be turned on by the developer. You contact your Slack partner contact, and a person at Slack must enable them. I did not try to contact anyone.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s13"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "Slack's sign-in page refused the test email with 'we do not allow signups from @euploading.com'. No other email was available.",
+            "pageAsked": "refused",
+            "proof": [
+              "s1",
+              "s3",
+              "s7"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "The guide should say Slack rejects disposable email domains such as euploading.com, so the developer needs a real work or personal email, or Google, Microsoft or Apple sign-in.",
+              "proof": [
+                "s7"
+              ]
+            },
+            {
+              "method": 2,
+              "step": null,
+              "difference": "The guide can add that Slack's MCP authorization server settings list no registration endpoint, which confirms Dynamic Client Registration is not supported. They also list the authorization endpoint, token endpoint and S256 PKCE.",
+              "proof": [
+                "s9"
+              ]
+            }
+          ],
+          "stoppedAtStep": null,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 23500,
+              "bytes": 38603,
+              "moments": []
+            },
+            {
+              "method": "Slack partner programme",
+              "file": "video-slackpartnerprogramme.mp4",
+              "durationMs": 3250,
+              "bytes": 50648,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s6",
+              "screenshot": "s6-after.jpg",
+              "method": "Sign up",
+              "atMs": 19250
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign in",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s5",
+                "s6"
+              ],
+              "screenshot": "s6-after.jpg",
+              "method": "Sign up",
+              "atMs": 19250
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T09:51:02.934Z",
+      "elapsedMs": 412680,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: not offered (the settings addresses answered, and none names a registration address)"
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T09:51:02.938Z",
+      "elapsedMs": 412684,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "slack",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.8546,
+        "durationMs": 412684
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.8545,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:44:05.761Z",
+        "endedAt": "2026-12-13T09:44:09.386Z",
+        "durationMs": 3625,
+        "costUsd": 0.0007474700000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1186,
+            "outputTokens": 398,
+            "cacheReadTokens": 2207,
+            "cacheWriteTokens": 2039,
+            "webSearches": 0,
+            "costUsd": 0.0007474700000000001
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:44:13.590Z",
+        "endedAt": "2026-12-13T09:44:47.806Z",
+        "durationMs": 34216,
+        "costUsd": 0.2036348,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 46286,
+            "outputTokens": 2287,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0357721
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 12,
+            "outputTokens": 3113,
+            "cacheReadTokens": 124607,
+            "cacheWriteTokens": 31062,
+            "webSearches": 0,
+            "costUsd": 0.1678627
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:44:13.605Z",
+        "endedAt": "2026-12-13T09:45:06.697Z",
+        "durationMs": 53092,
+        "costUsd": 0.1895586,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 63347,
+            "outputTokens": 3088,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.047878699999999996
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 18,
+            "outputTokens": 3017,
+            "cacheReadTokens": 171539,
+            "cacheWriteTokens": 23580,
+            "webSearches": 0,
+            "costUsd": 0.1416799
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:44:13.622Z",
+        "endedAt": "2026-12-13T09:45:26.138Z",
+        "durationMs": 72516,
+        "costUsd": 0.29869679999999993,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 77333,
+            "outputTokens": 4688,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 5,
+            "costUsd": 0.0600773
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 7057,
+            "cacheReadTokens": 279015,
+            "cacheWriteTokens": 35026,
+            "webSearches": 0,
+            "costUsd": 0.23861949999999996
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:44:13.580Z",
+        "endedAt": "2026-12-13T09:45:27.196Z",
+        "durationMs": 73616,
+        "costUsd": 0.32625509999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 61102,
+            "outputTokens": 4059,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.0481397
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 5583,
+            "cacheReadTokens": 336334,
+            "cacheWriteTokens": 47153,
+            "webSearches": 0,
+            "costUsd": 0.27811539999999996
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:45:27.860Z",
+        "endedAt": "2026-12-13T09:47:39.597Z",
+        "durationMs": 131737,
+        "costUsd": 0.39113390000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 32773,
+            "outputTokens": 19,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0032868
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 21236,
+            "cacheReadTokens": 59151,
+            "cacheWriteTokens": 42391,
+            "webSearches": 0,
+            "costUsd": 0.3878471
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:42.658Z",
+        "endedAt": "2026-12-13T09:47:49.428Z",
+        "durationMs": 6770,
+        "costUsd": 0.0152233,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2384,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00025089999999999997
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 196,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 3218,
+            "webSearches": 0,
+            "costUsd": 0.0149724
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:41.762Z",
+        "endedAt": "2026-12-13T09:47:49.981Z",
+        "durationMs": 8219,
+        "costUsd": 0.047577,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8518,
+            "outputTokens": 26,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008648
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 627,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10094,
+            "webSearches": 0,
+            "costUsd": 0.0467122
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:41.636Z",
+        "endedAt": "2026-12-13T09:47:50.110Z",
+        "durationMs": 8474,
+        "costUsd": 0.047719899999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8392,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008517
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 693,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9968,
+            "webSearches": 0,
+            "costUsd": 0.0468682
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:42.432Z",
+        "endedAt": "2026-12-13T09:47:53.427Z",
+        "durationMs": 10995,
+        "costUsd": 0.04995719999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9068,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009188
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 929,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 9902,
+            "webSearches": 0,
+            "costUsd": 0.049038399999999996
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:42.616Z",
+        "endedAt": "2026-12-13T09:47:54.087Z",
+        "durationMs": 11471,
+        "costUsd": 0.047079,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8271,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008386000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 968,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 9105,
+            "webSearches": 0,
+            "costUsd": 0.0462404
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:41.508Z",
+        "endedAt": "2026-12-13T09:48:05.436Z",
+        "durationMs": 23928,
+        "costUsd": 0.07616339999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9627,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009752000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 3031,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 11203,
+            "webSearches": 0,
+            "costUsd": 0.0751882
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:09.009Z",
+        "endedAt": "2026-12-13T09:48:13.421Z",
+        "durationMs": 4412,
+        "costUsd": 0.00127106,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2843,
+            "outputTokens": 479,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 3696,
+            "webSearches": 0,
+            "costUsd": 0.00127106
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:14.406Z",
+        "endedAt": "2026-12-13T09:48:29.068Z",
+        "durationMs": 14662,
+        "costUsd": 0.0018836200000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2580,
+            "outputTokens": 1864,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 3433,
+            "webSearches": 0,
+            "costUsd": 0.0018836200000000001
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:29.767Z",
+        "endedAt": "2026-12-13T09:48:43.490Z",
+        "durationMs": 13723,
+        "costUsd": 0.0039009300000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8092,
+            "outputTokens": 2586,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 8945,
+            "webSearches": 0,
+            "costUsd": 0.0039009300000000004
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:44.096Z",
+        "endedAt": "2026-12-13T09:48:48.523Z",
+        "durationMs": 4427,
+        "costUsd": 0.024367600000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4227,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0004332
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 355,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 5061,
+            "webSearches": 0,
+            "costUsd": 0.0239344
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:50.425Z",
+        "endedAt": "2026-12-13T09:49:09.005Z",
+        "durationMs": 18580,
+        "costUsd": 0.00267053,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3949,
+            "outputTokens": 2614,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4802,
+            "webSearches": 0,
+            "costUsd": 0.00267053
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:50.381Z",
+        "endedAt": "2026-12-13T09:49:13.481Z",
+        "durationMs": 23100,
+        "costUsd": 0.0035626200000000003,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5430,
+            "outputTokens": 3500,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6283,
+            "webSearches": 0,
+            "costUsd": 0.0035626200000000003
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:50.326Z",
+        "endedAt": "2026-12-13T09:49:22.323Z",
+        "durationMs": 31997,
+        "costUsd": 0.00491602,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5748,
+            "outputTokens": 6016,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6601,
+            "webSearches": 0,
+            "costUsd": 0.00491602
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:50.405Z",
+        "endedAt": "2026-12-13T09:49:26.593Z",
+        "durationMs": 36188,
+        "costUsd": 0.00479412,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4460,
+            "outputTokens": 6545,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5313,
+            "webSearches": 0,
+            "costUsd": 0.00479412
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:29.801Z",
+        "endedAt": "2026-12-13T09:49:39.999Z",
+        "durationMs": 10198,
+        "costUsd": 0.0014956300000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2191,
+            "outputTokens": 1319,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3044,
+            "webSearches": 0,
+            "costUsd": 0.0014956300000000002
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:49:41.228Z",
+        "endedAt": "2026-12-13T09:49:47.633Z",
+        "durationMs": 6405,
+        "costUsd": 0.0154214,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2430,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.000255
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 197,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 3264,
+            "webSearches": 0,
+            "costUsd": 0.0151664
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:49:59.584Z",
+        "endedAt": "2026-12-13T09:51:00.718Z",
+        "durationMs": 61134,
+        "costUsd": 0.0972627,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 2317,
+            "cacheReadTokens": 204636,
+            "cacheWriteTokens": 13272,
+            "webSearches": 0,
+            "costUsd": 0.0967696
+          },
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3951,
+            "outputTokens": 196,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0004931
+          }
+        ]
+      }
+    ]
+  }
+}

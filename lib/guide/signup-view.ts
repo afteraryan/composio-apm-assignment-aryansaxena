@@ -14,6 +14,7 @@ export const PERSON_SHORT: Record<PersonReason, string> = {
   phone: "phone number",
   card: "card details",
   file_upload: "document upload",
+  site_blocked: "site blocked our browser",
 };
 
 /** The short neutral tag of an outcome that is not a success (the evidence page and the stop frame). */

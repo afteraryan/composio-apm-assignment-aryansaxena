@@ -19,7 +19,7 @@ test("an action's route name becomes its method, and the method is judged by cod
   assert.equal(routeOf("a very long name for one way"), null);
   assert.equal(routeOf(undefined), null);
   assert.equal(playerOf({ id: "s4", tool: "left_click", method: "Sandbox account" }), "Sandbox account");
-  assert.equal(playerOf({ id: "s5", tool: "left_click" }), PLAYERS.sign_up);
+  assert.equal(playerOf({ id: "s5", tool: "left_click" }), PLAYERS.primary);
   const call = (id: string, method?: string, key?: string) => ({ id, at: "2026-12-12T00:00:00Z", tool: "left_click", input: {}, output: "", ...(method ? { method } : {}), ...(key ? { key } : {}) });
   const signUp = { startUrl: "https://x.dev", outcome: "app_created" as const, stop: null, summary: null, emailsReceived: 0, emailLinksOpened: 0, finalUrl: null, costUsd: null, failure: null, appCreatedAt: "s3", calls: [call("s1"), call("s2", "Sandbox account"), call("s3", "Sandbox account"), call("s4", "Partner form", "A person is needed here")] };
   const statuses = methodStatuses({ walkthrough: { signUp, steps: [], tries: [], calls: [], stoppedAtStep: null } });

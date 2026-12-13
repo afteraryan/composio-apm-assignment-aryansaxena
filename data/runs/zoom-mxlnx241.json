@@ -1,0 +1,4559 @@
+{
+  "runId": "zoom-mxlnx241",
+  "slug": "zoom",
+  "input": "Zoom",
+  "providerName": "Zoom",
+  "status": "done",
+  "startedAt": "2026-12-13T09:49:50.456Z",
+  "finishedAt": "2026-12-13T09:56:13.956Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:49:50.462Z",
+      "elapsedMs": 6,
+      "kind": "status",
+      "message": "Writing a guide for Zoom",
+      "data": {
+        "providerName": "Zoom",
+        "slug": "zoom",
+        "triage": {
+          "reason": "Zoom is a well-known video meeting service that users sign in to, and Zoom's developer site describes creating OAuth apps on its Marketplace for user-based authorization. Sources: https://developers.zoom.us/docs/integrations/create/ and https://developers.zoom.us/docs/integrations/oauth/",
+          "searches": [
+            "Zoom OAuth app developer documentation marketplace"
+          ],
+          "site": null,
+          "website": "https://zoom.us",
+          "docsUrl": "https://developers.zoom.us/docs/integrations/create/"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:49:50.462Z",
+      "elapsedMs": 7,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:49:51.410Z",
+      "elapsedMs": 954,
+      "kind": "logo",
+      "message": "Logo found early at https://st1.zoom.us/homepage/20261209-1927/primary/favicon.ico",
+      "data": {
+        "url": "/api/logos/zoom?v=mxlnx2uq",
+        "sourceUrl": "https://st1.zoom.us/homepage/20261209-1927/primary/favicon.ico",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:49:55.358Z",
+      "elapsedMs": 4902,
+      "kind": "early_answer",
+      "message": "Composio has a shared Zoom app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Zoom rate limits are shared with other Composio customers. Use this guide when you want your own Zoom app. Composio also has: Zoom Contact Center, Zoom Phone, Zoom Team Chat. Developer console: https://marketplace.zoom.us/develop/create. Developer docs: https://developers.zoom.us/docs/integrations/create/.",
+      "data": {
+        "providerName": "Zoom",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/zoom",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Zoom",
+          "url": "https://docs.composio.dev/toolkits/zoom",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": "https://marketplace.zoom.us/develop/create",
+        "consoleUrlChecked": true,
+        "developerDocsUrl": "https://developers.zoom.us/docs/integrations/create/"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:49:55.358Z",
+      "elapsedMs": 4902,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:49:55.363Z",
+      "elapsedMs": 4907,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:49:55.364Z",
+      "elapsedMs": 4908,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:49:55.385Z",
+      "elapsedMs": 4929,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:49:55.404Z",
+      "elapsedMs": 4948,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:49:55.421Z",
+      "elapsedMs": 4965,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:49:59.186Z",
+      "elapsedMs": 8730,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/integrations/create/",
+      "url": "https://developers.zoom.us/docs/integrations/create/",
+      "agent": "app"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:49:59.553Z",
+      "elapsedMs": 9097,
+      "kind": "search",
+      "message": "Searching: Zoom Marketplace app submission review process how long does it take",
+      "agent": "review"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:49:59.606Z",
+      "elapsedMs": 9150,
+      "kind": "search",
+      "message": "Searching: Zoom MCP server developer docs OAuth dynamic client registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:49:59.630Z",
+      "elapsedMs": 9174,
+      "kind": "search",
+      "message": "Searching: Zoom marketplace app review approval took weeks developer forum",
+      "agent": "reports"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:49:59.733Z",
+      "elapsedMs": 9277,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/zoom (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/zoom",
+      "agent": "app"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:49:59.960Z",
+      "elapsedMs": 9504,
+      "kind": "search",
+      "message": "Searching: Zoom app marketplace publish requirements security review privacy policy account-level app admin pre-approval",
+      "agent": "review"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:50:00.076Z",
+      "elapsedMs": 9620,
+      "kind": "search",
+      "message": "Searching: Zoom General app OAuth development vs production, publish, account-level app, user-managed app, scopes restricted",
+      "agent": "app"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:50:00.098Z",
+      "elapsedMs": 9642,
+      "kind": "search",
+      "message": "Searching: Zoom Marketplace developer pricing free to publish app, Server-to-Server OAuth, Zoom developer account cost",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:50:05.020Z",
+      "elapsedMs": 14564,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/integrations/create/",
+      "url": "https://developers.zoom.us/docs/integrations/create/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:50:05.054Z",
+      "elapsedMs": 14598,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://zoom.us/.well-known/oauth-authorization-server",
+      "url": "https://zoom.us/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:50:05.309Z",
+      "elapsedMs": 14853,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://zoom.us/.well-known/oauth-authorization-server",
+      "url": "https://zoom.us/.well-known/oauth-authorization-server",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:50:06.293Z",
+      "elapsedMs": 15837,
+      "kind": "search",
+      "message": "Searching https://devforum.zoom.us for: app review how long",
+      "url": "https://devforum.zoom.us",
+      "agent": "reports"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:50:06.617Z",
+      "elapsedMs": 16161,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/distribute/app-submission-checklist/",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission-checklist/",
+      "agent": "review"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:50:07.068Z",
+      "elapsedMs": 16612,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/",
+      "url": "https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:50:07.882Z",
+      "elapsedMs": 17426,
+      "kind": "read",
+      "message": "Reading: https://devforum.zoom.us/t/pricing-of-zoom-api-integration/18255/2",
+      "url": "https://devforum.zoom.us/t/pricing-of-zoom-api-integration/18255/2",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:50:07.912Z",
+      "elapsedMs": 17456,
+      "kind": "search",
+      "message": "Searching: Zoom Premier Developer Support pricing plans developer",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:50:09.329Z",
+      "elapsedMs": 18873,
+      "kind": "read",
+      "message": "Reading: https://community.zoom.com/meetings-2/other-zoom-accounts-get-application-not-found-when-trying-to-authenticate-with-my-general-app-in-development-mode-80545",
+      "url": "https://community.zoom.com/meetings-2/other-zoom-accounts-get-application-not-found-when-trying-to-authenticate-with-my-general-app-in-development-mode-80545",
+      "agent": "app"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:50:09.597Z",
+      "elapsedMs": 19141,
+      "kind": "status",
+      "message": "Read https://devforum.zoom.us/t/pricing-of-zoom-api-integration/18255/2 through the site's plain-data form",
+      "url": "https://devforum.zoom.us/t/pricing-of-zoom-api-integration/18255/2",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:50:09.632Z",
+      "elapsedMs": 19176,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/internal-apps/s2s-oauth/",
+      "url": "https://developers.zoom.us/docs/internal-apps/s2s-oauth/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:50:09.763Z",
+      "elapsedMs": 19307,
+      "kind": "warning",
+      "message": "No readable text: https://developers.zoom.us/docs/distribute/app-submission-checklist/. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission-checklist/",
+      "agent": "review"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:50:10.059Z",
+      "elapsedMs": 19603,
+      "kind": "read",
+      "message": "Reading: https://devforum.zoom.us/t/general-app-justfrank-in-security-review-since-nov-17-any-update/148667",
+      "url": "https://devforum.zoom.us/t/general-app-justfrank-in-security-review-since-nov-17-any-update/148667",
+      "agent": "reports"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:50:10.404Z",
+      "elapsedMs": 19948,
+      "kind": "status",
+      "message": "Read https://devforum.zoom.us/t/general-app-justfrank-in-security-review-since-nov-17-any-update/148667 through the site's plain-data form",
+      "url": "https://devforum.zoom.us/t/general-app-justfrank-in-security-review-since-nov-17-any-update/148667",
+      "agent": "reports"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:50:10.424Z",
+      "elapsedMs": 19968,
+      "kind": "read",
+      "message": "Reading: https://devforum.zoom.us/t/app-in-security-review-since-oct-21-with-no-update-or-notes-how-long-should-we-expect/147678",
+      "url": "https://devforum.zoom.us/t/app-in-security-review-since-oct-21-with-no-update-or-notes-how-long-should-we-expect/147678",
+      "agent": "reports"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:50:10.781Z",
+      "elapsedMs": 20325,
+      "kind": "status",
+      "message": "Read https://devforum.zoom.us/t/app-in-security-review-since-oct-21-with-no-update-or-notes-how-long-should-we-expect/147678 through the site's plain-data form",
+      "url": "https://devforum.zoom.us/t/app-in-security-review-since-oct-21-with-no-update-or-notes-how-long-should-we-expect/147678",
+      "agent": "reports"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:50:10.813Z",
+      "elapsedMs": 20357,
+      "kind": "read",
+      "message": "Reading: https://devforum.zoom.us/t/app-review-waiting-for-approval/148122",
+      "url": "https://devforum.zoom.us/t/app-review-waiting-for-approval/148122",
+      "agent": "reports"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:50:11.578Z",
+      "elapsedMs": 21122,
+      "kind": "status",
+      "message": "Read https://devforum.zoom.us/t/app-review-waiting-for-approval/148122 through the site's plain-data form",
+      "url": "https://devforum.zoom.us/t/app-review-waiting-for-approval/148122",
+      "agent": "reports"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:50:11.638Z",
+      "elapsedMs": 21182,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/distribute/app-review-process/",
+      "url": "https://developers.zoom.us/docs/distribute/app-review-process/",
+      "agent": "review"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:50:11.965Z",
+      "elapsedMs": 21509,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/blog/how-long-does-app-review-take/",
+      "url": "https://developers.zoom.us/blog/how-long-does-app-review-take/",
+      "agent": "review"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:50:12.242Z",
+      "elapsedMs": 21786,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/distribute/security-requirements/",
+      "url": "https://developers.zoom.us/docs/distribute/security-requirements/",
+      "agent": "review"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:50:13.204Z",
+      "elapsedMs": 22748,
+      "kind": "read",
+      "message": "Reading: https://devforum.zoom.us/t/app-approval-process-takes-more-than-7-weeks/90506",
+      "url": "https://devforum.zoom.us/t/app-approval-process-takes-more-than-7-weeks/90506",
+      "agent": "reports"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:50:13.576Z",
+      "elapsedMs": 23120,
+      "kind": "status",
+      "message": "Read https://devforum.zoom.us/t/app-approval-process-takes-more-than-7-weeks/90506 through the site's plain-data form",
+      "url": "https://devforum.zoom.us/t/app-approval-process-takes-more-than-7-weeks/90506",
+      "agent": "reports"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:50:14.383Z",
+      "elapsedMs": 23927,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/distribute/sharing-private-and-beta-apps/",
+      "url": "https://developers.zoom.us/docs/distribute/sharing-private-and-beta-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:50:14.614Z",
+      "elapsedMs": 24158,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/support/",
+      "url": "https://developers.zoom.us/support/",
+      "agent": "review"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:50:14.887Z",
+      "elapsedMs": 24431,
+      "kind": "read",
+      "message": "Reading: https://devforum.zoom.us/t/important-update-to-our-app-review-submission-response-time/147049.md",
+      "url": "https://devforum.zoom.us/t/important-update-to-our-app-review-submission-response-time/147049.md",
+      "agent": "review"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:50:15.225Z",
+      "elapsedMs": 24769,
+      "kind": "status",
+      "message": "Read https://devforum.zoom.us/t/important-update-to-our-app-review-submission-response-time/147049.md through the site's plain-data form",
+      "url": "https://devforum.zoom.us/t/important-update-to-our-app-review-submission-response-time/147049.md",
+      "agent": "review"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:50:16.478Z",
+      "elapsedMs": 26022,
+      "kind": "read",
+      "message": "Reading: https://www.zoom.com/en/support-plans/developer/",
+      "url": "https://www.zoom.com/en/support-plans/developer/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:50:17.111Z",
+      "elapsedMs": 26655,
+      "kind": "search",
+      "message": "Searching: Zoom Marketplace account-level app admin must authorize pre-approve app users install \"Admin-managed\" OAuth",
+      "agent": "review"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:50:17.150Z",
+      "elapsedMs": 26694,
+      "kind": "search",
+      "message": "Searching: Zoom Workplace Pro plan price per user per month annual",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:50:22.649Z",
+      "elapsedMs": 32193,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/integrations/oauth/ (looking for \"admin\")",
+      "url": "https://developers.zoom.us/docs/integrations/oauth/",
+      "agent": "review"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:50:23.664Z",
+      "elapsedMs": 33208,
+      "kind": "status",
+      "message": "Found (review_time_reports): Nov 19-20 2026: developer of a private calendar app waited two weeks; staff said all reviews are significantly delayed.",
+      "url": "https://devforum.zoom.us/t/app-review-waiting-for-approval/148122",
+      "agent": "reports"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:50:25.220Z",
+      "elapsedMs": 34764,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/integrations/end-user-auth/ (looking for \"pre-approv\")",
+      "url": "https://developers.zoom.us/docs/integrations/end-user-auth/",
+      "agent": "review"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:50:25.590Z",
+      "elapsedMs": 35134,
+      "kind": "read",
+      "message": "Reading: https://devforum.zoom.us/t/zoom-app-marketplace-review-process/121554",
+      "url": "https://devforum.zoom.us/t/zoom-app-marketplace-review-process/121554",
+      "agent": "review"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:50:26.378Z",
+      "elapsedMs": 35922,
+      "kind": "status",
+      "message": "Read https://devforum.zoom.us/t/zoom-app-marketplace-review-process/121554 through the site's plain-data form",
+      "url": "https://devforum.zoom.us/t/zoom-app-marketplace-review-process/121554",
+      "agent": "review"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:50:26.436Z",
+      "elapsedMs": 35980,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/distribute/app-submission/common-rejection-issues/",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission/common-rejection-issues/",
+      "agent": "review"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:50:27.238Z",
+      "elapsedMs": 36782,
+      "kind": "status",
+      "message": "Read https://www.zoom.com/en/support-plans/developer/ with a headless browser",
+      "url": "https://www.zoom.com/en/support-plans/developer/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:50:27.299Z",
+      "elapsedMs": 36843,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/mcp/faqs/",
+      "url": "https://developers.zoom.us/docs/mcp/faqs/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:50:27.307Z",
+      "elapsedMs": 36851,
+      "kind": "status",
+      "message": "Found (review_time_reports): Dec 2026 post: app passed functional review, moved to security review Nov 17, nothing changed since.",
+      "url": "https://devforum.zoom.us/t/general-app-justfrank-in-security-review-since-nov-17-any-update/148667",
+      "agent": "reports"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:50:27.309Z",
+      "elapsedMs": 36853,
+      "kind": "status",
+      "message": "Found (review_time_reports): Nov 2026: staff said a rise in submissions caused significant delays.",
+      "url": "https://devforum.zoom.us/t/app-in-security-review-since-oct-21-with-no-update-or-notes-how-long-should-we-expect/147678",
+      "agent": "reports"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:50:27.312Z",
+      "elapsedMs": 36856,
+      "kind": "status",
+      "message": "Found (review_time_reports): June 2023: auto message says first response SLA is 72 hours and full publishing can take 4+ weeks.",
+      "url": "https://devforum.zoom.us/t/app-approval-process-takes-more-than-7-weeks/90506",
+      "agent": "reports"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:50:28.850Z",
+      "elapsedMs": 38394,
+      "kind": "search",
+      "message": "Searching: Zoom developer platform status page status.zoom.us developers",
+      "agent": "review"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:50:29.330Z",
+      "elapsedMs": 38874,
+      "kind": "status",
+      "message": "Closed review_time_reports as answered",
+      "agent": "reports"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:50:33.248Z",
+      "elapsedMs": 42792,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 37844,
+        "searches": 2,
+        "pages": 4,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:50:34.432Z",
+      "elapsedMs": 43976,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/distribute/app-submission/check-review-status/",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission/check-review-status/",
+      "agent": "review"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:50:34.575Z",
+      "elapsedMs": 44119,
+      "kind": "warning",
+      "message": "No readable text: https://community.zoom.com/meetings-2/other-zoom-accounts-get-application-not-found-when-trying-to-authenticate-with-my-general-app-in-development-mode-80545. No readable text was found. Tried: the page's HTML (Could not read the page: timed out); a Markdown copy (none); a headless browser (blocked, HTTP 200).",
+      "url": "https://community.zoom.com/meetings-2/other-zoom-accounts-get-application-not-found-when-trying-to-authenticate-with-my-general-app-in-development-mode-80545",
+      "agent": "app"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:50:34.627Z",
+      "elapsedMs": 44171,
+      "kind": "read",
+      "message": "Reading: https://devforum.zoom.us/t/questions-about-oauth-app-testing-production-verification-and-transcript-access/134167.md",
+      "url": "https://devforum.zoom.us/t/questions-about-oauth-app-testing-production-verification-and-transcript-access/134167.md",
+      "agent": "app"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:50:35.417Z",
+      "elapsedMs": 44961,
+      "kind": "status",
+      "message": "Read https://devforum.zoom.us/t/questions-about-oauth-app-testing-production-verification-and-transcript-access/134167.md through the site's plain-data form",
+      "url": "https://devforum.zoom.us/t/questions-about-oauth-app-testing-production-verification-and-transcript-access/134167.md",
+      "agent": "app"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:50:35.446Z",
+      "elapsedMs": 44990,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/build-flow/publish/",
+      "url": "https://developers.zoom.us/docs/build-flow/publish/",
+      "agent": "app"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:50:37.887Z",
+      "elapsedMs": 47431,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/build-flow/beta-test/",
+      "url": "https://developers.zoom.us/docs/build-flow/beta-test/",
+      "agent": "app"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:50:38.166Z",
+      "elapsedMs": 47710,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/integrations/oauth-scopes-overview/",
+      "url": "https://developers.zoom.us/docs/integrations/oauth-scopes-overview/",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:50:51.837Z",
+      "elapsedMs": 61381,
+      "kind": "status",
+      "message": "Found (create_app): Anyone with a Zoom account and developer permission (owner, admin or Zoom for developers role) creates a General app in the Marketplace.",
+      "url": "https://developers.zoom.us/docs/integrations/create/",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:50:51.845Z",
+      "elapsedMs": 61389,
+      "kind": "status",
+      "message": "Found (create_app): Steps: Marketplace, Developer link, Develop, Build an app, select General app, Create.",
+      "url": "https://developers.zoom.us/docs/integrations/create/",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:50:51.853Z",
+      "elapsedMs": 61397,
+      "kind": "status",
+      "message": "Found (create_app): Basic Info page: admin-managed vs user-managed choice, separate dev and production credentials, required OAuth redirect URL and OAuth allow list.",
+      "url": "https://developers.zoom.us/docs/integrations/create/",
+      "agent": "app"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:50:52.026Z",
+      "elapsedMs": 61570,
+      "kind": "status",
+      "message": "Found (create_app): Composio's own steps for a Zoom General app, with Composio redirect URL added.",
+      "url": "https://docs.composio.dev/toolkits/zoom",
+      "agent": "app"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:50:52.194Z",
+      "elapsedMs": 61738,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio redirect URI for Zoom.",
+      "url": "https://docs.composio.dev/toolkits/zoom",
+      "agent": "app"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:50:52.204Z",
+      "elapsedMs": 61748,
+      "kind": "status",
+      "message": "Found (scopes): Adding a scope is a request to Zoom Security Review team, which may reject unnecessary scopes; a scope description is required.",
+      "url": "https://developers.zoom.us/docs/integrations/create/",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:50:52.362Z",
+      "elapsedMs": 61906,
+      "kind": "status",
+      "message": "Found (scopes): Composio default scopes for Zoom are granular scopes; Zoom enables none by default; in Development you can select all scopes.",
+      "url": "https://docs.composio.dev/toolkits/zoom",
+      "agent": "app"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:50:52.373Z",
+      "elapsedMs": 61917,
+      "kind": "status",
+      "message": "Found (scopes): Admin-level and master-level scopes need admin or owner to grant; user-level scopes are grantable by individuals.",
+      "url": "https://developers.zoom.us/docs/integrations/oauth-scopes-overview/",
+      "agent": "app"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:50:52.385Z",
+      "elapsedMs": 61929,
+      "kind": "status",
+      "message": "Found (own_account): In Local Test, developer can add the app to own account with Add App Now and Allow, no Zoom action needed; beta apps only for members of developer's account.",
+      "url": "https://developers.zoom.us/docs/integrations/create/",
+      "agent": "app"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:50:52.393Z",
+      "elapsedMs": 61937,
+      "kind": "status",
+      "message": "Found (user_limits): Dev-mode apps are limited to users in the same Zoom org; others get Application Not Found. External beta test must be requested in Production tab, valid 30 days",
+      "url": "https://devforum.zoom.us/t/questions-about-oauth-app-testing-production-verification-and-transcript-access/134167.md",
+      "agent": "app"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:50:52.399Z",
+      "elapsedMs": 61943,
+      "kind": "status",
+      "message": "Found (user_limits): Zoom staff: production for other accounts needs full review; each tenant can instead create its own General app in its own Marketplace, no review.",
+      "url": "https://devforum.zoom.us/t/questions-about-oauth-app-testing-production-verification-and-transcript-access/134167.md",
+      "agent": "app"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:50:52.411Z",
+      "elapsedMs": 61955,
+      "kind": "status",
+      "message": "Found (user_limits): Beta authorization URLs last 4 weeks with two 4-week extensions.",
+      "url": "https://developers.zoom.us/docs/build-flow/beta-test/",
+      "agent": "app"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:50:52.420Z",
+      "elapsedMs": 61964,
+      "kind": "status",
+      "message": "Found (user_limits): Publishing for own account only (internal audience) does not need standard Marketplace review; external needs review, can be limited to specific users, domains ",
+      "url": "https://developers.zoom.us/docs/build-flow/publish/",
+      "agent": "app"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:50:52.453Z",
+      "elapsedMs": 61997,
+      "kind": "status",
+      "message": "Found (cost): Zoom staff said there is no cost to use the Zoom API or to publish on the Marketplace (2020 post)",
+      "url": "https://devforum.zoom.us/t/pricing-of-zoom-api-integration/18255/2",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:50:52.510Z",
+      "elapsedMs": 62054,
+      "kind": "status",
+      "message": "Found (cost): An API Partner plan exists for products that resell Zoom video; contact isv@zoom.us. Developers reported no reply from that address",
+      "url": "https://devforum.zoom.us/t/pricing-of-zoom-api-integration/18255/2",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:50:52.528Z",
+      "elapsedMs": 62072,
+      "kind": "status",
+      "message": "Found (cost): Premier Developer Support is an optional paid plan (Bronze, Silver, Gold); prices are via contact sales, not shown. Eligibility needs a paid Zoom plan",
+      "url": "https://www.zoom.com/en/support-plans/developer/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:50:52.560Z",
+      "elapsedMs": 62104,
+      "kind": "status",
+      "message": "Found (review_rules): Public and unlisted apps go through Zoom's review; private and beta apps do not require review.",
+      "url": "https://developers.zoom.us/docs/distribute/app-review-process/",
+      "agent": "review"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:50:52.568Z",
+      "elapsedMs": 62112,
+      "kind": "status",
+      "message": "Found (review_rules): Private and beta apps do not require review.",
+      "url": "https://developers.zoom.us/docs/distribute/app-review-process/",
+      "agent": "review"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:50:52.589Z",
+      "elapsedMs": 62133,
+      "kind": "status",
+      "message": "Found (review_rules): Review list: submission needs test plan (docs or demo video optional), test credentials, documentation URL, support URL, privacy policy and terms on company-own",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission/common-rejection-issues/",
+      "agent": "review"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:50:52.600Z",
+      "elapsedMs": 62144,
+      "kind": "status",
+      "message": "Found (review_rules): Privacy policy, terms and support URLs must be on domains owned by the company.",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission/common-rejection-issues/",
+      "agent": "review"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:50:52.613Z",
+      "elapsedMs": 62157,
+      "kind": "status",
+      "message": "Found (review_rules): Free accounts can publish but must add a credit card or submit a developer identity form for sanctions compliance.",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission/common-rejection-issues/",
+      "agent": "review"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:50:52.618Z",
+      "elapsedMs": 62162,
+      "kind": "status",
+      "message": "Found (review_rules): Authorization URL (beta sharing outside your account) requires SSDLC docs, SAST, DAST, privacy policy and three of five policy artifacts; these are not prerequi",
+      "url": "https://developers.zoom.us/docs/distribute/sharing-private-and-beta-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:50:52.623Z",
+      "elapsedMs": 62167,
+      "kind": "status",
+      "message": "Found (review_rules): Private apps can only be shared with members of your own Zoom account; beta sharing outside needs Zoom approval.",
+      "url": "https://developers.zoom.us/docs/distribute/sharing-private-and-beta-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:50:52.626Z",
+      "elapsedMs": 62170,
+      "kind": "status",
+      "message": "Found (review_time_official): Zoom blog: review submission response time is within 5 business days; first come first served.",
+      "url": "https://developers.zoom.us/blog/how-long-does-app-review-take/",
+      "agent": "review"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:50:52.636Z",
+      "elapsedMs": 62180,
+      "kind": "status",
+      "message": "Found (review_time_official): Authorization URL sharing request answered within 3-4 business days.",
+      "url": "https://developers.zoom.us/docs/distribute/sharing-private-and-beta-apps/",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:50:52.644Z",
+      "elapsedMs": 62188,
+      "kind": "status",
+      "message": "Found (review_time_official): Zoom says review time varies with app quality and clarity.",
+      "url": "https://developers.zoom.us/docs/distribute/app-review-process/",
+      "agent": "review"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:50:52.650Z",
+      "elapsedMs": 62194,
+      "kind": "status",
+      "message": "Found (customer_admin): A customer account may require a Marketplace admin to pre-approve the app before users authorize it; users can request pre-approval.",
+      "url": "https://developers.zoom.us/docs/integrations/end-user-auth/",
+      "agent": "review"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:50:52.655Z",
+      "elapsedMs": 62199,
+      "kind": "status",
+      "message": "Found (customer_admin): User-level apps can be added by any user; account-level (admin scope) apps need a user with matching admin permissions.",
+      "url": "https://developers.zoom.us/docs/integrations/end-user-auth/",
+      "agent": "review"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:50:52.662Z",
+      "elapsedMs": 62206,
+      "kind": "status",
+      "message": "Found (customer_admin): Account-level apps must be authorized by a user with the matching account-level permissions.",
+      "url": "https://developers.zoom.us/docs/integrations/end-user-auth/",
+      "agent": "review"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:50:52.669Z",
+      "elapsedMs": 62213,
+      "kind": "status",
+      "message": "Found (contacts): Zoom developer support page lists a free Developer Forum and paid Premier Developer Support with ticketing.",
+      "url": "https://developers.zoom.us/support/",
+      "agent": "review"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:50:52.673Z",
+      "elapsedMs": 62217,
+      "kind": "status",
+      "message": "Found (contacts): Premier Developer Support is a paid plan with direct engineer access and a ticket option.",
+      "url": "https://developers.zoom.us/support/",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:50:52.679Z",
+      "elapsedMs": 62223,
+      "kind": "status",
+      "message": "Found (contacts): Email integration.testers@zoom.us for functional review help.",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission/check-review-status/",
+      "agent": "review"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:50:52.683Z",
+      "elapsedMs": 62227,
+      "kind": "status",
+      "message": "Found (contacts): Developer forum has an App Review category and the Marketplace review team replies there; the site also links GitHub and a YouTube and MVP program.",
+      "url": "https://developers.zoom.us/support/",
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:50:54.826Z",
+      "elapsedMs": 64370,
+      "kind": "status",
+      "message": "Found (user_limits): A developer reply says dev-mode apps are limited to users in the same Zoom org.",
+      "url": "https://devforum.zoom.us/t/questions-about-oauth-app-testing-production-verification-and-transcript-access/134167.md",
+      "agent": "app"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:50:56.634Z",
+      "elapsedMs": 66178,
+      "kind": "status",
+      "message": "Found (review_rules): Security review includes technical design review and minimum-scope check (as stated).",
+      "url": "https://developers.zoom.us/docs/distribute/app-review-process/",
+      "agent": "review"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:50:56.636Z",
+      "elapsedMs": 66180,
+      "kind": "status",
+      "message": "Found (review_time_official): Staff post dated 2026-10-07: response time changed from 72 hours to 5 business days.",
+      "url": "https://devforum.zoom.us/t/important-update-to-our-app-review-submission-response-time/147049.md",
+      "agent": "review"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:50:56.637Z",
+      "elapsedMs": 66181,
+      "kind": "status",
+      "message": "Found (review_time_official): Staff post dated 2024-12-03: 72-hour SLA, security review up to 2 weeks.",
+      "url": "https://devforum.zoom.us/t/zoom-app-marketplace-review-process/121554",
+      "agent": "review"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:50:57.031Z",
+      "elapsedMs": 66575,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:50:57.032Z",
+      "elapsedMs": 66576,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:50:57.032Z",
+      "elapsedMs": 66576,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:50:57.032Z",
+      "elapsedMs": 66576,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:50:59.545Z",
+      "elapsedMs": 69089,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:50:59.545Z",
+      "elapsedMs": 69089,
+      "kind": "status",
+      "message": "Closed review_time_official as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:50:59.546Z",
+      "elapsedMs": 69090,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:50:59.546Z",
+      "elapsedMs": 69090,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:50:59.810Z",
+      "elapsedMs": 69354,
+      "kind": "status",
+      "message": "Found (cost): Zoom staff said the only cost of building is a host license on the developer's account",
+      "url": "https://devforum.zoom.us/t/pricing-of-zoom-api-integration/18255/2",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:50:59.811Z",
+      "elapsedMs": 69355,
+      "kind": "status",
+      "message": "Found (alternate_methods): Zoom's OAuth server metadata lists endpoints and grant types but names no client registration endpoint",
+      "url": "https://zoom.us/.well-known/oauth-authorization-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:50:59.814Z",
+      "elapsedMs": 69358,
+      "kind": "status",
+      "message": "Found (alternate_methods): Zoom's remote MCP servers need a General app created by hand; no DCR or CIMD",
+      "url": "https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:50:59.823Z",
+      "elapsedMs": 69367,
+      "kind": "status",
+      "message": "Found (alternate_methods): Server-to-Server OAuth app gives own-account access with no user interaction",
+      "url": "https://developers.zoom.us/docs/internal-apps/s2s-oauth/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:51:00.444Z",
+      "elapsedMs": 69988,
+      "kind": "search",
+      "message": "Searching: Zoom Marketplace app review scopes require additional justification sensitive scopes cloud recording",
+      "agent": "app"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:51:02.447Z",
+      "elapsedMs": 71991,
+      "kind": "status",
+      "message": "Found (alternate_methods): Zoom's own ChatGPT and Codex plugin needs no own Zoom app; user signs in",
+      "url": "https://developers.zoom.us/docs/mcp/faqs/",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:51:04.268Z",
+      "elapsedMs": 73812,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 68883,
+        "searches": 4,
+        "pages": 12,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:51:06.482Z",
+      "elapsedMs": 76026,
+      "kind": "status",
+      "message": "Closed cost as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:51:06.483Z",
+      "elapsedMs": 76027,
+      "kind": "status",
+      "message": "Closed alternate_methods as answered",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:51:08.531Z",
+      "elapsedMs": 78075,
+      "kind": "status",
+      "message": "Closed scopes as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:51:11.592Z",
+      "elapsedMs": 81136,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 76171,
+        "searches": 4,
+        "pages": 6,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:51:13.313Z",
+      "elapsedMs": 82857,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 77949,
+        "searches": 2,
+        "pages": 7,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:51:13.317Z",
+      "elapsedMs": 82861,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:51:25.232Z",
+      "elapsedMs": 94776,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/distribute/app-submission/common-rejection-issues/ (looking for \"demo video\")",
+      "url": "https://developers.zoom.us/docs/distribute/app-submission/common-rejection-issues/",
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:51:25.528Z",
+      "elapsedMs": 95072,
+      "kind": "read",
+      "message": "Reading: https://developers.zoom.us/docs/integrations/create/ (looking for \"Add App Now\")",
+      "url": "https://developers.zoom.us/docs/integrations/create/",
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:52:16.851Z",
+      "elapsedMs": 146395,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:52:16.852Z",
+      "elapsedMs": 146396,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:52:17.133Z",
+      "elapsedMs": 146677,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:52:17.134Z",
+      "elapsedMs": 146678,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:52:17.646Z",
+      "elapsedMs": 147190,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:52:17.646Z",
+      "elapsedMs": 147190,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:52:18.157Z",
+      "elapsedMs": 147701,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:52:18.158Z",
+      "elapsedMs": 147702,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:52:21.127Z",
+      "elapsedMs": 150671,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create a General app yourself in the Zoom Marketplace, and it works for your own Zoom account straight away, but other Zoom accounts need Zoom's approval or a full review.[[1]][[2]]",
+          "surprises": "A development-mode app only works for users in your own Zoom org, and Zoom review has recently run for weeks.[[3]][[4]]",
+          "decideFirst": "Decide whether your app needs admin-level scopes, because account-level apps must be authorized by a user with matching admin permissions.[[5]]",
+          "claims": [
+            {
+              "text": "Anyone who is the Zoom account owner, an account admin, or has the Zoom for developers role can create an app.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "Zoom staff said that production for other accounts needs the full review, and each tenant can instead create its own General app.",
+              "sourceUrl": null,
+              "quote": "F15",
+              "endpointUrl": null
+            },
+            {
+              "text": "Zoom staff said development-mode apps are limited to users in the same Zoom org (Application Not Found for others).",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            },
+            {
+              "text": "In November 2026 one developer reported waiting two weeks and Zoom staff said all reviews are significantly delayed.",
+              "sourceUrl": null,
+              "quote": "F1",
+              "endpointUrl": null
+            },
+            {
+              "text": "Account-level apps (apps with admin scopes) must be authorized by a user with the matching account-level permissions.",
+              "sourceUrl": null,
+              "quote": "F33",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:52:21.128Z",
+      "elapsedMs": 150672,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:52:22.526Z",
+      "elapsedMs": 152070,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:52:22.526Z",
+      "elapsedMs": 152070,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:52:28.562Z",
+      "elapsedMs": 158106,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:52:28.562Z",
+      "elapsedMs": 158106,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:52:30.806Z",
+      "elapsedMs": 160351,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:52:30.807Z",
+      "elapsedMs": 160351,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:52:34.732Z",
+      "elapsedMs": 164276,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:52:34.733Z",
+      "elapsedMs": 164277,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:52:36.130Z",
+      "elapsedMs": 165674,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:52:36.130Z",
+      "elapsedMs": 165674,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:52:37.208Z",
+      "elapsedMs": 166752,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:52:37.209Z",
+      "elapsedMs": 166753,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:52:38.564Z",
+      "elapsedMs": 168108,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:52:38.565Z",
+      "elapsedMs": 168109,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:52:44.761Z",
+      "elapsedMs": 174305,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:52:44.762Z",
+      "elapsedMs": 174306,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:52:44.933Z",
+      "elapsedMs": 174477,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:52:44.933Z",
+      "elapsedMs": 174477,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:52:46.732Z",
+      "elapsedMs": 176276,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:52:46.732Z",
+      "elapsedMs": 176276,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:52:51.271Z",
+      "elapsedMs": 180815,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Server-to-Server OAuth app",
+            "description": "A Server-to-Server OAuth app authenticates with account credentials and needs no user interaction.[[1]] It gives access to your own account only, so it does not let other users connect. Composio support for this method was not confirmed.",
+            "where": "https://developers.zoom.us/docs/internal-apps/s2s-oauth/",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Server-to-server OAuth uses account credentials and does not require user interaction.",
+                "sourceUrl": null,
+                "quote": "F45",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Zoom MCP server",
+            "description": "Zoom remote MCP servers only support manual client registration through app creation, so you still create a General app.[[1]] Composio support for this method was not confirmed.",
+            "where": "https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/",
+            "extras": [
+              {
+                "label": "Dynamic client registration",
+                "type": "yes_no",
+                "value": "no"
+              }
+            ],
+            "claims": [
+              {
+                "text": "Zoom remote MCP servers only support manual client registration and not DCR or CIMD.",
+                "sourceUrl": null,
+                "quote": "F44",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Zoom plugin for ChatGPT",
+            "description": "Zoom's own plugin lets a user install it from ChatGPT's Plugins directory and sign in to Zoom without developer mode or their own Zoom app.[[1]] It is for using Zoom inside ChatGPT, not for your own app. Composio support for this method was not confirmed.",
+            "where": "https://developers.zoom.us/docs/mcp/faqs/",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Install the Zoom plugin from ChatGPT's Plugins directory and sign in; no developer mode or own Zoom app is needed.",
+                "sourceUrl": null,
+                "quote": "F46",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "API Partner plan",
+            "description": "Zoom has an API Partner plan, typically for products that resell Zoom video services as part of their business.[[1]] It is not meant for apps that only let users connect their accounts. Contact isv@zoom.us. Composio support was not confirmed.",
+            "where": "isv@zoom.us",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Zoom has an API Partner plan, typically for products which resell Zoom video services.",
+                "sourceUrl": null,
+                "quote": "F19",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:52:51.272Z",
+      "elapsedMs": 180816,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:52:53.142Z",
+      "elapsedMs": 182686,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Zoom account where you are owner, admin or have the Zoom for developers role.[[1]]",
+            "A privacy policy, terms of use and support URL on domains your company owns.[[2]]",
+            "A test plan with login credentials for the Zoom review team.[[3]]",
+            "For a free Zoom account: a credit card or a developer identity form.[[4]]"
+          ],
+          "claims": [
+            {
+              "text": "You must be the Zoom account owner, account admin, or have the Zoom for developers role.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "Terms of Use, Support URL, Privacy Policy and Documentation must be hosted on domains owned by your company.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            },
+            {
+              "text": "A test plan is required for each submission.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            },
+            {
+              "text": "Free accounts must add a credit card or submit a developer identity form for sanctions compliance.",
+              "sourceUrl": null,
+              "quote": "F25",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:52:53.142Z",
+      "elapsedMs": 182686,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:52:53.843Z",
+      "elapsedMs": 183387,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:52:53.844Z",
+      "elapsedMs": 183388,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:52:59.534Z",
+      "elapsedMs": 189078,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "Application Not Found when a user from another Zoom account connects.[[1]]",
+            "why": "Development-mode apps are limited to users in the same Zoom org as the app.[[1]]",
+            "fix": "Request an external beta test or an approved authorization URL, or submit the app for the full review.[[2]]",
+            "workaround": "Zoom staff said each tenant can create its own General app in its own Marketplace, which needs no review.[[3]]",
+            "claims": [
+              {
+                "text": "Zoom apps are limited to user accounts in the same Zoom org as the app while in development mode.",
+                "sourceUrl": null,
+                "quote": "F38",
+                "endpointUrl": null
+              },
+              {
+                "text": "Zoom staff said you need to request an external beta test in the Production tab.",
+                "sourceUrl": null,
+                "quote": "F14",
+                "endpointUrl": null
+              },
+              {
+                "text": "Zoom staff said each tenant needs to create its own General app in its marketplace.",
+                "sourceUrl": null,
+                "quote": "F15",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "The review is slow or the submission is sent back.[[1]]",
+            "why": "Zoom staff said submissions have increased and all reviews are significantly delayed.[[1]] Submissions also come back when the test plan lacks information.[[2]]",
+            "fix": "Write a clear test plan with credentials and step-by-step instructions for each scope.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Zoom staff said on 2026-11-20 that all reviews are significantly delayed.",
+                "sourceUrl": null,
+                "quote": "F1",
+                "endpointUrl": null
+              },
+              {
+                "text": "A test plan is required for each submission, including re-submissions.",
+                "sourceUrl": null,
+                "quote": "F23",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A scope request is rejected.[[1]]",
+            "why": "Adding a scope is a request to the Zoom Security Review team, which may reject scopes that are not necessary.[[1]]",
+            "fix": "Ask only for the scopes your app uses and write a clear Scope Description for each.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The Zoom Security Review team may reject the scope request if it is not necessary.",
+                "sourceUrl": null,
+                "quote": "F10",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A customer's user cannot authorize the app and is asked to request pre-approval.[[1]]",
+            "why": "A Zoom account may require an app to be pre-approved by a Marketplace admin.[[1]]",
+            "fix": "Ask the customer's Marketplace admin to pre-approve the app.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "A Zoom account may require an app be pre-approved by a Marketplace admin; the user may request pre-approval.",
+                "sourceUrl": null,
+                "quote": "F31",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Rejection because of listing URLs.[[1]]",
+            "why": "Terms of Use, Support URL, Privacy Policy and Documentation must be hosted on domains owned by your company.[[1]]",
+            "fix": "Host these pages on your own company domain.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "These URLs must be on fully qualified domain names owned by your company.",
+                "sourceUrl": null,
+                "quote": "F24",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:52:59.535Z",
+      "elapsedMs": 189079,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:53:01.368Z",
+      "elapsedMs": 190912,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:53:01.368Z",
+      "elapsedMs": 190912,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:53:02.701Z",
+      "elapsedMs": 192245,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Which Zoom scopes are treated as sensitive or restricted in review?",
+            "whoToAsk": "Zoom app review team",
+            "whereToLook": "Zoom Developer Forum App Review category"
+          },
+          {
+            "question": "Price of Premier Developer Support",
+            "whoToAsk": "Zoom sales",
+            "whereToLook": "Premier Developer Support page, contact sales"
+          },
+          {
+            "question": "Whether Composio supports the alternate methods",
+            "whoToAsk": "Composio support",
+            "whereToLook": "Composio toolkits documentation"
+          },
+          {
+            "question": "Current Zoom status page as a contact channel",
+            "whoToAsk": "Zoom",
+            "whereToLook": "status.zoom.us"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:53:02.701Z",
+      "elapsedMs": 192245,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:53:04.535Z",
+      "elapsedMs": 194079,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:53:04.535Z",
+      "elapsedMs": 194079,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:53:04.668Z",
+      "elapsedMs": 194212,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to the Zoom App Marketplace",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Zoom App Marketplace"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:53:06.251Z",
+      "elapsedMs": 195795,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to the Zoom App Marketplace",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Zoom App Marketplace",
+        "value": {
+          "title": "Sign in to the Zoom App Marketplace",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [marketplace.zoom.us](https://marketplace.zoom.us/develop/create) and sign in with the Zoom account that will own the app.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you are signed in to the Zoom App Marketplace.",
+          "role": "account",
+          "url": "https://marketplace.zoom.us/develop/create",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in with a Zoom account where you are the owner, an admin, or have the Zoom for developers role."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You must be the Zoom account owner, account admin, or have the Zoom for developers role.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:53:06.307Z",
+      "elapsedMs": 195851,
+      "kind": "draft",
+      "message": "Writing step 2: Create a General app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create a General app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:53:07.753Z",
+      "elapsedMs": 197297,
+      "kind": "draft",
+      "message": "Wrote step 2: Create a General app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create a General app",
+        "value": {
+          "title": "Create a General app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "On the Created apps page, click **Develop** and select **Build an app**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "On the app creation screen, select **General app** and click **Create**.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the new app's **Basic Information** page opens.",
+          "role": "create_app",
+          "url": "https://marketplace.zoom.us/develop/create",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the app name your users will see and create a General app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "On the Created apps page click Develop and select Build an app; then select General app and click Create.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:53:07.802Z",
+      "elapsedMs": 197346,
+      "kind": "draft",
+      "message": "Writing step 3: Add the redirect URL",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URL"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:53:11.508Z",
+      "elapsedMs": 201052,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the redirect URL",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URL",
+        "value": {
+          "title": "Add the redirect URL",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "On **Basic Information**, choose whether the app is admin-managed or user-managed.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Under **OAuth redirect URL**, enter the development redirect URL.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Paste this redirect URL:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Add the same URL to the OAuth allow list and save.",
+              "paste": null
+            },
+            {
+              "text": "Under **App Credentials** for the Development environment, copy the **Client ID** and **Client Secret** for the Composio auth config step.[[2]]",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URL must match the Redirect URI your Composio auth config shows, character for character.[[3]]",
+          "finishedWhen": "the redirect URL is saved and the Client ID and Client Secret are visible.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Development and production credentials differ, so copy the ones from the environment you are testing.[[4]]",
+          "actions": [
+            {
+              "text": "Add the Composio redirect URL and copy the development credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "OAuth redirect URL is required on the Basic Info page.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            },
+            {
+              "text": "Under App Credentials on Basic Information you copy the Client ID and Client Secret.",
+              "sourceUrl": "https://docs.composio.dev/toolkits/zoom",
+              "quote": "On the app's **Basic Information** tab, under **App Credentials**, copy the **Client ID** and **Client Secret**.",
+              "endpointUrl": null
+            },
+            {
+              "text": "The Composio redirect URL must exactly match the oauth_redirect_uri field in your Composio auth config.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            },
+            {
+              "text": "App credentials for development differ from app credentials for production.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:53:11.584Z",
+      "elapsedMs": 201128,
+      "kind": "draft",
+      "message": "Writing step 4: Add scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Add scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:53:14.535Z",
+      "elapsedMs": 204079,
+      "kind": "draft",
+      "message": "Wrote step 4: Add scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Add scopes",
+        "value": {
+          "title": "Add scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the **Scopes** tab and click **+ Add Scopes**.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Add only the scopes your app needs, for example `meeting:read:meeting` and `user:read:user`.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "In the **Scope Description** field, explain how each scope is necessary for your app.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Save the scopes.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your scopes are listed on the **Scopes** tab.",
+          "role": null,
+          "url": null,
+          "commonMistake": "Zoom enables no scopes by default.[[1]]",
+          "actions": [
+            {
+              "text": "Decide the minimum scopes your tools need and add them with a description each."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 15 minutes",
+          "time": {
+            "min": 10,
+            "max": 15,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": {
+            "label": "Scope description",
+            "text": "Our app uses this scope only to let the signed-in user [describe the exact feature, e.g. schedule or list their meetings] from inside our product. We do not request any access beyond this feature."
+          },
+          "claims": [
+            {
+              "text": "Zoom enables no scopes by default, so add every scope your tools need.",
+              "sourceUrl": null,
+              "quote": "F11",
+              "endpointUrl": null
+            },
+            {
+              "text": "A Scope Description is required and the Security Review team may reject unnecessary scopes.",
+              "sourceUrl": null,
+              "quote": "F10",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:53:14.602Z",
+      "elapsedMs": 204146,
+      "kind": "draft",
+      "message": "Writing step 5: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:53:16.334Z",
+      "elapsedMs": 205878,
+      "kind": "draft",
+      "message": "Wrote step 5: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Composio dashboard, open **Auth Configs** and click **Create Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Select **Zoom**, set the authentication type to **OAuth2** and choose **Use your own developer authentication**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the **Client ID** and **Client Secret** from the Zoom app.",
+              "paste": null
+            },
+            {
+              "text": "Click **Create Zoom Auth Config**.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI shown in the auth config matches the one you added in Zoom.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the Zoom auth config is created.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config in Composio with your own credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:53:16.410Z",
+      "elapsedMs": 205954,
+      "kind": "draft",
+      "message": "Writing step 6: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:53:17.636Z",
+      "elapsedMs": 207180,
+      "kind": "draft",
+      "message": "Wrote step 6: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click **Connect Account**.",
+              "paste": null
+            },
+            {
+              "text": "Click **Allow** on the Zoom authorization screen.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows **Active** in Composio.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect with the Zoom account that owns the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The developer adds the app to their own account with Add App Now and then Allow.",
+              "sourceUrl": null,
+              "quote": "F13",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:53:17.741Z",
+      "elapsedMs": 207285,
+      "kind": "draft",
+      "message": "Writing step 7: Request approval to share with other Zoom accounts",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Request approval to share with other Zoom accounts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:53:20.869Z",
+      "elapsedMs": 210413,
+      "kind": "draft",
+      "message": "Wrote step 7: Request approval to share with other Zoom accounts",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Request approval to share with other Zoom accounts",
+        "value": {
+          "title": "Request approval to share with other Zoom accounts",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Prepare SAST scan results, DAST scan results and your privacy policy, plus the other documents Zoom lists for an authorization URL.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "On the **Local Test** page, go to the **Authorization URL** section.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Submit the request to Zoom with your documents.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": "Beta apps are shared only with members of your own Zoom account unless Zoom approves more.[[3]]",
+          "finishedWhen": "the request is submitted to Zoom.",
+          "role": null,
+          "url": "https://developers.zoom.us/docs/distribute/sharing-private-and-beta-apps/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Ask Zoom to approve an authorization URL so other accounts can test."
+            }
+          ],
+          "condition": "Only if accounts outside your own Zoom account must test before launch",
+          "costText": null,
+          "timeText": "2 to 8 hours",
+          "time": {
+            "min": 2,
+            "max": 8,
+            "unit": "hours"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Authorization URL approval needs SAST and DAST results and a privacy policy; these are not prerequisites for Marketplace publication.",
+              "sourceUrl": null,
+              "quote": "F26",
+              "endpointUrl": null
+            },
+            {
+              "text": "To share your app with other users on your account, go to the Authorization URL section.",
+              "sourceUrl": "https://developers.zoom.us/docs/integrations/create/",
+              "quote": "To share your app with other users on your account, go to the Authorization URL section, and select Generate and then Copy .",
+              "endpointUrl": null
+            },
+            {
+              "text": "You can only share private apps with members within your Zoom account.",
+              "sourceUrl": null,
+              "quote": "F27",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:53:20.968Z",
+      "elapsedMs": 210512,
+      "kind": "draft",
+      "message": "Writing step 8: Wait for Zoom's authorization URL approval",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for Zoom's authorization URL approval"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:53:22.091Z",
+      "elapsedMs": 211635,
+      "kind": "draft",
+      "message": "Wrote step 8: Wait for Zoom's authorization URL approval",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for Zoom's authorization URL approval",
+        "value": {
+          "title": "Wait for Zoom's authorization URL approval",
+          "stage": "beta",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Zoom's review team replies to your request.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Zoom's app review team answers the request."
+            }
+          ],
+          "condition": "Only if accounts outside your own Zoom account must test before launch",
+          "costText": null,
+          "timeText": "3 to 4 business days",
+          "time": {
+            "min": 3,
+            "max": 4,
+            "unit": "days"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A member of the Zoom app review team responds to your request no longer than 3-4 business days.",
+              "sourceUrl": null,
+              "quote": "F29",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:53:22.102Z",
+      "elapsedMs": 211646,
+      "kind": "draft",
+      "message": "Writing step 9: Prepare the submission",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Prepare the submission"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:53:25.237Z",
+      "elapsedMs": 214781,
+      "kind": "draft",
+      "message": "Wrote step 9: Prepare the submission",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Prepare the submission",
+        "value": {
+          "title": "Prepare the submission",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Complete the Technical Design section of the build flow.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Host your Terms of Use, Support URL, Privacy Policy and Documentation on domains owned by your company.[[2]]",
+              "paste": null
+            },
+            {
+              "text": "Write a test plan with login credentials and step-by-step instructions for each scope.[[3]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "your policy pages are online and the test plan is written.",
+          "role": null,
+          "url": "https://developers.zoom.us/docs/distribute/app-submission/common-rejection-issues/",
+          "commonMistake": "A thin test plan is a common reason for rejection.[[3]]",
+          "actions": [
+            {
+              "text": "Prepare the pages and documents Zoom requires for review."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 to 6 hours",
+          "time": {
+            "min": 3,
+            "max": 6,
+            "unit": "hours"
+          },
+          "images": [],
+          "draft": {
+            "label": "Test plan outline",
+            "text": "1. Test accounts and credentials. 2. How to authorize the app with Zoom. 3. For each requested scope, the exact steps that use it. 4. Expected results."
+          },
+          "claims": [
+            {
+              "text": "All developers must complete the Technical Design section of the build flow.",
+              "sourceUrl": null,
+              "quote": "F39",
+              "endpointUrl": null
+            },
+            {
+              "text": "Policy and support URLs must be on domains owned by the company.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            },
+            {
+              "text": "A test plan is required for each submission, including re-submissions.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:53:25.302Z",
+      "elapsedMs": 214846,
+      "kind": "draft",
+      "message": "Writing step 10: Add a credit card or identity form",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 10,
+        "title": "Add a credit card or identity form"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:53:26.806Z",
+      "elapsedMs": 216350,
+      "kind": "draft",
+      "message": "Wrote step 10: Add a credit card or identity form",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 10,
+        "title": "Add a credit card or identity form",
+        "value": {
+          "title": "Add a credit card or identity form",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In your Zoom developer account, add a credit card or submit the developer identity form.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "Zoom accepts your payment card or identity form.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Meet Zoom's sanctions compliance check for free accounts."
+            }
+          ],
+          "condition": "Only if your Zoom account is a free account",
+          "costText": null,
+          "timeText": "10 to 20 minutes",
+          "time": {
+            "min": 10,
+            "max": 20,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Free accounts can publish but must comply with U.S. sanctions rules by adding a credit card or identity form.",
+              "sourceUrl": null,
+              "quote": "F25",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:53:26.869Z",
+      "elapsedMs": 216413,
+      "kind": "draft",
+      "message": "Writing step 11: Use production credentials",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 11,
+        "title": "Use production credentials"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:53:29.071Z",
+      "elapsedMs": 218615,
+      "kind": "draft",
+      "message": "Wrote step 11: Use production credentials",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 11,
+        "title": "Use production credentials",
+        "value": {
+          "title": "Use production credentials",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the **Production** tab of your app.[[1]]",
+              "paste": null
+            },
+            {
+              "text": "Under **OAuth redirect URL**, add the production redirect URL.",
+              "paste": null
+            },
+            {
+              "text": "Paste this redirect URL:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Copy the production **Client ID** and **Client Secret** into your Composio auth config.",
+              "paste": null
+            }
+          ],
+          "why": "Production credentials differ from development credentials.[[2]]",
+          "finishedWhen": "your Composio auth config holds the production Client ID and Client Secret.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Switch the Composio auth config to the production credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 to 15 minutes",
+          "time": {
+            "min": 10,
+            "max": 15,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Zoom staff said to request the external beta test in the production tab.",
+              "sourceUrl": null,
+              "quote": "F14",
+              "endpointUrl": null
+            },
+            {
+              "text": "App credentials for development differ from app credentials for production.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:53:29.136Z",
+      "elapsedMs": 218680,
+      "kind": "draft",
+      "message": "Writing step 12: Submit the app for review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 12,
+        "title": "Submit the app for review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:53:30.628Z",
+      "elapsedMs": 220172,
+      "kind": "draft",
+      "message": "Wrote step 12: Submit the app for review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 12,
+        "title": "Submit the app for review",
+        "value": {
+          "title": "Submit the app for review",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Fill in the listing details and required fields in the publish flow.",
+              "paste": null
+            },
+            {
+              "text": "Submit the app to the Zoom App Marketplace team.[[1]]",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the app shows as submitted for review.",
+          "role": null,
+          "url": "https://developers.zoom.us/docs/build-flow/publish/",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Submit the app for Zoom's review."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "30 to 60 minutes",
+          "time": {
+            "min": 30,
+            "max": 60,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Once an app is submitted, the Zoom App Marketplace team conducts the review.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:53:30.705Z",
+      "elapsedMs": 220249,
+      "kind": "draft",
+      "message": "Writing step 13: Wait for Zoom's review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 13,
+        "title": "Wait for Zoom's review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:53:31.736Z",
+      "elapsedMs": 221280,
+      "kind": "draft",
+      "message": "Wrote step 13: Wait for Zoom's review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 13,
+        "title": "Wait for Zoom's review",
+        "value": {
+          "title": "Wait for Zoom's review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Zoom approves the app or sends feedback.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "The Zoom App Marketplace team reviews the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "Within 5 business days per Zoom; reports say weeks",
+          "time": {
+            "min": null,
+            "max": 5,
+            "unit": "days"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Zoom says the app review submission response time is within 5 business days.",
+              "sourceUrl": null,
+              "quote": "F28",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:53:31.805Z",
+      "elapsedMs": 221349,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:53:32.425Z",
+      "elapsedMs": 221969,
+      "kind": "verify",
+      "message": "Checking 88 quotes against the pages"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:53:32.817Z",
+      "elapsedMs": 222361,
+      "kind": "verify",
+      "message": "Quote check: 86 of 88 found",
+      "data": {
+        "found": 86,
+        "total": 88,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:53:32.822Z",
+      "elapsedMs": 222366,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 79 claims follow from their quotes (18 behind the difficulty facts and time estimates, 61 others)"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:53:47.799Z",
+      "elapsedMs": 237344,
+      "kind": "verify",
+      "message": "Second check: 81 supported, 2 partly supported, 3 not supported",
+      "data": {
+        "supported": 81,
+        "partlySupported": 2,
+        "notSupported": 3
+      }
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:54:09.953Z",
+      "elapsedMs": 259497,
+      "kind": "verify",
+      "message": "Repaired 3 claims: 0 got a better quote, 1 were split, 2 were marked unverified or unknown",
+      "data": {
+        "corrected": 3
+      }
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:54:24.803Z",
+      "elapsedMs": 274347,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 2 kept as probable"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:54:40.806Z",
+      "elapsedMs": 290350,
+      "kind": "verify",
+      "message": "Text check: 76 statements checked against the claims their numbers point to; 16 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:55:04.765Z",
+      "elapsedMs": 314309,
+      "kind": "verify",
+      "message": "Proof search: of 16 unproven statements, 3 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:55:07.346Z",
+      "elapsedMs": 316890,
+      "kind": "status",
+      "message": "Logo saved from https://st1.zoom.us/homepage/20261209-1927/primary/favicon.ico"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:55:07.346Z",
+      "elapsedMs": 316890,
+      "kind": "logo",
+      "message": "Logo saved from https://st1.zoom.us/homepage/20261209-1927/primary/favicon.ico",
+      "data": {
+        "url": "/api/logos/zoom?v=mxlo3umq",
+        "sourceUrl": "https://st1.zoom.us/homepage/20261209-1927/primary/favicon.ico",
+        "early": false
+      }
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:55:07.347Z",
+      "elapsedMs": 316891,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: unclear. The browser was sent to a home page instead of the address asked for.",
+      "url": "https://marketplace.zoom.us/develop/create"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:55:07.348Z",
+      "elapsedMs": 316892,
+      "kind": "warning",
+      "message": "Time check: Ready to launch waits up to ? to 5 days, but this guide quotes a wait of up to ? to 2 weeks: \"A Zoom staff member wrote on 2024-12-03 that after the functional review, the security review can take up to 2 weeks.\""
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:55:07.352Z",
+      "elapsedMs": 316896,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:55:21.614Z",
+      "elapsedMs": 331158,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/zoom-mxlnx241"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:55:21.615Z",
+      "elapsedMs": 331159,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:55:21.054Z",
+          "at": "2026-12-13T09:55:21.613Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://marketplace.zoom.us/\nSTOPPED BY RULE: the page asks for a phone number (\"SalesThumb Call Tracking No ratings SalesThumb Log every Zoom Phone call on the right customer or lead in SalesThumb, wi\"). Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:55:23.668Z",
+      "elapsedMs": 333212,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:55:23.657Z",
+          "at": "2026-12-13T09:55:23.668Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:55:29.850Z",
+      "elapsedMs": 339394,
+      "kind": "walkthrough",
+      "message": "Server-to-Server OAuth app: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Server-to-Server OAuth app",
+        "url": "/api/walkthrough-live/zoom-mxlnx241"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T09:55:29.850Z",
+      "elapsedMs": 339394,
+      "kind": "walkthrough",
+      "message": "Server-to-Server OAuth app: read https://developers.zoom.us/docs/internal-apps/s2s-oauth/",
+      "data": {
+        "type": "call",
+        "player": "Server-to-Server OAuth app",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:55:25.156Z",
+          "at": "2026-12-13T09:55:29.849Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developers.zoom.us/docs/internal-apps/s2s-oauth/",
+            "method": 2
+          },
+          "output": "Method \"Server-to-Server OAuth app\" starts now.\nAsked for: https://developers.zoom.us/docs/internal-apps/s2s-oauth/\nEnded at: https://developers.zoom.us/docs/internal-apps/s2s-oauth/\nHTTP status: 200\nTitle: Server-to-Server OAuth - Internal Apps - Zoom Developer Docs\nNow Available: Zoom AI Services Summarizer & Translator APIs.\n\nDocs\nAPIs MCP Blueprints Blog Changelog Agent Skills\nHelp\n\nAccount\n\nDocs\nAPIs MCP Blueprints Blog Changelog Agent Skills Help Theme\n\nServer OAuth\n\n- Introduction\n\n- Create an app\n\n- Server-to-Server OAuth\n\n- Transfer server-to-server app ownership\n\n- OAuth scopes\n\n-\n\n-\n\n- Server OAuth\n\nServer-to-Server OAuth\nCopy for LLM\nView as Markdown\nOn this page\n\nUse server-to-server OAuth account credentials to authenticate with Zoom when making API requests . This is also known as two-legged OAuth as it uses a two step process flow that does not require user interaction for authentication or authorization. Here's the flow.\n\n- Your server-to-server OAuth client requests an access token from the Zoom authorization server.\n\n- Your client uses the access token to make API requests or modify resources.\n\nHere are the steps.\n\n- Get app credentials\n\n- Generate access token\n\n- Make API requests\n\nPrerequisites #\n\n- A server-to-server OAuth app\n\nGet app credentials #\n\nApp credentials are the client credentials, including the account ID , client ID , and client secret , which Zoom provides to app developers to access the Zoom platform. Get your app credentials on your app details page on the Zoom App Marketplace .\n\nGenerate access token #\n\nUse the account_credentials grant type to generate an access token. The features of this grant type are:\n\n- The token is the owner's access token.\n\n- The token's time to live is one hour (3600 seconds).\n\n- There is no refresh token.\n\n- You can generate and use multiple access tokens.\n\n- Tokens stop working when the app is deactivated.\n\n- Server-to-Server OAuth apps can be deleted.\n\n- Account administrators authorize the scopes available to developers building these app types.\n\nTo generate an access token #\n\nFollow these steps once you've gotten your app credentials (your account ID, client ID, and client secret).\n\n-\nEncode the client ID and client secret in base64 format (with a colon between them, e.g. client_id:client_secret ).\n\nFor example, on your local system, open a terminal and run the command:\n\necho -n client_id:client_secret | base64\n\n-\nSet up your API request header and include your encoded client ID and client secret using the 'Basic' HTTP Authentication Scheme (replace HHHHH0000011111 with your encoded credentials).\n\n{\n\"Content-Type\": \"application/x-www-form-urlencoded\",\n\"Authorization\": \"Basic HHHHH0000011111\"\n}\n\n-\nSet up the body of the access token request using the account_credentials grant_type and your account_id (replace 1234 with your account ID).\n\n{\n\"grant_type\": \"account_credentials\",\n\"account_id\": 1234\n}\n\n-\nSend the header and body as a POST request to the token API at https://zoom.us/oauth/token to get an access token.\n\n-\nThe successful response will be the access token, a Bearer token type that expires in an hour, with the scopes that you chose in your app settings screen.\n\n| Key | Value\n| access_token | [hidden]\n| token_type | The token type ( bearer )\n| expires_in | Expires in one hour ( 3600 seconds).\n| scope | The scopes that you chose in your app settings page on the Zoom App Marketplace .\n| api_url | The cluster URL the backend services can connect to.\n\nHere's an example.\n\n{\n\"access_token\": \"<JWT_TOKEN>\",\n\"token_type\": \"bearer\",\n\"expires_in\": 3599,\n\"scope\" : \"user:read:admin\",\n\"api_url\": \"https://api.zoom.us\"\n}\n\nCode samples #\n\nSee the following samples on Github, code samples using curl and PowerShell , and Postman request for examples. See the previous step for an example of a successful response.\n\nSamples on Github #\n\nServer-to-server OAuth starter API\n\nServer-to-server OAuth token generation\n\nTerminal command line curl method #\n\nSyntax:\n\ncurl -X POST htt",
+          "screenshot": "s3.jpg",
+          "verdict": "opened",
+          "method": "Server-to-Server OAuth app"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T09:55:40.673Z",
+      "elapsedMs": 350217,
+      "kind": "walkthrough",
+      "message": "Server-to-Server OAuth app: fetched https://zoom.us/oauth/token",
+      "data": {
+        "type": "call",
+        "player": "Server-to-Server OAuth app",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:55:31.769Z",
+          "at": "2026-12-13T09:55:40.672Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://zoom.us/oauth/token",
+            "method": 2
+          },
+          "output": "Asked for: https://zoom.us/oauth/token\nEnded at: https://zoom.us/oauth/token\nHTTP status: 405\nContent type: text/html;charset=utf-8\nStart of the answer:\n<!doctype html>\n\n<html xmlns:fb=\"http://ogp.me/ns/fb#\" lang=\"en-US\">\n<head prefix=\"og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# zoomvideocall: http://ogp.me/ns/fb/zoomvideocall#\">\n<script nonce=\"[hidden]\">\n!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):(e=\"undefined\"!=typeof globalThis?globalThis:e||self).__MONITOR__=t()}(this,(function(){\"use strict\";function e(e,t){for(var r in t)e[r]=t[r];return e}var t={logger:!1,enableMonitorPerf:!1,isLoggedIn:!1,path:\"\",errorLimit:20,cdnDetectTargetUrl:\"\",cdnDetectCookieKey:\"cdn_detect_result\",enableMonitorGlobal:!0,enableMonitorVueError:!0,enableMonitorCsp:!0,enableMonitorCdn:!0,trackingEndpointUrl:\"\",debounceSeconds:300,enableDomDetect:!0,isDevEnv:!1,trackingId:\"\"};function r(e){t.logger&&console.warn(\"%c[Monitor v3]: \".concat(e),\"background-color: yellow; color: black;\")}function n(e){t.logger&&console.error(e)}\nvar i=function(){return i=Object.assign||function(e){for(var t,r=1,n=arguments.length;r<n;r++)for(var i in t=arguments[r])Object.prototype.hasOwnProperty.call(t,i)&&(e[i]=t[i]);return e},i.apply(this,arguments)};function o(e,t,r,n){return new(r||(r=Promise))((function(i,o){function s(e){try{c(n.next(e))}catch(e){o(e)}}function a(e){try{c(n.throw(e))}catch(e){o(e)}}function c(e){var t;e.done?i(e.value):(t=e.value,t instanceof r?t:new r((function(e){e(t)}))).then(s,a)}c((n=n.apply(e,t||[])).next())}))}function s(e,t){var r,n,i,o,s={label:0,sent:function(){if(1&i[0])throw i[1];return i[1]},trys:[],ops:[]};return o={next:a(0),throw:a(1),return:a(2)},\"function\"==typeof Symbol&&(o[Symbol.iterator]=function(){return this}),o;function a(o){return function(a){return function(o){if(r)throw new TypeError(\"Generator is already executing.\");for(;s;)try{if(r=1,n&&(i=2&o[0]?n.return:o[0]?n.throw||((i=n.return)&&i.call(n),0):n.next)&&!(i=i.call(n,o[1])).done)return i;switch(n=0,i&&(o=[2&o[0],i.value]),o[0]){case 0:case 1:i=o;break;case 4:return s.label++,{value:o[1],done:!1};case 5:s.label++,n=o[1],o=[0];continue;case 7:o=s.ops.pop(),s.trys.pop();continue;default:if(!(i=s.trys,(i=i.length>0&&i[i.length-1])||6!==o[0]&&2!==o[0])){s=0;continue}if(3===o[0]&&(!i||o[1]>i[0]&&o[1]<i[3])){s.label=o[1];break}if(6===o[0]&&s.label<i[1]){s.label=i[1],i=o;break}if(i&&s.label<i[2]){s.label=i[2],s.ops.push(o);break}i[2]&&s.ops.pop(),s.trys.pop();continue}o=t.call(e,s)}catch(e){o=[6,e],n=0}finally{r=i=0}if(5&o[0])throw o[1];return{value:o[0]?o[1]:void 0,done:!0}}([o,a])}}}const a=\"__DEV_TELEMETRY_DEBUG__\";function c(e){return\"object\"==typeof e&&!Array.isArray(e)&&null!==e&&\"string\"==typeof e.requiredIds&&\"string\"==typeof e.optionalIds}function u(e){return function(e){if(\"object\"!=typeof e||null===e||Array.isArray(e))return!1;const{cdnUrl:t,requiredIds:r,optionalIds:n}=e;return!!function(e){if(\"string\"!=typeof e)return!1;const t=e.trim();return!!t&&(t.startsWith(\"http://\")||t.startsWith(\"https://\"))}(t)&&(\"string\"!=typeof r||\"\nCode's verdict on this page: failed.",
+          "screenshot": "s4.jpg",
+          "verdict": "failed",
+          "method": "Server-to-Server OAuth app"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T09:55:40.704Z",
+      "elapsedMs": 350248,
+      "kind": "walkthrough",
+      "message": "Server-to-Server OAuth app: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Server-to-Server OAuth app",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:55:40.689Z",
+          "at": "2026-12-13T09:55:40.704Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Server-to-Server OAuth app"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T09:55:48.975Z",
+      "elapsedMs": 358519,
+      "kind": "walkthrough",
+      "message": "Zoom MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Zoom MCP server",
+        "url": "/api/walkthrough-live/zoom-mxlnx241"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T09:55:48.976Z",
+      "elapsedMs": 358520,
+      "kind": "walkthrough",
+      "message": "Zoom MCP server: read https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/",
+      "data": {
+        "type": "call",
+        "player": "Zoom MCP server",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:55:42.035Z",
+          "at": "2026-12-13T09:55:48.974Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/",
+            "method": 3
+          },
+          "output": "Method \"Zoom MCP server\" starts now.\nAsked for: https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/\nEnded at: https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/\nHTTP status: 200\nTitle: Connect to Zoom MCP Servers - MCP - Zoom Developer Docs\nNow Available: Zoom AI Services Summarizer & Translator APIs.\n\nDocs\nAPIs MCP Blueprints Blog Changelog Agent Skills\nHelp\n\nAccount\n\nDocs\nAPIs MCP Blueprints Blog Changelog Agent Skills Help Theme\n\nMCP at Zoom\n\n- Getting started\n\n- Zoom APIs vs. MCP\n\n- Connect third-party MCP servers to Zoom\n\n- Plug-ins and connectors\n\n- Zoom as server\n\n- Overview\n\n- Connect to Zoom MCP servers\n\n- Servers\n\n- Frequently asked questions\n\n-\n\n-\n\n- MCP\n\n-\n\n- Zoom as server\n\nConnect to Zoom MCP Servers\nCopy for LLM\nView as Markdown\nOn this page\n\nZoom MCP servers map to specific Zoom product areas, such as Meetings, Chat, or Whiteboard.\n\nExternal MCP clients (AI agents) connect to Zoom MCP servers, and enable users to interact with Zoom resources through natural language—for example, to schedule meetings, generate summaries, and automate Zoom workflows.\n\nRequirements #\n\n- A Zoom account with admin or developer authorizations.\n\n- Authentication credentials for Zoom MCP servers.\n\n- Licenses for respective Zoom products.\n\nHow it works #\n\n- Create an integration point for the MCP client on the Zoom App Marketplace.\n\n- Define OAuth scopes to define the data and actions each client can access.\n\n- Get an OAuth 2.0 access token.\n\n- Connect external MCP clients to Zoom's MCP endpoints.\n\n1 Create an integration point on Zoom #\n\nTo create an integration point on Zoom, create an app on the Zoom App Marketplace:\n\n- Log into the Zoom App Marketplace as a developer or admin.\n\n- Click Develop > Build app .\n\n- Select General app and click Create .\n\nManual registration\nZoom remote MCP servers only support manual client registration through app creation and do not support other client registration methods such as Dynamic Client Registration (DCR) or Client ID Metadata Documents (CIMD).\n\n2 Define OAuth scopes #\n\nZoom app scopes define the specific permissions or access levels that an app has when interacting with Zoom.\n\n- In your Zoom app's configuration screen, click Scopes and then Add scopes .\n\n- The scopes required for your integration are listed in the respective tools section of the product-specific Zoom MCP servers .\n\n- After you add the required scopes, click Done .\n\n3 Connect external MCP clients to Zoom's MCP servers #\n\nMCP clients must follow the MCP standard in order to connect to MCP servers. We include some examples below, but recommend you follow the instructions provided by the MCP client provider.\n\nZoom remote MCP servers require manual client registration. This means the MCP client must perform a standard OAuth flow to obtain an access token before communicating with the MCP server endpoint.\n\n-\nTo get the access token, send a POST request to https://zoom.us/oauth/token .\n\nNote\nWhile Zoom uses traditional OAuth 2.0, the MCP specification mandates OAuth 2.1 compliance, so ensure your client includes the required code_verifier (PKCE) during the exchange.\n\n-\nOnce you have the access token, your MCP client must include it as a Bearer token in the Authorization header for all requests to the Zoom MCP server.\n\nConnect with Claude web/desktop #\n\nPrerequisites #\n\n- Access to the Claude Custom Connector.\n\n- A Zoom account with admin or developer authorizations.\n\n- A Zoom app as an integration point in the Zoom App Marketplace.\n\n- Licenses for respective Zoom products.\n\n1 Configure a custom connector in Claude. #\n\n-\nLog into Claude.ai.\n\n-\nSelect Customize > Connectors > + (plus) , and Add custom connector .\n\n-\nEnter information for the following:\n\nName :\nGet from respective Zoom MCP servers .\n\nRemote MCP server URL:\nGet from respective Zoom MCP servers .\n\nOAuth Client ID :\nGet from your Zoom app's configuration page on the Zoom App Marketplace. Go to the [hidden] page, under the App Cre",
+          "screenshot": "s6.jpg",
+          "verdict": "opened",
+          "method": "Zoom MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T09:55:50.166Z",
+      "elapsedMs": 359710,
+      "kind": "walkthrough",
+      "message": "Zoom MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Zoom MCP server",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:55:50.153Z",
+          "at": "2026-12-13T09:55:50.166Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Zoom MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T09:55:57.583Z",
+      "elapsedMs": 367127,
+      "kind": "walkthrough",
+      "message": "Zoom plugin for ChatGPT: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Zoom plugin for ChatGPT",
+        "url": "/api/walkthrough-live/zoom-mxlnx241"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T09:55:57.584Z",
+      "elapsedMs": 367128,
+      "kind": "walkthrough",
+      "message": "Zoom plugin for ChatGPT: read https://developers.zoom.us/docs/mcp/faqs/, looking for \"ChatGPT\"",
+      "data": {
+        "type": "call",
+        "player": "Zoom plugin for ChatGPT",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:55:50.581Z",
+          "at": "2026-12-13T09:55:57.583Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developers.zoom.us/docs/mcp/faqs/",
+            "find": "ChatGPT",
+            "method": 4
+          },
+          "output": "Method \"Zoom plugin for ChatGPT\" starts now.\nAsked for: https://developers.zoom.us/docs/mcp/faqs/\nEnded at: https://developers.zoom.us/docs/mcp/faqs/\nHTTP status: 200\nTitle: Zoom MCP frequently asked questions - MCP - Zoom Developer Docs\narty MCP servers to Zoom\n\n- Plug-ins and connectors\n\n- Zoom as server\n\n- Frequently asked questions\n\n-\n\n-\n\n- MCP\n\nZoom MCP frequently asked questions\nCopy for LLM\nView as Markdown\nOn this page\n\nUsing Zoom in AI assistants #\n\nThese questions cover the Zoom-built integrations for AI assistants.\n\nWhich AI assistants work with Zoom? #\n\nZoom builds its own integrations for Claude (the Zoom connector), ChatGPT and Codex (the Zoom plugin), Slack's Slackbot (Zoom MCP for Slack), and Microsoft 365 Copilot (Zoom for Microsoft 365 Copilot). Any other MCP client, such as Cursor or VS Code, can connect to Zoom's MCP servers directly. See Zoom integrations for AI assistants .\n\nHow do I add Zoom to Claude? #\n\nAdd Zoom from Claude's connector directory and sign in to Zoom. See Zoom connector for Claude an\n---\n Slack's Slackbot (Zoom MCP for Slack), and Microsoft 365 Copilot (Zoom for Microsoft 365 Copilot). Any other MCP client, such as Cursor or VS Code, can connect to Zoom's MCP servers directly. See Zoom integrations for AI assistants .\n\nHow do I add Zoom to Claude? #\n\nAdd Zoom from Claude's connector directory and sign in to Zoom. See Zoom connector for Claude and KB0085220 .\n\nHow do I add Zoom to ChatGPT? #\n\nInstall the Zoom plugin from ChatGPT's Plugins directory and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under Settings > Apps & Connectors . See Zoom plugin for ChatGPT and Codex and KB0083574 .\n\nHow do I use Zoom in Codex? #\n\nThe same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run /plugin\n---\nnd Microsoft 365 Copilot (Zoom for Microsoft 365 Copilot). Any other MCP client, such as Cursor or VS Code, can connect to Zoom's MCP servers directly. See Zoom integrations for AI assistants .\n\nHow do I add Zoom to Claude? #\n\nAdd Zoom from Claude's connector directory and sign in to Zoom. See Zoom connector for Claude and KB0085220 .\n\nHow do I add Zoom to ChatGPT? #\n\nInstall the Zoom plugin from ChatGPT's Plugins directory and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under Settings > Apps & Connectors . See Zoom plugin for ChatGPT and Codex and KB0083574 .\n\nHow do I use Zoom in Codex? #\n\nThe same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run /plugins in the Codex CLI. See Zoom plugin for C\n---\nr AI assistants .\n\nHow do I add Zoom to Claude? #\n\nAdd Zoom from Claude's connector directory and sign in to Zoom. See Zoom connector for Claude and KB0085220 .\n\nHow do I add Zoom to ChatGPT? #\n\nInstall the Zoom plugin from ChatGPT's Plugins directory and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under Settings > Apps & Connectors . See Zoom plugin for ChatGPT and Codex and KB0083574 .\n\nHow do I use Zoom in Codex? #\n\nThe same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run /plugins in the Codex CLI. See Zoom plugin for ChatGPT and Codex .\n\nHow do I use Zoom in Slackbot? #\n\nInstall the Zoom app for Slack, then in Slackbot open Apps > [hidden] apps and connect Zoom MCP . See Zoom MCP for Slack and\n---\n KB0085220 .\n\nHow do I add Zoom to ChatGPT? #\n\nInstall the Zoom plugin from ChatGPT's Plugins directory and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under Settings > Apps & Connectors . See Zoom plugin for ChatGPT and Codex and KB0083574 .\n\nHow do I use Zoom in Codex? #\n\nThe same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run /plugins in the Codex CLI. See Zoom plugin for ChatGPT and Codex .\n\nHow do I use Zoom in Slackbot? #\n\nInstall th",
+          "screenshot": "s8.jpg",
+          "verdict": "opened",
+          "method": "Zoom plugin for ChatGPT"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T09:55:58.825Z",
+      "elapsedMs": 368369,
+      "kind": "walkthrough",
+      "message": "Zoom plugin for ChatGPT: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Zoom plugin for ChatGPT",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T09:55:58.815Z",
+          "at": "2026-12-13T09:55:58.825Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 4
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Zoom plugin for ChatGPT"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T09:55:58.967Z",
+      "elapsedMs": 368511,
+      "kind": "walkthrough",
+      "message": "API Partner plan: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "API Partner plan",
+        "url": "/api/walkthrough-live/zoom-mxlnx241"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 228,
+      "at": "2026-12-13T09:55:58.967Z",
+      "elapsedMs": 368511,
+      "kind": "walkthrough",
+      "message": "API Partner plan: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "API Partner plan",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T09:55:58.957Z",
+          "at": "2026-12-13T09:55:58.967Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 5
+          },
+          "output": "Method \"API Partner plan\" starts now.\nRecorded: this method is finished.",
+          "method": "API Partner plan"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 229,
+      "at": "2026-12-13T09:56:13.172Z",
+      "elapsedMs": 382716,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 230,
+      "at": "2026-12-13T09:56:13.173Z",
+      "elapsedMs": 382717,
+      "kind": "walkthrough",
+      "message": "Server-to-Server OAuth app: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Server-to-Server OAuth app"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 231,
+      "at": "2026-12-13T09:56:13.173Z",
+      "elapsedMs": 382717,
+      "kind": "walkthrough",
+      "message": "Zoom MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Zoom MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 232,
+      "at": "2026-12-13T09:56:13.173Z",
+      "elapsedMs": 382717,
+      "kind": "walkthrough",
+      "message": "Zoom plugin for ChatGPT: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Zoom plugin for ChatGPT"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 233,
+      "at": "2026-12-13T09:56:13.173Z",
+      "elapsedMs": 382717,
+      "kind": "walkthrough",
+      "message": "API Partner plan: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "API Partner plan"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 234,
+      "at": "2026-12-13T09:56:13.236Z",
+      "elapsedMs": 382780,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/zoom/video-signup.mp4",
+        "durationMs": 60500,
+        "bytes": 235129
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 235,
+      "at": "2026-12-13T09:56:13.450Z",
+      "elapsedMs": 382994,
+      "kind": "walkthrough",
+      "message": "Server-to-Server OAuth app: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Server-to-Server OAuth app",
+        "url": "/api/walkthrough/zoom/video-servertoserveroauthapp.mp4",
+        "durationMs": 11000,
+        "bytes": 60334
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 236,
+      "at": "2026-12-13T09:56:13.597Z",
+      "elapsedMs": 383141,
+      "kind": "walkthrough",
+      "message": "Zoom MCP server: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Zoom MCP server",
+        "url": "/api/walkthrough/zoom/video-zoommcpserver.mp4",
+        "durationMs": 1500,
+        "bytes": 31852
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 237,
+      "at": "2026-12-13T09:56:13.752Z",
+      "elapsedMs": 383296,
+      "kind": "walkthrough",
+      "message": "Zoom plugin for ChatGPT: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Zoom plugin for ChatGPT",
+        "url": "/api/walkthrough/zoom/video-zoompluginforchatgpt.mp4",
+        "durationMs": 1500,
+        "bytes": 32785
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 238,
+      "at": "2026-12-13T09:56:13.943Z",
+      "elapsedMs": 383487,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/zoom/video-signup.mp4",
+        "durationMs": 3500,
+        "bytes": 37063
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 239,
+      "at": "2026-12-13T09:56:13.951Z",
+      "elapsedMs": 383495,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "zoom",
+          "provider": "Zoom",
+          "startedAt": "2026-12-13T09:55:07.352Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 65822,
+          "costUsd": 0.120863,
+          "failure": null,
+          "summary": "The first screenshot of the Zoom Marketplace home page was stopped by a rule. The code read an app listing named \"SalesThumb Call Tracking\" as a phone number request. That closed the primary method before I could sign in or make an account. I then read the docs for methods 2, 3 and 4 and sent one unauthenticated GET to the token endpoint. Method 5 is an email contact, so I did not try it. No client ID, key or token was obtained.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to the Zoom App Marketplace",
+              "reached": "not_offered",
+              "guide": "cannot_tell",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The first screenshot of the Marketplace home page was closed by a rule that read an app listing name as a phone number request, so I never reached sign-in.",
+              "difference": null,
+              "proof": [
+                "s1"
+              ]
+            }
+          ],
+          "tries": [],
+          "signUp": {
+            "startUrl": "https://marketplace.zoom.us/develop/create",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "phone",
+              "text": "the page asks for a phone number (\"SalesThumb Call Tracking No ratings SalesThumb Log every Zoom Phone call on the right customer or lead in SalesThumb, wi\")"
+            },
+            "wayStops": {
+              "Sign up": {
+                "reason": "phone",
+                "text": "the page asks for a phone number (\"SalesThumb Call Tracking No ratings SalesThumb Log every Zoom Phone call on the right customer or lead in SalesThumb, wi\")"
+              }
+            },
+            "label": null,
+            "summary": "The first screenshot of the Zoom Marketplace home page was stopped by a rule. The code read an app listing named \"SalesThumb Call Tracking\" as a phone number request. That closed the primary method before I could sign in or make an account. I then read the docs for methods 2, 3 and 4 and sent one unauthenticated GET to the token endpoint. Method 5 is an email contact, so I did not try it. No client ID, key or token was obtained.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://developers.zoom.us/docs/mcp/faqs/",
+            "costUsd": 0.120863,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:55:21.054Z",
+                "at": "2026-12-13T09:55:21.613Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://marketplace.zoom.us/\nSTOPPED BY RULE: the page asks for a phone number (\"SalesThumb Call Tracking No ratings SalesThumb Log every Zoom Phone call on the right customer or lead in SalesThumb, wi\"). Code closed the method \"Sign up\". This method is finished. Go on with the next method.",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:55:23.657Z",
+                "at": "2026-12-13T09:55:23.668Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:55:25.156Z",
+                "at": "2026-12-13T09:55:29.849Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developers.zoom.us/docs/internal-apps/s2s-oauth/",
+                  "method": 2
+                },
+                "output": "Method \"Server-to-Server OAuth app\" starts now.\nAsked for: https://developers.zoom.us/docs/internal-apps/s2s-oauth/\nEnded at: https://developers.zoom.us/docs/internal-apps/s2s-oauth/\nHTTP status: 200\nTitle: Server-to-Server OAuth - Internal Apps - Zoom Developer Docs\nNow Available: Zoom AI Services Summarizer & Translator APIs.\n\nDocs\nAPIs MCP Blueprints Blog Changelog Agent Skills\nHelp\n\nAccount\n\nDocs\nAPIs MCP Blueprints Blog Changelog Agent Skills Help Theme\n\nServer OAuth\n\n- Introduction\n\n- Create an app\n\n- Server-to-Server OAuth\n\n- Transfer server-to-server app ownership\n\n- OAuth scopes\n\n-\n\n-\n\n- Server OAuth\n\nServer-to-Server OAuth\nCopy for LLM\nView as Markdown\nOn this page\n\nUse server-to-server OAuth account credentials to authenticate with Zoom when making API requests . This is also known as two-legged OAuth as it uses a two step process flow that does not require user interaction for authentication or authorization. Here's the flow.\n\n- Your server-to-server OAuth client requests an access token from the Zoom authorization server.\n\n- Your client uses the access token to make API requests or modify resources.\n\nHere are the steps.\n\n- Get app credentials\n\n- Generate access token\n\n- Make API requests\n\nPrerequisites #\n\n- A server-to-server OAuth app\n\nGet app credentials #\n\nApp credentials are the client credentials, including the account ID , client ID , and client secret , which Zoom provides to app developers to access the Zoom platform. Get your app credentials on your app details page on the Zoom App Marketplace .\n\nGenerate access token #\n\nUse the account_credentials grant type to generate an access token. The features of this grant type are:\n\n- The token is the owner's access token.\n\n- The token's time to live is one hour (3600 seconds).\n\n- There is no refresh token.\n\n- You can generate and use multiple access tokens.\n\n- Tokens stop working when the app is deactivated.\n\n- Server-to-Server OAuth apps can be deleted.\n\n- Account administrators authorize the scopes available to developers building these app types.\n\nTo generate an access token #\n\nFollow these steps once you've gotten your app credentials (your account ID, client ID, and client secret).\n\n-\nEncode the client ID and client secret in base64 format (with a colon between them, e.g. client_id:client_secret ).\n\nFor example, on your local system, open a terminal and run the command:\n\necho -n client_id:client_secret | base64\n\n-\nSet up your API request header and include your encoded client ID and client secret using the 'Basic' HTTP Authentication Scheme (replace HHHHH0000011111 with your encoded credentials).\n\n{\n\"Content-Type\": \"application/x-www-form-urlencoded\",\n\"Authorization\": \"Basic HHHHH0000011111\"\n}\n\n-\nSet up the body of the access token request using the account_credentials grant_type and your account_id (replace 1234 with your account ID).\n\n{\n\"grant_type\": \"account_credentials\",\n\"account_id\": 1234\n}\n\n-\nSend the header and body as a POST request to the token API at https://zoom.us/oauth/token to get an access token.\n\n-\nThe successful response will be the access token, a Bearer token type that expires in an hour, with the scopes that you chose in your app settings screen.\n\n| Key | Value\n| access_token | [hidden]\n| token_type | The token type ( bearer )\n| expires_in | Expires in one hour ( 3600 seconds).\n| scope | The scopes that you chose in your app settings page on the Zoom App Marketplace .\n| api_url | The cluster URL the backend services can connect to.\n\nHere's an example.\n\n{\n\"access_token\": \"<JWT_TOKEN>\",\n\"token_type\": \"bearer\",\n\"expires_in\": 3599,\n\"scope\" : \"user:read:admin\",\n\"api_url\": \"https://api.zoom.us\"\n}\n\nCode samples #\n\nSee the following samples on Github, code samples using curl and PowerShell , and Postman request for examples. See the previous step for an example of a successful response.\n\nSamples on Github #\n\nServer-to-server OAuth starter API\n\nServer-to-server OAuth token generation\n\nTerminal command line curl method #\n\nSyntax:\n\ncurl -X POST htt",
+                "screenshot": "s3.jpg",
+                "verdict": "opened",
+                "method": "Server-to-Server OAuth app"
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:55:31.769Z",
+                "at": "2026-12-13T09:55:40.672Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://zoom.us/oauth/token",
+                  "method": 2
+                },
+                "output": "Asked for: https://zoom.us/oauth/token\nEnded at: https://zoom.us/oauth/token\nHTTP status: 405\nContent type: text/html;charset=utf-8\nStart of the answer:\n<!doctype html>\n\n<html xmlns:fb=\"http://ogp.me/ns/fb#\" lang=\"en-US\">\n<head prefix=\"og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# zoomvideocall: http://ogp.me/ns/fb/zoomvideocall#\">\n<script nonce=\"[hidden]\">\n!function(e,t){\"object\"==typeof exports&&\"undefined\"!=typeof module?module.exports=t():\"function\"==typeof define&&define.amd?define(t):(e=\"undefined\"!=typeof globalThis?globalThis:e||self).__MONITOR__=t()}(this,(function(){\"use strict\";function e(e,t){for(var r in t)e[r]=t[r];return e}var t={logger:!1,enableMonitorPerf:!1,isLoggedIn:!1,path:\"\",errorLimit:20,cdnDetectTargetUrl:\"\",cdnDetectCookieKey:\"cdn_detect_result\",enableMonitorGlobal:!0,enableMonitorVueError:!0,enableMonitorCsp:!0,enableMonitorCdn:!0,trackingEndpointUrl:\"\",debounceSeconds:300,enableDomDetect:!0,isDevEnv:!1,trackingId:\"\"};function r(e){t.logger&&console.warn(\"%c[Monitor v3]: \".concat(e),\"background-color: yellow; color: black;\")}function n(e){t.logger&&console.error(e)}\nvar i=function(){return i=Object.assign||function(e){for(var t,r=1,n=arguments.length;r<n;r++)for(var i in t=arguments[r])Object.prototype.hasOwnProperty.call(t,i)&&(e[i]=t[i]);return e},i.apply(this,arguments)};function o(e,t,r,n){return new(r||(r=Promise))((function(i,o){function s(e){try{c(n.next(e))}catch(e){o(e)}}function a(e){try{c(n.throw(e))}catch(e){o(e)}}function c(e){var t;e.done?i(e.value):(t=e.value,t instanceof r?t:new r((function(e){e(t)}))).then(s,a)}c((n=n.apply(e,t||[])).next())}))}function s(e,t){var r,n,i,o,s={label:0,sent:function(){if(1&i[0])throw i[1];return i[1]},trys:[],ops:[]};return o={next:a(0),throw:a(1),return:a(2)},\"function\"==typeof Symbol&&(o[Symbol.iterator]=function(){return this}),o;function a(o){return function(a){return function(o){if(r)throw new TypeError(\"Generator is already executing.\");for(;s;)try{if(r=1,n&&(i=2&o[0]?n.return:o[0]?n.throw||((i=n.return)&&i.call(n),0):n.next)&&!(i=i.call(n,o[1])).done)return i;switch(n=0,i&&(o=[2&o[0],i.value]),o[0]){case 0:case 1:i=o;break;case 4:return s.label++,{value:o[1],done:!1};case 5:s.label++,n=o[1],o=[0];continue;case 7:o=s.ops.pop(),s.trys.pop();continue;default:if(!(i=s.trys,(i=i.length>0&&i[i.length-1])||6!==o[0]&&2!==o[0])){s=0;continue}if(3===o[0]&&(!i||o[1]>i[0]&&o[1]<i[3])){s.label=o[1];break}if(6===o[0]&&s.label<i[1]){s.label=i[1],i=o;break}if(i&&s.label<i[2]){s.label=i[2],s.ops.push(o);break}i[2]&&s.ops.pop(),s.trys.pop();continue}o=t.call(e,s)}catch(e){o=[6,e],n=0}finally{r=i=0}if(5&o[0])throw o[1];return{value:o[0]?o[1]:void 0,done:!0}}([o,a])}}}const a=\"__DEV_TELEMETRY_DEBUG__\";function c(e){return\"object\"==typeof e&&!Array.isArray(e)&&null!==e&&\"string\"==typeof e.requiredIds&&\"string\"==typeof e.optionalIds}function u(e){return function(e){if(\"object\"!=typeof e||null===e||Array.isArray(e))return!1;const{cdnUrl:t,requiredIds:r,optionalIds:n}=e;return!!function(e){if(\"string\"!=typeof e)return!1;const t=e.trim();return!!t&&(t.startsWith(\"http://\")||t.startsWith(\"https://\"))}(t)&&(\"string\"!=typeof r||\"\nCode's verdict on this page: failed.",
+                "screenshot": "s4.jpg",
+                "verdict": "failed",
+                "method": "Server-to-Server OAuth app"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:55:40.689Z",
+                "at": "2026-12-13T09:55:40.704Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Server-to-Server OAuth app"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:55:42.035Z",
+                "at": "2026-12-13T09:55:48.974Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/",
+                  "method": 3
+                },
+                "output": "Method \"Zoom MCP server\" starts now.\nAsked for: https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/\nEnded at: https://developers.zoom.us/docs/mcp/servers/connect-to-zoom-mcp-servers/\nHTTP status: 200\nTitle: Connect to Zoom MCP Servers - MCP - Zoom Developer Docs\nNow Available: Zoom AI Services Summarizer & Translator APIs.\n\nDocs\nAPIs MCP Blueprints Blog Changelog Agent Skills\nHelp\n\nAccount\n\nDocs\nAPIs MCP Blueprints Blog Changelog Agent Skills Help Theme\n\nMCP at Zoom\n\n- Getting started\n\n- Zoom APIs vs. MCP\n\n- Connect third-party MCP servers to Zoom\n\n- Plug-ins and connectors\n\n- Zoom as server\n\n- Overview\n\n- Connect to Zoom MCP servers\n\n- Servers\n\n- Frequently asked questions\n\n-\n\n-\n\n- MCP\n\n-\n\n- Zoom as server\n\nConnect to Zoom MCP Servers\nCopy for LLM\nView as Markdown\nOn this page\n\nZoom MCP servers map to specific Zoom product areas, such as Meetings, Chat, or Whiteboard.\n\nExternal MCP clients (AI agents) connect to Zoom MCP servers, and enable users to interact with Zoom resources through natural language—for example, to schedule meetings, generate summaries, and automate Zoom workflows.\n\nRequirements #\n\n- A Zoom account with admin or developer authorizations.\n\n- Authentication credentials for Zoom MCP servers.\n\n- Licenses for respective Zoom products.\n\nHow it works #\n\n- Create an integration point for the MCP client on the Zoom App Marketplace.\n\n- Define OAuth scopes to define the data and actions each client can access.\n\n- Get an OAuth 2.0 access token.\n\n- Connect external MCP clients to Zoom's MCP endpoints.\n\n1 Create an integration point on Zoom #\n\nTo create an integration point on Zoom, create an app on the Zoom App Marketplace:\n\n- Log into the Zoom App Marketplace as a developer or admin.\n\n- Click Develop > Build app .\n\n- Select General app and click Create .\n\nManual registration\nZoom remote MCP servers only support manual client registration through app creation and do not support other client registration methods such as Dynamic Client Registration (DCR) or Client ID Metadata Documents (CIMD).\n\n2 Define OAuth scopes #\n\nZoom app scopes define the specific permissions or access levels that an app has when interacting with Zoom.\n\n- In your Zoom app's configuration screen, click Scopes and then Add scopes .\n\n- The scopes required for your integration are listed in the respective tools section of the product-specific Zoom MCP servers .\n\n- After you add the required scopes, click Done .\n\n3 Connect external MCP clients to Zoom's MCP servers #\n\nMCP clients must follow the MCP standard in order to connect to MCP servers. We include some examples below, but recommend you follow the instructions provided by the MCP client provider.\n\nZoom remote MCP servers require manual client registration. This means the MCP client must perform a standard OAuth flow to obtain an access token before communicating with the MCP server endpoint.\n\n-\nTo get the access token, send a POST request to https://zoom.us/oauth/token .\n\nNote\nWhile Zoom uses traditional OAuth 2.0, the MCP specification mandates OAuth 2.1 compliance, so ensure your client includes the required code_verifier (PKCE) during the exchange.\n\n-\nOnce you have the access token, your MCP client must include it as a Bearer token in the Authorization header for all requests to the Zoom MCP server.\n\nConnect with Claude web/desktop #\n\nPrerequisites #\n\n- Access to the Claude Custom Connector.\n\n- A Zoom account with admin or developer authorizations.\n\n- A Zoom app as an integration point in the Zoom App Marketplace.\n\n- Licenses for respective Zoom products.\n\n1 Configure a custom connector in Claude. #\n\n-\nLog into Claude.ai.\n\n-\nSelect Customize > Connectors > + (plus) , and Add custom connector .\n\n-\nEnter information for the following:\n\nName :\nGet from respective Zoom MCP servers .\n\nRemote MCP server URL:\nGet from respective Zoom MCP servers .\n\nOAuth Client ID :\nGet from your Zoom app's configuration page on the Zoom App Marketplace. Go to the [hidden] page, under the App Cre",
+                "screenshot": "s6.jpg",
+                "verdict": "opened",
+                "method": "Zoom MCP server"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:55:50.153Z",
+                "at": "2026-12-13T09:55:50.166Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Zoom MCP server"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:55:50.581Z",
+                "at": "2026-12-13T09:55:57.583Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developers.zoom.us/docs/mcp/faqs/",
+                  "find": "ChatGPT",
+                  "method": 4
+                },
+                "output": "Method \"Zoom plugin for ChatGPT\" starts now.\nAsked for: https://developers.zoom.us/docs/mcp/faqs/\nEnded at: https://developers.zoom.us/docs/mcp/faqs/\nHTTP status: 200\nTitle: Zoom MCP frequently asked questions - MCP - Zoom Developer Docs\narty MCP servers to Zoom\n\n- Plug-ins and connectors\n\n- Zoom as server\n\n- Frequently asked questions\n\n-\n\n-\n\n- MCP\n\nZoom MCP frequently asked questions\nCopy for LLM\nView as Markdown\nOn this page\n\nUsing Zoom in AI assistants #\n\nThese questions cover the Zoom-built integrations for AI assistants.\n\nWhich AI assistants work with Zoom? #\n\nZoom builds its own integrations for Claude (the Zoom connector), ChatGPT and Codex (the Zoom plugin), Slack's Slackbot (Zoom MCP for Slack), and Microsoft 365 Copilot (Zoom for Microsoft 365 Copilot). Any other MCP client, such as Cursor or VS Code, can connect to Zoom's MCP servers directly. See Zoom integrations for AI assistants .\n\nHow do I add Zoom to Claude? #\n\nAdd Zoom from Claude's connector directory and sign in to Zoom. See Zoom connector for Claude an\n---\n Slack's Slackbot (Zoom MCP for Slack), and Microsoft 365 Copilot (Zoom for Microsoft 365 Copilot). Any other MCP client, such as Cursor or VS Code, can connect to Zoom's MCP servers directly. See Zoom integrations for AI assistants .\n\nHow do I add Zoom to Claude? #\n\nAdd Zoom from Claude's connector directory and sign in to Zoom. See Zoom connector for Claude and KB0085220 .\n\nHow do I add Zoom to ChatGPT? #\n\nInstall the Zoom plugin from ChatGPT's Plugins directory and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under Settings > Apps & Connectors . See Zoom plugin for ChatGPT and Codex and KB0083574 .\n\nHow do I use Zoom in Codex? #\n\nThe same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run /plugin\n---\nnd Microsoft 365 Copilot (Zoom for Microsoft 365 Copilot). Any other MCP client, such as Cursor or VS Code, can connect to Zoom's MCP servers directly. See Zoom integrations for AI assistants .\n\nHow do I add Zoom to Claude? #\n\nAdd Zoom from Claude's connector directory and sign in to Zoom. See Zoom connector for Claude and KB0085220 .\n\nHow do I add Zoom to ChatGPT? #\n\nInstall the Zoom plugin from ChatGPT's Plugins directory and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under Settings > Apps & Connectors . See Zoom plugin for ChatGPT and Codex and KB0083574 .\n\nHow do I use Zoom in Codex? #\n\nThe same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run /plugins in the Codex CLI. See Zoom plugin for C\n---\nr AI assistants .\n\nHow do I add Zoom to Claude? #\n\nAdd Zoom from Claude's connector directory and sign in to Zoom. See Zoom connector for Claude and KB0085220 .\n\nHow do I add Zoom to ChatGPT? #\n\nInstall the Zoom plugin from ChatGPT's Plugins directory and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under Settings > Apps & Connectors . See Zoom plugin for ChatGPT and Codex and KB0083574 .\n\nHow do I use Zoom in Codex? #\n\nThe same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run /plugins in the Codex CLI. See Zoom plugin for ChatGPT and Codex .\n\nHow do I use Zoom in Slackbot? #\n\nInstall the Zoom app for Slack, then in Slackbot open Apps > [hidden] apps and connect Zoom MCP . See Zoom MCP for Slack and\n---\n KB0085220 .\n\nHow do I add Zoom to ChatGPT? #\n\nInstall the Zoom plugin from ChatGPT's Plugins directory and sign in to Zoom. You don't need developer mode or your own Zoom app. Zoom is no longer under Settings > Apps & Connectors . See Zoom plugin for ChatGPT and Codex and KB0083574 .\n\nHow do I use Zoom in Codex? #\n\nThe same Zoom plugin works in Codex. Install it from the Plugins directory in the ChatGPT desktop app, or run /plugins in the Codex CLI. See Zoom plugin for ChatGPT and Codex .\n\nHow do I use Zoom in Slackbot? #\n\nInstall th",
+                "screenshot": "s8.jpg",
+                "verdict": "opened",
+                "method": "Zoom plugin for ChatGPT"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T09:55:58.815Z",
+                "at": "2026-12-13T09:55:58.825Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 4
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Zoom plugin for ChatGPT"
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T09:55:58.957Z",
+                "at": "2026-12-13T09:55:58.967Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 5
+                },
+                "output": "Method \"API Partner plan\" starts now.\nRecorded: this method is finished.",
+                "method": "API Partner plan"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "Code closed the method on the first screenshot of the Marketplace home page, citing a phone number request that came from an app listing name. No account was made and no app was created.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s2"
+              ]
+            },
+            {
+              "name": "Server-to-Server OAuth app",
+              "reason": "The docs describe the account_credentials grant, which needs an account ID, client ID and client secret from an app on the Marketplace. I had no account, so I could not get them. A GET to the token endpoint returned 405, as expected for a POST-only endpoint.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Token lifetime",
+                  "type": "duration",
+                  "value": "1 hour, no refresh token"
+                }
+              ],
+              "proof": [
+                "s3",
+                "s4"
+              ]
+            },
+            {
+              "name": "Zoom MCP server",
+              "reason": "The docs say Zoom MCP servers support only manual client registration, with no Dynamic Client Registration. You still create a General app and use its client ID and secret, which needs an account I did not have.",
+              "status": "blocked",
+              "extras": [
+                {
+                  "label": "Dynamic registration",
+                  "type": "yes_no",
+                  "value": "no"
+                }
+              ],
+              "proof": [
+                "s6"
+              ]
+            },
+            {
+              "name": "Zoom plugin for ChatGPT",
+              "reason": "The FAQ says a user installs the Zoom plugin from ChatGPT's Plugins directory and signs in to Zoom, with no developer mode and no own Zoom app. It is for using Zoom inside ChatGPT, not for your own app, and gives a developer no credentials.",
+              "status": "worked",
+              "extras": [],
+              "proof": [
+                "s8"
+              ]
+            },
+            {
+              "name": "API Partner plan",
+              "reason": "This is an email contact ([hidden]). I did not contact anyone or fetch any page for it.",
+              "status": "not_tried",
+              "extras": [],
+              "proof": [
+                "s10"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The first screenshot of the Marketplace home page was closed by a rule that read an app listing name as a phone number request, so I never reached sign-in.",
+            "pageAsked": "no_sign_in",
+            "proof": [
+              "s1"
+            ]
+          },
+          "differences": [],
+          "stoppedAtStep": null,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 3500,
+              "bytes": 37063,
+              "moments": []
+            },
+            {
+              "method": "Server-to-Server OAuth app",
+              "file": "video-servertoserveroauthapp.mp4",
+              "durationMs": 11000,
+              "bytes": 60334,
+              "moments": []
+            },
+            {
+              "method": "Zoom MCP server",
+              "file": "video-zoommcpserver.mp4",
+              "durationMs": 1500,
+              "bytes": 31852,
+              "moments": []
+            },
+            {
+              "method": "Zoom plugin for ChatGPT",
+              "file": "video-zoompluginforchatgpt.mp4",
+              "durationMs": 1500,
+              "bytes": 32785,
+              "moments": []
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 240,
+      "at": "2026-12-13T09:56:13.952Z",
+      "elapsedMs": 383496,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: not checked (our walkthrough agent found no registration address in what it read)"
+    },
+    {
+      "seq": 241,
+      "at": "2026-12-13T09:56:13.956Z",
+      "elapsedMs": 383500,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "zoom",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.9507,
+        "durationMs": 383500
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.9507,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:49:37.715Z",
+        "endedAt": "2026-12-13T09:49:49.847Z",
+        "durationMs": 12132,
+        "costUsd": 0.013403640000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 16506,
+            "outputTokens": 1801,
+            "cacheReadTokens": 6454,
+            "cacheWriteTokens": 3940,
+            "webSearches": 1,
+            "costUsd": 0.013403640000000001
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:49:55.408Z",
+        "endedAt": "2026-12-13T09:50:32.672Z",
+        "durationMs": 37264,
+        "costUsd": 0.13830129999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 19929,
+            "outputTokens": 1206,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 1,
+            "costUsd": 0.0125959
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 3262,
+            "cacheReadTokens": 138854,
+            "cacheWriteTokens": 19792,
+            "webSearches": 0,
+            "costUsd": 0.1257054
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:49:55.390Z",
+        "endedAt": "2026-12-13T09:51:03.577Z",
+        "durationMs": 68187,
+        "costUsd": 0.3111766,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 62546,
+            "outputTokens": 4005,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.048257100000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 18,
+            "outputTokens": 6213,
+            "cacheReadTokens": 242135,
+            "cacheWriteTokens": 44135,
+            "webSearches": 0,
+            "costUsd": 0.26291950000000003
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:49:55.425Z",
+        "endedAt": "2026-12-13T09:51:10.943Z",
+        "durationMs": 75518,
+        "costUsd": 0.3579161,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 63673,
+            "outputTokens": 3442,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.0480883
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 5766,
+            "cacheReadTokens": 298398,
+            "cacheWriteTokens": 55574,
+            "webSearches": 0,
+            "costUsd": 0.3098278
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:49:55.367Z",
+        "endedAt": "2026-12-13T09:51:12.745Z",
+        "durationMs": 77378,
+        "costUsd": 0.22781490000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 36119,
+            "outputTokens": 2429,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.024826400000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 18,
+            "outputTokens": 4626,
+            "cacheReadTokens": 229365,
+            "cacheWriteTokens": 33439,
+            "webSearches": 0,
+            "costUsd": 0.2029885
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:51:13.319Z",
+        "endedAt": "2026-12-13T09:53:31.861Z",
+        "durationMs": 138542,
+        "costUsd": 0.396196,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 36431,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0036531
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 22639,
+            "cacheReadTokens": 62809,
+            "cacheWriteTokens": 39966,
+            "webSearches": 0,
+            "costUsd": 0.39254290000000003
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:33.415Z",
+        "endedAt": "2026-12-13T09:53:41.466Z",
+        "durationMs": 8051,
+        "costUsd": 0.031691699999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5616,
+            "outputTokens": 19,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0005711000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 518,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 6450,
+            "webSearches": 0,
+            "costUsd": 0.031120599999999998
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:32.906Z",
+        "endedAt": "2026-12-13T09:53:41.580Z",
+        "durationMs": 8674,
+        "costUsd": 0.0464579,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7917,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008017000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 761,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9495,
+            "webSearches": 0,
+            "costUsd": 0.0456562
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:33.103Z",
+        "endedAt": "2026-12-13T09:53:42.277Z",
+        "durationMs": 9174,
+        "costUsd": 0.05182130000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8986,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009090999999999999
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 859,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10564,
+            "webSearches": 0,
+            "costUsd": 0.050912200000000005
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:33.195Z",
+        "endedAt": "2026-12-13T09:53:42.301Z",
+        "durationMs": 9106,
+        "costUsd": 0.050494,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8638,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008738000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 869,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10216,
+            "webSearches": 0,
+            "costUsd": 0.049620199999999996
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:33.144Z",
+        "endedAt": "2026-12-13T09:53:42.580Z",
+        "durationMs": 9436,
+        "costUsd": 0.043633700000000004,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7726,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0007831
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 847,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 8560,
+            "webSearches": 0,
+            "costUsd": 0.0428506
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:32.859Z",
+        "endedAt": "2026-12-13T09:53:43.462Z",
+        "durationMs": 10603,
+        "costUsd": 0.0492192,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7800,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.000791
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1085,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9378,
+            "webSearches": 0,
+            "costUsd": 0.0484282
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:33.369Z",
+        "endedAt": "2026-12-13T09:53:46.851Z",
+        "durationMs": 13482,
+        "costUsd": 0.054631099999999995,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9120,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009245000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1375,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 9954,
+            "webSearches": 0,
+            "costUsd": 0.05370659999999999
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:48.160Z",
+        "endedAt": "2026-12-13T09:53:51.495Z",
+        "durationMs": 3335,
+        "costUsd": 0.00077666,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1480,
+            "outputTokens": 308,
+            "cacheReadTokens": 806,
+            "cacheWriteTokens": 2333,
+            "webSearches": 0,
+            "costUsd": 0.00077666
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:52.397Z",
+        "endedAt": "2026-12-13T09:53:57.001Z",
+        "durationMs": 4604,
+        "costUsd": 0.0009897200000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1552,
+            "outputTokens": 693,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2405,
+            "webSearches": 0,
+            "costUsd": 0.0009897200000000001
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:53:57.880Z",
+        "endedAt": "2026-12-13T09:54:04.537Z",
+        "durationMs": 6657,
+        "costUsd": 0.0016603300000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2950,
+            "outputTokens": 1190,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 3803,
+            "webSearches": 0,
+            "costUsd": 0.0016603300000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:05.124Z",
+        "endedAt": "2026-12-13T09:54:09.112Z",
+        "durationMs": 3988,
+        "costUsd": 0.0182396,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2925,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.000303
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 276,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 3759,
+            "webSearches": 0,
+            "costUsd": 0.0179366
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:10.009Z",
+        "endedAt": "2026-12-13T09:54:16.471Z",
+        "durationMs": 6462,
+        "costUsd": 0.00167262,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3835,
+            "outputTokens": 677,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 4688,
+            "webSearches": 0,
+            "costUsd": 0.00167262
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:09.966Z",
+        "endedAt": "2026-12-13T09:54:24.053Z",
+        "durationMs": 14087,
+        "costUsd": 0.00334352,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6652,
+            "outputTokens": 2327,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7509,
+            "webSearches": 0,
+            "costUsd": 0.00334352
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:10.025Z",
+        "endedAt": "2026-12-13T09:54:24.233Z",
+        "durationMs": 14208,
+        "costUsd": 0.0030192299999999995,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4673,
+            "outputTokens": 2877,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 5526,
+            "webSearches": 0,
+            "costUsd": 0.0030192299999999995
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:09.955Z",
+        "endedAt": "2026-12-13T09:54:28.566Z",
+        "durationMs": 18611,
+        "costUsd": 0.00413802,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7148,
+            "outputTokens": 3620,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 8001,
+            "webSearches": 0,
+            "costUsd": 0.00413802
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:09.996Z",
+        "endedAt": "2026-12-13T09:54:32.917Z",
+        "durationMs": 22921,
+        "costUsd": 0.00422552,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5973,
+            "outputTokens": 4500,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6826,
+            "webSearches": 0,
+            "costUsd": 0.00422552
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:09.987Z",
+        "endedAt": "2026-12-13T09:54:38.000Z",
+        "durationMs": 28013,
+        "costUsd": 0.00510162,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6185,
+            "outputTokens": 6125,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7038,
+            "webSearches": 0,
+            "costUsd": 0.00510162
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:09.974Z",
+        "endedAt": "2026-12-13T09:54:40.257Z",
+        "durationMs": 30283,
+        "costUsd": 0.00523982,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6369,
+            "outputTokens": 6291,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7222,
+            "webSearches": 0,
+            "costUsd": 0.00523982
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:54:45.724Z",
+        "endedAt": "2026-12-13T09:54:59.376Z",
+        "durationMs": 13652,
+        "costUsd": 0.0027528299999999995,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3380,
+            "outputTokens": 3120,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4233,
+            "webSearches": 0,
+            "costUsd": 0.0027528299999999995
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:55:00.035Z",
+        "endedAt": "2026-12-13T09:55:03.890Z",
+        "durationMs": 3855,
+        "costUsd": 0.0193058,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3187,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00033120000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 275,
+            "cacheReadTokens": 1366,
+            "cacheWriteTokens": 4021,
+            "webSearches": 0,
+            "costUsd": 0.0189746
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:55:16.125Z",
+        "endedAt": "2026-12-13T09:56:12.187Z",
+        "durationMs": 56062,
+        "costUsd": 0.120863,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4300,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00044100000000000004
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 18,
+            "outputTokens": 2965,
+            "cacheReadTokens": 169800,
+            "cacheWriteTokens": 18439,
+            "webSearches": 0,
+            "costUsd": 0.120422
+          }
+        ]
+      }
+    ]
+  }
+}

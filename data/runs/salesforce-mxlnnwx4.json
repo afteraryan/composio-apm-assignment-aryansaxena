@@ -1,0 +1,4064 @@
+{
+  "runId": "salesforce-mxlnnwx4",
+  "slug": "salesforce",
+  "input": "Salesforce",
+  "providerName": "Salesforce",
+  "status": "done",
+  "startedAt": "2026-12-13T09:42:43.833Z",
+  "finishedAt": "2026-12-13T09:49:33.783Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T09:42:43.839Z",
+      "elapsedMs": 6,
+      "kind": "status",
+      "message": "Writing a guide for Salesforce",
+      "data": {
+        "providerName": "Salesforce",
+        "slug": "salesforce",
+        "triage": {
+          "reason": "Search shows Salesforce is a well-known cloud CRM company whose users sign in to Salesforce products, so a third-party OAuth app could request access with their permission. Sources: https://salesforce.com/csp and https://www.techtarget.com/news/Salesforce/850162/",
+          "searches": [
+            "Salesforce"
+          ],
+          "site": null,
+          "website": "https://www.salesforce.com",
+          "docsUrl": "https://developer.salesforce.com/docs"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T09:42:43.840Z",
+      "elapsedMs": 7,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T09:42:44.214Z",
+      "elapsedMs": 381,
+      "kind": "logo",
+      "message": "Logo found early at https://www.salesforce.com/c2/public/app/favicon.ico",
+      "data": {
+        "url": "/api/logos/salesforce?v=mxlnnx86",
+        "sourceUrl": "https://www.salesforce.com/c2/public/app/favicon.ico",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T09:42:48.208Z",
+      "elapsedMs": 4375,
+      "kind": "early_answer",
+      "message": "Composio has a shared Salesforce app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Salesforce rate limits are shared with other Composio customers. Use this guide when you want your own Salesforce app. Composio also has: Salesforce Data 360, Salesforce Service Cloud. Developer console: https://developer.salesforce.com/signup. Developer docs: https://developer.salesforce.com/docs.",
+      "data": {
+        "providerName": "Salesforce",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/salesforce",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Salesforce",
+          "url": "https://docs.composio.dev/toolkits/salesforce",
+          "auth": [
+            "OAUTH2",
+            "S2S_OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": "https://developer.salesforce.com/signup",
+        "consoleUrlChecked": true,
+        "developerDocsUrl": "https://developer.salesforce.com/docs"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T09:42:48.212Z",
+      "elapsedMs": 4379,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T09:42:48.213Z",
+      "elapsedMs": 4380,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T09:42:48.213Z",
+      "elapsedMs": 4380,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T09:42:48.223Z",
+      "elapsedMs": 4390,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T09:42:48.233Z",
+      "elapsedMs": 4400,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T09:42:48.243Z",
+      "elapsedMs": 4410,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T09:42:51.891Z",
+      "elapsedMs": 8059,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/salesforce (looking for \"backend.composio.dev\")",
+      "url": "https://docs.composio.dev/toolkits/salesforce",
+      "agent": "app"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T09:42:51.991Z",
+      "elapsedMs": 8158,
+      "kind": "search",
+      "message": "Searching: Salesforce AppExchange security review how long did it take wait weeks developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T09:42:51.991Z",
+      "elapsedMs": 8158,
+      "kind": "search",
+      "message": "Searching: Salesforce AppExchange security review requirements partner program fee timeline",
+      "agent": "review"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T09:42:52.131Z",
+      "elapsedMs": 8298,
+      "kind": "search",
+      "message": "Searching: Salesforce Developer Edition free signup pricing Hosted MCP server Salesforce",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T09:42:52.227Z",
+      "elapsedMs": 8394,
+      "kind": "search",
+      "message": "Searching: Salesforce security review queue took months partner \"security review\" experience 2025",
+      "agent": "reports"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T09:42:52.326Z",
+      "elapsedMs": 8493,
+      "kind": "search",
+      "message": "Searching: Salesforce external client app OAuth settings create help.salesforce.com",
+      "agent": "app"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T09:42:52.512Z",
+      "elapsedMs": 8679,
+      "kind": "search",
+      "message": "Searching: Salesforce connected app external client app installed by admin users approved \"Admin approved users are pre-authorized\"",
+      "agent": "review"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T09:42:52.512Z",
+      "elapsedMs": 8679,
+      "kind": "search",
+      "message": "Searching: Salesforce hosted MCP servers external client app dynamic client registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T09:42:52.634Z",
+      "elapsedMs": 8801,
+      "kind": "search",
+      "message": "Searching: Salesforce connected app creation disabled new orgs Spring 2026 external client apps",
+      "agent": "app"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T09:42:52.994Z",
+      "elapsedMs": 9161,
+      "kind": "search",
+      "message": "Searching: Salesforce ISV partner program AppExchange security review fee",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T09:42:53.052Z",
+      "elapsedMs": 9219,
+      "kind": "search",
+      "message": "Searching: Salesforce developer support Trailblazer community developer forums Stack Exchange contact partner support",
+      "agent": "review"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T09:42:58.671Z",
+      "elapsedMs": 14838,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://login.salesforce.com/.well-known/openid-configuration",
+      "url": "https://login.salesforce.com/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T09:42:58.808Z",
+      "elapsedMs": 14975,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://login.salesforce.com/.well-known/openid-configuration",
+      "url": "https://login.salesforce.com/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T09:43:00.152Z",
+      "elapsedMs": 16319,
+      "kind": "search",
+      "message": "Searching: \"security review\" Salesforce \"we submitted\" OR \"I submitted\" waited weeks passed AppExchange blog experience",
+      "agent": "reports"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T09:43:00.451Z",
+      "elapsedMs": 16618,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T09:43:00.948Z",
+      "elapsedMs": 17115,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packageGuide/security_review_how_it_works.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packageGuide/security_review_how_it_works.htm",
+      "agent": "review"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T09:43:01.034Z",
+      "elapsedMs": 17201,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_fees.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_fees.htm",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T09:43:01.380Z",
+      "elapsedMs": 17548,
+      "kind": "warning",
+      "message": "No readable text: https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_fees.htm. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_fees.htm",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T09:43:01.399Z",
+      "elapsedMs": 17566,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/blogs/2026/04/new-developer-edition-agentforce-vibes-claude-mcp (looking for \"free\")",
+      "url": "https://developer.salesforce.com/blogs/2026/04/new-developer-edition-agentforce-vibes-claude-mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T09:43:03.418Z",
+      "elapsedMs": 19585,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "agent": "app"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T09:43:03.616Z",
+      "elapsedMs": 19783,
+      "kind": "search",
+      "message": "Searching: Salesforce security review fee $999 AppExchange partner program free for Partner Program membership",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T09:43:03.988Z",
+      "elapsedMs": 20155,
+      "kind": "search",
+      "message": "Searching: Salesforce Headless Toolkit App register agent MCP OAuth",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T09:43:03.990Z",
+      "elapsedMs": 20157,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/secure_code_ac_eca.htm (looking for \"Connected App creation\")",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/secure_code_ac_eca.htm",
+      "agent": "app"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T09:43:04.393Z",
+      "elapsedMs": 20560,
+      "kind": "search",
+      "message": "Searching: Salesforce dynamic client registration /services/oauth2/register connected app OAuth 2.0 DCR",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T09:43:04.504Z",
+      "elapsedMs": 20671,
+      "kind": "search",
+      "message": "Searching: Salesforce OAuth scopes tokens named api refresh_token full web id openid scope reference",
+      "agent": "app"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T09:43:06.004Z",
+      "elapsedMs": 22171,
+      "kind": "search",
+      "message": "Searching salesforce.stackexchange.com for: security review how long",
+      "url": "salesforce.stackexchange.com",
+      "agent": "reports"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T09:43:07.771Z",
+      "elapsedMs": 23938,
+      "kind": "status",
+      "message": "Read https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packageGuide/security_review_how_it_works.htm with a headless browser",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packageGuide/security_review_how_it_works.htm",
+      "agent": "review"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T09:43:07.823Z",
+      "elapsedMs": 23990,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/developer-forums-migration-faq",
+      "url": "https://developer.salesforce.com/developer-forums-migration-faq",
+      "agent": "review"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T09:43:08.714Z",
+      "elapsedMs": 24881,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html (looking for \"weeks\")",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "reports"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T09:43:08.714Z",
+      "elapsedMs": 24881,
+      "kind": "status",
+      "message": "Read https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html with a headless browser",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "reports"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T09:43:09.310Z",
+      "elapsedMs": 25477,
+      "kind": "read",
+      "message": "Reading: https://medium.com/inside-the-salesforce-ecosystem/how-to-prepare-your-app-to-pass-the-appexchange-security-review-83159abc4da7 (looking for \"weeks\")",
+      "url": "https://medium.com/inside-the-salesforce-ecosystem/how-to-prepare-your-app-to-pass-the-appexchange-security-review-83159abc4da7",
+      "agent": "reports"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T09:43:09.885Z",
+      "elapsedMs": 26052,
+      "kind": "search",
+      "message": "Searching: Salesforce security review \"weeks\" our experience first submission failed resubmission ISV blog \"we waited\"",
+      "agent": "reports"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T09:43:10.478Z",
+      "elapsedMs": 26645,
+      "kind": "search",
+      "message": "Searching: external client app Distribution State Packaged install in other orgs; connected app \"Use Existing\" OAuth other Salesforce orgs without installing",
+      "agent": "review"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T09:43:10.944Z",
+      "elapsedMs": 27111,
+      "kind": "search",
+      "message": "Searching: Salesforce Partner Support contact AgentExchange partner community case support",
+      "agent": "review"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T09:43:11.477Z",
+      "elapsedMs": 27644,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_fees.htm (looking for \"$\")",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_fees.htm",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T09:43:11.903Z",
+      "elapsedMs": 28070,
+      "kind": "read",
+      "message": "Reading: https://trailhead.salesforce.com/content/learn/modules/headless-toolkit-app-quick-look/get-to-know-the-headless-toolkit-app",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/headless-toolkit-app-quick-look/get-to-know-the-headless-toolkit-app",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T09:43:13.382Z",
+      "elapsedMs": 29549,
+      "kind": "read",
+      "message": "Reading: https://www.scalekit.com/blog/salesforce-mcp-server (looking for \"dynamic\")",
+      "url": "https://www.scalekit.com/blog/salesforce-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T09:43:13.955Z",
+      "elapsedMs": 30122,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+      "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+      "agent": "app"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T09:43:14.849Z",
+      "elapsedMs": 31016,
+      "kind": "search",
+      "message": "Searching: Salesforce external client app can be used in other orgs; Local vs Packaged distribution state; \"any org\" login other customers OAuth",
+      "agent": "app"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T09:43:14.889Z",
+      "elapsedMs": 31056,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/connected_apps.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/connected_apps.htm",
+      "agent": "app"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T09:43:15.600Z",
+      "elapsedMs": 31767,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/atlas.en-us.242.0.packagingGuide.meta/packagingGuide/security_review_fees.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.242.0.packagingGuide.meta/packagingGuide/security_review_fees.htm",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T09:43:15.991Z",
+      "elapsedMs": 32158,
+      "kind": "warning",
+      "message": "No readable text: https://developer.salesforce.com/docs/atlas.en-us.242.0.packagingGuide.meta/packagingGuide/security_review_fees.htm. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.242.0.packagingGuide.meta/packagingGuide/security_review_fees.htm",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T09:43:16.056Z",
+      "elapsedMs": 32223,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/signup (looking for \"free\")",
+      "url": "https://developer.salesforce.com/signup",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T09:43:16.188Z",
+      "elapsedMs": 32355,
+      "kind": "status",
+      "message": "Read https://medium.com/inside-the-salesforce-ecosystem/how-to-prepare-your-app-to-pass-the-appexchange-security-review-83159abc4da7 with a headless browser",
+      "url": "https://medium.com/inside-the-salesforce-ecosystem/how-to-prepare-your-app-to-pass-the-appexchange-security-review-83159abc4da7",
+      "agent": "reports"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T09:43:18.402Z",
+      "elapsedMs": 34569,
+      "kind": "read",
+      "message": "Reading: https://trailhead.salesforce.com/content/learn/modules/external-client-app-basics/package-and-distribute-external-client-apps",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/external-client-app-basics/package-and-distribute-external-client-apps",
+      "agent": "review"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T09:43:19.977Z",
+      "elapsedMs": 36144,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/atlas.en-us.264.0.pkg2_dev.meta/pkg2_dev/app_analytics_cookbook_prework_help.htm",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.264.0.pkg2_dev.meta/pkg2_dev/app_analytics_cookbook_prework_help.htm",
+      "agent": "review"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T09:43:22.301Z",
+      "elapsedMs": 38468,
+      "kind": "read",
+      "message": "Reading: https://trailhead.salesforce.com/content/learn/modules/external-client-app-basics/package-and-distribute-external-client-apps",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/external-client-app-basics/package-and-distribute-external-client-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T09:43:22.653Z",
+      "elapsedMs": 38820,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/mobile-sdk/guide/eca-create.html",
+      "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/eca-create.html",
+      "agent": "app"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T09:43:23.297Z",
+      "elapsedMs": 39464,
+      "kind": "search",
+      "message": "Searching: Salesforce connected app OAuth \"approved users are admin pre-authorized\" other orgs \"Installed\" connected app customer must install",
+      "agent": "app"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T09:43:23.568Z",
+      "elapsedMs": 39735,
+      "kind": "status",
+      "message": "Read https://developer.salesforce.com/signup with a headless browser",
+      "url": "https://developer.salesforce.com/signup",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T09:43:23.699Z",
+      "elapsedMs": 39866,
+      "kind": "search",
+      "message": "Searching: external client app OAuth other orgs \"external client app\" Local distribution users in other orgs cannot authorize; must package and install Salesforce Help",
+      "agent": "review"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T09:43:24.890Z",
+      "elapsedMs": 41057,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/blogs/2023/04/prepare-your-app-to-pass-the-appexchange-security-review (looking for \"queue time\")",
+      "url": "https://developer.salesforce.com/blogs/2023/04/prepare-your-app-to-pass-the-appexchange-security-review",
+      "agent": "reports"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T09:43:25.441Z",
+      "elapsedMs": 41608,
+      "kind": "read",
+      "message": "Reading: https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/partners/readiness/the_appexchange_starter_pack_for_isvs.pdf?bc=OTH (looking for \"$999\")",
+      "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/partners/readiness/the_appexchange_starter_pack_for_isvs.pdf?bc=OTH",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T09:43:27.566Z",
+      "elapsedMs": 43733,
+      "kind": "warning",
+      "message": "No readable text: https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/partners/readiness/the_appexchange_starter_pack_for_isvs.pdf?bc=OTH. No readable text was found. Tried: the page's HTML (0 characters of text); a Markdown copy (none); a headless browser (0 characters of text).",
+      "url": "https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/partners/readiness/the_appexchange_starter_pack_for_isvs.pdf?bc=OTH",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T09:43:27.831Z",
+      "elapsedMs": 43998,
+      "kind": "search",
+      "message": "Searching: Salesforce AppExchange security review took \"months\" OR \"weeks\" developer story passed listing hackernews OR dev.to OR blog",
+      "agent": "reports"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T09:43:29.151Z",
+      "elapsedMs": 45319,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_complete_the_review_cycle.htm (looking for \"999\")",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_complete_the_review_cycle.htm",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T09:43:29.401Z",
+      "elapsedMs": 45568,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-fees.html",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-fees.html",
+      "agent": "review"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T09:43:29.402Z",
+      "elapsedMs": 45569,
+      "kind": "warning",
+      "message": "No readable text: https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-fees.html. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-fees.html",
+      "agent": "review"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T09:43:29.626Z",
+      "elapsedMs": 45793,
+      "kind": "warning",
+      "message": "No readable text: https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_complete_the_review_cycle.htm. No readable text was found. Tried: the page's HTML (HTTP 404); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none); the site's plain-data form (none); a headless browser (skipped, the page returned HTTP 404).",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.244.0.packagingGuide.meta/packagingGuide/security_review_complete_the_review_cycle.htm",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T09:43:30.797Z",
+      "elapsedMs": 46964,
+      "kind": "search",
+      "message": "Searching: \"New connected apps can no longer be created in Spring '26\" Salesforce",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T09:43:31.089Z",
+      "elapsedMs": 47256,
+      "kind": "read",
+      "message": "Reading: https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000pNxl60AC",
+      "url": "https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000pNxl60AC",
+      "agent": "review"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T09:43:31.506Z",
+      "elapsedMs": 47673,
+      "kind": "search",
+      "message": "Searching: Salesforce OAuth login to another org external client app local \"only\" users in the org where it is created; customers different orgs need packaged ECA or connected app",
+      "agent": "app"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T09:43:32.552Z",
+      "elapsedMs": 48719,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/isvforce/guide/appexchange-partner-join.html",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/appexchange-partner-join.html",
+      "agent": "review"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T09:43:37.386Z",
+      "elapsedMs": 53553,
+      "kind": "status",
+      "message": "Found (cost): Registered third-party agents use included Agent Actions, with Flex Credits covering extra.",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/headless-toolkit-app-quick-look/get-to-know-the-headless-toolkit-app",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T09:43:39.506Z",
+      "elapsedMs": 55673,
+      "kind": "read",
+      "message": "Reading: https://unified.to/blog/salesforce_external_client_apps_on_multiple_organizations",
+      "url": "https://unified.to/blog/salesforce_external_client_apps_on_multiple_organizations",
+      "agent": "app"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T09:43:41.282Z",
+      "elapsedMs": 57449,
+      "kind": "status",
+      "message": "Found (review_time_reports): A Salesforce Developers Blog post says the security review queue is six to nine weeks.",
+      "url": "https://developer.salesforce.com/blogs/2023/04/prepare-your-app-to-pass-the-appexchange-security-review",
+      "agent": "reports"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T09:43:41.287Z",
+      "elapsedMs": 57454,
+      "kind": "status",
+      "message": "Found (review_time_official): Product Security first test takes 3-4 weeks.",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "reports"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T09:43:43.717Z",
+      "elapsedMs": 59884,
+      "kind": "status",
+      "message": "Found (review_rules): Managed packages and API solutions distributed on AgentExchange must pass Salesforce security review.",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "review"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T09:43:43.723Z",
+      "elapsedMs": 59890,
+      "kind": "status",
+      "message": "Found (review_rules): Provider's list of what you need before submitting for security review (partner track, Lightning Ready, partner console, provider profile).",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "review"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T09:43:43.730Z",
+      "elapsedMs": 59897,
+      "kind": "status",
+      "message": "Found (review_rules): Submission needs a Developer Edition org with the solution installed and documentation, and a fee unless the solution is free.",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "review"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T09:43:43.736Z",
+      "elapsedMs": 59903,
+      "kind": "status",
+      "message": "Found (review_rules): Security review fee is paid at submission and waived only for a single free, Business Approved listing.",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "review"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T09:43:43.744Z",
+      "elapsedMs": 59911,
+      "kind": "status",
+      "message": "Found (review_time_official): Provider's stated typical security review times: 1-2 weeks verification, 3-4 weeks first test, 2-3 weeks resubmission; estimates only.",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "review"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T09:43:43.757Z",
+      "elapsedMs": 59924,
+      "kind": "status",
+      "message": "Found (contacts): Security review help: office hours on the Partner Security Portal with Security Review Operations and Product Security teams.",
+      "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+      "agent": "review"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T09:43:43.762Z",
+      "elapsedMs": 59929,
+      "kind": "status",
+      "message": "Found (contacts): Developer community help is now the Trailblazer Community in Slack; the old forum is an archive.",
+      "url": "https://developer.salesforce.com/",
+      "agent": "review"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T09:43:43.765Z",
+      "elapsedMs": 59932,
+      "kind": "status",
+      "message": "Found (contacts): Trailblazer help menu lists Known Issues for bug transparency and Salesforce Help.",
+      "url": "https://trailhead.salesforce.com/trailblazer-community/feed/0D5KX00000pNxl60AC",
+      "agent": "review"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T09:43:43.773Z",
+      "elapsedMs": 59940,
+      "kind": "status",
+      "message": "Found (cost): Developer Edition org is free and includes Hosted MCP Servers at no cost.",
+      "url": "https://developer.salesforce.com/blogs/2026/04/new-developer-edition-agentforce-vibes-claude-mcp",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T09:43:43.792Z",
+      "elapsedMs": 59959,
+      "kind": "status",
+      "message": "Found (cost): Hosted MCP servers are intended only for Flex Credits customers and usage may be billed.",
+      "url": "https://www.scalekit.com/blog/salesforce-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T09:43:43.814Z",
+      "elapsedMs": 59981,
+      "kind": "status",
+      "message": "Found (alternate_methods): Hosted MCP: External Client Apps only, no dynamic client registration; needs mcp_api scope.",
+      "url": "https://www.scalekit.com/blog/salesforce-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T09:43:43.816Z",
+      "elapsedMs": 59983,
+      "kind": "status",
+      "message": "Found (alternate_methods): New MCP setups register the agent in the Headless Toolkit App; old ECAs work until Dec 8, 2027.",
+      "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T09:43:43.834Z",
+      "elapsedMs": 60001,
+      "kind": "status",
+      "message": "Found (alternate_methods): Only auth code flow with PKCE, no service accounts; so no machine-to-machine via MCP.",
+      "url": "https://www.scalekit.com/blog/salesforce-mcp-server",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T09:43:43.847Z",
+      "elapsedMs": 60014,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T09:43:45.388Z",
+      "elapsedMs": 61555,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-connected-app-policies.html (looking for \"pre-authorized\")",
+      "url": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-connected-app-policies.html",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T09:43:48.079Z",
+      "elapsedMs": 64246,
+      "kind": "status",
+      "message": "Closed cost as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T09:43:48.079Z",
+      "elapsedMs": 64246,
+      "kind": "status",
+      "message": "Closed alternate_methods as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T09:43:48.918Z",
+      "elapsedMs": 65085,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 60685,
+        "searches": 6,
+        "pages": 3,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T09:43:49.705Z",
+      "elapsedMs": 65872,
+      "kind": "status",
+      "message": "Found (customer_admin): An admin can set the Permitted Users policy to admin-approved, pre-authorized users, then pick profiles; this is an admin setting in the org that owns the app.",
+      "url": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-connected-app-policies.html",
+      "agent": "review"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T09:43:49.710Z",
+      "elapsedMs": 65877,
+      "kind": "status",
+      "message": "Found (customer_admin): A distributed external client app in a subscriber org can either share the original app's OAuth credentials or generate new ones.",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/external-client-app-basics/package-and-distribute-external-client-apps",
+      "agent": "review"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T09:43:49.711Z",
+      "elapsedMs": 65878,
+      "kind": "status",
+      "message": "Found (contacts): Partner support: log a case from the Partner Community help icon.",
+      "url": "https://developer.salesforce.com/docs/platform/pkg2-dev/guide/app-analytics-cookbook-prework-help.html",
+      "agent": "review"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T09:43:53.202Z",
+      "elapsedMs": 69369,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 64959,
+        "searches": 6,
+        "pages": 9,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T09:43:54.262Z",
+      "elapsedMs": 70429,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T09:43:54.262Z",
+      "elapsedMs": 70429,
+      "kind": "status",
+      "message": "Closed review_time_official as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T09:43:54.263Z",
+      "elapsedMs": 70430,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T09:43:54.999Z",
+      "elapsedMs": 71166,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's callback URL for Salesforce is https://backend.composio.dev/api/v1/auth-apps/add",
+      "url": "https://docs.composio.dev/toolkits/salesforce",
+      "agent": "app"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T09:43:55.330Z",
+      "elapsedMs": 71497,
+      "kind": "status",
+      "message": "Found (create_app): Composio's steps: in Setup, App Manager, New External Client App with name, contact email, Distribution State Local; enable OAuth, set callback, scopes; get con",
+      "url": "https://docs.composio.dev/toolkits/salesforce",
+      "agent": "app"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T09:43:55.663Z",
+      "elapsedMs": 71830,
+      "kind": "status",
+      "message": "Found (create_app): Anyone with a free Salesforce Developer Edition org can try this; Composio links the signup",
+      "url": "https://docs.composio.dev/toolkits/salesforce",
+      "agent": "app"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T09:43:55.665Z",
+      "elapsedMs": 71832,
+      "kind": "status",
+      "message": "Found (create_app): Since Spring '26, creating new Connected Apps is restricted; ECAs recommended; Support must be contacted to keep creating connected apps",
+      "url": "https://developer.salesforce.com/docs/platform/pkg1-dev/guide/connected-apps.html",
+      "agent": "app"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T09:43:55.668Z",
+      "elapsedMs": 71835,
+      "kind": "status",
+      "message": "Found (create_app): Salesforce Mobile SDK doc steps for creating an ECA: Setup, App Manager, New External Client App, fields, Enable OAuth Settings, callback, scopes, security",
+      "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/eca-create.html",
+      "agent": "app"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T09:43:55.670Z",
+      "elapsedMs": 71837,
+      "kind": "status",
+      "message": "Found (create_app): The ECA Distribution State is Local for your own org or Packaged for distribution",
+      "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/eca-create.html",
+      "agent": "app"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T09:43:56.011Z",
+      "elapsedMs": 72178,
+      "kind": "status",
+      "message": "Found (scopes): Composio's default auth config requests full, refresh_token and openid",
+      "url": "https://docs.composio.dev/toolkits/salesforce",
+      "agent": "app"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T09:43:56.344Z",
+      "elapsedMs": 72511,
+      "kind": "status",
+      "message": "Found (own_account): Connected Apps can take about 10 minutes to provision after saving (Composio's note)",
+      "url": "https://docs.composio.dev/toolkits/salesforce",
+      "agent": "app"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T09:43:56.358Z",
+      "elapsedMs": 72525,
+      "kind": "status",
+      "message": "Found (user_limits): A Local ECA connects only users in the org that created it; other customer orgs need it deployed or installed (cross-org error otherwise)",
+      "url": "https://docs.unified.to/guides/salesforce_external_client_apps_on_multiple_organizations",
+      "agent": "app"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T09:43:56.371Z",
+      "elapsedMs": 72538,
+      "kind": "status",
+      "message": "Found (user_limits): Cross-org OAuth error 'Cross-org OAuth flows are not supported for this external client app' appears until the ECA is installed in the customer org",
+      "url": "https://docs.unified.to/guides/salesforce_external_client_apps_on_multiple_organizations",
+      "agent": "app"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T09:43:56.391Z",
+      "elapsedMs": 72558,
+      "kind": "status",
+      "message": "Found (alternate_methods): Hosted MCP servers: new MCP setups register an agent in the Headless Toolkit App; existing ECAs with MCP scope work until Dec 8, 2027",
+      "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "agent": "app"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T09:43:56.817Z",
+      "elapsedMs": 72984,
+      "kind": "status",
+      "message": "Closed customer_admin as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T09:43:59.764Z",
+      "elapsedMs": 75931,
+      "kind": "status",
+      "message": "Found (scopes): Scope refresh_token (also offline_access) lets the app act while the user is offline",
+      "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+      "agent": "app"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T09:43:59.768Z",
+      "elapsedMs": 75935,
+      "kind": "status",
+      "message": "Found (scopes): The api scope allows access to the logged-in user's account using APIs",
+      "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-scope-parameter-values.html",
+      "agent": "app"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T09:43:59.773Z",
+      "elapsedMs": 75940,
+      "kind": "status",
+      "message": "Found (user_limits): Packaged ECAs are distributed with second-generation managed packages",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/external-client-app-basics/package-and-distribute-external-client-apps",
+      "agent": "app"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T09:44:01.945Z",
+      "elapsedMs": 78112,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 73722,
+        "searches": 6,
+        "pages": 8,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T09:44:05.437Z",
+      "elapsedMs": 81604,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T09:44:05.438Z",
+      "elapsedMs": 81605,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T09:44:05.438Z",
+      "elapsedMs": 81605,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T09:44:05.439Z",
+      "elapsedMs": 81606,
+      "kind": "status",
+      "message": "Closed user_limits as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T09:44:07.016Z",
+      "elapsedMs": 83183,
+      "kind": "search",
+      "message": "Searching: Salesforce external client app new takes minutes before it can be used OAuth \"up to 30 minutes\"",
+      "agent": "app"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T09:44:12.688Z",
+      "elapsedMs": 88855,
+      "kind": "read",
+      "message": "Reading: https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-auth-eca.html (looking for \"minutes\")",
+      "url": "https://developer.salesforce.com/docs/platform/sfdx-dev/guide/sfdx-dev-auth-eca.html",
+      "agent": "app"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T09:44:16.286Z",
+      "elapsedMs": 92453,
+      "kind": "status",
+      "message": "Closed own_account as partly",
+      "agent": "app"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T09:44:21.415Z",
+      "elapsedMs": 97582,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 93202,
+        "searches": 8,
+        "pages": 9,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T09:44:21.419Z",
+      "elapsedMs": 97586,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T09:45:20.087Z",
+      "elapsedMs": 156254,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T09:45:20.117Z",
+      "elapsedMs": 156284,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T09:45:20.405Z",
+      "elapsedMs": 156572,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T09:45:20.405Z",
+      "elapsedMs": 156572,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T09:45:20.818Z",
+      "elapsedMs": 156985,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T09:45:20.818Z",
+      "elapsedMs": 156985,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T09:45:21.186Z",
+      "elapsedMs": 157353,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T09:45:21.187Z",
+      "elapsedMs": 157354,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T09:45:23.419Z",
+      "elapsedMs": 159586,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create an External Client App yourself in Salesforce Setup, and by default it connects only users in the org that created it.[[1]][[2]]",
+          "surprises": "Since Spring '26 creating new Connected Apps is restricted, so External Client Apps are the route to use.[[3]]",
+          "decideFirst": "Decide whether your users are in your own org or in other customer orgs, because other orgs need a Packaged app distributed with a second-generation managed package.[[4]][[5]]",
+          "claims": [
+            {
+              "text": "A developer creates an External Client App in Setup, App Manager.",
+              "sourceUrl": null,
+              "quote": "F21",
+              "endpointUrl": null
+            },
+            {
+              "text": "An External Client App can connect only to users in the org that created it until extra setup is done.",
+              "sourceUrl": null,
+              "quote": "F28",
+              "endpointUrl": null
+            },
+            {
+              "text": "Creation of new Connected Apps is restricted as of Spring '26.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            },
+            {
+              "text": "Distribution State Local is for your own org and Packaged is for distribution.",
+              "sourceUrl": null,
+              "quote": "F25",
+              "endpointUrl": null
+            },
+            {
+              "text": "Packaged external client apps are distributed with second-generation managed packages.",
+              "sourceUrl": null,
+              "quote": "F32",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T09:45:23.419Z",
+      "elapsedMs": 159586,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T09:45:24.188Z",
+      "elapsedMs": 160355,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T09:45:24.189Z",
+      "elapsedMs": 160356,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T09:45:30.054Z",
+      "elapsedMs": 166221,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T09:45:30.055Z",
+      "elapsedMs": 166222,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T09:45:32.472Z",
+      "elapsedMs": 168639,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T09:45:32.472Z",
+      "elapsedMs": 168639,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T09:45:33.454Z",
+      "elapsedMs": 169621,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T09:45:33.455Z",
+      "elapsedMs": 169622,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T09:45:36.134Z",
+      "elapsedMs": 172301,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T09:45:36.134Z",
+      "elapsedMs": 172301,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T09:45:36.135Z",
+      "elapsedMs": 172302,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T09:45:36.135Z",
+      "elapsedMs": 172302,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T09:45:37.123Z",
+      "elapsedMs": 173290,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T09:45:37.124Z",
+      "elapsedMs": 173291,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T09:45:40.190Z",
+      "elapsedMs": 176357,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T09:45:40.190Z",
+      "elapsedMs": 176357,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T09:45:41.318Z",
+      "elapsedMs": 177485,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T09:45:41.318Z",
+      "elapsedMs": 177485,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T09:45:42.890Z",
+      "elapsedMs": 179057,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T09:45:42.890Z",
+      "elapsedMs": 179057,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T09:45:45.330Z",
+      "elapsedMs": 181497,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Salesforce hosted MCP server",
+            "description": "Salesforce hosts MCP servers that agents connect to. They need an External Client App, and dynamic client registration is not supported.[[1]] New setups register the agent in the Headless Toolkit App; existing External Client Apps with the MCP scope keep working until December 8, 2027.[[2]] Only the authorization code flow with PKCE is allowed, with no machine-to-machine flows.[[3]] Whether Composio supports this route was not confirmed.",
+            "where": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Hosted MCP: Connected Apps and dynamic client registration are not supported.",
+                "sourceUrl": null,
+                "quote": "F14",
+                "endpointUrl": null
+              },
+              {
+                "text": "Existing External Client Apps with the MCP scope keep working until December 8, 2027.",
+                "sourceUrl": null,
+                "quote": "F15",
+                "endpointUrl": null
+              },
+              {
+                "text": "Only the OAuth authorization code flow with PKCE is allowed.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": {
+              "value": "Free in Developer Edition orgs",
+              "claim": {
+                "text": "Every Developer Edition org includes Hosted MCP Servers at no cost.",
+                "sourceUrl": null,
+                "quote": "F12",
+                "endpointUrl": null
+              }
+            }
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T09:45:45.330Z",
+      "elapsedMs": 181497,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T09:45:46.227Z",
+      "elapsedMs": 182394,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Salesforce org, for example a free Developer Edition org.[[1]]",
+            "For an AgentExchange listing only: enrollment in the AgentExchange ISV Track and a provider profile.[[2]]"
+          ],
+          "claims": [
+            {
+              "text": "A free Salesforce Developer Edition can be used to test.",
+              "sourceUrl": null,
+              "quote": "F22",
+              "endpointUrl": null
+            },
+            {
+              "text": "Security review needs enrollment in the ISV Track and a provider profile.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T09:45:46.227Z",
+      "elapsedMs": 182394,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T09:45:46.864Z",
+      "elapsedMs": 183031,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T09:45:46.865Z",
+      "elapsedMs": 183032,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T09:45:50.491Z",
+      "elapsedMs": 186658,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "Error 'Cross-org OAuth flows are not supported for this external client app' when a user from another org connects.[[1]]",
+            "why": "A Local External Client App can only connect users in the org that created it.[[2]]",
+            "fix": "Set Distribution State to Packaged, distribute the app with a second-generation managed package, and install it in the customer org.",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The cross-org error is resolved by completing the multi-org setup.",
+                "sourceUrl": null,
+                "quote": "F29",
+                "endpointUrl": null
+              },
+              {
+                "text": "An External Client App connects only to users in the org that created it until extra setup is done.",
+                "sourceUrl": null,
+                "quote": "F28",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "Salesforce shows OAUTH_APPROVAL_ERROR_GENERIC or the callback has error=invalid_client with 'app must be installed into org'.[[1]]",
+            "why": "Salesforce is blocking OAuth because the app was not installed or approved for the org.[[1]]",
+            "fix": "Ask a Salesforce org admin to approve or install the app in Setup, then retry the connection.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "The admin must approve or install the connected app, then the user retries.",
+                "sourceUrl": "https://docs.composio.dev/toolkits/salesforce",
+                "quote": "Ask a Salesforce org admin to approve or install the connected app.",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "You cannot create a new Connected App.[[1]]",
+            "why": "Connected apps creation is restricted as of Spring '26.[[1]]",
+            "fix": "Create an External Client App instead, or contact Salesforce Support to continue creating connected apps.[[1]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Connected apps creation is restricted as of Spring '26 and Support must be contacted to continue.",
+                "sourceUrl": null,
+                "quote": "F23",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T09:45:50.492Z",
+      "elapsedMs": 186659,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T09:45:52.785Z",
+      "elapsedMs": 188952,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T09:45:52.785Z",
+      "elapsedMs": 188952,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T09:45:56.089Z",
+      "elapsedMs": 192256,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "What is the current AgentExchange security review fee amount?",
+            "whoToAsk": "Salesforce Security Review Operations",
+            "whereToLook": "The security review pages in the AgentExchange Partner Console and the Partner Security Portal"
+          },
+          {
+            "question": "How does a customer org officially authorize against another org's External Client App?",
+            "whoToAsk": "Salesforce partner support",
+            "whereToLook": "Salesforce Help articles on packaging External Client Apps"
+          },
+          {
+            "question": "Is there a cap on users or a test-user concept before packaging?",
+            "whoToAsk": "Trailblazer Community in Slack",
+            "whereToLook": "Salesforce Help pages on External Client App distribution"
+          },
+          {
+            "question": "Does the External Client App have an activation delay after saving?",
+            "whoToAsk": "Trailblazer Community in Slack",
+            "whereToLook": "Salesforce Help pages for External Client Apps"
+          },
+          {
+            "question": "Are a privacy policy URL, business verification or a partner agreement required for listing?",
+            "whoToAsk": "Security Review Operations team",
+            "whereToLook": "AgentExchange Partner Console listing requirements"
+          },
+          {
+            "question": "Does Composio support a packaged External Client App and Salesforce hosted MCP?",
+            "whoToAsk": "Composio support",
+            "whereToLook": "Composio Salesforce toolkit documentation"
+          },
+          {
+            "question": "Is the /services/oauth2/register endpoint listed in Salesforce's OpenID metadata supported for dynamic client registration?",
+            "whoToAsk": "Salesforce Support",
+            "whereToLook": "Salesforce Help and the Trailblazer Community"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T09:45:56.090Z",
+      "elapsedMs": 192257,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T09:45:58.825Z",
+      "elapsedMs": 194992,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T09:45:58.825Z",
+      "elapsedMs": 194992,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T09:45:58.910Z",
+      "elapsedMs": 195077,
+      "kind": "draft",
+      "message": "Writing step 1: Get a Salesforce org",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Get a Salesforce org"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T09:46:00.827Z",
+      "elapsedMs": 196994,
+      "kind": "draft",
+      "message": "Wrote step 1: Get a Salesforce org",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Get a Salesforce org",
+        "value": {
+          "title": "Get a Salesforce org",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open [developer.salesforce.com/signup](https://developer.salesforce.com/signup).",
+              "paste": null
+            },
+            {
+              "text": "Fill in the form and verify your email to create a free Developer Edition org.",
+              "paste": null
+            },
+            {
+              "text": "Log in to the new org.",
+              "paste": null
+            }
+          ],
+          "why": "A free Developer Edition org lets you test without using a production org.[[1]]",
+          "finishedWhen": "you are logged in to your Salesforce org.",
+          "role": "account",
+          "url": "https://developer.salesforce.com/signup",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign up for a Developer Edition org, or use an org you already own, as the account that will own the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A free Salesforce Developer Edition can be used to test.",
+              "sourceUrl": null,
+              "quote": "F22",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T09:46:00.955Z",
+      "elapsedMs": 197122,
+      "kind": "draft",
+      "message": "Writing step 2: Create the External Client App",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the External Client App"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T09:46:04.261Z",
+      "elapsedMs": 200428,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the External Client App",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the External Client App",
+        "value": {
+          "title": "Create the External Client App",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click the gear icon, then click **Setup**.",
+              "paste": null
+            },
+            {
+              "text": "In **Quick Find**, enter `App Manager` and open **App Manager**.",
+              "paste": null
+            },
+            {
+              "text": "Click **New External Client App**.",
+              "paste": null
+            },
+            {
+              "text": "Enter an **App Name**, the name your users see; the **API Name** fills in.",
+              "paste": null
+            },
+            {
+              "text": "Enter a **Contact Email**.",
+              "paste": null
+            },
+            {
+              "text": "Keep **Distribution State** as **Local**.",
+              "paste": null
+            }
+          ],
+          "why": "Local is for your own org; Packaged is for distribution.[[1]]",
+          "finishedWhen": "the new External Client App form shows your app name and contact email.",
+          "role": "create_app",
+          "url": "https://developer.salesforce.com/docs/platform/mobile-sdk/guide/eca-create.html",
+          "commonMistake": "Trying to create a Connected App, which is restricted since Spring '26.[[2]]",
+          "actions": [
+            {
+              "text": "Decide the app name your users will see and create the External Client App in Setup."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/salesforce/external-client-app-manager.webp",
+              "caption": "External Client App Manager with the New External Client App button.",
+              "pageUrl": null
+            },
+            {
+              "url": "https://docs.composio.dev/images/toolkits/salesforce/new-external-client-app.webp",
+              "caption": "The new External Client App form with app name, API name, contact email and Distribution State.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Distribution State Local is for your own org and Packaged is for distribution.",
+              "sourceUrl": null,
+              "quote": "F25",
+              "endpointUrl": null
+            },
+            {
+              "text": "Connected apps creation is restricted as of Spring '26.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T09:46:04.341Z",
+      "elapsedMs": 200508,
+      "kind": "draft",
+      "message": "Writing step 3: Add the callback URL and scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the callback URL and scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T09:46:07.810Z",
+      "elapsedMs": 203977,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the callback URL and scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the callback URL and scopes",
+        "value": {
+          "title": "Add the callback URL and scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Expand **OAuth Settings** and check **Enable OAuth**.",
+              "paste": null
+            },
+            {
+              "text": "In **Callback URL**, paste the Composio redirect URI:",
+              "paste": "https://backend.composio.dev/api/v1/auth-apps/add"
+            },
+            {
+              "text": "Select the scopes **Full access (full)**, **Perform requests at any time (refresh_token, offline_access)** and **Access unique user identifiers (openid)**.",
+              "paste": null
+            },
+            {
+              "text": "Under security, keep **Require Secret for Web Server Flow** and **Require Secret for Refresh Token Flow** checked.",
+              "paste": null
+            },
+            {
+              "text": "Uncheck **Require PKCE** unless you plan to use PKCE.",
+              "paste": null
+            },
+            {
+              "text": "Click **Save**.",
+              "paste": null
+            }
+          ],
+          "why": "The callback URL must match the redirect URI shown in your Composio auth config exactly.[[1]] The default auth config requests full, refresh_token and openid.[[2]]",
+          "finishedWhen": "the app is saved with OAuth enabled and the three scopes listed.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Enable OAuth, add Composio's callback URL and choose the scopes your agent needs."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "10 minutes",
+          "time": {
+            "min": 5,
+            "max": 15,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/salesforce/security-settings.webp",
+              "caption": "Security section with the web server and refresh token secrets checked and PKCE unchecked.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The callback URL must exactly match the auth config's oauth_redirect_uri field.",
+              "sourceUrl": null,
+              "quote": "F20",
+              "endpointUrl": null
+            },
+            {
+              "text": "The default auth config requests full, refresh_token and openid.",
+              "sourceUrl": null,
+              "quote": "F26",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T09:46:07.941Z",
+      "elapsedMs": 204108,
+      "kind": "draft",
+      "message": "Writing step 4: Copy the Consumer Key and Consumer Secret",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Copy the Consumer Key and Consumer Secret"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T09:46:09.340Z",
+      "elapsedMs": 205507,
+      "kind": "draft",
+      "message": "Wrote step 4: Copy the Consumer Key and Consumer Secret",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Copy the Consumer Key and Consumer Secret",
+        "value": {
+          "title": "Copy the Consumer Key and Consumer Secret",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the app's **Settings** tab, then **OAuth Settings**, then **Consumer Key and Secret**.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Consumer Key**; it is the client ID for the next step.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Consumer Secret**; it is the client secret for the next step.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "you have the Consumer Key and Consumer Secret copied.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Copy the app's Consumer Key and Consumer Secret from its settings."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 3,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T09:46:09.436Z",
+      "elapsedMs": 205603,
+      "kind": "draft",
+      "message": "Writing step 5: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T09:46:11.561Z",
+      "elapsedMs": 207728,
+      "kind": "draft",
+      "message": "Wrote step 5: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the Composio dashboard, go to **Auth Configs**, click **Create** and select **Salesforce**.",
+              "paste": null
+            },
+            {
+              "text": "Choose **OAuth 2.0** and **Your Own Credentials**.",
+              "paste": null
+            },
+            {
+              "text": "Paste the Consumer Key in the client ID field and the Consumer Secret in the client secret field.",
+              "paste": null
+            },
+            {
+              "text": "Check that the redirect URI matches the Callback URL you saved in Salesforce.",
+              "paste": null
+            },
+            {
+              "text": "Click **Create Auth Config**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the Salesforce auth config appears in **Auth Configs**.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create a Composio auth config for Salesforce with your own credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [
+            {
+              "url": "https://docs.composio.dev/images/toolkits/salesforce/own-credentials.webp",
+              "caption": "Auth config form with Your Own Credentials, Client ID, Client Secret and the Composio redirect URI.",
+              "pageUrl": null
+            }
+          ],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T09:46:11.636Z",
+      "elapsedMs": 207803,
+      "kind": "draft",
+      "message": "Writing step 6: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T09:46:13.310Z",
+      "elapsedMs": 209477,
+      "kind": "draft",
+      "message": "Wrote step 6: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **Connect Account** on the auth config.",
+              "paste": null
+            },
+            {
+              "text": "In **Subdomain**, keep the default `login`, or enter your My Domain part such as `acme.my`; for a sandbox enter `test`.",
+              "paste": null
+            },
+            {
+              "text": "Keep the default in **Instance endpoint** unless your org needs another API version.",
+              "paste": null
+            },
+            {
+              "text": "Sign in to Salesforce, review the permissions and click **Allow**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the account shows **Active** on the auth config's **Connected Accounts** tab.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Connect your own Salesforce account through Composio and click Allow."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T09:46:13.390Z",
+      "elapsedMs": 209557,
+      "kind": "draft",
+      "message": "Writing step 7: Set the Permitted Users policy",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Set the Permitted Users policy"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T09:46:15.527Z",
+      "elapsedMs": 211694,
+      "kind": "draft",
+      "message": "Wrote step 7: Set the Permitted Users policy",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Set the Permitted Users policy",
+        "value": {
+          "title": "Set the Permitted Users policy",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the app's policies, under **OAuth Policies**, set **Permitted Users** to **Admin approved users are pre-authorized**.",
+              "paste": null
+            },
+            {
+              "text": "Select the profiles or permission sets of the users who may connect.",
+              "paste": null
+            },
+            {
+              "text": "Click **Save**.",
+              "paste": null
+            }
+          ],
+          "why": "This is an admin setting in the org that owns the app.[[1]]",
+          "finishedWhen": "the policy is saved and the chosen profiles are listed.",
+          "role": null,
+          "url": "https://developer.salesforce.com/docs/platform/headless-identity-impl-guide/guide/headless-identity-connected-app-policies.html",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Let selected users of your own org connect by setting the Permitted Users policy."
+            }
+          ],
+          "condition": "Only if you restrict which users in your org can connect",
+          "costText": null,
+          "timeText": "5 to 10 minutes",
+          "time": {
+            "min": 5,
+            "max": 10,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Under OAuth Policies, the Permitted Users policy can be set to Admin approved users are pre-authorized.",
+              "sourceUrl": null,
+              "quote": "F17",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T09:46:15.632Z",
+      "elapsedMs": 211799,
+      "kind": "draft",
+      "message": "Writing step 8: Package the app for other orgs",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Package the app for other orgs"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T09:46:17.594Z",
+      "elapsedMs": 213761,
+      "kind": "draft",
+      "message": "Wrote step 8: Package the app for other orgs",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Package the app for other orgs",
+        "value": {
+          "title": "Package the app for other orgs",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the app's settings, set **Distribution State** to **Packaged**.",
+              "paste": null
+            },
+            {
+              "text": "Add the app to a second-generation managed package and create a package version.",
+              "paste": null
+            },
+            {
+              "text": "Share the package install link with your customers.",
+              "paste": null
+            }
+          ],
+          "why": "Other orgs cannot connect to a Local app.[[1]] Packaged apps are distributed with second-generation managed packages.[[2]]",
+          "finishedWhen": "you have a package version that a customer org can install.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Switch the app to Packaged and distribute it in a second-generation managed package."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "1 to 4 hours",
+          "time": {
+            "min": 1,
+            "max": 4,
+            "unit": "hours"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A Local External Client App connects only to users in the org that created it.",
+              "sourceUrl": null,
+              "quote": "F28",
+              "endpointUrl": null
+            },
+            {
+              "text": "Packaged external client apps are distributed with second-generation managed packages.",
+              "sourceUrl": null,
+              "quote": "F32",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T09:46:17.661Z",
+      "elapsedMs": 213828,
+      "kind": "draft",
+      "message": "Writing step 9: Customer admin installs the package",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Customer admin installs the package"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T09:46:19.531Z",
+      "elapsedMs": 215698,
+      "kind": "draft",
+      "message": "Wrote step 9: Customer admin installs the package",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Customer admin installs the package",
+        "value": {
+          "title": "Customer admin installs the package",
+          "stage": "launch",
+          "owner": "customer_admin",
+          "details": "",
+          "clicks": [
+            {
+              "text": "The customer admin opens your package install link in their org.",
+              "paste": null
+            },
+            {
+              "text": "The admin installs the package.",
+              "paste": null
+            },
+            {
+              "text": "The admin approves the app in Setup, under **External Client App Settings**, if Salesforce shows an approval error.",
+              "paste": null
+            }
+          ],
+          "why": "A subscriber org can share the original app's OAuth credentials or generate new credentials when it is downloaded.[[1]]",
+          "finishedWhen": "a user from the customer org connects without a cross-org error.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Each customer org installs the package so its users can connect."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "15 to 30 minutes per customer",
+          "time": {
+            "min": 15,
+            "max": 30,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "A subscriber org can share OAuth consumer credentials or generate new credentials when the app is downloaded.",
+              "sourceUrl": null,
+              "quote": "F18",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T09:46:19.648Z",
+      "elapsedMs": 215815,
+      "kind": "draft",
+      "message": "Writing step 10: Prepare the AgentExchange security review submission",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 10,
+        "title": "Prepare the AgentExchange security review submission"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T09:46:23.227Z",
+      "elapsedMs": 219394,
+      "kind": "draft",
+      "message": "Wrote step 10: Prepare the AgentExchange security review submission",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 10,
+        "title": "Prepare the AgentExchange security review submission",
+        "value": {
+          "title": "Prepare the AgentExchange security review submission",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Enroll your solution in the AgentExchange ISV Track.",
+              "paste": null
+            },
+            {
+              "text": "Certify that your solution is Lightning Ready.",
+              "paste": null
+            },
+            {
+              "text": "In the AgentExchange Partner Console, connect your packaging org.",
+              "paste": null
+            },
+            {
+              "text": "In the AgentExchange Partner Console, create a provider profile.",
+              "paste": null
+            },
+            {
+              "text": "Prepare a Developer Edition org with the solution installed, the solution documentation and the review fee.",
+              "paste": null
+            },
+            {
+              "text": "Submit the solution for security review.",
+              "paste": null
+            }
+          ],
+          "why": "Managed packages must pass security review to be distributed on AgentExchange.[[1]] The fee is paid at submission unless waived.[[2]]",
+          "finishedWhen": "your submission is sent to Salesforce.",
+          "role": null,
+          "url": "https://developer.salesforce.com/docs/platform/isvforce/guide/security-review-how-it-works.html",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Complete the listed prerequisites and submit the package for security review."
+            }
+          ],
+          "condition": "Only if you list on AgentExchange",
+          "costText": "Paid, price unknown",
+          "timeText": "Several hours to days",
+          "time": {
+            "min": 4,
+            "max": 16,
+            "unit": "hours"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Managed packages distributed on AgentExchange must pass security review.",
+              "sourceUrl": null,
+              "quote": "F4",
+              "endpointUrl": null
+            },
+            {
+              "text": "Security review fee is waived only for a single free, Business Approved listing.",
+              "sourceUrl": null,
+              "quote": "F7",
+              "endpointUrl": null
+            },
+            {
+              "text": "Submission prerequisites include ISV Track, Lightning Ready, partner console and provider profile.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "Submission needs a Developer Edition org with the solution installed and its documentation.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T09:46:23.265Z",
+      "elapsedMs": 219432,
+      "kind": "draft",
+      "message": "Writing step 11: Wait for the security review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 11,
+        "title": "Wait for the security review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T09:46:24.461Z",
+      "elapsedMs": 220628,
+      "kind": "draft",
+      "message": "Wrote step 11: Wait for the security review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 11,
+        "title": "Wait for the security review",
+        "value": {
+          "title": "Wait for the security review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Salesforce tells you the review result.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Salesforce verifies the submission, then Product Security tests it for the first time."
+            }
+          ],
+          "condition": "Only if you list on AgentExchange",
+          "costText": null,
+          "timeText": "1 to 2 weeks check, then 3 to 4 weeks first test",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Security Review Operations verification takes 1 to 2 weeks and the first test 3 to 4 weeks.",
+              "sourceUrl": null,
+              "quote": "F8",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T09:46:24.565Z",
+      "elapsedMs": 220732,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T09:46:25.240Z",
+      "elapsedMs": 221407,
+      "kind": "verify",
+      "message": "Checking 62 quotes against the pages"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T09:46:27.589Z",
+      "elapsedMs": 223756,
+      "kind": "verify",
+      "message": "Quote check: 62 of 62 found",
+      "data": {
+        "found": 62,
+        "total": 62,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T09:46:27.592Z",
+      "elapsedMs": 223759,
+      "kind": "warning",
+      "message": "Proof number check: Step 4 (\"Copy the Consumer Key and Consumer Secret\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T09:46:27.594Z",
+      "elapsedMs": 223761,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 53 claims follow from their quotes (11 behind the difficulty facts and time estimates, 42 others)"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T09:46:43.870Z",
+      "elapsedMs": 240037,
+      "kind": "verify",
+      "message": "Second check: 50 supported, 12 partly supported, 0 not supported",
+      "data": {
+        "supported": 50,
+        "partlySupported": 12,
+        "notSupported": 0
+      }
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T09:47:46.136Z",
+      "elapsedMs": 302303,
+      "kind": "verify",
+      "message": "Repaired 12 claims: 0 got a better quote, 11 were split, 1 were marked unverified or unknown",
+      "data": {
+        "corrected": 12
+      }
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T09:48:02.926Z",
+      "elapsedMs": 319093,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 3 kept as probable"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T09:48:19.611Z",
+      "elapsedMs": 335778,
+      "kind": "verify",
+      "message": "Text check: 42 statements checked against the claims their numbers point to; 8 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T09:48:44.978Z",
+      "elapsedMs": 361145,
+      "kind": "verify",
+      "message": "Proof search: of 8 unproven statements, 3 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T09:48:45.775Z",
+      "elapsedMs": 361942,
+      "kind": "status",
+      "message": "Logo saved from https://www.salesforce.com/c2/public/app/favicon.ico"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T09:48:45.775Z",
+      "elapsedMs": 361942,
+      "kind": "logo",
+      "message": "Logo saved from https://www.salesforce.com/c2/public/app/favicon.ico",
+      "data": {
+        "url": "/api/logos/salesforce?v=mxlnvo7j",
+        "sourceUrl": "https://www.salesforce.com/c2/public/app/favicon.ico",
+        "early": false
+      }
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T09:48:45.777Z",
+      "elapsedMs": 361944,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: opened. The page opened and does not ask for sign-in.",
+      "url": "https://developer.salesforce.com/signup"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T09:48:45.782Z",
+      "elapsedMs": 361949,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T09:49:02.105Z",
+      "elapsedMs": 378272,
+      "kind": "walkthrough",
+      "message": "Sign up: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Sign up",
+        "url": "/api/walkthrough-live/salesforce-mxlnnwx4"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T09:49:02.106Z",
+      "elapsedMs": 378273,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T09:49:01.678Z",
+          "at": "2026-12-13T09:49:02.103Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method \"Sign up\" starts now.\nScreenshot of https://developer.salesforce.com/signup",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T09:49:07.009Z",
+      "elapsedMs": 383176,
+      "kind": "walkthrough",
+      "message": "Sign-up: opened https://developer.salesforce.com/signup",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T09:49:03.782Z",
+          "at": "2026-12-13T09:49:07.008Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://developer.salesforce.com/signup",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Navigated to https://developer.salesforce.com/signup\nCode's verdict on this page: unclear.",
+          "screenshot": "s2.jpg",
+          "verdict": "unclear"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T09:49:08.111Z",
+      "elapsedMs": 384278,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T09:49:08.083Z",
+          "at": "2026-12-13T09:49:08.111Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "ref_1 a \"\"\nref_2 a \"All rights reserved\"\nref_3 a \"Legal\"\nref_4 a \"Terms of Service\"\nref_5 a \"API Terms of Service\"\nref_6 a \"Privacy Information\"\nref_7 a \"Responsible Disclosure\"\nref_8 a \"Trust\"\nref_9 a \"Contact\"\nref_10 a \"Use of Cookies\"\nref_11 a \"Cookie Preferences\"\nref_12 a \"Your Privacy Choices\""
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T09:49:13.017Z",
+      "elapsedMs": 389184,
+      "kind": "walkthrough",
+      "message": "Sign-up: opened https://www.salesforce.com/form/developer-signup/?d=pb",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T09:49:09.973Z",
+          "at": "2026-12-13T09:49:12.985Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://www.salesforce.com/form/developer-signup/?d=pb",
+            "stage": "Sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Navigated to https://www.salesforce.com/form/developer-signup/\nCode's verdict on this page: opened.",
+          "screenshot": "s4.jpg",
+          "verdict": "opened",
+          "step": 1,
+          "stage": "Sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T09:49:14.807Z",
+      "elapsedMs": 390974,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T09:49:14.535Z",
+          "at": "2026-12-13T09:49:14.807Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://www.salesforce.com/form/developer-signup/"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T09:49:16.389Z",
+      "elapsedMs": 392556,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Sign up",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T09:49:16.328Z",
+          "at": "2026-12-13T09:49:16.389Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T09:49:22.279Z",
+      "elapsedMs": 398446,
+      "kind": "walkthrough",
+      "message": "Salesforce hosted MCP server: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Salesforce hosted MCP server",
+        "url": "/api/walkthrough-live/salesforce-mxlnnwx4"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T09:49:22.280Z",
+      "elapsedMs": 398447,
+      "kind": "walkthrough",
+      "message": "Salesforce hosted MCP server: read https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+      "data": {
+        "type": "call",
+        "player": "Salesforce hosted MCP server",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T09:49:16.772Z",
+          "at": "2026-12-13T09:49:22.269Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+            "method": 2
+          },
+          "output": "Method \"Salesforce hosted MCP server\" starts now.\nAsked for: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html\nEnded at: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html\nHTTP status: 200\nTitle: About External Client Apps | Set Up Your Org | Hosted MCP Servers | Salesforce Developers\nAbout External Client Apps\n\nTo integrate third-party applications with your Salesforce org via APIs and security controls, you must use an External Client App for registration and enablement.\n\nImportant: For new MCP setups, register your agent in the Headless Toolkit App instead. Registering your agent sets up the External Client App for you in the background. Use this topic only to review or maintain an External Client App that you already configured for MCP. The Salesforce MCP Server and the Metadata Grounding MCP Server require a registered agent.\n\nExisting External Client Apps with the MCP scope keep working until December 8, 2027. After that date, only registered agents can connect to hosted MCP servers.\n\nBefore deploying your MCP integration to production, consider implementing these additional security measures. Each enhancement is independent and can be applied based on your organization’s security requirements.\n\nFor web-based MCP clients, requiring a client secret adds an additional layer of verification during authentication. The MCP client must present both the client ID and a secret to authenticate.\n\nWhen to use: Web-based MCP clients where the secret can be securely stored on the server side.\n\nWhen to avoid: Desktop applications, unless the vendor confirms secure secret storage. Embedded secrets in desktop applications can potentially be exposed through decompilation.\n\nTo enable:\n\n- In your External Client App settings, expand the Security section.\n\n- Select Require Secret for Web Server Flow .\n\n- Generate and securely store the client secret.\n\n- Configure your MCP client with both the consumer key and client secret.\n\nBy default, any user in your org can authenticate through the External Client App. You can limit access to specific users by requiring a custom Permission Set.\n\nWhen to use: When you need granular control over which users can access MCP servers through this client.\n\nTo enable:\n\n- Create a custom Permission Set that includes the necessary permissions for MCP server access.\n\n- In your External Client App settings, navigate to OAuth Policies .\n\n- Configure the policy to require the Permission Set for pre-authorization.\n\n- Assign the Permission Set only to authorized users.\n\nIf your MCP client connects from known IP address ranges, you can restrict the External Client App to accept connections from only those addresses.\n\nWhen to use: When your MCP client operates from predictable, stable IP ranges.\n\nImportant: Some MCP clients operate from IP ranges that exceed Salesforce’s allowlist capacity. Verify with your MCP client vendor before enabling IP restrictions.\n\nTo enable:\n\n- In your External Client App settings, navigate to OAuth Policies .\n\n- Add the allowed IP address ranges.\n\n- Save your changes.\n\nBy default, refresh tokens remain valid indefinitely. Shortening their validity period limits exposure if tokens are compromised.\n\nRecommended settings:\n\n- Refresh Token Validity: 30 days or less\n\n- Refresh Token Rotation: Enable to invalidate old tokens when new ones are issued\n\nTo enable:\n\n- In your External Client App settings, navigate to OAuth Policies .\n\n- Set Refresh Token Validity to 30 days or your preferred timeframe.\n\n- Enable Refresh Token Rotation .\n\n- Save your changes.\n\nWhen single logout is enabled, revoking a Salesforce session terminates the corresponding MCP client session simultaneously.\n\nWhen to use: When you need immediate access revocation, such as when employees leave the organization.\n\nTo enable:\n\n- In your External Client App settings, navigate to Session Settings .\n\n- Enable Single Logout .\n\n- Sa",
+          "screenshot": "s7.jpg",
+          "verdict": "opened",
+          "method": "Salesforce hosted MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T09:49:25.288Z",
+      "elapsedMs": 401455,
+      "kind": "walkthrough",
+      "message": "Salesforce hosted MCP server: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Salesforce hosted MCP server",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T09:49:25.255Z",
+          "at": "2026-12-13T09:49:25.288Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Salesforce hosted MCP server"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T09:49:32.107Z",
+      "elapsedMs": 408274,
+      "kind": "walkthrough",
+      "message": "Sign up: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Sign up"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T09:49:32.109Z",
+      "elapsedMs": 408276,
+      "kind": "walkthrough",
+      "message": "Salesforce hosted MCP server: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Salesforce hosted MCP server"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T09:49:32.248Z",
+      "elapsedMs": 408415,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/salesforce/video-signup.mp4",
+        "durationMs": 35750,
+        "bytes": 87904
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T09:49:32.955Z",
+      "elapsedMs": 409122,
+      "kind": "walkthrough",
+      "message": "Salesforce hosted MCP server: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Salesforce hosted MCP server",
+        "url": "/api/walkthrough/salesforce/video-salesforcehostedmcpserver.mp4",
+        "durationMs": 3500,
+        "bytes": 46547
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T09:49:33.568Z",
+      "elapsedMs": 409735,
+      "kind": "walkthrough",
+      "message": "Sign up: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Sign up",
+        "url": "/api/walkthrough/salesforce/video-signup.mp4",
+        "durationMs": 12500,
+        "bytes": 30080
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T09:49:33.765Z",
+      "elapsedMs": 409932,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "salesforce",
+          "provider": "Salesforce",
+          "startedAt": "2026-12-13T09:48:45.784Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 46328,
+          "costUsd": 0.0661906,
+          "failure": null,
+          "summary": "I opened the Salesforce Developer Edition signup page. It showed \"Oops, something went wrong\" on two loads, with no form. The alternate signup address returned Access Denied. With no org I could not do any later step. I read the hosted MCP doc, which says it needs an External Client App or a registered agent in an org.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Get a Salesforce org",
+              "reached": "not_offered",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The signup page showed an error and no form, so no Salesforce org could be created.",
+              "difference": "The signup page at developer.salesforce.com/signup may show 'Oops, something went wrong' with no form, and the www.salesforce.com developer-signup form returned Access Denied. Tell developers to have an existing org ready or retry later.",
+              "proof": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            }
+          ],
+          "tries": [],
+          "signUp": {
+            "startUrl": "https://developer.salesforce.com/signup",
+            "outcome": "blocked",
+            "stop": null,
+            "label": null,
+            "summary": "I opened the Salesforce Developer Edition signup page. It showed \"Oops, something went wrong\" on two loads, with no form. The alternate signup address returned Access Denied. With no org I could not do any later step. I read the hosted MCP doc, which says it needs an External Client App or a registered agent in an org.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+            "costUsd": 0.0661906,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T09:49:01.678Z",
+                "at": "2026-12-13T09:49:02.103Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method \"Sign up\" starts now.\nScreenshot of https://developer.salesforce.com/signup",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T09:49:03.782Z",
+                "at": "2026-12-13T09:49:07.008Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://developer.salesforce.com/signup",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Navigated to https://developer.salesforce.com/signup\nCode's verdict on this page: unclear.",
+                "screenshot": "s2.jpg",
+                "verdict": "unclear"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T09:49:08.083Z",
+                "at": "2026-12-13T09:49:08.111Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "ref_1 a \"\"\nref_2 a \"All rights reserved\"\nref_3 a \"Legal\"\nref_4 a \"Terms of Service\"\nref_5 a \"API Terms of Service\"\nref_6 a \"Privacy Information\"\nref_7 a \"Responsible Disclosure\"\nref_8 a \"Trust\"\nref_9 a \"Contact\"\nref_10 a \"Use of Cookies\"\nref_11 a \"Cookie Preferences\"\nref_12 a \"Your Privacy Choices\""
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T09:49:09.973Z",
+                "at": "2026-12-13T09:49:12.985Z",
+                "tool": "navigate",
+                "input": {
+                  "url": "https://www.salesforce.com/form/developer-signup/?d=pb",
+                  "stage": "Sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Navigated to https://www.salesforce.com/form/developer-signup/\nCode's verdict on this page: opened.",
+                "screenshot": "s4.jpg",
+                "verdict": "opened",
+                "step": 1,
+                "stage": "Sign up"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T09:49:14.535Z",
+                "at": "2026-12-13T09:49:14.807Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://www.salesforce.com/form/developer-signup/"
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T09:49:16.328Z",
+                "at": "2026-12-13T09:49:16.389Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T09:49:16.772Z",
+                "at": "2026-12-13T09:49:22.269Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html",
+                  "method": 2
+                },
+                "output": "Method \"Salesforce hosted MCP server\" starts now.\nAsked for: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html\nEnded at: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/create-external-client-app.html\nHTTP status: 200\nTitle: About External Client Apps | Set Up Your Org | Hosted MCP Servers | Salesforce Developers\nAbout External Client Apps\n\nTo integrate third-party applications with your Salesforce org via APIs and security controls, you must use an External Client App for registration and enablement.\n\nImportant: For new MCP setups, register your agent in the Headless Toolkit App instead. Registering your agent sets up the External Client App for you in the background. Use this topic only to review or maintain an External Client App that you already configured for MCP. The Salesforce MCP Server and the Metadata Grounding MCP Server require a registered agent.\n\nExisting External Client Apps with the MCP scope keep working until December 8, 2027. After that date, only registered agents can connect to hosted MCP servers.\n\nBefore deploying your MCP integration to production, consider implementing these additional security measures. Each enhancement is independent and can be applied based on your organization’s security requirements.\n\nFor web-based MCP clients, requiring a client secret adds an additional layer of verification during authentication. The MCP client must present both the client ID and a secret to authenticate.\n\nWhen to use: Web-based MCP clients where the secret can be securely stored on the server side.\n\nWhen to avoid: Desktop applications, unless the vendor confirms secure secret storage. Embedded secrets in desktop applications can potentially be exposed through decompilation.\n\nTo enable:\n\n- In your External Client App settings, expand the Security section.\n\n- Select Require Secret for Web Server Flow .\n\n- Generate and securely store the client secret.\n\n- Configure your MCP client with both the consumer key and client secret.\n\nBy default, any user in your org can authenticate through the External Client App. You can limit access to specific users by requiring a custom Permission Set.\n\nWhen to use: When you need granular control over which users can access MCP servers through this client.\n\nTo enable:\n\n- Create a custom Permission Set that includes the necessary permissions for MCP server access.\n\n- In your External Client App settings, navigate to OAuth Policies .\n\n- Configure the policy to require the Permission Set for pre-authorization.\n\n- Assign the Permission Set only to authorized users.\n\nIf your MCP client connects from known IP address ranges, you can restrict the External Client App to accept connections from only those addresses.\n\nWhen to use: When your MCP client operates from predictable, stable IP ranges.\n\nImportant: Some MCP clients operate from IP ranges that exceed Salesforce’s allowlist capacity. Verify with your MCP client vendor before enabling IP restrictions.\n\nTo enable:\n\n- In your External Client App settings, navigate to OAuth Policies .\n\n- Add the allowed IP address ranges.\n\n- Save your changes.\n\nBy default, refresh tokens remain valid indefinitely. Shortening their validity period limits exposure if tokens are compromised.\n\nRecommended settings:\n\n- Refresh Token Validity: 30 days or less\n\n- Refresh Token Rotation: Enable to invalidate old tokens when new ones are issued\n\nTo enable:\n\n- In your External Client App settings, navigate to OAuth Policies .\n\n- Set Refresh Token Validity to 30 days or your preferred timeframe.\n\n- Enable Refresh Token Rotation .\n\n- Save your changes.\n\nWhen single logout is enabled, revoking a Salesforce session terminates the corresponding MCP client session simultaneously.\n\nWhen to use: When you need immediate access revocation, such as when employees leave the organization.\n\nTo enable:\n\n- In your External Client App settings, navigate to Session Settings .\n\n- Enable Single Logout .\n\n- Sa",
+                "screenshot": "s7.jpg",
+                "verdict": "opened",
+                "method": "Salesforce hosted MCP server"
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T09:49:25.255Z",
+                "at": "2026-12-13T09:49:25.288Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Salesforce hosted MCP server"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "name": "primary",
+              "reason": "The signup page showed an error with no form on two loads, and the other signup address was denied. No org was made, so steps 2 to 12 were not tried.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5"
+              ]
+            },
+            {
+              "name": "Salesforce hosted MCP server",
+              "reason": "The doc says new setups register the agent in the Headless Toolkit App, and the External Client App route keeps working until December 8, 2027. Both need a Salesforce org, which I could not get. I did not test whether Composio supports this route.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s7"
+              ]
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The signup page showed an error and no form, so no Salesforce org could be created.",
+            "pageAsked": "no_sign_in",
+            "proof": [
+              "s1",
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "The signup page at developer.salesforce.com/signup may show 'Oops, something went wrong' with no form, and the www.salesforce.com developer-signup form returned Access Denied. Tell developers to have an existing org ready or retry later.",
+              "proof": [
+                "s1",
+                "s3",
+                "s5"
+              ]
+            }
+          ],
+          "stoppedAtStep": null,
+          "problems": [],
+          "videos": [
+            {
+              "method": "Sign up",
+              "file": "video-signup.mp4",
+              "durationMs": 12500,
+              "bytes": 30080,
+              "moments": []
+            },
+            {
+              "method": "Salesforce hosted MCP server",
+              "file": "video-salesforcehostedmcpserver.mp4",
+              "durationMs": 3500,
+              "bytes": 46547,
+              "moments": []
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s4",
+              "screenshot": "s4.jpg",
+              "method": "Sign up",
+              "atMs": 9000
+            }
+          ],
+          "stages": [
+            {
+              "name": "Sign up",
+              "step": 1,
+              "callIds": [
+                "s4"
+              ],
+              "screenshot": "s4.jpg",
+              "method": "Sign up",
+              "atMs": 9000
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T09:49:33.766Z",
+      "elapsedMs": 409933,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: refused (the provider answered our request with a 4xx error)",
+      "url": "https://login.salesforce.com/services/oauth2/register"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T09:49:33.782Z",
+      "elapsedMs": 409949,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "salesforce",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 2.0089,
+        "durationMs": 409949
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 2.0089,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T09:42:34.613Z",
+        "endedAt": "2026-12-13T09:42:43.239Z",
+        "durationMs": 8626,
+        "costUsd": 0.012774150000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 15015,
+            "outputTokens": 1143,
+            "cacheReadTokens": 6455,
+            "cacheWriteTokens": 3183,
+            "webSearches": 1,
+            "costUsd": 0.012774150000000001
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:42:48.235Z",
+        "endedAt": "2026-12-13T09:43:48.210Z",
+        "durationMs": 59975,
+        "costUsd": 0.1892267,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 85705,
+            "outputTokens": 5379,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 5,
+            "costUsd": 0.06126000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 18,
+            "outputTokens": 2843,
+            "cacheReadTokens": 159327,
+            "cacheWriteTokens": 20892,
+            "webSearches": 0,
+            "costUsd": 0.1279667
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:42:48.246Z",
+        "endedAt": "2026-12-13T09:43:52.691Z",
+        "durationMs": 64445,
+        "costUsd": 0.3047515,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 96651,
+            "outputTokens": 5627,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 6,
+            "costUsd": 0.0724786
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 5592,
+            "cacheReadTokens": 301729,
+            "cacheWriteTokens": 36534,
+            "webSearches": 0,
+            "costUsd": 0.23227290000000003
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:42:48.225Z",
+        "endedAt": "2026-12-13T09:44:01.309Z",
+        "durationMs": 73084,
+        "costUsd": 0.33564849999999996,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 92422,
+            "outputTokens": 6362,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 6,
+            "costUsd": 0.07242320000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 24,
+            "outputTokens": 5768,
+            "cacheReadTokens": 371573,
+            "cacheWriteTokens": 42085,
+            "webSearches": 0,
+            "costUsd": 0.2632253
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T09:42:48.215Z",
+        "endedAt": "2026-12-13T09:44:20.836Z",
+        "durationMs": 92621,
+        "costUsd": 0.4325969999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 122480,
+            "outputTokens": 6931,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 8,
+            "costUsd": 0.0957135
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 26,
+            "outputTokens": 6741,
+            "cacheReadTokens": 480775,
+            "cacheWriteTokens": 55336,
+            "webSearches": 0,
+            "costUsd": 0.3368835
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T09:44:21.421Z",
+        "endedAt": "2026-12-13T09:46:24.656Z",
+        "durationMs": 123235,
+        "costUsd": 0.3497665,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 35406,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0035511
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 19999,
+            "cacheReadTokens": 12774,
+            "cacheWriteTokens": 36236,
+            "webSearches": 0,
+            "costUsd": 0.3462154
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:46:28.231Z",
+        "endedAt": "2026-12-13T09:46:41.240Z",
+        "durationMs": 13009,
+        "costUsd": 0.0517374,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9117,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009232000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 796,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10697,
+            "webSearches": 0,
+            "costUsd": 0.050814200000000004
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:46:29.078Z",
+        "endedAt": "2026-12-13T09:46:41.240Z",
+        "durationMs": 12162,
+        "costUsd": 0.0479881,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9083,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009193000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 726,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 9917,
+            "webSearches": 0,
+            "costUsd": 0.0470688
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:46:29.142Z",
+        "endedAt": "2026-12-13T09:46:41.241Z",
+        "durationMs": 12099,
+        "costUsd": 0.04653,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8517,
+            "outputTokens": 27,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008652
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 812,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 9351,
+            "webSearches": 0,
+            "costUsd": 0.0456648
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:46:29.723Z",
+        "endedAt": "2026-12-13T09:46:41.246Z",
+        "durationMs": 11523,
+        "costUsd": 0.0264582,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4539,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0004654
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 436,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 5373,
+            "webSearches": 0,
+            "costUsd": 0.0259928
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:46:27.796Z",
+        "endedAt": "2026-12-13T09:46:41.247Z",
+        "durationMs": 13451,
+        "costUsd": 0.054170399999999994,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 9247,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0009362000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 986,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10827,
+            "webSearches": 0,
+            "costUsd": 0.053234199999999995
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:46:43.875Z",
+        "endedAt": "2026-12-13T09:46:55.037Z",
+        "durationMs": 11162,
+        "costUsd": 0.0018049199999999998,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2026,
+            "outputTokens": 2039,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 2879,
+            "webSearches": 0,
+            "costUsd": 0.0018049199999999998
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:46:55.641Z",
+        "endedAt": "2026-12-13T09:47:13.525Z",
+        "durationMs": 17884,
+        "costUsd": 0.00441423,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7053,
+            "outputTokens": 4236,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 7906,
+            "webSearches": 0,
+            "costUsd": 0.00441423
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:14.064Z",
+        "endedAt": "2026-12-13T09:47:19.654Z",
+        "durationMs": 5590,
+        "costUsd": 0.0376082,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6919,
+            "outputTokens": 27,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0007054
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 575,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 7753,
+            "webSearches": 0,
+            "costUsd": 0.0369028
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:28.832Z",
+        "endedAt": "2026-12-13T09:47:39.113Z",
+        "durationMs": 10281,
+        "costUsd": 0.00196043,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2767,
+            "outputTokens": 1903,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 3620,
+            "webSearches": 0,
+            "costUsd": 0.00196043
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:39.761Z",
+        "endedAt": "2026-12-13T09:47:44.519Z",
+        "durationMs": 4758,
+        "costUsd": 0.018045600000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2768,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00028680000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 321,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 3602,
+            "webSearches": 0,
+            "costUsd": 0.0177588
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:46.306Z",
+        "endedAt": "2026-12-13T09:48:02.314Z",
+        "durationMs": 16008,
+        "costUsd": 0.0023756299999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3731,
+            "outputTokens": 2155,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4584,
+            "webSearches": 0,
+            "costUsd": 0.0023756299999999997
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:46.275Z",
+        "endedAt": "2026-12-13T09:48:02.409Z",
+        "durationMs": 16134,
+        "costUsd": 0.0029142199999999995,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4537,
+            "outputTokens": 2739,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 5390,
+            "webSearches": 0,
+            "costUsd": 0.0029142199999999995
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:46.229Z",
+        "endedAt": "2026-12-13T09:48:11.955Z",
+        "durationMs": 25726,
+        "costUsd": 0.00445382,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5489,
+            "outputTokens": 5247,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6342,
+            "webSearches": 0,
+            "costUsd": 0.00445382
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:47:46.144Z",
+        "endedAt": "2026-12-13T09:48:19.059Z",
+        "durationMs": 32915,
+        "costUsd": 0.005578919999999999,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 6281,
+            "outputTokens": 7022,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 7134,
+            "webSearches": 0,
+            "costUsd": 0.005578919999999999
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:29.043Z",
+        "endedAt": "2026-12-13T09:48:35.832Z",
+        "durationMs": 6789,
+        "costUsd": 0.0018079300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3177,
+            "outputTokens": 1352,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 4030,
+            "webSearches": 0,
+            "costUsd": 0.0018079300000000001
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T09:48:36.632Z",
+        "endedAt": "2026-12-13T09:48:44.389Z",
+        "durationMs": 7757,
+        "costUsd": 0.0228949,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2626,
+            "outputTokens": 23,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0002741
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 864,
+            "cacheReadTokens": 1368,
+            "cacheWriteTokens": 3460,
+            "webSearches": 0,
+            "costUsd": 0.0226208
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T09:48:54.437Z",
+        "endedAt": "2026-12-13T09:49:29.817Z",
+        "durationMs": 35380,
+        "costUsd": 0.0661906,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 4146,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00042560000000000005
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 14,
+            "outputTokens": 1356,
+            "cacheReadTokens": 103530,
+            "cacheWriteTokens": 10456,
+            "webSearches": 0,
+            "costUsd": 0.06576499999999999
+          }
+        ]
+      }
+    ]
+  }
+}
