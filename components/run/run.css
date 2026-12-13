@@ -363,6 +363,29 @@ a.wk-pic:hover { border-color: var(--rp-line-3); }
 .wk-code .wk-out { max-height: 240px; margin: 0; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); background: #0b0b0b; }
 .wk-code-frame.enter { animation: rp-addin .26s var(--ease) both; }
 .wk-code-text { margin-top: 8px !important; font-size: 13px; line-height: 1.5; color: var(--t2); }
+/* Code's registration request as one block: what was asked, the answer large, then a plain note. Green when an app was made. */
+.wk-req { padding: 10px 12px; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); background: var(--surface, transparent); }
+.wk-req.is-ok { border-color: rgba(98, 196, 128, .55); }
+.wk-req.is-no { border-color: rgba(223, 179, 95, .5); }
+.wk-req-h { margin: 0 !important; font-size: 13px; color: var(--t2); overflow-wrap: anywhere; }
+.wk-req-r { margin: 4px 0 0 !important; font-size: 15px; font-weight: 600; color: var(--t1); }
+.wk-req.is-ok .wk-req-r { color: var(--done); }
+.wk-req.is-no .wk-req-r { color: var(--warn); }
+.wk-req-n { margin: 6px 0 0 !important; font-size: 12px; color: var(--t3); }
+.wk-req-d { margin-top: 6px; font-size: 12px; color: var(--t3); }
+.wk-req-d summary { cursor: pointer; }
+.wk-req-d .wk-out { margin-top: 6px; }
+/* The video's own bar, under the picture, so the controls never cover the recorded page. */
+.wk-vplayer .wk-video video { cursor: pointer; }
+.wk-vbar { display: flex; align-items: center; gap: 8px; margin-top: 6px; min-width: 0; }
+.wk-vbtn { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; padding: 0; border: 1px solid var(--rp-line-2); border-radius: var(--r-in); background: transparent; color: var(--t1); cursor: pointer; }
+.wk-vbtn:hover { border-color: var(--rp-line-3); }
+.wk-vbtn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.wk-vbtn svg path[d^="M5 3l"] { fill: currentColor; }
+.wk-vtime { flex: none; font-family: var(--mono); font-size: 11.5px; color: var(--t2); }
+.wk-vseek { flex: 1; min-width: 40px; accent-color: var(--t1); }
+.wk-large { margin-top: 6px; padding: 0; border: 0; background: none; color: var(--t2); font: inherit; font-size: 12.5px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.wk-large:hover { color: var(--t1); }
 @media (max-width: 560px) {
   .wk-body { margin: 0 8px 8px; }
   .wk-method { padding: 10px; }
@@ -385,3 +408,21 @@ a.wk-pic:hover { border-color: var(--rp-line-3); }
   .wk-state.is-working i, .wk-badge-live i { animation: none !important; opacity: 1 !important; }
   .wk-row { scroll-behavior: auto; }
 }
+/* The "app" searcher's first answer that there is no OAuth, until the guide is ready (Aryan, 13 December 2026). */
+.rp-verdict { margin: 10px 22px; padding: 10px 13px; border: 1px solid var(--line-2); border-radius: var(--radius); color: var(--t1); font-size: 14px; line-height: 1.45; }
+.rp-original { color: var(--t3); font-size: .75em; font-weight: inherit; }
+
+/* A planned method not started yet: a skeleton where its pictures will come (Aryan, 13 December 2026). */
+.wk-skel { display: grid; grid-template-columns: 2fr 1fr; gap: 8px; margin-top: 10px; }
+.wk-skel i { display: block; height: 46px; border-radius: var(--r-in); background: linear-gradient(90deg, rgba(255,255,255,.05) 0%, rgba(255,255,255,.05) 35%, rgba(255,255,255,.11) 50%, rgba(255,255,255,.05) 65%, rgba(255,255,255,.05) 100%); background-size: 300% 100%; animation: rp-skel 1.5s ease-in-out infinite; }
+.rl-walk-skel { display: block; width: 60%; height: 9px; margin: 4px 0 2px 17px; border-radius: var(--r-chip); background: linear-gradient(90deg, rgba(255,255,255,.06) 0%, rgba(255,255,255,.06) 35%, rgba(255,255,255,.13) 50%, rgba(255,255,255,.06) 65%, rgba(255,255,255,.06) 100%); background-size: 300% 100%; animation: rp-skel 1.5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .wk-skel i, .rl-walk-skel { animation: none; } }
+
+/* A method the agent moved on from: its last screenshot, dimmed, with a spinner in the middle until its video comes. */
+.wk-video-later img { opacity: .35; }
+.wk-proc { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; font-size: 13px; color: var(--t1); }
+.wk-spin { width: 28px; height: 28px; border-radius: 50%; border: 2.5px solid rgba(255,255,255,.18); border-top-color: var(--t1); animation: wk-spin .9s linear infinite; }
+@keyframes wk-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .wk-spin { animation-duration: 2.4s; } }
+.wk-video-none { background: transparent; border-style: dashed; }
+.wk-none { padding: 0 16px; text-align: center; color: var(--t3); }

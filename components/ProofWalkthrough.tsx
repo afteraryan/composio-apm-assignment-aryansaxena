@@ -1,5 +1,5 @@
-import { signUpLabel } from "@/lib/guide/signup-view";
-import { PLAYERS, playerOf, type Line, type LoggedCall, type Reached, type Walkthrough } from "@/lib/guide/walkthrough";
+import { TIME_NOTE, signUpLabel } from "@/lib/guide/signup-view";
+import { PLAYERS, methodTitle, playerOf, type Line, type LoggedCall, type Reached, type Walkthrough } from "@/lib/guide/walkthrough";
 import { AgentVerifiedIcon } from "./EvidenceIcons";
 import { OwnerIcon } from "./SideIcons";
 import type { MethodBlock } from "@/lib/guide/evidence-methods";
@@ -29,7 +29,8 @@ export const hideClientIds = (text: string) =>
  * its answer are shown, as a short request and response.
  */
 export function callText(c: LoggedCall): string {
-  const raw = c.output.trim();
+  // Code's old note on when a method's time started is not part of what the provider answered (removed 13 December 2026).
+  const raw = c.output.trim().replace(TIME_NOTE, "").trim();
   if (c.tool === "create_by_code_result") {
     try {
       const r = JSON.parse(raw) as { endpoint?: string | null; status?: number | null; result?: string; redirectUri?: string | null; reason?: string | null };
@@ -150,7 +151,7 @@ export default function ProofWalkthrough({ slug, blocks }: { slug: string; block
             <div className="mb-title">
               <span className="mb-index">Method {b.index}</span>
               <h3>
-                {b.name} <span className="proof-n mb-proof">{b.n}</span>
+                {methodTitle(b.name)} <span className="proof-n mb-proof">{b.n}</span>
               </h3>
             </div>
             {b.status && <MethodStatusTag status={b.status} />}

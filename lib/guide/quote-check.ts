@@ -31,6 +31,9 @@ function normalizeWithMap(s: string): { text: string; map: number[] } {
     else if (c === "…") c = "...";
     else if (/\s/.test(c)) c = " ";
     else c = c.normalize("NFKC").toLowerCase();
+    // A list marker (a dash or bullet standing alone before a space) is layout, not words: a quote copied without it
+    // still matches (13 December 2026).
+    if ((c === "-" || c === "•" || c === "*" || c === "·") && (out.length === 0 || out[out.length - 1] === " ") && (i + 1 >= s.length || /\s/.test(s[i + 1]))) continue;
 
     for (const ch of c) {
       const last = out[out.length - 1];
@@ -79,7 +82,8 @@ export function findQuote(pageText: string, quote: string, context = 200): Quote
   const parts = normalizeForMatch(quote)
     .replace(/^["']+|["']+$/g, "")
     .split(/\s*\.\.\.\s*/)
-    .map((p) => p.trim())
+    // A sentence's full stop just before " ... " is left at the start of the next part: it belongs to neither.
+    .map((p) => p.replace(/^[.\s]+/, "").trim())
     .filter((p) => p.length > 0);
   if (parts.length === 0 || parts.some((p) => p.length < MIN_PART)) return { found: false, excerpt: null };
 

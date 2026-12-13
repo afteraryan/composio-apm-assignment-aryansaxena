@@ -19,7 +19,8 @@ export function extractTokens(text: string, ignore: string[] = [], properNouns =
     const k = t.replace(/[.,;:]+$/, "").toLowerCase();
     if (k && !skip.has(k) && !out.has(k)) out.set(k, k);
   };
-  for (const m of text.matchAll(/\d[\d,]*(?:\.\d+)?/g)) add(m[0].replace(/,/g, ""));
+  // A number keeps a short unit written onto it ("100k", "5m", "2bn"), so it is only found where the same unit is.
+  for (const m of text.matchAll(/(?<![A-Za-z0-9])\d[\d,]*(?:\.\d+)?(?:(?:k|m|bn)(?![a-z]))?/gi)) add(m[0].replace(/,/g, ""));
   for (const m of text.matchAll(/[A-Za-z][\w-]*(?:[./:_][\w-]+)+/g)) add(m[0]);
   for (const m of text.matchAll(/\b[A-Z]{2,}\b/g)) add(m[0]);
   if (!properNouns) return [...out.keys()];
@@ -33,11 +34,16 @@ export function extractTokens(text: string, ignore: string[] = [], properNouns =
   return [...out.keys()];
 }
 
-/** Does the text contain the token? Numbers match as whole numbers, words as whole words (case ignored). */
+/**
+ * Does the text contain the token? Numbers match as whole numbers, words as whole words (case ignored). A word may
+ * be followed by a plural ending ("API" is in "APIs", "FAQ" in "FAQs"): the whole-word match refused facts that stood
+ * word for word in their quote (13 December 2026).
+ */
 export function textHasToken(text: string, token: string): boolean {
   const t = normalizeForMatch(text).replace(/(\d),(\d)/g, "$1$2");
   const esc = token.replace(/[.*+?^${}()|[\]\\]/g, (m) => "\\" + m);
-  return new RegExp(`(^|[^a-z0-9])${esc}($|[^a-z0-9])`).test(t);
+  const plural = /[a-z]$/i.test(token) && !/\d/.test(token) ? "(?:e?s)?" : "";
+  return new RegExp(`(^|[^a-z0-9])${esc}${plural}($|[^a-z0-9])`).test(t);
 }
 
 /**
@@ -45,8 +51,25 @@ export function textHasToken(text: string, token: string): boolean {
  * CAPS words that its quote does not contain. Capitalised words are left out: a claim may name its subject in other
  * words than the quote ("Google" for "we"), so only these tokens can be checked by code.
  */
-export function unquotedTokens(claimText: string, quote: string): string[] {
-  return extractTokens(claimText, [], false).filter((t) => !textHasToken(quote, t));
+export function unquotedTokens(claimText: string, quote: string, context = ""): string[] {
+  // A number must stand in the quote itself. A name or capitalised term may instead stand in the context (the page's
+  // title and address, and the text just around the quote: the subject of a passage is often named there), or be the
+  // initials of words the quote spells out ("DCR" for "Dynamic Client Registration"). 13 December 2026: these refused
+  // facts the quote proves.
+  return extractTokens(claimText, [], false).filter(
+    (t) => !textHasToken(quote, t) && (/^\d/.test(t) || !(textHasToken(context, t) || isInitialsOf(quote, t))),
+  );
+}
+
+/** True when the token's letters are the first letters of consecutive words of the text (hyphens split words). */
+export function isInitialsOf(text: string, token: string): boolean {
+  const letters = token.toLowerCase();
+  if (!/^[a-z]{2,6}$/.test(letters)) return false;
+  const words = text.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  for (let i = 0; i + letters.length <= words.length; i++) {
+    if ([...letters].every((ch, j) => words[i + j][0] === ch)) return true;
+  }
+  return false;
 }
 
 /** Tokens of the claim that its current quote does not contain. */

@@ -25,7 +25,11 @@ export function collectClaims(g: Guide): Located[] {
   }
   (g.steps ?? []).forEach((s, i) => s.claims.forEach((c) => add(c, `Step ${i + 1}: ${s.title}`)));
   (g.blockers ?? []).forEach((b) => b.claims.forEach((c) => add(c, `Blocker: ${b.whatYouSee}`)));
-  (g.alternateMethods ?? []).forEach((m) => m.claims.forEach((c) => add(c, `Alternate method: ${m.name}`)));
+  (g.alternateMethods ?? []).forEach((m) => {
+    m.claims.forEach((c) => add(c, `Alternate method: ${m.name}`));
+    add(m.readyToTest?.claim, `Alternate method: ${m.name}, ready to test`);
+    add(m.cost?.claim, `Alternate method: ${m.name}, cost`);
+  });
   (g.scopes ?? []).forEach((s) => add(s.claim, `Scope: ${s.name}`));
   (g.contacts ?? []).forEach((c) => add(c.claim, `Contact: ${c.name}`));
   (g.textClaims ?? []).forEach((c) => add(c, "Guide text"));

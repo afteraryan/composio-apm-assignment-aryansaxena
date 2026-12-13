@@ -1,8 +1,8 @@
 "use client";
 /**
- * The two finished results that are not a setup guide, in the slot where "Your guide is ready" appears:
+ * The finished result that is not a setup guide, in the slot where "Your guide is ready" appears:
  *  - NotFoundCard: the research found no app by the typed name (amber).
- *  - NoOauthCard: the app is real but has no OAuth app to register (slate blue).
+ * An app with no OAuth app to register has a guide page of its own (Aryan, 13 December 2026).
  * The guide address of a not-found record shows the run view with this card; if that run's events cannot be loaded, it
  * shows this card alone, so the card carries its own styles.
  */
@@ -147,35 +147,6 @@ export function NotFoundCard({ typed, summary, data, arrive, headingLevel = 2 }:
             ))}
           </ol>,
         )}
-    </section>
-  );
-}
-
-export function NoOauthCard({ name, logo, slug, took, arrive }: { name: string; logo: ReactNode; slug: string | null; took: string; arrive?: boolean }) {
-  return (
-    <section className={`nr nr-slate${arrive ? " arrive" : ""}`} aria-labelledby="nr-title" aria-live="polite">
-      <div className="nr-top">
-        {logo}
-        <div className="nr-head">
-          <h2 id="nr-title" className="nr-title">
-            {name} has no OAuth app to register
-          </h2>
-          <p className="nr-sum">{took}</p>
-        </div>
-      </div>
-      <p className="nr-body">
-        {name} does not let outside apps ask its users for access through OAuth, so there is nothing to register. The guide lists the other ways to connect.
-      </p>
-      <div className="nr-actions">
-        {slug && (
-          <BurstLink className="nr-btn nr-primary" href={`/guides/${slug}`} accent={SLATE}>
-            Open the guide
-          </BurstLink>
-        )}
-        <Link className="nr-btn nr-secondary" href={SEARCH_HREF}>
-          Search for another app
-        </Link>
-      </div>
     </section>
   );
 }

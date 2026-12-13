@@ -9,16 +9,18 @@
  * matches no listed method, become methods of their own.
  * Pure: no network, no model. The pages read methodsView.
  */
-import type { Claim, Guide } from "./schema";
+import type { Claim, Guide, TimeRange } from "./schema";
 import { cleanExtras, extraText, type Extra } from "./extras";
 import { providerDomain, REGISTRATION_REASONS, type RegistrationCheck } from "./registration";
 import { methodName, PERSON_REASONS, PLAYERS, playerOf, sameMethod, TIME_UP_LABEL, type AgentMethodResult, type SignUp } from "./walkthrough";
 import { stripMarks } from "./references";
 
+/** A method's own time and cost: a simple value each, with its claim (missing in older guides). */
+type MethodValues<C> = { readyToTest?: { range: TimeRange; claim: C } | null; cost?: { value: string; claim: C } | null };
 /** One method as the writer writes it. */
-export type WriterMethod<C> = { name: string; description: string; where: string; extras?: Extra[]; claims: C[] };
+export type WriterMethod<C> = { name: string; description: string; where: string; extras?: Extra[]; claims: C[] } & MethodValues<C>;
 /** One method as the guide stores it: what the docs say. */
-export type StoredMethod<C = Claim> = { id: string; name: string; description: string; where: string; extras: Extra[]; claims: C[] };
+export type StoredMethod<C = Claim> = { id: string; name: string; description: string; where: string; extras: Extra[]; claims: C[] } & MethodValues<C>;
 
 /** A short, stable id from the name: lower-case letters, digits and dashes, unique among `taken`. */
 export function methodId(name: string, taken: Set<string>): string {
@@ -34,7 +36,7 @@ export function methodsFromWriter<C>(list: WriterMethod<C>[]): StoredMethod<C>[]
   const taken = new Set<string>();
   return list.map((m) => {
     const name = m.name.trim().replace(/\s+/g, " ");
-    return { id: methodId(name, taken), name, description: m.description, where: m.where.trim(), extras: cleanExtras(m.extras), claims: m.claims };
+    return { id: methodId(name, taken), name, description: m.description, where: m.where.trim(), extras: cleanExtras(m.extras), claims: m.claims, readyToTest: m.readyToTest ?? null, cost: m.cost ?? null };
   });
 }
 
@@ -105,7 +107,7 @@ export type MethodResult = {
   createByCode?: CreateByCode;
 };
 /** A method for the pages: what the docs say (extras), and what our code and agent found (result). */
-export type MethodView = Omit<StoredMethod, "claims"> & { result: MethodResult; /** Who listed the method: the writer from the docs, our agent, or our code. */ listedBy: "docs" | "agent" | "code" };
+export type MethodView = Omit<StoredMethod, "claims" | "readyToTest" | "cost"> & { result: MethodResult; /** Who listed the method: the writer from the docs, our agent, or our code. */ listedBy: "docs" | "agent" | "code" };
 
 const RANK: Record<MethodResult["status"], number> = { worked: 0, blocked: 1, not_tried: 2, neutral: 3 };
 
@@ -178,7 +180,7 @@ export function methodsView(g: {
   walkthrough?: { signUp?: AgentFacts; methodResults?: AgentMethodResult[] } | null;
 }): MethodView[] {
   if (!g.alternateMethods) return [];
-  const methods: Omit<MethodView, "result">[] = g.alternateMethods.map(({ claims: _c, ...m }) => ({ ...m, extras: m.extras ?? [], listedBy: "docs" as const }));
+  const methods: Omit<MethodView, "result">[] = g.alternateMethods.map(({ claims: _c, readyToTest: _t, cost: _k, ...m }) => ({ ...m, extras: m.extras ?? [], listedBy: "docs" as const }));
   const taken = new Set(methods.map((m) => m.id));
   const s = g.walkthrough?.signUp;
   const reports = g.walkthrough?.methodResults ?? [];

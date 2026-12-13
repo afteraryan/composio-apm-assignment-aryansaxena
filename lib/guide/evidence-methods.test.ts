@@ -55,10 +55,10 @@ function walk(extra: Omit<Partial<Walkthrough>, "videos"> & { videos?: unknown }
 
 const guide = (w: Walkthrough | undefined) => ({ steps: [], registration: { result: "allowed", mcpOnly: false } as never, walkthrough: w });
 
-test("blocks come in the run page's order, numbered from firstN, one number per block", () => {
+test("blocks come in the run page's order (the order the agent took the methods), numbered from firstN, one number per block", () => {
   const blocks = methodBlocks(guide(walk()), 12);
-  assert.deepEqual(blocks.map((b) => [b.index, b.name, b.n]), [[1, "Sign up", 12], [2, "Create by code", 13], [3, "Browser", 14], [4, "Docs page", 15]]);
-  assert.equal(blockNumber(blocks, "Create by code"), 13);
+  assert.deepEqual(blocks.map((b) => [b.index, b.name, b.n]), [[1, "Sign up", 12], [2, "Docs page", 13], [3, "Create by code", 14], [4, "Browser", 15]]);
+  assert.equal(blockNumber(blocks, "Create by code"), 14);
   assert.equal(blockNumber(blocks, "Nope"), null);
   assert.deepEqual(methodBlocks(guide(undefined), 12), []);
 });
@@ -66,11 +66,11 @@ test("blocks come in the run page's order, numbered from firstN, one number per 
 test("each block carries its method's chip from methodStatuses, and create by code its request and answer", () => {
   const blocks = methodBlocks(guide(walk()), 1);
   assert.deepEqual(blocks[0].status, { name: "Sign up", status: "worked", label: "Account created" });
-  assert.equal(blocks[1].status?.name, "Create by code");
-  assert.equal(blocks[1].code.length, 1);
-  assert.ok(blocks[1].code[0].startsWith("POST https://example.com/oauth/register"));
-  assert.ok(blocks[1].code[0].includes('client_id: "(hidden)"'));
-  assert.equal(blocks[1].video, null);
+  assert.equal(blocks[2].status?.name, "Create by code");
+  assert.equal(blocks[2].code.length, 1);
+  assert.ok(blocks[2].code[0].startsWith("POST https://example.com/oauth/register"));
+  assert.ok(blocks[2].code[0].includes('client_id: "(hidden)"'));
+  assert.equal(blocks[2].video, null);
   assert.deepEqual(blocks[0].code, []);
 });
 
@@ -102,9 +102,9 @@ test("key moments: only calls with a key, the after picture when there is one, a
       ["s4", "s4.jpg", "Email verified", ""],
     ],
   );
-  assert.deepEqual(blocks[2].moments.map((m) => [m.id, m.shot, m.key, m.note]), [["t3", "t3.jpg", "Stopped at sign-in", ""]]);
-  assert.deepEqual(blocks[1].moments, [], "no key moments: no row");
-  assert.deepEqual(blocks[3].moments, []);
+  assert.deepEqual(blocks[3].moments.map((m) => [m.id, m.shot, m.key, m.note]), [["t3", "t3.jpg", "Stopped at sign-in", ""]]);
+  assert.deepEqual(blocks[2].moments, [], "no key moments: no row");
+  assert.deepEqual(blocks[1].moments, []);
 });
 
 test("a key moment gets its place in its method's video from the video's moments, read with care", () => {
@@ -114,7 +114,7 @@ test("a key moment gets its place in its method's video from the video's moments
   ];
   const blocks = methodBlocks(guide(walk({ videos })), 1);
   assert.deepEqual(blocks[0].moments.map((m) => [m.id, m.atMs]), [["s2", 4200], ["s4", null]]);
-  assert.deepEqual(blocks[2].moments.map((m) => [m.id, m.atMs]), [["t3", null]]);
+  assert.deepEqual(blocks[3].moments.map((m) => [m.id, m.atMs]), [["t3", null]]);
   assert.equal(videoMoments(undefined, "Sign up").size, 0);
   assert.equal(videoMoments(videos, "Browser").size, 0);
 });

@@ -11,8 +11,8 @@ import { startHref } from "@/lib/ui/start-run";
 const LEVEL_TEXT: Record<DifficultyLevel, string> = { easy: "Easy", medium: "Medium", hard: "Hard", very_hard: "Very hard" };
 
 type Row =
-  | { kind: "guide"; entry: LibraryEntry; highlight: [number, number] | null; parentShown: boolean }
-  | { kind: "known"; entry: KnownEntry; highlight: [number, number] | null; parentShown: boolean }
+  | { kind: "guide"; entry: LibraryEntry; highlight: [number, number] | null; parentShown: boolean; typo: boolean }
+  | { kind: "known"; entry: KnownEntry; highlight: [number, number] | null; parentShown: boolean; typo: boolean }
   | { kind: "research"; text: string };
 
 /** Pixelarticons "search", on its 24px grid. */
@@ -44,11 +44,22 @@ function Name({ name, highlight }: { name: string; highlight: [number, number] |
   );
 }
 
-export default function SearchBox({ library, known: knownPairs, autoFocus }: { library: LibraryEntry[]; known: [string, string][]; autoFocus?: boolean }) {
+export default function SearchBox({
+  library,
+  known: knownPairs,
+  autoFocus,
+  initialInput = "",
+}: {
+  library: LibraryEntry[];
+  known: [string, string][];
+  autoFocus?: boolean;
+  /** Text already in the box, for example on the page that asks "Did you mean". */
+  initialInput?: string;
+}) {
   const router = useRouter();
   const id = useId();
   const listId = `${id}-list`;
-  const [input, setInput] = useState("");
+  const [input, setInput] = useState(initialInput);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
   /** The row that was chosen and is opening, or "button" when the button started it. Null when idle. */
@@ -60,12 +71,18 @@ export default function SearchBox({ library, known: knownPairs, autoFocus }: { l
   const result = useMemo(() => suggest(input, library, known), [input, library, known]);
   const rows: Row[] = useMemo(
     () => [
-      ...result.guides.map((s) => ({ kind: "guide" as const, entry: s.entry, highlight: s.highlight, parentShown: s.match === "parent" })),
-      ...result.known.map((s) => ({ kind: "known" as const, entry: s.entry, highlight: s.highlight, parentShown: s.match === "parent" })),
+      ...result.guides.map((s) => ({ kind: "guide" as const, entry: s.entry, highlight: s.highlight, parentShown: s.match === "parent", typo: s.match === "typo" })),
+      ...result.known.map((s) => ({ kind: "known" as const, entry: s.entry, highlight: s.highlight, parentShown: s.match === "parent", typo: s.match === "typo" })),
       ...(result.research ? [{ kind: "research" as const, text: result.research }] : []),
     ],
     [result],
   );
+  // Nothing matched as typed, only names a few letters away: they show as "Did you mean?" and the first is
+  // highlighted, so Enter opens it. The Research row stays below for a name that is spelled right.
+  const typoMode = rows.some((r) => r.kind !== "research" && r.typo);
+  useEffect(() => {
+    if (typoMode) setActive(0);
+  }, [input, typoMode]);
   // While a chosen row is opening the list stays up, so the row can say so.
   const showList = (open || typeof pending === "number") && pending !== "button" && rows.length > 0;
   const optId = (i: number) => `${id}-opt-${i}`;
@@ -153,16 +170,19 @@ export default function SearchBox({ library, known: knownPairs, autoFocus }: { l
     // Enter researches the typed text when no row is highlighted, so the hint shows then and when this row is highlighted.
     if (row.kind === "research") return (active === -1 || active === i) ? <kbd className="sugg-key" aria-hidden="true">Enter</kbd> : null;
     // Under its own heading the group already says it; repeat it per row only when there is no heading.
-    if (row.kind === "known") return headings ? null : <span className="sugg-status sugg-status-known">Not researched</span>;
+    // A highlighted "Did you mean" row is what Enter opens, so it carries the hint.
+    const enter = row.typo && active === i ? <kbd className="sugg-key sugg-key-inline" aria-hidden="true">Enter</kbd> : null;
+    if (row.kind === "known") return headings || row.typo ? enter : <span className="sugg-status sugg-status-known">Not researched</span>;
     const e = row.entry;
     if (e.noOauth) return <span className="sugg-status">No OAuth</span>;
-    if (!e.level) return null;
+    if (!e.level) return enter;
     return (
       <span className="sugg-status">
         <span className={`level-meter level-meter-${e.level}`}>
           <Meter level={e.level} />
           <span className="sugg-level-word">{LEVEL_TEXT[e.level]}</span>
         </span>
+        {enter}
       </span>
     );
   };
@@ -208,6 +228,7 @@ export default function SearchBox({ library, known: knownPairs, autoFocus }: { l
         <span className="sugg-text">
           <Name name={e.name} highlight={row.highlight} />
           {row.parentShown && e.parent && <span className="sugg-parent">{e.parent}</span>}
+          {row.typo && <span className="sugg-sub">{row.kind === "guide" ? "In the library" : "No guide yet"}</span>}
         </span>
         {status(row, i)}
       </li>
@@ -236,7 +257,10 @@ export default function SearchBox({ library, known: knownPairs, autoFocus }: { l
               setOpen(true);
               setActive(-1);
             }}
-            onFocus={() => setOpen(true)}
+            onFocus={() => {
+              setOpen(true);
+              if (typoMode && !busy) setActive(0);
+            }}
             onBlur={() => {
               setOpen(false);
               if (!busy) setActive(-1);
@@ -250,7 +274,15 @@ export default function SearchBox({ library, known: knownPairs, autoFocus }: { l
           />
           <div className={`sugg-pop${busy ? " is-busy" : ""}`} hidden={!showList}>
             <div id={listId} role="listbox" aria-label="Suggestions" className={`sugg-list${both ? " has-both" : ""}`}>
-              {guideRows.length > 0 && (
+              {typoMode && (
+                <ul role="group" className="sugg-group-typo" aria-labelledby={`${id}-g0`}>
+                  <li role="presentation" id={`${id}-g0`} className="sugg-heading sugg-heading-typo">
+                    Did you mean?
+                  </li>
+                  {[...guideRows, ...knownRows].map((r, i) => renderRow(r, i))}
+                </ul>
+              )}
+              {!typoMode && guideRows.length > 0 && (
                 <ul role="group" className="sugg-group-lib" aria-labelledby={headings ? g1 : undefined} aria-label={headings ? undefined : "In the library"}>
                   {headings && (
                     <li role="presentation" id={g1} className="sugg-heading">
@@ -260,7 +292,7 @@ export default function SearchBox({ library, known: knownPairs, autoFocus }: { l
                   {guideRows.map((r, i) => renderRow(r, i))}
                 </ul>
               )}
-              {knownRows.length > 0 && (
+              {!typoMode && knownRows.length > 0 && (
                 <ul role="group" className="sugg-group-known" aria-labelledby={headings ? g2 : undefined} aria-label={headings ? undefined : "Not researched yet"}>
                   {headings && (
                     <li role="presentation" id={g2} className="sugg-heading">

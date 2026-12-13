@@ -17,7 +17,8 @@ import { draftContent } from "./DraftSections";
 
 /** composio: the run's Composio card, shown until the checked guide is read. queueAhead: guides ahead while the run waits (model.queueAhead). */
 /** savedGuide: the finished guide, when the server already has it for this run, so it shows from the first frame instead of the draft. */
-type Props = { events: RunEvent[]; runId: string; provider: string; logo: string | null; slug: string | null; composio?: React.ReactNode; queueAhead?: number | null; savedGuide?: Guide | null };
+/** original: the name as typed in another alphabet, shown next to the provider's name in the title. */
+type Props = { events: RunEvent[]; runId: string; provider: string; original?: string | null; logo: string | null; slug: string | null; composio?: React.ReactNode; queueAhead?: number | null; savedGuide?: Guide | null };
 
 /** How often, and how many more times, the checked guide is read again while the server still has an older one. */
 const RETRY_MS = 3000;
@@ -28,7 +29,7 @@ const readGuide = (slug: string): Promise<Guide | null> =>
     .then((r) => (r.ok ? (r.json() as Promise<Guide>) : null))
     .catch(() => null);
 
-export default function LiveGuidePane({ events, runId, provider, logo, slug, composio, queueAhead = null, savedGuide = null }: Props) {
+export default function LiveGuidePane({ events, runId, provider, original = null, logo, slug, composio, queueAhead = null, savedGuide = null }: Props) {
   const live = useMemo(() => deriveLiveGuide(events), [events]);
 
   // Once the check ends: this run's checked guide. The guide on the server may still be an older run's for a moment.
@@ -68,7 +69,10 @@ export default function LiveGuidePane({ events, runId, provider, logo, slug, com
         {/* eslint-disable-next-line @next/next/no-img-element */}
         {logo && <img src={logo} alt={`${provider} logo`} />}
       </span>
-      <h1>{provider}: OAuth app setup guide</h1>
+      <h1>
+        {provider}
+        {original && <span className="rp-original"> {original}</span>}: OAuth app setup guide
+      </h1>
       <div className="lv-head-actions">
         {live.done && slug && <AgentMenu slug={slug} />}
       </div>
@@ -80,7 +84,9 @@ export default function LiveGuidePane({ events, runId, provider, logo, slug, com
   const checked = live.checked ? checkedGuide : null;
   if (checked) return <GuideBody raw={{ ...checked, walkthrough: undefined } as Guide} live={live.done ? null : live} head={head} />;
   const notice = live.queued ? <QueueNotice ahead={queueAhead ?? 0} /> : null;
-  return <GuideSkeleton head={head} live={live} provider={provider} composio={composio} notice={notice} />;
+  // Once the "app" searcher finds no OAuth, the sections only an OAuth guide has are left out (Aryan, 13 December 2026).
+  const noOauth = events.some((e) => e.kind === "oauth_verdict");
+  return <GuideSkeleton head={head} live={live} provider={provider} composio={composio} notice={notice} noOauth={noOauth} />;
 }
 
 /** While the run waits for a free slot: one plain line at the top of the guide. */
@@ -89,8 +95,8 @@ function QueueNotice({ ahead }: { ahead: number }) {
 }
 
 /** The guide's sections before the checked guide is read: each fills with the writer's text as it finishes it. */
-function GuideSkeleton({ head, live, provider, composio, notice }: { head: React.ReactNode; live: LiveGuide; provider: string; composio?: React.ReactNode; notice?: React.ReactNode }) {
-  const list: [SectionId, string][] = [
+function GuideSkeleton({ head, live, provider, composio, notice, noOauth = false }: { head: React.ReactNode; live: LiveGuide; provider: string; composio?: React.ReactNode; notice?: React.ReactNode; noOauth?: boolean }) {
+  const all: [SectionId, string][] = [
     ["overview", "Overview"],
     ["composio", "Composio"],
     ["prerequisites", "Prerequisites"],
@@ -100,6 +106,8 @@ function GuideSkeleton({ head, live, provider, composio, notice }: { head: React
     ["contacts", "Who to contact"],
     ["unknowns", "What we could not find out"],
   ];
+  // The sections a no-OAuth page keeps (see GuideBody).
+  const list = noOauth ? all.filter(([id]) => id === "composio" || id === "otherWays" || id === "contacts") : all;
   const steps = draftContent("steps", live.text, provider);
   return (
     <>

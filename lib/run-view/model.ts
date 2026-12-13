@@ -11,6 +11,7 @@
  * starts only when every searcher has finished), and the logo appears when it was saved.
  */
 import { safeUrl } from "../guide/safe-url";
+import { loginWords } from "../guide/composio-support";
 import type { AgentEventData, DoneData, DraftEventData, EarlyAnswerData, LogoEventData, RunEvent } from "../guide/schema";
 
 export type Tool = "globe" | "magnifier" | "link" | "pencil" | "quote" | "check" | "warn";
@@ -845,24 +846,34 @@ function liveActivity(a: AgentView, r: Row | undefined, notes: number, isSearche
 
 function composioCard(e: RunEvent, d: EarlyAnswerData, provider: string): ComposioView {
   const p = provider;
+  const t = d.composioToolkit?.name ?? p;
+  // Runs before 13 December 2026 have no support kind: their heading comes from the shared app answer alone.
   const heading =
-    d.composioManagedOAuth === "yes"
-      ? `Composio already has a shared ${p} app`
-      : d.composioManagedOAuth === "no"
-        ? d.composioToolkitUrl
-          ? `Composio has no shared ${p} app, so you need your own`
-          : `Composio cannot connect ${p} yet`
-        : `Whether Composio has a shared ${p} app could not be checked`;
-  let body = e.message.replace(/\s*Developer console:.*$/, "").trim();
+    d.composioSupport === "self_registers"
+      ? `Composio connects ${p} through ${t}, with no app to make`
+      : d.composioSupport === "api_key"
+        ? `Composio connects ${p} with an API key, not OAuth`
+        : d.composioSupport === "other_login"
+          ? `Composio connects ${p} with ${loginWords(d.composioToolkit?.auth ?? [])}`
+          : d.composioManagedOAuth === "yes"
+            ? `Composio already has a shared ${p} app`
+            : d.composioManagedOAuth === "no"
+              ? d.composioToolkitUrl
+                ? `Composio has no shared ${p} app, so you need your own`
+                : `Composio cannot connect ${p} yet`
+              : `Whether Composio has a shared ${p} app could not be checked`;
+  let body = e.message.replace(/\s*Developer (console|docs):.*$/, "").trim();
   // The first sentence often says what the heading already says.
   const firstEnd = body.search(/[.!?](\s|$)/);
-  if (firstEnd > 0 && /^(Composio has|Composio's list of OAuth apps (has no|does not)|Not to start\.)/.test(body)) {
+  if (firstEnd > 0 && /^(Composio has|Composio connects|Composio's list of OAuth apps (has no|does not)|Not to start\.)/.test(body)) {
     const rest = body.slice(firstEnd + 1).trim();
     if (rest) body = rest;
   }
   const links: { label: string; href: string }[] = [];
   if (safeUrl(d.composioToolkitUrl)) links.push({ label: `Composio's ${p} page`, href: safeUrl(d.composioToolkitUrl)! });
+  else if (safeUrl(d.composioToolkit?.url)) links.push({ label: `Composio's ${t} page`, href: safeUrl(d.composioToolkit?.url)! });
   if (safeUrl(d.developerConsoleUrl)) links.push({ label: `${p} developer console`, href: safeUrl(d.developerConsoleUrl)! });
+  if (safeUrl(d.developerDocsUrl)) links.push({ label: `${p} developer docs`, href: safeUrl(d.developerDocsUrl)! });
   return { state: "answered", seq: e.seq, heading, body, links };
 }
 

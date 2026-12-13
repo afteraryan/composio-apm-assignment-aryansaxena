@@ -159,3 +159,19 @@ test("quotation marks around a whole section are removed, quotes inside it stay"
   assert.equal(g.costNotes.text, 'Google says "no fee"');
   assert.equal(g.alternateMethods[0].description, "- An API key");
 });
+
+test("an endpoint answer can be quoted: one JSON field with its value is enough", async () => {
+  const { store, ctx } = setup();
+  const url = "https://mcp.example.com/.well-known/oauth-authorization-server";
+  ctx.addEndpointPage(url, url, 200, '{"issuer":"https://mcp.example.com","registration_endpoint":"https://mcp.example.com/register"}');
+  assert.equal(store.record({ question: "alternate_methods", claim: "The MCP server publishes a client registration address.", sourceUrl: url, quote: '"registration_endpoint":"https://mcp.example.com/register"', statedBy: "provider_docs" }), null);
+  assert.ok(ctx.pageReads.some((r) => r.url === url && r.checkable));
+});
+
+test("read_page shows a page's same-site links with their addresses", async () => {
+  const { sameSiteLinkLines } = await import("./links");
+  const page = { url: "https://developers.example.net/docs/intro", finalUrl: null, status: 200, title: null, text: "", checkable: true, note: null, raw: '<a href="/docs/mcp-server">MCP Server</a> <a href="https://github.com/x">GitHub</a>' };
+  const lines = sameSiteLinkLines(page);
+  assert.match(lines, /- MCP Server: https:\/\/developers\.example\.net\/docs\/mcp-server/);
+  assert.doesNotMatch(lines, /github/);
+});

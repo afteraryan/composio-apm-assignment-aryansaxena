@@ -2,6 +2,7 @@
  * Shared by the guide page (app/guides/[slug]/page.tsx) and the run page (components/run/LiveGuidePane.tsx).
  * Moved here unchanged from the guide page on 2026-12-12; `live` and `head` were added for the run page.
  */
+import { otherScriptName } from "@/lib/guide/outcome";
 import { Fragment, type ReactNode } from "react";
 import Link from "next/link";
 import CopyButton from "@/components/CopyButton";
@@ -16,9 +17,9 @@ import { NOT_ENOUGH_EVIDENCE, type Guide, type GuideStep, type StepOwner, type T
 import { numberGuide, type Reference } from "@/lib/guide/references";
 import { logoSlug, logoSrc, rangeText } from "@/lib/ui/format";
 import { headlineWait } from "@/lib/guide/wait";
-import { MANAGED_AUTH_URL } from "@/lib/guide/urls";
+import { MANAGED_AUTH_URL, TOOLKITS_PAGE_URL } from "@/lib/guide/urls";
 import { safeUrl } from "@/lib/guide/safe-url";
-import { composioSupport, type ComposioSupport } from "@/lib/guide/composio-support";
+import { composioSupport, loginWords, type ComposioSupport } from "@/lib/guide/composio-support";
 import { totalTimeParts } from "@/lib/guide/time-format";
 import { ClockIcon, DifficultyIcon, DollarIcon, ListIcon, MethodIcon, OwnerIcon } from "@/components/SideIcons";
 import Meter from "@/components/Meter";
@@ -35,7 +36,7 @@ import WalkPlayer, { type PlayerFrame } from "@/components/WalkPlayer";
 import { AgentVerifiedIcon } from "@/components/EvidenceIcons";
 import { HelpContacts } from "@/components/HelpContacts";
 import { providerHelpContacts } from "@/lib/guide/composio-contacts";
-import { PERSON_REASONS, PLAYERS, accountStep, agentVerifiedSteps, methodStatuses, sameMethod, type Reached } from "@/lib/guide/walkthrough";
+import { PERSON_REASONS, PLAYERS, accountStep, agentVerifiedSteps, methodStatuses, methodTitle, sameMethod, type Reached } from "@/lib/guide/walkthrough";
 import MethodStatusTag from "@/components/MethodStatusTag";
 import MethodBoxes from "@/components/guide/MethodBoxes";
 import { methodsView, type MethodView } from "@/lib/guide/alternate-methods";
@@ -196,12 +197,25 @@ function partTime(g: Guide, steps: GuideStep[]): string | null {
 
 const LEVEL_TEXT: Record<DifficultyLevel, string> = { easy: "Easy", medium: "Medium", hard: "Hard", very_hard: "Very hard" };
 
-/** A difficulty level as four squares filled up to it, then the level word. */
-function LevelMeter({ level }: { level: DifficultyLevel }) {
+/** Where every difficulty level comes from, shown on hover or focus of a difficulty tag (Aryan, 13 December 2026). */
+const DIFFICULTY_SOURCE = "Based on the provider's docs, not on our agent's test.";
+
+/** A difficulty level as four squares filled up to it, then the level word. With source, hover or focus shows where it comes from. */
+function LevelMeter({ level, source = false }: { level: DifficultyLevel; source?: boolean }) {
+  if (!source)
+    return (
+      <span className={`level-meter level-meter-${level}`}>
+        <Meter level={level} />
+        <span className="level-word">{LEVEL_TEXT[level]}</span>
+      </span>
+    );
   return (
-    <span className={`level-meter level-meter-${level}`}>
+    <span className={`level-meter level-meter-${level} has-tip`} tabIndex={0} aria-label={`${LEVEL_TEXT[level]}. ${DIFFICULTY_SOURCE}`}>
       <Meter level={level} />
       <span className="level-word">{LEVEL_TEXT[level]}</span>
+      <span className="side-tip side-tip-wide" aria-hidden="true">
+        {DIFFICULTY_SOURCE}
+      </span>
     </span>
   );
 }
@@ -217,7 +231,7 @@ function HowHard({ g }: { g: Guide }) {
         {overall && (
           <>
             {" - "}
-            <LevelMeter level={overall.level} />
+            <LevelMeter level={overall.level} source />
           </>
         )}
       </h3>
@@ -359,6 +373,12 @@ type StepWalk = {
   frames: PlayerFrame[];
   stopped: string | null;
   shot?: { src: string; watch: string | null } | null;
+  /** Where our agent stopped, as one sentence of its own about the page (13 December 2026 on); shown instead of `stopped`. */
+  stopNote?: string | null;
+  /** What our agent found that this step gets wrong or leaves out, in its own words. */
+  found?: string[];
+  /** This is the step from which an account is needed: "Name" is the provider's short name. */
+  accountFor?: string | null;
 };
 
 /** Why our agent could go no further, in plain words, for the step where it stopped. */
@@ -405,15 +425,46 @@ function StepShot({ shot, title }: { shot: NonNullable<StepWalk["shot"]>; title:
   );
 }
 
-/** At the bottom of the opened step where our agent stopped. */
+/**
+ * At the bottom of the opened step: what our agent found that the step gets wrong or leaves out (Aryan, 13 December
+ * 2026: Granola's step 2 named a settings file with no registration address, and the page did not say), then where it
+ * stopped, if it stopped here.
+ */
 function StepWalkStopped({ walk }: { walk?: StepWalk }) {
-  if (!walk?.stopped) return null;
+  const found = walk?.found ?? [];
+  if (!walk?.stopped && !walk?.stopNote && found.length === 0) return null;
   return (
-    <p className="walk-stopped">
-      <OwnerIcon owner="agent" />
-      Our agent could not go past this point: {walk.stopped}.
-    </p>
+    <>
+      {found.length > 0 && (
+        <div className="walk-found">
+          <p className="walk-found-h">
+            <OwnerIcon owner="agent" />
+            Our agent found this differs from the step
+          </p>
+          {found.map((t, i) => (
+            <p key={i}>{t}</p>
+          ))}
+        </div>
+      )}
+      {walk?.stopNote ? (
+        <p className="walk-stopped">
+          <OwnerIcon owner="agent" />
+          Our agent could not go past this point. {walk.stopNote}
+        </p>
+      ) : walk?.stopped ? (
+        <p className="walk-stopped">
+          <OwnerIcon owner="agent" />
+          Our agent could not go past this point: {walk.stopped}.
+        </p>
+      ) : null}
+    </>
   );
+}
+
+/** At the top of the step from which the developer needs an account: says so, plainly (Aryan, 13 December 2026). */
+function StepAccountLine({ walk }: { walk?: StepWalk }) {
+  if (!walk?.accountFor) return null;
+  return <p className="step-account">This is the sign-up step: from here on you need a {walk.accountFor} account.</p>;
 }
 
 /** A link to an address from guide data: plain text when the address is not http or https. */
@@ -460,6 +511,7 @@ function ClickStepBody({ g, s, url, sources, walk }: StepProps) {
   );
   return (
     <div className="step-body">
+      <StepAccountLine walk={walk} />
       {whoOf(s).length > 1 && (
         <ul className="actions-list">
           {s.actions.map((a, k) => (
@@ -520,6 +572,7 @@ function StepBody({ g, s, url, sources, walk }: StepProps) {
   if (isClickStep(s)) return <ClickStepBody g={g} s={s} url={url} sources={sources} walk={walk} />;
   return (
     <div className="step-body">
+      <StepAccountLine walk={walk} />
       {whoOf(s).length > 1 && (
         <ul className="actions-list">
           {s.actions.map((a, k) => (
@@ -578,7 +631,7 @@ function StepRow({ g, s, n, url, sources, walk }: StepProps & { n: number }) {
     <span className="step-meta">
       <WhoTags g={g} s={s} />
       {/* One agent tag at most: the step worked, or our agent got here and could not go on. */}
-      {(walk?.verified || walk?.stopped) && (
+      {(walk?.verified || walk?.stopped || walk?.stopNote) && (
         <span className="step-agent">{walk?.verified ? <AgentVerifiedTag text="Agent did this" /> : <AgentStoppedTag />}</span>
       )}
       {(s.costText || s.condition) && (
@@ -677,6 +730,9 @@ function Sources({ g, references }: { g: Guide; references: Reference[] }) {
 const SUPPORT_SHORT: Record<ComposioSupport, string> = {
   shared_app: "Shared app",
   own_app: "Own app",
+  self_registers: "No app to make",
+  api_key: "API key",
+  other_login: "Other login",
   not_supported: "Not supported",
   other_route: "Other route",
   unknown: "Not checked",
@@ -700,8 +756,22 @@ function timeCases(g: Guide): ConditionGroup[] {
   return [{ title: "Steps needed only in some cases", lines: steps.map((s) => ({ value: s.timeText, text: `${s.title}. ${s.condition!.replace(/\.$/, "")}.` })) }];
 }
 
+/** Time, difficulty and cost of a provider with no OAuth: a dash, with the reason on hover or focus (Aryan, 13 December 2026). */
+const NOT_CALCULATED = "Not calculated: there is no OAuth method.";
+function NotCalculated() {
+  return (
+    <span className="side-dash" tabIndex={0} aria-label={NOT_CALCULATED}>
+      {"\u2013"}
+      <span className="side-tip" aria-hidden="true">
+        {NOT_CALCULATED}
+      </span>
+    </span>
+  );
+}
+
 /** The left column: short facts a developer glances at while working through the steps. */
-function Sidebar({ g }: { g: Guide }) {
+function Sidebar({ g, contactsShown }: { g: Guide; contactsShown: boolean }) {
+  const noOauth = g.status === "no_oauth";
   const support = composioSupport(g.composio);
   const byCode = !!createByCodeOpened(g.walkthrough);
   // Guides with alternate methods show the section when there is a method; older guides when there is text or code's try.
@@ -711,10 +781,16 @@ function Sidebar({ g }: { g: Guide }) {
     <aside className="guide-side">
       <div className="side-block">
         <p className="side-label">
-          <a className="side-link" href="#time">
-            <ClockIcon /> Time
-          </a>
-          <ConditionalMark groups={timeCases(g)} target="time" />
+          {noOauth ? (
+            <span className="side-link">
+              <ClockIcon /> Time
+            </span>
+          ) : (
+            <a className="side-link" href="#time">
+              <ClockIcon /> Time
+            </a>
+          )}
+          {!noOauth && <ConditionalMark groups={timeCases(g)} target="time" />}
         </p>
         <dl className="side-pairs">
           {(["test", "launch"] as const).map((k) => {
@@ -723,8 +799,8 @@ function Sidebar({ g }: { g: Guide }) {
               <Fragment key={k}>
                 <dt>{k === "test" ? "Ready to test" : "Ready to launch"}</dt>
                 <dd>
-                  {t ? t.value : "Not yet researched"}
-                  {t?.note && <span className="side-note">{t.note}</span>}
+                  {noOauth ? <NotCalculated /> : t ? t.value : "Not yet researched"}
+                  {!noOauth && t?.note && <span className="side-note">{t.note}</span>}
                 </dd>
               </Fragment>
             );
@@ -735,12 +811,15 @@ function Sidebar({ g }: { g: Guide }) {
         <span className="side-label">
           <DifficultyIcon /> Difficulty
         </span>
-        {g.overallDifficulty ? (
+        {noOauth ? (
+          <NotCalculated />
+        ) : g.overallDifficulty ? (
           // Squares only; the level word shows in a tooltip on hover or focus, and to screen readers.
-          <span className={`side-meter level-meter-${g.overallDifficulty.level}`} tabIndex={0} role="img" aria-label={LEVEL_TEXT[g.overallDifficulty.level]}>
+          <span className={`side-meter level-meter-${g.overallDifficulty.level}`} tabIndex={0} role="img" aria-label={`${LEVEL_TEXT[g.overallDifficulty.level]}. ${DIFFICULTY_SOURCE}`}>
             <Meter level={g.overallDifficulty.level} />
             <span className="side-tip" aria-hidden="true">
               {LEVEL_TEXT[g.overallDifficulty.level]}
+              <span className="side-tip-note">{DIFFICULTY_SOURCE}</span>
             </span>
           </span>
         ) : (
@@ -759,17 +838,51 @@ function Sidebar({ g }: { g: Guide }) {
       {agentFriendly(g) && <AgentFriendlyChip g={g} methods={methods} />}
       <div className="side-block">
         <p className="side-label">
-          <a className="side-link" href="#cost">
-            <DollarIcon /> Cost
-          </a>
-          <ConditionalMark groups={costCases(g.cost)} target="cost" />
+          {noOauth ? (
+            <span className="side-link">
+              <DollarIcon /> Cost
+            </span>
+          ) : (
+            <a className="side-link" href="#cost">
+              <DollarIcon /> Cost
+            </a>
+          )}
+          {!noOauth && <ConditionalMark groups={costCases(g.cost)} target="cost" />}
         </p>
-        {g.cost ? <CostReceipt cost={g.cost} /> : <p className="side-value">Not yet researched</p>}
+        {noOauth ? (
+          <p className="side-value">
+            <NotCalculated />
+          </p>
+        ) : g.cost ? (
+          <CostReceipt cost={g.cost} />
+        ) : (
+          <p className="side-value">Not yet researched</p>
+        )}
       </div>
       <div className="side-block side-last">
         <p className="side-label">
           <ListIcon /> On this page
         </p>
+        {noOauth ? (
+          <ul className="side-list side-nav">
+            <li>
+              <a href="#summary">Summary</a>
+            </li>
+            <li>
+              <a href="#composio">Composio</a>
+            </li>
+            {hasMethods && (
+              <li>
+                <a href="#alternate-methods">Alternate methods</a>
+              </li>
+            )}
+            {contactsShown && (
+              <li>
+                <a href="#contacts">Who to contact</a>
+              </li>
+            )}
+          </ul>
+        ) : (
         <ul className="side-list side-nav">
           <li>
             <a href="#overview">Overview</a>
@@ -798,6 +911,7 @@ function Sidebar({ g }: { g: Guide }) {
             <a href="#unknowns">What we could not find out</a>
           </li>
         </ul>
+        )}
         <SideNavCurrent />
       </div>
     </aside>
@@ -835,10 +949,10 @@ function AgentFriendlyChip({ g, methods }: { g: Guide; methods: MethodView[] | n
   const add = (n: string) => !names.includes(n) && names.push(n);
   for (const m of methodStatuses(g).filter((x) => x.status === "worked")) {
     const box = m.name === PLAYERS.create_by_code ? methods?.find((x) => x.result?.createByCode) : undefined;
-    add(box ? box.name : m.name === "main" ? PLAYERS.sign_up : m.name);
+    add(box ? box.name : /^(?:main|primary)$/i.test(m.name) ? PLAYERS.sign_up : m.name);
   }
   for (const m of methods ?? []) if (m.result?.status === "worked") add(m.name);
-  for (const n of agentReportedWorked(g)) add(n === "main" ? PLAYERS.sign_up : n);
+  for (const n of agentReportedWorked(g)) add(/^(?:main|primary)$/i.test(n) ? PLAYERS.sign_up : n);
   const anchor = (name: string) => methodAnchor(name, methods);
   return (
     <div className="side-block side-row af-wrap">
@@ -850,7 +964,7 @@ function AgentFriendlyChip({ g, methods }: { g: Guide; methods: MethodView[] | n
         <ul>
           {names.map((n) => (
             <li key={n}>
-              <a href={anchor(n)}>{n}</a>
+              <a href={anchor(n)}>{methodTitle(n)}</a>
             </li>
           ))}
         </ul>
@@ -859,12 +973,24 @@ function AgentFriendlyChip({ g, methods }: { g: Guide; methods: MethodView[] | n
   );
 }
 
-const SUPPORT_TEXT: Record<ComposioSupport, (p: string) => string> = {
+const SUPPORT_TEXT: Record<ComposioSupport, (p: string, t: string, login: string) => string> = {
   shared_app: (p) => `Composio has its own approved ${p} app. You can connect ${p} through it without doing any of these steps; your users then see Composio's name on the "Allow" screen. Follow this guide when you want your own app.`,
   own_app: (p) => `Composio connects ${p}, but has no shared app for it, so you register your own ${p} app with the steps below and add it to Composio.`,
+  self_registers: (p, t) => `Composio connects ${p} through ${t}, which registers itself, so you do not need to make an app for it. The steps below register your own ${p} OAuth app; you connect it from your own code.`,
+  api_key: (p) => `Composio connects ${p} with an API key, not OAuth: each user gives their own key. The steps below register your own ${p} OAuth app; you connect it from your own code.`,
+  other_login: (p, t, login) => `Composio connects ${p} through ${t}, with ${login}. The steps below register your own ${p} OAuth app; you connect it from your own code.`,
   not_supported: (p) => `Composio cannot connect ${p} yet. The steps below still register your own ${p} app; you connect it from your own code.`,
   other_route: (p) => `Composio cannot connect ${p}'s OAuth app, but it has another toolkit for ${p}. See Alternate methods, below.`,
   unknown: (p) => `Composio's list of apps could not be read when this guide was written, so it is not known whether Composio connects ${p}.`,
+};
+
+/** For a provider with no OAuth there are no steps to point to: the sentence says only what Composio offers. */
+const NO_OAUTH_SUPPORT_TEXT: Partial<Record<ComposioSupport, (p: string, t: string, login: string) => string>> = {
+  self_registers: (p, t) => `Composio connects ${p} through ${t}, which registers itself, so you do not need to make an app for it.`,
+  api_key: (p) => `Composio connects ${p} with an API key: each user gives their own key.`,
+  other_login: (p, t, login) => `Composio connects ${p} through ${t}, with ${login}.`,
+  not_supported: (p) => `Composio cannot connect ${p} yet.`,
+  other_route: (p) => `Composio has a toolkit for ${p}. See Alternate methods, below.`,
 };
 
 /** A proof number of the walkthrough, linking to its entry on the evidence page. */
@@ -918,6 +1044,9 @@ function CreateByCode({ g, n, frames }: { g: Guide; n: number | null; frames: Pl
 function ComposioBlock({ g, proof }: { g: Guide; proof: number }) {
   const p = shortName(g);
   const support = composioSupport(g.composio);
+  // The OAuth toolkit's page, else the page of the toolkit the answer names (for example an MCP toolkit).
+  const docs = safeUrl(g.composio.toolkitUrl) ?? safeUrl(g.composio.toolkit?.url ?? null);
+  const docsName = g.composio.toolkitUrl ? p : (g.composio.toolkit?.name ?? p);
   return (
     <>
       <div className="composio-answer">
@@ -926,12 +1055,12 @@ function ComposioBlock({ g, proof }: { g: Guide; proof: number }) {
         <img src="/composio-icon.svg" alt="" width={22} height={22} /> Composio: {SUPPORT_SHORT[support]}
       </h2>
       <p>
-        {SUPPORT_TEXT[support](p)}
+        {((g.status === "no_oauth" && NO_OAUTH_SUPPORT_TEXT[support]) || SUPPORT_TEXT[support])(p, g.composio.toolkit?.name ?? p, loginWords(g.composio.toolkit?.auth ?? []))}
         <Ref n={proof} />
       </p>
       <p>
-        <a href={safeUrl(g.composio.toolkitUrl) ?? MANAGED_AUTH_URL} target="_blank" rel="noreferrer">
-          {safeUrl(g.composio.toolkitUrl) ? `Composio's ${p} docs` : "Composio's list of supported apps"}
+        <a href={docs ?? (g.composio.support ? TOOLKITS_PAGE_URL : MANAGED_AUTH_URL)} target="_blank" rel="noreferrer">
+          {docs ? `Composio's ${docsName} docs` : g.composio.support ? "Composio's list of toolkits" : "Composio's list of supported apps"}
         </a>
       </p>
       </div>
@@ -946,7 +1075,8 @@ function ComposioBlock({ g, proof }: { g: Guide; proof: number }) {
 export default function GuideBody({ raw, live = null, head = null }: { raw: Guide; live?: LiveGuide | null; head?: ReactNode }) {
   const noOauth = raw.status === "no_oauth";
   // Steps in page order (build, beta, launch), and every proof number in the text counted through the whole guide.
-  const { guide: g, references, stepSources, blockerSources, methodSources, composio } = numberGuide(raw);
+  const { guide: g, references, stepSources, blockerSources, methodSources, methodValueRefs, composio } = numberGuide(raw);
+  const original = otherScriptName(g.input, g.provider.name);
   const items = references
     .filter((r) => r.inText)
     .map((r) => {
@@ -961,7 +1091,8 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
   // create-by-code frames (and a step done by code) to the Create by code block.
   const blocks = methodBlocks(raw, Math.max(0, ...references.map((r) => r.n)) + 1);
   const signUpN = blockNumber(blocks, PLAYERS.sign_up);
-  const byCodeN = blockNumber(blocks, PLAYERS.create_by_code);
+  // The block that holds code's registration request: its own Create by code block, else the method it was sent for.
+  const byCodeN = blockNumber(blocks, PLAYERS.create_by_code) ?? blocks.find((b) => b.code.length > 0)?.n ?? null;
   const done = new Map(agentVerifiedSteps(raw).map((d) => [d.step, d.how]));
   const order = displayOrder(raw.steps);
   const walks: (StepWalk | undefined)[] = g.steps.map(() => undefined);
@@ -1007,10 +1138,63 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
     const shot = { src: `/api/walkthrough/${encodeURIComponent(g.slug)}/${sh.screenshot}`, watch };
     walks[at] = { ...(walks[at] ?? { verified: false, did: null, frames: [], stopped: null }), shot };
   }
+  // What our agent found that a step gets wrong or leaves out: the report's differences (13 December 2026 on), else
+  // the step lines it marked as differing from or adding to the guide.
+  const empty = (): StepWalk => ({ verified: false, did: null, frames: [], stopped: null });
+  const foundAt = (n: number | null, text: string) => {
+    if (!n || !text.trim()) return;
+    const at = order.indexOf(raw.steps[n - 1]);
+    if (at < 0) return;
+    const cur = walks[at] ?? empty();
+    if (!(cur.found ?? []).includes(text.trim())) walks[at] = { ...cur, found: [...(cur.found ?? []), text.trim()] };
+  };
+  // A difference about an alternate method (its number above 1) is not about the guide's steps.
+  if (w?.differences) for (const d of w.differences) if ((d.method ?? 1) === 1) foundAt(d.step, d.difference);
+  else for (const s of w?.steps ?? []) if ((s.guide === "differs" || s.guide === "adds") && s.difference) foundAt(s.number, s.difference);
+  // Where the primary method needed an account and could not go on: the agent's own sentence about that page.
+  // Code's own stop (a phone field, a bot check) comes first: the agent's sentence is shown only when code stopped
+  // nothing (the walkthrough chat's review, 13 December 2026: Xero's page asked for sign-in, code stopped on a phone field).
+  const p = w?.primaryWithoutSigningIn;
+  if (p && !p.finished && p.accountStep && p.pageNote?.trim() && !w?.signUp?.stop) {
+    const at = order.indexOf(raw.steps[p.accountStep - 1]);
+    if (at >= 0 && !walks[at]?.verified && !walks[at]?.stopped) walks[at] = { ...(walks[at] ?? empty()), stopped: null, stopNote: p.pageNote.trim().replace(/([^.!?])$/, "$1.") };
+  }
+  // What the agent found that belongs to no one step: shown once, under the steps, as notes on the whole guide.
+  // A difference about an alternate method says which one: methods are numbered 1 (the guide's steps), then the
+  // alternate methods in the guide's order.
+  const methodName = (n: number) => (n === 1 ? "The guide's steps" : (raw.alternateMethods?.[n - 2]?.name ?? `Method ${n}`));
+  const wideFound = (w?.differences ?? [])
+    .filter((d) => (d.step === null || (d.method ?? 1) !== 1) && d.difference.trim())
+    .map((d) => ((d.method ?? 1) !== 1 ? `${methodName(d.method!)}: ${d.difference.trim()}` : d.difference.trim()));
+  // The step from which an account is needed: the agent's report says it (13 December 2026 on), else the guide's own.
+  const accountAt = p?.accountStep ?? accountStep(raw.steps);
+  if (accountAt) {
+    const at = order.indexOf(raw.steps[accountAt - 1]);
+    if (at >= 0) walks[at] = { ...(walks[at] ?? empty()), accountFor: shortName(g) };
+  }
   const byCode = createByCodeOpened(w);
   // Alternate methods (guides from 12 December 2026 on): one box each, with its proof numbers and what was tried.
   const methods = g.alternateMethods ? methodsView(g) : null;
   const sourcesOf = new Map((g.alternateMethods ?? []).map((m, i) => [m.id, methodSources[i] ?? []]));
+  // Each method's own time and cost, with its proof number; "Not published" when the sources give none.
+  const valuesOf = new Map(
+    (g.alternateMethods ?? []).flatMap((m, i) => {
+      // Older guides have neither field: their boxes stay as they were.
+      if (m.readyToTest === undefined && m.cost === undefined) return [];
+      const refs = methodValueRefs[i];
+      const proof = (n: number | null | undefined) => (n ? <Ref n={n} /> : null);
+      return [
+        [
+          m.id,
+          [
+            { label: "Ready to test", value: m.readyToTest ? rangeText(m.readyToTest.range) : "Not published", proof: proof(refs?.readyToTest) },
+            { label: "Cost", value: m.cost ? m.cost.value.replace(/==/g, "") : "Not published", proof: proof(refs?.cost) },
+          ],
+        ] as [string, { label: string; value: string; proof: ReactNode }[]],
+      ];
+    }),
+  );
+
   const tested = personTestText(g);
 
   // On the run page, while the guide is written: only the steps written so far (by title), with their numbers and frames.
@@ -1020,25 +1204,45 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
   const shownWalks = keep ? walks.filter((_, i) => keep[i]) : walks;
 
   // The main route worked for our agent (code's check or its own report): an agent-friendly mark on the Steps heading.
-  const mainWorked = methodStatuses(raw).some((m) => m.name === PLAYERS.sign_up && m.status === "worked") || agentReportedWorked(raw).some((n) => n === "main" || n === PLAYERS.sign_up);
+  // Composio's contacts only where Composio connects the provider in some way; the section only when it lists someone.
+  const composioShown = composioSupport(g.composio) !== "not_supported";
+  const contactsShown = composioShown || g.contacts === null || (g.contacts ?? []).length > 0;
+  const methodItems = (methods ?? []).map((m) => ({
+    ...m,
+    sources: sourcesOf.get(m.id) ?? [],
+    values: valuesOf.get(m.id),
+    codeRef: !tested && byCodeN !== null ? <WalkRef slug={g.slug} n={byCodeN} /> : null,
+    codeNote: tested ? (
+      <p className="by-code-tested muted">
+        {tested}
+        {byCodeN !== null && <WalkRef slug={g.slug} n={byCodeN} />}
+      </p>
+    ) : null,
+  }));
+  // The Steps heading is marked agent-friendly only when the main route worked and no step says our agent stopped
+  // (Aryan, 13 December 2026: a green heading over a yellow "Agent stopped" step contradicted itself).
+  const mainWorked =
+    (methodStatuses(raw).some((m) => m.name === PLAYERS.sign_up && m.status === "worked") || agentReportedWorked(raw).some((n) => /^(?:main|primary)$/i.test(n) || n === PLAYERS.sign_up)) &&
+    !walks.some((x) => x?.stopped || x?.stopNote);
   return (
     <RefsProvider items={items} evidenceHref={`/guides/${g.slug}/evidence`}>
       {head ?? (
         <div className="guide-head">
           <Logo slug={logoSlug(g.provider.name, g.slug)} name={g.provider.name} size={48} src={logoSrc(g)} />
-          <h1>{g.provider.name}: OAuth app setup guide</h1>
+          <h1>
+            {g.provider.name}
+            {original && <span className="rp-original"> {original}</span>}: OAuth app setup guide
+          </h1>
           <AgentMenu slug={g.slug} />
         </div>
       )}
 
       <div className="guide-layout">
-      {!noOauth && (
-        <div className="guide-rail">
-          <LiveSection live={live} id="facts" title="" rail>
-            <Sidebar g={g} />
-          </LiveSection>
-        </div>
-      )}
+      <div className="guide-rail">
+        <LiveSection live={live} id="facts" title="" rail>
+          <Sidebar g={g} contactsShown={contactsShown} />
+        </LiveSection>
+      </div>
       <div className="guide-main">
       {g.status === "incomplete" && !live && (
         <div className="notice" role="alert">
@@ -1046,11 +1250,24 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
           {g.incompleteReason ?? "The research stopped early."} Some sections below may be empty or thin.
         </div>
       )}
+      {/* A provider with no OAuth (Aryan, 13 December 2026): the summary, Composio, every other way to connect, and
+          who to contact. No steps, blockers or open questions: there is no OAuth app to set up. */}
       {noOauth && (
-        <div className="notice" role="alert">
-          <strong>{g.provider.name} offers no OAuth for third-party apps.</strong>
-          {g.summary}
-        </div>
+        <>
+          <section className="no-oauth-summary">
+            <h2 id="summary">No OAuth app to register</h2>
+            <p>
+              <RichText text={g.summary} />
+            </p>
+          </section>
+          <ComposioBlock g={g} proof={composio} />
+          {methodItems.length > 0 && (
+            <>
+              <h2 id="alternate-methods">Alternate methods</h2>
+              <MethodBoxes items={methodItems} />
+            </>
+          )}
+        </>
       )}
 
       {!noOauth && (
@@ -1083,6 +1300,17 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
               {mainWorked && <AgentVerifiedTag text="Agent-friendly" />}
             </h2>
             <Steps g={shownSteps} sources={shownSources} walks={shownWalks} />
+            {wideFound.length > 0 && (
+              <div className="walk-found walk-found-wide">
+                <p className="walk-found-h">
+                  <OwnerIcon owner="agent" />
+                  Our agent also found
+                </p>
+                {wideFound.map((t, i) => (
+                  <p key={i}>{t}</p>
+                ))}
+              </div>
+            )}
           </LiveSection>
 
           {/* One section for every way apart from the console (Aryan, 12 December 2026). */}
@@ -1090,19 +1318,7 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
             methods.length > 0 && (
               <LiveSection live={live} id="otherWays" title="Alternate methods">
                 <h2 id="alternate-methods">Alternate methods</h2>
-                <MethodBoxes
-                  items={methods.map((m) => ({
-                    ...m,
-                    sources: sourcesOf.get(m.id) ?? [],
-                    codeRef: !tested && byCodeN !== null ? <WalkRef slug={g.slug} n={byCodeN} /> : null,
-                    codeNote: tested ? (
-                      <p className="by-code-tested muted">
-                        {tested}
-                        {byCodeN !== null && <WalkRef slug={g.slug} n={byCodeN} />}
-                      </p>
-                    ) : null,
-                  }))}
-                />
+                <MethodBoxes items={methodItems} />
               </LiveSection>
             )
           ) : ((byCode && w) || g.otherWays) && (
@@ -1150,10 +1366,13 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
         </>
       )}
 
-      <LiveSection live={live} id="contacts" title="Who to contact">
-        <HelpContacts providerName={g.provider.name} providerLogo={<Logo slug={logoSlug(g.provider.name, g.slug)} name={g.provider.name} size={18} src={logoSrc(g)} />} providerContacts={providerHelpContacts(g.contacts)} composioToolkitUrl={g.composio.toolkitUrl} />
-      </LiveSection>
+      {contactsShown && (
+        <LiveSection live={live} id="contacts" title="Who to contact">
+          <HelpContacts providerName={g.provider.name} providerLogo={<Logo slug={logoSlug(g.provider.name, g.slug)} name={g.provider.name} size={18} src={logoSrc(g)} />} providerContacts={providerHelpContacts(g.contacts)} composioToolkitUrl={g.composio.toolkitUrl ?? g.composio.toolkit?.url ?? null} composioShown={composioShown} />
+        </LiveSection>
+      )}
 
+      {!noOauth && (
       <LiveSection live={live} id="unknowns" title="What we could not find out">
       <h2 id="unknowns">What we could not find out</h2>
       {g.couldNotVerify.length === 0 ? (
@@ -1170,10 +1389,14 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
         </ul>
       )}
       </LiveSection>
+      )}
 
-      <LiveSection live={live} id="sources" title="Sources">
-        <Sources g={g} references={references} />
-      </LiveSection>
+      {/* A no-OAuth page with no other way to connect shows its summary and Composio only (Aryan, 13 December 2026). */}
+      {!(noOauth && methodItems.length === 0) && (
+        <LiveSection live={live} id="sources" title="Sources">
+          <Sources g={g} references={references} />
+        </LiveSection>
+      )}
       </div>
       </div>
     </RefsProvider>

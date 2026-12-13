@@ -2,7 +2,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { assertPublicUrl, hiddenText, htmlToText, safeGet, searchRaw, waitFor429 } from "./web";
-import { metadataHosts } from "./oauth-metadata";
+import { metadataHosts, metadataNote } from "./oauth-metadata";
+import { oauthFileOf } from "./context";
 import { hasPlainDataShape, vanillaIds, zendeskIds } from "./forums";
 
 test("a forum page whose posts are only in <noscript> gives text through hiddenText", () => {
@@ -73,16 +74,31 @@ test("a site that answers 429 is asked again after the wait it asks for", async 
   }
 });
 
-test("OAuth metadata is looked for on the provider's own site, not on MCP or sandbox hosts", () => {
+test("OAuth metadata is looked for on the provider's own site, MCP auth hosts included, never on sandbox hosts", () => {
   const pages = [
-    { url: "https://docs.acme.com/oauth", text: "Use https://signin-auth.acme.com/x, https://oauth2-sandbox.acme.com/ or https://auth.other.com" },
+    { url: "https://docs.acme.com/oauth", text: "Use https://signin-auth.acme.com/x, https://mcp-auth.acme.com/, https://oauth2-sandbox.acme.com/ or https://auth.other.com" },
     { url: "https://other.com/acme", text: "" },
   ];
   const found = metadataHosts("Acme (Acme Bank)", null, pages);
   assert.equal(found[0], "signin-auth.acme.com");
+  assert.ok(found.includes("mcp-auth.acme.com"), "an MCP server's own OAuth server is kept: the writer chooses");
   assert.ok(found.includes("oauth2.acme.com") && found.includes("acme.com"));
-  assert.ok(found.every((h) => h.endsWith("acme.com") && !/sandbox|mcp/.test(h)));
+  assert.ok(found.every((h) => h.endsWith("acme.com") && !/sandbox/.test(h)));
   assert.deepEqual(metadataHosts("Unknown", null, pages), []);
+});
+
+test("every OAuth settings file read goes to the writer as evidence, with what it lists, and none is forced", () => {
+  const a = oauthFileOf("https://oauth.acme.com/.well-known/oauth-authorization-server", JSON.stringify({ issuer: "https://oauth.acme.com", authorization_endpoint: "https://oauth.acme.com/authorize", token_endpoint: "https://oauth.acme.com/token" }))!;
+  const b = oauthFileOf("https://mcp.acme.com/.well-known/oauth-authorization-server", JSON.stringify({ issuer: "https://mcp-auth.acme.com", authorization_endpoint: "https://mcp-auth.acme.com/authorize", token_endpoint: "https://mcp-auth.acme.com/token", registration_endpoint: "https://mcp-auth.acme.com/register" }))!;
+  assert.equal(a.registration, null);
+  assert.equal(b.registration, "https://mcp-auth.acme.com/register");
+  assert.equal(oauthFileOf("https://x.com/a", "<html>"), null);
+  assert.equal(oauthFileOf("https://x.com/a", JSON.stringify({ issuer: "https://x.com" })), null, "no authorize and no token: not a settings file");
+  const note = metadataNote([a, b]);
+  assert.ok(note.includes("registration address none") && note.includes("registration address https://mcp-auth.acme.com/register"));
+  assert.ok(note.includes("the server that serves the route your steps describe"));
+  assert.ok(!/give both/i.test(note), "no order to paste one file's addresses");
+  assert.equal(metadataNote([]), "");
 });
 
 test("the browser is started without the server's secrets", async () => {

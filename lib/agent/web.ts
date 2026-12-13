@@ -457,8 +457,14 @@ export async function fetchPageText(url: string): Promise<PageText> {
   return { ...plain, method: "none", note: `No readable text was found. Tried: ${tried}.` };
 }
 
+/**
+ * What an error status may mean, for the searcher. Some sites answer 403 for a page that does not exist, so 403 is not
+ * read as "blocked" alone (13 December 2026).
+ */
+const STATUS_MEANING: Record<number, string> = { 403: "the site blocks automated readers, or the page does not exist", 429: "too many requests" };
+
 function shortWhy(p: PageText): string {
-  if (p.status && p.status >= 400) return `HTTP ${p.status}${p.status === 403 || p.status === 429 ? ", likely blocks automated readers" : ""}`;
+  if (p.status && p.status >= 400) return `HTTP ${p.status}${STATUS_MEANING[p.status] ? `, ${STATUS_MEANING[p.status]}` : ""}`;
   if (p.status === null) return p.note ?? "failed";
   return `${p.text.length} characters of text`;
 }
@@ -548,7 +554,7 @@ async function fetchPlainPage(url: string): Promise<PageText> {
     let checkable = true;
     if (r.status >= 400) {
       checkable = false;
-      note = `The page returned HTTP ${r.status}${r.status === 403 || r.status === 429 ? " (likely blocks automated readers)" : ""}.`;
+      note = `The page returned HTTP ${r.status}${STATUS_MEANING[r.status] ? ` (${STATUS_MEANING[r.status]})` : ""}.`;
     } else if (text.length < MIN_READABLE_CHARS) {
       checkable = false;
       note = "The page's HTML had almost no readable text.";

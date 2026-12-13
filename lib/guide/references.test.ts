@@ -153,8 +153,8 @@ test("each section's claims move into textClaims and every mark still points to 
   assert.equal(g.costNotes, "Free.", "an empty claim list stays empty and moves nothing");
   assert.equal(g.otherWays, null, "new answers never write the older section");
   assert.deepEqual(g.alternateMethods, [
-    { id: "personal-token", name: "Personal token", description: "- Tokens are free.[[1]]\n- No review.[[2]] Gone.[[3]]", where: "https://a.example/tokens", extras: [{ label: "Needs", type: "list", value: "an account" }], claims: [input("M1"), input("M2")] },
-  ], "a method keeps its own claims and numbering; code adds its id");
+    { id: "personal-token", name: "Personal token", description: "- Tokens are free.[[1]]\n- No review.[[2]] Gone.[[3]]", where: "https://a.example/tokens", extras: [{ label: "Needs", type: "list", value: "an account" }], claims: [input("M1"), input("M2")], readyToTest: null, cost: null },
+  ], "a method keeps its own claims and numbering; code adds its id; a time or cost the writer did not give is null");
   assert.equal(cleanMarks(g).alternateMethods![0].description, "- Tokens are free.[[1]]\n- No review.[[2]] Gone.", "a mark past the method's own claims is removed");
   assert.deepEqual(g.beforeYouStart.map(at), [["B1"], ["B1"]]);
   assert.equal(g.steps[0].clicks[0].text, "Click.[[1]]", "steps keep their own numbering");

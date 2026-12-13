@@ -7,8 +7,11 @@ import path from "node:path";
 import { closeBrowser } from "../lib/agent/browser";
 import { runWalkthrough } from "../lib/agent/walkthrough";
 import { readGuide } from "../lib/guide/store";
+import { loadGmailSettings } from "../lib/agent/local-env";
 
 async function main() {
+  // The Gmail inbox, as on the server; without it the agent gets a throwaway inbox that many sites refuse.
+  loadGmailSettings();
   for (const slug of process.argv.slice(2)) {
     const g = await readGuide(slug);
     if (!g) {

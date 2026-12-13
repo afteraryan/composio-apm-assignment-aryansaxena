@@ -42,16 +42,17 @@ export function WalkthroughBody({ view, slug, fresh, first = 1, onExpand, fixed 
 }
 
 /**
- * A card is open while its method is worked on and folds once it finishes. When the whole walkthrough is over, the
- * methods that worked open and the rest fold; on a failed run the stopped method opens too. Each time that rule changes
- * its answer it applies again; between those times the card stays as the viewer left it.
+ * While the walkthrough runs, a card opens when its method starts and stays open after the agent moves on, so the
+ * sidebar's layout does not change under the viewer (Aryan, 13 December 2026). When the whole walkthrough is over, the
+ * methods that worked stay open and the rest fold; on a failed run the stopped method opens too. Each time that rule
+ * changes its answer it applies again; between those times the card stays as the viewer left it.
  */
 function MethodCard({ m, n, slug, fresh, live, over, reason, fixed, onExpand }: { m: Method; n: number; slug: string | null; fresh: Fresh; live: boolean; over: boolean; reason: string | null; fixed: boolean; onExpand?: () => void }) {
   // A "worked" chip that first appears while the page is open pops once.
   const pop = m.status?.status === "worked" && m.popSeq !== null && fresh(m.popSeq);
   const byCode = m.id === PLAYERS.create_by_code;
   const src = (file: string | null) => (file && slug ? `/api/walkthrough/${encodeURIComponent(slug)}/${file}` : null);
-  const ruleOpen = over ? m.status?.status === "worked" || m.stopped : m.phase === "working";
+  const ruleOpen = over ? m.status?.status === "worked" || m.stopped : m.phase !== "waiting";
   const [open, setOpen] = useState(ruleOpen);
   const [lastRule, setLastRule] = useState(ruleOpen);
   if (lastRule !== ruleOpen) {
@@ -101,15 +102,24 @@ function MethodCard({ m, n, slug, fresh, live, over, reason, fixed, onExpand }: 
       )}
     </h3>
   );
-  // A method not started yet has nothing to open.
+  // A method not started yet has nothing to open: a skeleton shows where its pictures will come, while the walkthrough runs.
   if (m.phase === "waiting")
     return (
-      <section className={`wk-method is-${m.phase}`} aria-label={`Method ${n}: ${m.title}`}>
+      <section className={`wk-method is-${m.phase}`} aria-label={`Method ${n}: ${m.title}, not started yet`}>
         {head}
+        {live && (
+          <div className="wk-skel" aria-hidden="true">
+            <i />
+            <i />
+          </div>
+        )}
       </section>
     );
   const shots = m.frames.filter((f) => f.shot);
-  const lines = m.frames.filter((f) => !f.shot && f.line);
+  // Code's registration request is shown as its own block at the top of the card it belongs to, so its answer (often
+  // the method's one success) is the first thing a reader sees (Aryan, 13 December 2026); it is not one more line.
+  const code = m.frames.filter((f) => f.byCode);
+  const lines = m.frames.filter((f) => !f.shot && f.line && !f.byCode);
   const body = (
     <>
       {m.stopped && reason && <p className="wk-reason">{reason}</p>}
@@ -117,7 +127,13 @@ function MethodCard({ m, n, slug, fresh, live, over, reason, fixed, onExpand }: 
         <CodeFrames frames={m.frames} fresh={fresh} />
       ) : (
         <>
+          {code.length > 0 && <CodeFrames frames={code} fresh={fresh} />}
           {m.media && <VideoArea media={m.media} title={m.title} src={src} fresh={fresh} />}
+          {m.media && onExpand && !fixed && (
+            <button type="button" className="wk-large" onClick={onExpand}>
+              Watch it large
+            </button>
+          )}
           {shots.length > 0 ? (
             <ShotRow frames={shots} title={m.title} src={src} fresh={fresh} live={live} />
           ) : m.phase === "working" && !m.media && lines.length === 0 ? (
@@ -154,6 +170,31 @@ function MethodCard({ m, n, slug, fresh, live, over, reason, fixed, onExpand }: 
 
 function VideoArea({ media, title, src, fresh }: { media: WalkMedia; title: string; src: (file: string | null) => string | null; fresh: Fresh }) {
   if (media.kind === "live") return <LiveView url={media.url} since={media.since} title={title} />;
+  if (media.kind === "novideo")
+    return (
+      <div className="wk-video wk-video-none">
+        <span className="wk-proc wk-none">No video: this method only read pages and sent requests</span>
+      </div>
+    );
+  if (media.kind === "later") {
+    const shot = src(media.shot);
+    return (
+      <div className="wk-video wk-video-later" role="status" aria-label={`Processing the video of ${title}`}>
+        {shot && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={shot} alt="" />
+        )}
+        <span className="wk-proc">
+          <span className="wk-spin" aria-hidden="true" />
+          Processing video
+        </span>
+      </div>
+    );
+  }
+  if (media.kind === "replay") {
+    const url = src(media.file);
+    return url ? <ReplayLive url={url} since={media.since} title={title} /> : null;
+  }
   if (media.kind === "making") return <MakingVideo since={media.since} />;
   if (media.kind === "video") {
     const url = media.url ?? src(media.file);
@@ -357,19 +398,113 @@ function LiveView({ url, since, title }: { url: string; since: number; title: st
   );
 }
 
-/** The method's video. On a live page it starts playing, muted, when it arrives; a finished run never autoplays. */
+/**
+ * A replay of a method still running: its recording plays in step with the replay's clock, with no controls, like the
+ * live browser of a real run (Aryan, 13 December 2026: a play button on a method still running made no sense). The
+ * controls come with the video once the method is over.
+ */
+function ReplayLive({ url, since, title }: { url: string; since: number; title: string }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  const clock = useRef<HTMLSpanElement>(null);
+  useEffect(
+    () =>
+      onTick(({ t }) => {
+        setText(clock.current, fmt(t - since));
+        const v = ref.current;
+        if (!v) return;
+        const want = Math.max(0, t - since);
+        if (Number.isFinite(v.duration) && want > v.duration) return;
+        if (Math.abs(v.currentTime - want) > 1.5) v.currentTime = want;
+        if (v.paused && !reducedMotion()) v.play().catch(() => {});
+      }),
+    [since],
+  );
+  return (
+    <div className="wk-video wk-live has-frame">
+      <video ref={ref} src={url} muted playsInline preload="auto" aria-label={`${title}: our agent's browser, replayed`} />
+      <span className="wk-badge wk-badge-live">
+        <i aria-hidden="true" />
+        Live (replay)
+      </span>
+      <span className="wk-badge wk-badge-clock" aria-label="Time since this method started">
+        <span ref={clock}>0:00</span>
+      </span>
+    </div>
+  );
+}
+
+/**
+ * The method's video. On a live page it starts playing, muted, when it arrives; a finished run never autoplays. Its
+ * controls sit in a bar under the picture, not over it, so they never hide the bottom of the recorded page (Aryan, 13
+ * December 2026: the play bar covered Typeform's cookie banner). A click on the picture plays or pauses.
+ */
 function VideoPlayer({ url, title, play }: { url: string; title: string; play: boolean }) {
   const ref = useRef<HTMLVideoElement>(null);
+  const [playing, setPlaying] = useState(false);
+  const [at, setAt] = useState(0);
+  const [length, setLength] = useState(0);
   useEffect(() => {
     const v = ref.current;
     if (!v || !play || reducedMotion()) return;
     v.muted = true;
     v.play().catch(() => {});
   }, [play]);
+  const toggle = () => {
+    const v = ref.current;
+    if (!v) return;
+    if (v.paused) v.play().catch(() => {});
+    else v.pause();
+  };
+  const full = () => {
+    const v = ref.current;
+    v?.requestFullscreen?.().catch(() => {});
+  };
   return (
-    <div className="wk-video wk-recorded">
-      <video ref={ref} src={url} controls playsInline preload="metadata" aria-label={`Video of ${title}`} />
-      <span className="wk-badge">Video</span>
+    <div className="wk-vplayer">
+      <div className="wk-video wk-recorded">
+        <video
+          ref={ref}
+          src={url.includes("#") ? url : `${url}#t=0.1`}
+          playsInline
+          muted
+          preload="auto"
+          aria-label={`Video of ${title}`}
+          onClick={toggle}
+          onPlay={() => setPlaying(true)}
+          onPause={() => setPlaying(false)}
+          onEnded={() => setPlaying(false)}
+          onTimeUpdate={(e) => setAt(e.currentTarget.currentTime)}
+          onLoadedMetadata={(e) => setLength(Number.isFinite(e.currentTarget.duration) ? e.currentTarget.duration : 0)}
+          onDurationChange={(e) => setLength(Number.isFinite(e.currentTarget.duration) ? e.currentTarget.duration : 0)}
+        />
+        <span className="wk-badge">Video</span>
+      </div>
+      <div className="wk-vbar">
+        <button type="button" className="wk-vbtn" onClick={toggle} aria-label={playing ? "Pause" : "Play"} title={playing ? "Pause" : "Play"}>
+          <svg viewBox="0 0 16 16" aria-hidden="true">{playing ? <path d="M5 3.5v9M11 3.5v9" /> : <path d="M5 3l8 5-8 5z" />}</svg>
+        </button>
+        <span className="wk-vtime">
+          {fmt(at)} / {fmt(length)}
+        </span>
+        <input
+          type="range"
+          className="wk-vseek"
+          min={0}
+          max={length || 0}
+          step={0.1}
+          value={Math.min(at, length || 0)}
+          aria-label={`Position in the video of ${title}`}
+          onChange={(e) => {
+            const v = ref.current;
+            if (v) v.currentTime = Number(e.currentTarget.value);
+          }}
+        />
+        <button type="button" className="wk-vbtn" onClick={full} aria-label="Full screen" title="Full screen">
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" />
+          </svg>
+        </button>
+      </div>
     </div>
   );
 }
@@ -485,7 +620,8 @@ function CallLineItem({ f, enter }: { f: WalkFrame; enter: boolean }) {
 }
 
 // ---------------------------------------------------------------------------
-// Create by code: what our code asked the provider, and what came back.
+// Code's registration request: what our code asked the provider, and what came back, as one block. It happened in our
+// code, not in the agent's browser, so no video or screenshot can show it (Aryan, 13 December 2026).
 
 function CodeFrames({ frames, fresh }: { frames: WalkFrame[]; fresh: Fresh }) {
   if (!frames.length) return null;
@@ -500,12 +636,23 @@ function CodeFrames({ frames, fresh }: { frames: WalkFrame[]; fresh: Fresh }) {
 
 function CodeFrame({ f, enter }: { f: WalkFrame; enter: boolean }) {
   const [appear] = useState(enter);
+  const result = f.line?.result ?? "";
+  const created = /^app created/i.test(result);
+  const refused = /^refused/i.test(result);
   return (
-    <div className={`wk-code-frame${appear ? " enter" : ""}`}>
-      <pre className="wk-out" tabIndex={0}>
-        {f.output ?? "Nothing came back."}
-      </pre>
+    <div className={`wk-code-frame wk-req${created ? " is-ok" : refused ? " is-no" : ""}${appear ? " enter" : ""}`}>
+      <p className="wk-req-h">{f.line?.what ?? "Asked our code to register an app"}</p>
+      {result && <p className="wk-req-r">{result.charAt(0).toUpperCase() + result.slice(1)}</p>}
       {f.text && <p className="wk-code-text">{f.text}</p>}
+      <p className="wk-req-n">Sent by our code, not in a browser, so it is not in the video. Client IDs are hidden.</p>
+      {f.output && (
+        <details className="wk-req-d">
+          <summary>What the provider answered</summary>
+          <pre className="wk-out" tabIndex={0}>
+            {f.output}
+          </pre>
+        </details>
+      )}
     </div>
   );
 }

@@ -609,6 +609,15 @@ ol.clicks { list-style: none; counter-reset: click; margin: 2px 0 14px; padding:
 .side-row .side-meter .meter i { width: 8px; height: 8px; }
 .side-tip { display: none; position: absolute; right: 0; bottom: calc(100% + 6px); z-index: 30; white-space: nowrap; font-family: var(--mono); font-size: 11px; line-height: 1.4; letter-spacing: 0.06em; text-transform: uppercase; color: var(--t1); background: var(--bg); border: 1px solid var(--line-2); border-radius: var(--radius); padding: 3px 7px; }
 .side-meter:hover .side-tip, .side-meter:focus-visible .side-tip, .side-meter:focus .side-tip { display: block; }
+/* A no-OAuth provider's time, difficulty and cost: a dash, with the reason in a tooltip that wraps. */
+.side-dash { position: relative; display: inline-block; cursor: default; color: var(--t2); outline-offset: 3px; }
+.side-dash .side-tip { left: 0; right: auto; width: 200px; white-space: normal; text-transform: none; letter-spacing: 0; }
+.side-dash:hover .side-tip, .side-dash:focus-visible .side-tip, .side-dash:focus .side-tip { display: block; }
+/* Difficulty tags: where the level comes from, under the level word (sidebar) or alone (overview). */
+.side-tip-note { display: block; width: 190px; margin-top: 2px; white-space: normal; text-transform: none; letter-spacing: 0; font-family: var(--sans); font-size: 12px; color: var(--t2); }
+.level-meter.has-tip { position: relative; cursor: default; outline-offset: 3px; }
+.level-meter.has-tip .side-tip-wide { left: 0; right: auto; width: 220px; white-space: normal; text-transform: none; letter-spacing: 0; font-weight: 400; font-family: var(--sans); font-size: 12px; }
+.level-meter.has-tip:hover .side-tip, .level-meter.has-tip:focus-visible .side-tip, .level-meter.has-tip:focus .side-tip { display: block; }
 
 /* A long cost value ("Paid, $500 to $4,500 if restricted") drops under its label instead of squeezing beside it. */
 .guide-side .cost-line { flex-wrap: wrap; column-gap: 8px; row-gap: 0; }
@@ -782,6 +791,12 @@ ol.clicks { list-style: none; counter-reset: click; margin: 2px 0 14px; padding:
 .step-walk-did { margin: 0 0 10px; font-size: 14px; line-height: 1.5; color: var(--t2); }
 .walk-stopped { display: flex; align-items: center; gap: 8px; margin: 10px 0 0; font-size: 14px; color: var(--t3); }
 .walk-stopped .owner-icon { margin: 0; flex: none; }
+/* What our agent found that a step gets wrong or leaves out, and the line that marks the sign-up step. */
+.walk-found { margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--line-2); border-left: 3px solid var(--unverified); border-radius: var(--radius); font-size: 14px; color: var(--t2); }
+.walk-found p { margin: 4px 0 0; }
+.walk-found .walk-found-h { display: flex; align-items: center; gap: 8px; margin: 0; color: var(--t1); font-weight: 600; }
+.walk-found .owner-icon { margin: 0; flex: none; }
+.step-account { margin: 0 0 10px; font-size: 14px; color: var(--t1); font-weight: 600; }
 .by-code-head { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; margin: 0 0 8px; }
 .by-code-head h3 { display: flex; align-items: center; gap: 10px; margin: 0; min-width: 0; }
 .by-code-head h3 .method-icon { flex: none; color: var(--t2); }
@@ -1000,3 +1015,43 @@ details[data-closing][data-closing][data-closing] > summary .step-chev { transfo
 .composio-answer p { margin: 0 0 8px; }
 .composio-answer p:last-child { margin-bottom: 0; }
 .composio-answer .composio-heading { margin: 0 0 10px; padding: 0; border: 0; font-size: 20px; }
+
+/* "Did you mean?" group in the search dropdown: a likely misspelling. */
+.sugg-heading-typo { color: var(--unverified); }
+
+/* The "Finding" page: what the server answered under the search box (components/StartFlow.tsx). */
+.start-page .search { margin-top: 0; }
+.search-field input:read-only { color: var(--t2); }
+.ask-card { margin-top: 18px; border: 1px solid rgba(255, 255, 255, .14); border-radius: 8px; background: #151515; padding: 18px; }
+.ask-card-neutral { border-left: 3px solid rgba(255, 255, 255, .7); }
+.ask-card-amber { border-color: rgba(223, 179, 95, .4); border-left: 3px solid var(--unverified); }
+.ask-top { display: flex; align-items: center; gap: 14px; }
+.ask-title { margin: 0; font-size: 21px; font-weight: 400; letter-spacing: -.015em; line-height: 1.2; color: var(--t1); }
+.ask-title-small { font-size: 18px; }
+.ask-sum { margin: 3px 0 0; font-size: 13.5px; color: var(--t2); }
+.ask-mono { font-family: var(--mono); font-size: 12.5px; color: var(--t2); }
+.ask-about { margin: 10px 0 0; font-size: 13.5px; color: var(--t3); }
+.ask-actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.ask-btn { border-radius: 6px; padding: 11px 14px; }
+.ask-hint { margin: 10px 0 0; font-size: 13.5px; color: var(--t3); }
+.ask-icon { width: 40px; height: 40px; flex: none; border-radius: 8px; display: grid; place-items: center; background: rgba(223, 179, 95, .15); border: 1px solid rgba(223, 179, 95, .4); color: var(--unverified); }
+.ask-letter { width: 40px; height: 40px; flex: none; border-radius: 8px; background: var(--surface); border: 1px solid var(--line-2); display: inline-flex; align-items: center; justify-content: center; font-family: var(--mono); font-weight: 500; color: var(--t1); }
+.start-page .ask-link { margin: 18px 0 0; }
+.ask-steps { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+.ask-steps li { display: flex; gap: 10px; align-items: center; font-size: 14.5px; color: var(--t2); }
+.ask-step-mark { font-family: var(--mono); width: 16px; }
+.ask-step-done { color: var(--tested); }
+.ask-steps .ask-step-now { color: var(--t1); }
+.ask-steps .ask-step-later { color: var(--t3); }
+.ask-error { margin-top: 10px; display: flex; gap: 10px; align-items: center; border: 1px solid var(--blocker); border-radius: var(--radius); color: var(--t1); padding: 10px 12px; font-size: 14.5px; }
+.ask-error-icon { width: 20px; height: 20px; flex: none; border-radius: 5px; display: inline-flex; align-items: center; justify-content: center; background: rgba(232, 128, 111, .15); border: 1px solid rgba(232, 128, 111, .45); color: var(--blocker); }
+.sugg-status .sugg-key-inline { margin-left: 0; }
+.ask-home { margin: 18px 0 0; }
+
+/* Scrollbars: thin and faint everywhere, so they never weigh on the page or the run rail (Aryan, 13 December 2026). */
+* { scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.1) transparent; }
+*:hover { scrollbar-color: rgba(255, 255, 255, 0.18) transparent; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.1); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.2); }

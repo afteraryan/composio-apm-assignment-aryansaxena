@@ -33,6 +33,8 @@ export type MethodBoxItem = {
   codeRef?: ReactNode;
   /** Shown under the request and answer: what a person found when they used the app our code created. */
   codeNote?: ReactNode;
+  /** The method's own time and cost (Aryan, 13 December 2026), each with its proof number. Missing on older guides. */
+  values?: { label: string; value: string; proof: ReactNode }[];
 };
 
 /** The address without https:// and www., for reading. */
@@ -135,14 +137,25 @@ export default function MethodBoxes({ items }: { items: MethodBoxItem[] }) {
               <div className="way-body">
                 <Markdown text={m.description} />
                 <RefLine numbers={m.sources} />
-                {m.where && (
+                {(m.where || (m.values ?? []).length > 0) && (
                   <dl className="way-facts">
-                    <div className="way-fact">
-                      <dt>Where</dt>
-                      <dd>
-                        <Address value={m.where} />
-                      </dd>
-                    </div>
+                    {m.where && (
+                      <div className="way-fact">
+                        <dt>Where</dt>
+                        <dd>
+                          <Address value={m.where} />
+                        </dd>
+                      </div>
+                    )}
+                    {(m.values ?? []).map((v) => (
+                      <div key={v.label} className="way-fact">
+                        <dt>{v.label}</dt>
+                        <dd>
+                          {v.value}
+                          {v.proof}
+                        </dd>
+                      </div>
+                    ))}
                   </dl>
                 )}
                 <Extras title={m.listedBy === "code" ? "The provider's settings say" : "The docs say"} list={m.extras} />

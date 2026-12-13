@@ -31,7 +31,8 @@ function ContactGroup({ title, icon, contacts, empty }: { title: string; icon: R
 }
 
 /** "Who to contact when you are stuck": the provider's channels, then Composio's. */
-export function HelpContacts({ providerName, providerLogo, providerContacts, composioToolkitUrl }: { providerName: string; providerLogo: ReactNode; providerContacts: HelpContact[] | null; composioToolkitUrl: string | null }) {
+/** composioShown: false when Composio cannot connect the provider in any way; then Composio's contacts are left out. */
+export function HelpContacts({ providerName, providerLogo, providerContacts, composioToolkitUrl, composioShown = true }: { providerName: string; providerLogo: ReactNode; providerContacts: HelpContact[] | null; composioToolkitUrl: string | null; composioShown?: boolean }) {
   const composio = composioToolkitUrl
     ? [
         {
@@ -57,6 +58,7 @@ export function HelpContacts({ providerName, providerLogo, providerContacts, com
             : `No developer contact for ${providerName} was found.`
         }
       />
+      {composioShown && (
       <ContactGroup
         title="Composio"
         // eslint-disable-next-line @next/next/no-img-element
@@ -64,6 +66,7 @@ export function HelpContacts({ providerName, providerLogo, providerContacts, com
         contacts={composio}
         empty=""
       />
+      )}
     </>
   );
 }

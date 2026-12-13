@@ -71,7 +71,7 @@ function setup(over: Partial<Stages> = {}) {
     ...over,
   };
   const emit = (kind: RunEvent["kind"], message: string) => void events.push({ seq: events.length + 1, at: "", elapsedMs: 0, kind, message });
-  const run = () => withMeter(new RunMeter(3.5, "test"), () => execute(record, emit, { name: "Slack", website: null, consoleUrlGuess: null, typed: "slack" }, stages));
+  const run = () => withMeter(new RunMeter(3.5, "test"), () => execute(record, emit, { name: "Slack", website: null, docsUrlGuess: null, typed: "slack" }, stages));
   return { run, log, savedGuides, events, written };
 }
 

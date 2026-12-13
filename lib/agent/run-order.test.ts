@@ -47,6 +47,7 @@ function deps(over: Over = {}): Partial<RunDeps> {
     ledger: over.ledger ?? new Ledger({ dir, notify: async () => {}, enforce: () => true }),
     visitors: over.visitors ?? new VisitorLimits({ dir }),
     triageCache: over.triageCache ?? new Map(),
+    library: over.library ?? (async () => []),
     readGuide: async (slug: string) => {
       calls.push(`read:${slug}`);
       return savedSlugs.includes(slug) ? guide(slug, over.statuses?.[slug]) : null;
@@ -55,7 +56,7 @@ function deps(over: Over = {}): Partial<RunDeps> {
       over.triage ??
       (async (input: string) => {
         calls.push("triage");
-        return { ok: true as const, name: input, slug: over.triageSlug ?? input.toLowerCase().replace(/[^a-z0-9]+/g, "-"), website: null, consoleUrlGuess: null, costUsd: 0 };
+        return { ok: true as const, name: input, slug: over.triageSlug ?? input.toLowerCase().replace(/[^a-z0-9]+/g, "-"), website: null, docsUrlGuess: null, costUsd: 0 };
       }),
     execute: async (_r: unknown, _e: unknown, p: { typed: string }) => {
       calls.push("execute");
@@ -268,7 +269,7 @@ test("locally a local guess after a failed triage call still starts a run, and i
   calls.length = 0;
   const guess = async (input: string): Promise<TriageResult> => {
     calls.push("triage");
-    return { ok: true, name: input, slug: "guessed", website: null, consoleUrlGuess: null, costUsd: 0, fallback: true };
+    return { ok: true, name: input, slug: "guessed", website: null, docsUrlGuess: null, costUsd: 0, fallback: true };
   };
   const d = deps({ triage: guess as unknown as RunDeps["triage"] });
   d.ledger = new Ledger({ dir: mkdtempSync(path.join(os.tmpdir(), "run-order-local-")), notify: async () => {} });
@@ -800,7 +801,7 @@ for (const fails of [false, true]) {
     let live = null as Awaited<ReturnType<typeof loadRunUsage>>;
     d.triage = async (input: string) => {
       currentMeter()!.addQuery(usageOf("Verifying the app", "before", 0.001));
-      return { ok: true as const, name: input, slug: input.toLowerCase(), website: null, consoleUrlGuess: null, costUsd: 0.001 };
+      return { ok: true as const, name: input, slug: input.toLowerCase(), website: null, docsUrlGuess: null, costUsd: 0.001 };
     };
     d.execute = (async (record: RunRecord) => {
       const m = currentMeter()!;
@@ -831,3 +832,41 @@ for (const fails of [false, true]) {
     assert.equal(await loadRunUsage("no-such-run"), null);
   });
 }
+
+test("a misspelling of a library guide is asked about for free, before triage", async () => {
+  calls.length = 0;
+  const library = async () => [{ name: "Granola", slug: "granola" }];
+  const r = await runGuide("gronola", { visitor: "v1", deps: deps({ library }) });
+  assert.ok(!r.ok && r.httpStatus === 409);
+  assert.equal(r.ask?.type, "did_you_mean");
+  assert.equal(r.ask?.type === "did_you_mean" && r.ask.slug, "granola");
+  assert.equal(triageCalls(), 0);
+});
+
+test("after 'No, research what I typed' the free spelling check is skipped and triage decides", async () => {
+  calls.length = 0;
+  const library = async () => [{ name: "Granola", slug: "granola" }];
+  const r = await runGuide("gronola", { visitor: "v1", exact: true, deps: deps({ library }) });
+  assert.ok(r.ok);
+  await r.finished;
+  assert.equal(triageCalls(), 1);
+});
+
+test("a name exactly on Composio's list is not taken for a misspelling of a library guide", async () => {
+  calls.length = 0;
+  // Zoho is on Composio's list and one letter from Zoom.
+  const library = async () => [{ name: "Zoom", slug: "zoom" }];
+  const r = await runGuide("Zoho", { visitor: "v1", deps: deps({ library }) });
+  assert.ok(r.ok);
+  await r.finished;
+  assert.equal(triageCalls(), 1);
+});
+
+test("a question from triage reaches the visitor and starts no run", async () => {
+  calls.length = 0;
+  const notFound = async (): Promise<TriageResult> => ({ ok: false, message: "We could not find it.", costUsd: 0, ask: { type: "need_link", typed: "zorblax" } });
+  const d = deps({ triage: notFound as unknown as RunDeps["triage"] });
+  const r = await runGuide("zorblax", { visitor: "v1", deps: d });
+  assert.ok(!r.ok && r.httpStatus === 409 && r.ask?.type === "need_link");
+  assert.equal(calls.includes("execute"), false);
+});

@@ -72,7 +72,9 @@ export function methodBlocks(g: Pick<Guide, "steps" | "registration" | "walkthro
   const calls = [...(w.signUp?.calls ?? []), ...w.calls];
   return (view?.players ?? []).map((p, i) => {
     const media = p.media?.kind === "video" && p.media.file ? { file: p.media.file, durationMs: p.media.durationMs } : null;
-    const code = p.id === PLAYERS.create_by_code ? p.frames.map((f) => f.output).filter((o): o is string => !!o) : [];
+    // Code's registration request and answer, in the block of the method it was sent for (13 December 2026 on), or in
+    // the Create by code block when code sent it with no method.
+    const code = p.frames.filter((f) => p.id === PLAYERS.create_by_code || f.byCode).map((f) => f.output).filter((o): o is string => !!o);
     const at = media ? videoMoments(videos, p.id) : new Map<string, number>();
     const moments = calls.flatMap((c): KeyMoment[] => {
       if (playerOf(c) !== p.id) return [];

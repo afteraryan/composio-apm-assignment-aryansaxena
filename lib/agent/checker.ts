@@ -42,7 +42,7 @@ const checkable = (c: Claim) => c.evidence.label === "quote_confirmed" && !!c.so
  * Ids of the claims behind the difficulty facts and the two time estimates (own account, outside users).
  * These are always checked, because the tier and the headline waits rest on them.
  */
-export function requiredClaimIds(g: Pick<Guide, "facts" | "time">): Set<string> {
+export function requiredClaimIds(g: Pick<Guide, "facts" | "time"> & Partial<Pick<Guide, "alternateMethods">>): Set<string> {
   const ids = new Set<string>();
   for (const k of FACT_KEYS) {
     const f = g.facts[k];
@@ -52,6 +52,10 @@ export function requiredClaimIds(g: Pick<Guide, "facts" | "time">): Set<string> 
     if (t.providerStatedWait) ids.add(t.providerStatedWait.claim.id);
     if (t.developerReportedWait) ids.add(t.developerReportedWait.claim.id);
     for (const p of t.waitParts ?? []) ids.add(p.claim.id);
+  }
+  for (const m of g.alternateMethods ?? []) {
+    if (m.readyToTest) ids.add(m.readyToTest.claim.id);
+    if (m.cost) ids.add(m.cost.claim.id);
   }
   return ids;
 }

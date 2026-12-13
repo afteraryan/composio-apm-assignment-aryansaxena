@@ -68,7 +68,7 @@ export function toolkitSlugOf(c: Pick<ComposioAnswer, "toolkitUrl">): string | n
 }
 
 /** True when Composio can connect this provider's OAuth app (with its shared app or with the developer's own). */
-export function composioConnects(c: Pick<ComposioAnswer, "managedOAuth" | "toolkitUrl" | "relatedToolkits">): boolean {
+export function composioConnects(c: Pick<ComposioAnswer, "managedOAuth" | "toolkitUrl" | "relatedToolkits" | "support">): boolean {
   const s = composioSupport(c);
   return (s === "shared_app" || s === "own_app") && !!toolkitSlugOf(c);
 }

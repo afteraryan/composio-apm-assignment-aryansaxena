@@ -104,11 +104,12 @@ export type LoggedCall = z.infer<typeof LoggedCallSchema>;
 export type Problem = { where: string; what: string };
 
 /** Every check code does on a report. Pure: the same report and calls always give the same problems. */
-export function checkReport(steps: StepLine[], tries: TryLine[], calls: LoggedCall[], stepCount: number): Problem[] {
+/** everyStep: the report must have a line for every step (reports before 13 December 2026); later ones list only some. */
+export function checkReport(steps: StepLine[], tries: TryLine[], calls: LoggedCall[], stepCount: number, everyStep = true): Problem[] {
   const problems: Problem[] = [];
   const byId = new Map(calls.map((c) => [c.id, c]));
   const numbers = steps.map((s) => s.number);
-  for (let n = 1; n <= stepCount; n++) if (!numbers.includes(n)) problems.push({ where: `step ${n}`, what: "The report leaves this step out." });
+  if (everyStep) for (let n = 1; n <= stepCount; n++) if (!numbers.includes(n)) problems.push({ where: `step ${n}`, what: "The report leaves this step out." });
   for (const n of numbers) if (n < 1 || n > stepCount || numbers.indexOf(n) !== numbers.lastIndexOf(n)) problems.push({ where: `step ${n}`, what: "No such step, or reported twice." });
 
   const lines: [string, Line][] = [...steps.map((s) => [`step ${s.number}`, s] as [string, Line]), ...tries.map((t) => [`${t.kind} ${t.target}`, t] as [string, Line])];
@@ -262,6 +263,18 @@ export const WalkthroughSchema = z.object({
   signUp: SignUpSchema.optional(),
   /** The agent's own result for each method it was given or found, kept apart from what the docs say (guide.alternateMethods). Missing before the one agent. */
   methodResults: z.array(AgentMethodResultSchema).optional(),
+  /**
+   * The agent's own report on the primary method's part without signing in: finished with no account, or the step that
+   * needed one and what its page asked for. Missing before 13 December 2026, when the report had a line for every step.
+   */
+  primaryWithoutSigningIn: z
+    .object({ finished: z.boolean(), accountStep: z.number().int().nullable(), pageNote: z.string().nullable().optional(), pageAsked: z.enum(["sign_in", "refused", "bot_check", "no_sign_in"]).nullable(), proof: z.array(z.string()) })
+    .optional(),
+  /**
+   * The agent's differences from the guide, each with its step (null for none) and proof. Missing before 13 December
+   * 2026; method (the method's number, 1 the guide's own steps) from the evening of 13 December 2026.
+   */
+  differences: z.array(z.object({ method: z.number().int().optional(), step: z.number().int().nullable(), difference: z.string(), proof: z.array(z.string()) })).optional(),
   /** The first step where the walkthrough could go no further, decided by code. Null when it never stopped. */
   stoppedAtStep: z.number().nullable(),
   /** Problems code found in the agent's report. */
@@ -477,6 +490,11 @@ export const PLAYERS = {
   /** The guide's steps, checked without an account. */
   browser: "Browser",
 } as const;
+/**
+ * What a method is called on the page. The primary method ("Sign up" inside the code) is the guide's own steps, with
+ * or without a sign-up: Granola has none, and its card said "Sign up: did not work" (Aryan, 13 December 2026).
+ */
+export const methodTitle = (id: string): string => (id === PLAYERS.sign_up ? "The guide's steps" : id);
 const methodKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 /** Do two method names mean the same method: the same letters and digits, or one holds the other (at least 6 of them). */
 export function sameMethod(a: string, b: string): boolean {
@@ -530,12 +548,39 @@ export type WalkthroughEventData =
  */
 export type MethodStatus = { name: string; status: "worked" | "blocked" | "neutral" | "failed"; label: string };
 
+/** The agent's own result for the primary method: named "main" before 13 December 2026, "primary" after. */
+export function primaryResult(results: { name: string; status: string }[] | null | undefined): { name: string; status: string } | null {
+  return (results ?? []).find((r) => /^(?:main|primary)(?: method)?$/i.test(r.name.trim()) || sameMethod(r.name, PLAYERS.sign_up)) ?? null;
+}
+
+/** Code's answer to its registration request as a method's result, or null when no request was sent. */
+function registrationStatus(r: { result: string; mcpOnly: boolean }, name: string): MethodStatus | null {
+  if (r.result === "not_checked") return null;
+  return r.result === "allowed"
+    ? r.mcpOnly
+      ? { name, status: "worked", label: "Worked: MCP server only" }
+      : { name, status: "worked", label: "App created" }
+    : r.result === "refused"
+      ? { name, status: "blocked", label: "Blocked: refused" }
+      : r.result === "not_offered"
+        ? { name, status: "neutral", label: "Not offered" }
+        : { name, status: "neutral", label: "No clear answer" };
+}
+
+/** The primary method's label when it stopped where an account was needed, by what that page asked for. */
+const ASKED_LABEL: Record<"sign_in" | "refused" | "bot_check" | "no_sign_in", string> = {
+  sign_in: "Blocked: needs an account",
+  refused: "Blocked: the site refused the sign-up",
+  bot_check: "Blocked: human check",
+  no_sign_in: "Blocked: no sign-in on the website",
+};
+
 /** A method code closed when its share of the time ran out, before it worked or was stopped. */
 export const TIME_UP_LABEL = "Not finished: time ran out";
 
 export function methodStatuses(g: {
-  registration?: { result: string; mcpOnly: boolean } | null;
-  walkthrough?: (Pick<Walkthrough, "signUp" | "steps" | "tries" | "calls" | "stoppedAtStep"> & Partial<Pick<Walkthrough, "methodResults">>) | null;
+  registration?: { result: string; mcpOnly: boolean; method?: string | null } | null;
+  walkthrough?: (Pick<Walkthrough, "signUp" | "steps" | "tries" | "calls" | "stoppedAtStep"> & Partial<Pick<Walkthrough, "methodResults" | "primaryWithoutSigningIn">>) | null;
 }): MethodStatus[] {
   const w = g.walkthrough;
   const out: MethodStatus[] = [];
@@ -545,20 +590,37 @@ export function methodStatuses(g: {
     // stopped it, else the agent's own label). The result line says both. Only the main way's calls count here: what
     // another way reached is that way's own result, below.
     const main = s.calls.filter((c) => playerOf(c) === PLAYERS.sign_up);
-    const reached = signUpReached({ ...s, calls: main, appCreatedAt: s.appCreatedAt && main.some((c) => c.id === s.appCreatedAt) ? s.appCreatedAt : null });
-    const ending = signUpEnding(s);
+    // Before 13 December 2026 the outcome was the agent's one word for the whole run: "app_created" when any method
+    // registered an app. An app registered for another method is that method's result, not the sign-up's (Typeform,
+    // 12 December 2026: sign-up refused, the MCP connector registered an app, and the Sign up card said "App registered").
+    const elsewhere = !!g.registration?.method && !sameMethod(g.registration.method, PLAYERS.sign_up) && !/^(?:main|primary)(?: method)?$/i.test(g.registration.method.trim());
+    const outcome = s.outcome === "app_created" && elsewhere && !(s.appCreatedAt && main.some((c) => c.id === s.appCreatedAt)) ? "stuck" : s.outcome;
+    const reached = signUpReached({ ...s, outcome, calls: main, appCreatedAt: s.appCreatedAt && main.some((c) => c.id === s.appCreatedAt) ? s.appCreatedAt : null });
+    const ending = signUpEnding({ ...s, outcome });
     const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+    const noAccountNeeded = !!w?.primaryWithoutSigningIn?.finished;
+    // The agent's own result for the primary method ("main" before 13 December 2026, "primary" after). It decides when
+    // code's facts say neither "registered" nor "account": a sign-up label never says "did not work" when the agent
+    // reports the method worked (Granola, 12 December 2026: an app made by code, no sign-up page at all).
+    const own = primaryResult(w?.methodResults);
+    // Where the primary method needed an account and what its page asked for, from the agent's report (13 December 2026 on).
+    const asked = w?.primaryWithoutSigningIn?.pageAsked ?? null;
+    const askedLabel = !s.stop && asked ? ASKED_LABEL[asked] : null;
     out.push(
       reached.has("App registered")
         ? { name: PLAYERS.sign_up, status: "worked", label: "App registered" }
+        : noAccountNeeded && !reached.has("Account created")
+          ? { name: PLAYERS.sign_up, status: "neutral", label: "Not needed: worked without signing in" }
         : reached.has("Account created")
           ? { name: PLAYERS.sign_up, status: "worked", label: ending ? `Account created, then ${ending}` : "Account created" }
-          : s.outcome === "failed"
+          : outcome === "failed"
             ? // The try itself broke (our usage or time limit, an error): the site was not tested, so this is no failure of it.
               { name: PLAYERS.sign_up, status: "neutral", label: "Not tested" }
-            : s.outcome === "needs_person" || s.outcome === "blocked" || s.outcome === "email_refused"
-              ? { name: PLAYERS.sign_up, status: "blocked", label: cap(ending ?? "blocked") }
-              : { name: PLAYERS.sign_up, status: "failed", label: cap(ending ?? "did not work") },
+            : own?.status === "worked"
+              ? { name: PLAYERS.sign_up, status: "worked", label: "Worked" }
+              : outcome === "needs_person" || outcome === "blocked" || outcome === "email_refused" || own?.status === "blocked"
+                ? { name: PLAYERS.sign_up, status: "blocked", label: askedLabel ?? cap((ending ?? "blocked").replace(/^did not work: /, "blocked: ")) }
+                : { name: PLAYERS.sign_up, status: "failed", label: cap(ending ?? "did not work") },
     );
   }
   // Other ways the sign-up agent tried (each action names its way): each is its own method, judged by code.
@@ -583,30 +645,33 @@ export function methodStatuses(g: {
     if (s?.appCreatedAt && calls.some((c) => c.id === s.appCreatedAt)) out.push({ name, status: "worked", label: "App registered" });
     else if (calls.some((c) => c.key === "A person is needed here") || s?.wayStops?.[name]) out.push({ name, status: "blocked", label: "Blocked: a person is needed" });
     else if (s?.timeUp?.includes(name)) out.push({ name, status: "neutral", label: TIME_UP_LABEL });
-    else out.push({ name, status: "neutral", label: `Tried ${calls.length} ${calls.length === 1 ? "action" : "actions"}` });
+    else {
+      // The agent's own result for a method it acted on, the same as the guide page's box shows; "Tried N actions" only
+      // when its report has none (Granola, 12 December 2026: "Blocked" on the page, "Tried 1 action" in the run).
+      // Else code's answer to the registration it sent for this method, which is the method's own result too.
+      const r = (w?.methodResults ?? []).find((x) => sameMethod(methodName(x.name) ?? x.name, name));
+      const code = g.registration?.method && sameMethod(g.registration.method, name) ? registrationStatus(g.registration, name) : null;
+      out.push(
+        r?.status === "worked"
+          ? { name, status: "worked", label: "Worked" }
+          : r?.status === "blocked"
+            ? { name, status: "blocked", label: "Blocked" }
+            : r?.status === "not_tried"
+              ? { name, status: "neutral", label: "Not tried" }
+              : (code ?? { name, status: "neutral", label: `Tried ${calls.length} ${calls.length === 1 ? "action" : "actions"}` }),
+      );
+    }
   }
   // Every listed way gets a result: the ones the agent never acted on, with code's reason.
   for (const n of s?.notTried ?? []) if (!out.some((m) => m.name === n.name)) out.push({ name: n.name, status: "neutral", label: n.reason ? `Not tried: ${n.reason}` : "Not tried" });
   // Methods the agent reported on but never acted on: their result is the agent's own (its reason is on the guide page).
   for (const r of w?.methodResults ?? []) {
     const name = methodName(r.name);
-    if (!name || sameMethod(name, PLAYERS.sign_up) || sameMethod(name, PLAYERS.browser) || /^main(?: method)?$/i.test(name) || out.some((m) => sameMethod(m.name, name))) continue;
+    if (!name || sameMethod(name, PLAYERS.sign_up) || sameMethod(name, PLAYERS.browser) || /^(?:main|primary)(?: method)?$/i.test(name) || out.some((m) => sameMethod(m.name, name))) continue;
     out.push(r.status === "worked" ? { name, status: "worked", label: "Worked" } : r.status === "blocked" ? { name, status: "blocked", label: "Blocked" } : { name, status: "neutral", label: "Not tried" });
   }
-  const r = g.registration;
-  if (r && r.result !== "not_checked") {
-    out.push(
-      r.result === "allowed"
-        ? r.mcpOnly
-          ? { name: PLAYERS.create_by_code, status: "worked", label: "Worked: MCP server only" }
-          : { name: PLAYERS.create_by_code, status: "worked", label: "App created" }
-        : r.result === "refused"
-          ? { name: PLAYERS.create_by_code, status: "blocked", label: "Blocked: refused" }
-          : r.result === "not_offered"
-            ? { name: PLAYERS.create_by_code, status: "neutral", label: "Not offered" }
-            : { name: PLAYERS.create_by_code, status: "neutral", label: "No clear answer" },
-    );
-  }
+  const code = g.registration ? registrationStatus(g.registration, PLAYERS.create_by_code) : null;
+  if (code) out.push(code);
   if (w) {
     const byMethod = new Map<string, LoggedCall[]>();
     for (const c of w.calls) {

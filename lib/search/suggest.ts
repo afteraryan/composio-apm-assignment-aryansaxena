@@ -4,6 +4,7 @@
  */
 import type { DifficultyLevel } from "../guide/schema";
 import { popularity } from "./popular";
+import { spellingsOf, typoMatches } from "./typo";
 
 /** A guide in the library, reduced to what a suggestion row needs. */
 export type LibraryEntry = {
@@ -22,7 +23,8 @@ export type LibraryEntry = {
 /** An app from Composio's list that has no guide yet. */
 export type KnownEntry = { name: string; slug: string; parent: string | null };
 
-export type MatchKind = "exact" | "name_prefix" | "word_prefix" | "domain" | "parent" | "substring";
+/** typo: the name is a few letters away from what was typed, offered only when nothing matches in any other way. */
+export type MatchKind = "exact" | "name_prefix" | "word_prefix" | "domain" | "parent" | "substring" | "typo";
 
 export type Suggestion =
   | { kind: "guide"; entry: LibraryEntry; match: MatchKind; highlight: [number, number] | null }
@@ -37,7 +39,7 @@ export type SuggestResult = {
 
 export const MAX_SUGGESTIONS = 8;
 
-const RANK: Record<MatchKind, number> = { exact: 0, name_prefix: 1, word_prefix: 2, domain: 3, parent: 4, substring: 5 };
+const RANK: Record<MatchKind, number> = { exact: 0, name_prefix: 1, word_prefix: 2, domain: 3, parent: 4, substring: 5, typo: 6 };
 
 /** Lower case, letters and digits only: "Google  Calendar" and "google-calendar" both become "googlecalendar". */
 export const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
@@ -138,6 +140,15 @@ export function suggest(query: string, library: LibraryEntry[], known: KnownEntr
     }),
     true,
   ).slice(0, Math.max(0, max - guides.length));
+
+  // Nothing matched the way it was typed: offer names it may be a misspelling of, library guides first.
+  if (!domain && guides.length === 0 && knownHits.length === 0) {
+    guides.push(...typoMatches(typed, library).slice(0, max).map(({ entry }) => ({ kind: "guide" as const, entry, match: "typo" as const, highlight: null })));
+    // "Granola MCP" on Composio's list is the same app as a Granola guide: offer the guide only.
+    const libSpellings = new Set(library.flatMap(spellingsOf));
+    const fromKnown = typoMatches(typed, known.filter((k) => !spellingsOf(k).some((n) => libSpellings.has(n))));
+    knownHits.push(...fromKnown.slice(0, Math.max(0, max - guides.length)).map(({ entry }) => ({ kind: "known" as const, entry, match: "typo" as const, highlight: null })));
+  }
 
   const nq = norm(typed);
   const exactGuide = library.some((g) => norm(g.name) === nq || norm(g.slug) === nq);

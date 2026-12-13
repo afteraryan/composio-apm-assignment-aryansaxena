@@ -12,7 +12,7 @@
  */
 import type { GuideStep, RunEvent } from "../guide/schema";
 import { displayOrder } from "../guide/session-code";
-import { PLAYERS, playerOf, sameMethod, wasTried, type Line, type LoggedCall, type MethodStatus, type Player, type Walkthrough, type WalkthroughEventData } from "../guide/walkthrough";
+import { PLAYERS, methodTitle, playerOf, sameMethod, wasTried, type Line, type LoggedCall, type MethodStatus, type Player, type Walkthrough, type WalkthroughEventData } from "../guide/walkthrough";
 import { REACHED_SHORT, callSummary as shownOutput } from "../../components/ProofWalkthrough";
 import { SIGN_UP_TAG, TIME_NOTE, firstLine, signUpLabel, stopTextOf } from "../guide/signup-view";
 import { host, sec, type Activity, type AgentView, type PhaseView } from "./model";
@@ -104,6 +104,22 @@ export type WalkMedia =
   | { kind: "live"; url: string; since: number }
   | { kind: "making"; since: number }
   | { kind: "video"; url: string | null; file: string | null; durationMs: number | null; seq: number }
+  /**
+   * A replay of a method still running: its finished recording stands in for the live picture, played in step with the
+   * replay's clock from `since` (the run time it started), with no controls, as a real run shows the live browser.
+   */
+  | { kind: "replay"; file: string; since: number }
+  /**
+   * A method the agent has moved on from while the walkthrough still runs: its live picture is over and its video is
+   * made when the walkthrough ends. Its last screenshot stays in the video area, so the area never just disappears
+   * (Aryan, 13 December 2026).
+   */
+  | { kind: "later"; shot: string | null }
+  /**
+   * A method that showed the live browser but kept no screenshot (it only opened pages to read them or sent requests):
+   * no video will be made for it, so its area says so instead of waiting for one (Atlassian's MCP method, 13 December 2026).
+   */
+  | { kind: "novideo" }
   | { kind: "failed"; shot: string | null }
   | { kind: "stopped"; shot: string };
 
@@ -122,6 +138,8 @@ export type WalkView = {
   reason: string | null;
   /** The drawer row, shaped like the other agents' rows. */
   agent: AgentView;
+  /** The agent's own summary of the whole walkthrough, once it is done; else null. */
+  summary: string | null;
 };
 
 /** typical: seconds, the mean of three full runs on 12 December 2026 (pipedrive 205, typeform 311, miro 262; see TYPICAL in model.ts). */
@@ -272,6 +290,9 @@ function callText(c: LoggedCall): string {
   return `Opened ${u ?? "a page"}: ${callTag(c)}.`;
 }
 
+/** Actions that do no work in the browser: fetches, reads and code's registration request. */
+const FETCHES = ["open_address", "read_doc", "register_app", "create_by_code_result", "check_inbox", "finish_method", "new_route"];
+const lowerFirst = (t: string) => t.charAt(0).toLowerCase() + t.slice(1);
 const cutTo = (t: string, n: number) => (t.length > n ? `${t.slice(0, n - 1).trimEnd()}...` : t);
 const bare = (u: string) => u.split(/[?#]/)[0].replace(/\/+$/, "").toLowerCase();
 const isRegistration = (c: LoggedCall) => c.tool === "create_by_code_result" || c.tool === "register_app";
@@ -328,6 +349,11 @@ export function callLine(c: LoggedCall): CallLine {
     return { what: "Read the page's text", result: n ? `${n} elements on the page` : cutTo(raw.split("\n")[0] ?? "", 80) || "nothing came back" };
   }
   const first = raw.split("\n")[0]?.trim() ?? "";
+  if (c.tool === "check_inbox") return { what: "Checked the inbox", result: hide(cutTo(first, 80)) || "nothing came back" };
+  // A look that kept no picture: the page had not changed since the last one shown.
+  if (c.tool === "screenshot") return { what: "Looked at the page again", result: "no change since the last screenshot" };
+  if (c.tool === "get_page_text") return { what: "Read the page's text", result: cutTo(first, 80) || "nothing came back" };
+  if (c.tool === "wait") return { what: "Waited for the page", result: cutTo(first, 80) || "done" };
   return { what: c.tool.replace(/_/g, " "), result: hide(cutTo(first, 80)) || "nothing came back" };
 }
 /** Client IDs are never shown. */
@@ -384,26 +410,105 @@ export type WalkOptions = {
    * separate "Create by code" card. Until the guide is known, the method named on the register_app call is used.
    */
   codeMethod?: string | null;
+  /**
+   * The methods the guide plans before the agent starts (Aryan, 13 December 2026): its own steps ("Sign up"), then its
+   * alternate methods, by name. While the walkthrough runs, each one not started yet shows as a waiting card in this
+   * order; a method the agent finds on its own is added when its first action comes.
+   */
+  planned?: string[] | null;
 };
 
-/** Which status a method shows when two apply: the one that says the most. */
-const STATUS_RANK: Record<MethodStatus["status"], number> = { worked: 0, blocked: 1, failed: 2, neutral: 3 };
 
 /**
- * The method each call shows under. Code's registration request goes on the method the agent asked it for (the guide's
- * registration.method once known, else the method named on the call), when that method has its own card from the
- * agent's other calls. With no method, or the guide's own route ("Sign up", "Browser"), it stays under "Create by code".
+ * The method each call shows under. Code's registration request (register_app) belongs to the method the agent asked
+ * it for, like any other action of that method (Aryan, 13 December 2026): from 13 December 2026 each action names its
+ * method by number, and the request goes on the card of that number's other actions (1, the primary method, is "Sign
+ * up"). Older calls name the method by words: "main" (or none) is "Sign up", the guide's steps check is "Browser",
+ * another name is that method's card. Only code's own request, sent before the agent with no method, keeps the
+ * separate "Create by code" card. A saved guide's registration.method, once known, settles which method it was.
  */
 function placeCode(calls: WalkCall[], codeMethod: string | null | undefined): (c: WalkCall) => Player {
   const others = [...new Set(calls.filter((c) => c.player !== PLAYERS.create_by_code).map((c) => c.player))];
+  const byNumber = new Map<number, Player>();
+  for (const c of calls) {
+    const n = numberOf(c.call);
+    if (n !== null && c.player !== PLAYERS.create_by_code && !byNumber.has(n)) byNumber.set(n, c.player);
+  }
   return (c) => {
     if (c.player !== PLAYERS.create_by_code) return c.player;
+    if (c.call.tool !== "register_app") return c.player;
+    const n = numberOf(c.call);
+    // The request may be its method's first action: then the name code gave the call says which card it is.
+    if (n !== null) return byNumber.get(n) ?? (n === 1 ? PLAYERS.sign_up : typeof c.call.method === "string" && c.call.method.trim() ? c.call.method.trim() : c.player);
     const fromCall = typeof c.call.method === "string" ? c.call.method : typeof c.call.input.method === "string" ? c.call.input.method : null;
-    const named = codeMethod !== undefined ? codeMethod : fromCall;
-    if (!named?.trim() || sameMethod(named, PLAYERS.sign_up) || sameMethod(named, PLAYERS.browser) || sameMethod(named, PLAYERS.create_by_code)) return c.player;
-    const n = named.trim().toLowerCase();
-    return others.find((o) => o.toLowerCase() === n) ?? others.find((o) => o !== PLAYERS.sign_up && o !== PLAYERS.browser && sameMethod(o, named)) ?? c.player;
+    const named = codeMethod ?? fromCall;
+    if (!named?.trim() || /^(?:main|primary)(?: method)?$/i.test(named.trim()) || sameMethod(named, PLAYERS.sign_up)) return PLAYERS.sign_up;
+    if (sameMethod(named, PLAYERS.browser) || /^steps$/i.test(named.trim())) return others.includes(PLAYERS.browser) ? PLAYERS.browser : PLAYERS.sign_up;
+    const k = named.trim().toLowerCase();
+    return others.find((o) => o.toLowerCase() === k) ?? others.find((o) => o !== PLAYERS.sign_up && o !== PLAYERS.browser && sameMethod(o, named)) ?? c.player;
   };
+}
+
+/** The method number an action names (13 December 2026 on), or null for older calls that name it by words. */
+export const numberOf = (c: Pick<LoggedCall, "input">): number | null => (typeof c.input.method === "number" && Number.isInteger(c.input.method) && c.input.method > 0 ? c.input.method : null);
+
+/**
+ * The control names the agent saw, by ref, from the newest read_page before each call: a click on ref_12 is then
+ * captioned with the words on that control ("Sign up with email") instead of only "Clicked".
+ */
+function controlNames(calls: LoggedCall[]): Map<string, Map<string, string>> {
+  const out = new Map<string, Map<string, string>>();
+  let now = new Map<string, string>();
+  for (const c of calls) {
+    out.set(c.id, now);
+    if (c.tool === "read_page") {
+      now = new Map(now);
+      for (const m of c.output.matchAll(/^(ref_\d+)\b[^"\n]*"([^"\n]{1,60})"/gm)) now.set(m[1], m[2]);
+    }
+  }
+  return out;
+}
+
+/**
+ * One plain caption for an action: what the agent did, in words a reader understands without the screenshot
+ * ("Clicked \"Sign up with email\"", "Typed the password", "Looked at admin.typeform.com/signup"). It replaces only
+ * the bare words the browser tools return ("Clicked.", "Typed.", "Screenshot of https://..."), never a caption that
+ * already says more (Aryan, 13 December 2026). Null when it has nothing better than the caller's own caption.
+ */
+export function actionCaption(c: LoggedCall, names: Map<string, string> | undefined): string | null {
+  const out = firstLine(c);
+  const bare = /^(?:Clicked|Typed|Pressed|Scrolled|Filled|Set|Done)\.?$/i.test(out) || /^Screenshot of /i.test(out) || /^Navigated to /i.test(out) || out === "";
+  if (!bare) return null;
+  const target = (c.input.target ?? null) as { ref?: unknown } | null;
+  const ref = typeof c.input.ref === "string" ? c.input.ref : target && typeof target.ref === "string" ? target.ref : null;
+  const control = ref ? names?.get(ref) : undefined;
+  const typed = String(c.input.text ?? c.input.value ?? "");
+  const shown = (u: string) => shortUrl(u.replace(/\[hidden\]/g, "…"));
+  switch (c.tool) {
+    case "left_click":
+    case "double_click":
+      return control ? `Clicked "${control}"` : "Clicked on the page";
+    case "type":
+      return /PASSWORD/i.test(typed) ? "Typed the password" : /EMAIL/i.test(typed) ? "Typed the email address" : typed && !typed.includes("[hidden]") ? `Typed "${cutTo(typed, 40)}"` : "Typed a value (hidden here)";
+    case "form_input":
+      return control ? `Filled in "${control}"` : "Filled in a field";
+    case "key":
+      return `Pressed ${String(c.input.text ?? "a key")}`;
+    case "scroll":
+    case "scroll_to":
+      return "Scrolled the page";
+    case "screenshot": {
+      const at = out.match(/^Screenshot of (\S+)/)?.[1];
+      return at ? `Looked at ${shown(at)}` : "Looked at the page";
+    }
+    case "navigate": {
+      const at = out.match(/^Navigated to (\S+)/)?.[1] ?? (typeof c.input.url === "string" ? c.input.url : null);
+      return at ? `Opened ${shown(at)}` : "Opened a page";
+    }
+    case "wait":
+      return "Waited for the page";
+  }
+  return null;
 }
 
 /** The walkthrough row of the run page, or null when the run has none (old runs look as before). */
@@ -435,13 +540,26 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
   const calls: WalkCall[] = w
     ? [...(w.signUp?.calls ?? []), ...w.calls].map((call) => byId.get(call.id) ? { ...byId.get(call.id)!, call } : { call, player: playerOf(call), seq: s.done?.seq ?? 0, t: s.done?.t ?? 0, message: null })
     : s.calls;
-  // The agent announcing a new route (tool new_route) is not a frame: the route shows as its own method card.
-  const sortedCalls = calls.filter((c) => c.call.tool !== "new_route").sort((a, b) => a.call.at.localeCompare(b.call.at) || a.seq - b.seq);
+  // The agent announcing a new route (tool new_route) is not a frame: the route shows as its own method card. Nor is its
+  // finish_method (13 December 2026 on): it ends the method's card instead.
+  const finishCalls = calls.filter((c) => c.call.tool === "finish_method");
+  const sortedCalls = calls.filter((c) => c.call.tool !== "new_route" && c.call.tool !== "finish_method").sort((a, b) => a.call.at.localeCompare(b.call.at) || a.seq - b.seq);
+  const names = controlNames(sortedCalls.map((c) => c.call));
   // Code's registration request goes on the method the agent asked for it, when that method has its own card.
   const place = placeCode(sortedCalls, opts.codeMethod);
   const ordered = sortedCalls.map((c) => ({ ...c, player: place(c) }));
 
   const refs = w ? linesOf(w, steps) : [];
+  // The last action of each method, by call id: the one that keeps its "after" picture.
+  // The methods the agent said it finished, by number and by card: their last action's "after" picture is final.
+  const finishedNums = new Set(finishCalls.map((c) => numberOf(c.call)).filter((n): n is number => n !== null));
+  const finishedCards = new Set(finishCalls.map((c) => c.player));
+  const methodDone = (c: WalkCall) => !!w || !!opts.runEnded || (numberOf(c.call) !== null ? finishedNums.has(numberOf(c.call)!) : finishedCards.has(c.player));
+  const lastOf = new Set<string>();
+  for (const p of new Set(ordered.map((c) => c.player))) {
+    const mine = ordered.filter((c) => c.player === p);
+    if (mine.length) lastOf.add(mine[mine.length - 1].call.id);
+  }
   const frames: WalkFrame[] = ordered.flatMap((c): WalkFrame[] => {
     const id = c.call.id;
     const mine = refs.filter((r) => r.line.proof.includes(id)).map((r) => ({ ...r, firstProof: r.line.proof[0] === id }));
@@ -449,22 +567,30 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
     const shot = c.call.screenshot ?? null;
     const out = !shot && c.call.output.trim() ? shownOutput(c.call) : null;
     const line = shot ? null : callLine(c.call);
-    if (c.player === PLAYERS.sign_up) {
+    if (c.player === PLAYERS.sign_up && !isRegistration(c.call)) {
       const f = signUpFrame(c.call);
       const key = keyOf(c.call);
+      const caption = actionCaption(c.call, names.get(id)) ?? f.label;
       const text = c.call.after ? "" : f.text;
-      const before: WalkFrame = { id, n: 0, player: c.player, seq: c.seq, shot, output: f.output, line, byCode: false, url: urlOf(c.call), label: f.label, tag: f.tag, text, also: [], action: f.label, note: text, key: c.call.after ? null : key };
+      const before: WalkFrame = { id, n: 0, player: c.player, seq: c.seq, shot, output: f.output, line, byCode: false, url: urlOf(c.call), label: caption, tag: f.tag, text, also: [], action: caption, note: text, key: c.call.after ? null : key };
       // An action has two pictures: the page just before it, with a pointer where the agent acts, then the page after.
+      // Only the method's last action keeps its "after" picture: for the others, the next action's picture shows the
+      // same page, and a row of near-identical pictures told the reader nothing (Aryan, 13 December 2026). A key moment
+      // on the "after" picture moves to the one picture kept.
       if (!c.call.after) return [before];
-      const after = `After: ${f.label.charAt(0).toLowerCase()}${f.label.slice(1)}`;
+      // While the method runs its last action changes with every new action, so its "after" picture is added only once
+      // the method is finished: the row only ever grows (Aryan, 13 December 2026: on Stripe it went 7, 6, 7).
+      if (!lastOf.has(id) || !methodDone(c)) return [{ ...before, key, text: f.text, note: f.text }];
+      const after = `After: ${caption.charAt(0).toLowerCase()}${caption.slice(1)}`;
       return [before, { ...before, id: `${id}-after`, shot: c.call.after, output: null, label: after, text: f.text, action: after, note: f.text, key }];
     }
     const url = urlOf(c.call);
     // A create-by-code frame has no tag and no caption: how it went is said by the method's status chip.
     const byCode = isRegistration(c.call);
-    const action = byCode ? "" : url ? `Opened ${shortUrl(url)}` : callLabel(c.call);
+    const action = byCode ? "" : (shot ? actionCaption(c.call, names.get(id)) : null) ?? (url ? `Opened ${shortUrl(url)}` : callLabel(c.call));
     const base = { id, n: 0, player: c.player, seq: c.seq, shot, output: out, line, byCode, url, action, key: null };
-    if (!main) return [{ ...base, label: callLabel(c.call), tag: byCode ? "" : callTag(c.call), text: c.message ?? callText(c.call), also: [], note: "" }];
+    // Code's request has no run-log line here ("2: asked our code to register..."): its block already says what it asked.
+    if (!main) return [{ ...base, label: callLabel(c.call), tag: byCode ? "" : callTag(c.call), text: byCode ? "" : (c.message ?? callText(c.call)), also: [], note: "" }];
     // A line that was not tried says nothing about this call's result, so code's own tag is kept.
     const tag = byCode ? "" : main.tried ? REACHED_SHORT[main.line.reached] : callTag(c.call);
     const label = main.label ?? callLabel(c.call);
@@ -479,39 +605,74 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
   const stored = savedVideos(opts.videos ?? (w as { videos?: unknown } | null)?.videos);
   const media: Record<string, MediaEvents> = saved ? {} : s.media;
 
-  // One card per method. A live walkthrough shows the three methods code always runs from the start, in this order;
-  // methods the agent names come after them, in the order they first showed up. Once code's registration request has
-  // gone on the method the agent asked it for, there is no separate "Create by code" card.
-  const FIXED: string[] = [PLAYERS.sign_up, PLAYERS.create_by_code, PLAYERS.browser];
-  const codeMoved = frames.some((f) => f.byCode && f.player !== PLAYERS.create_by_code);
-  const names: string[] = viewState === "done" ? [] : FIXED.filter((n) => !(codeMoved && n === PLAYERS.create_by_code));
-  const add = (n: string) => void (names.includes(n) || names.push(n));
+  // One card per method, in the order the agent took them (Aryan, 13 December 2026): from 13 December 2026 by the
+  // method's number, before that by the method's first action. A card appears when its method starts, so the list
+  // while the run is live is the start of the list at the end; there are no fixed cards for methods code once ran.
+  // A method with only a video or a saved result comes after the methods with actions.
+  const cardNames: string[] = [];
+  const add = (n: string) => void (cardNames.includes(n) || cardNames.push(n));
   for (const f of frames) add(f.player);
   for (const n of Object.keys(media)) if (n !== PLAYERS.create_by_code) add(n);
-  for (const v of stored) if (v.method !== PLAYERS.create_by_code && (names.includes(v.method) || viewState !== "live")) add(v.method);
-  const rank = (n: string) => (FIXED.includes(n) ? FIXED.indexOf(n) : FIXED.length + names.indexOf(n));
-  names.sort((a, b) => rank(a) - rank(b));
+  for (const v of stored) if (v.method !== PLAYERS.create_by_code && (cardNames.includes(v.method) || viewState !== "live")) add(v.method);
+  const numberOfCard = new Map<string, number>();
+  for (const c of ordered) {
+    const n = numberOf(c.call);
+    if (n !== null && !numberOfCard.has(c.player)) numberOfCard.set(c.player, n);
+  }
+  // The guide's planned methods: while the walkthrough runs (or after it failed), each one not started yet is a waiting
+  // card, so the list is known from the start (Aryan, 13 December 2026).
+  const planned = (opts.planned ?? []).filter((n) => n.trim());
+  const plannedAt = (n: string) => planned.findIndex((p) => p === n || sameMethod(p, n));
+  if (viewState !== "done") for (const n of planned) if (!cardNames.some((c) => c === n || sameMethod(c, n))) cardNames.push(n);
+  const started = new Set(frames.map((f) => f.player));
+  const numbered = numberOfCard.size > 0;
+  const firstAt = (n: string) => cardNames.indexOf(n);
+  // From 13 December 2026 the method number is the order, and the plan has the same order. Older runs: the methods
+  // already started in the order they started, then the planned ones not started yet.
+  const rank = (n: string) =>
+    numbered
+      ? numberOfCard.has(n)
+        ? numberOfCard.get(n)!
+        : plannedAt(n) >= 0
+          ? plannedAt(n) + 1
+          : 1000 + firstAt(n)
+      : started.has(n) || media[n]
+        ? firstAt(n)
+        : 1000 + (plannedAt(n) >= 0 ? plannedAt(n) : 500 + firstAt(n));
+  cardNames.sort((a, b) => rank(a) - rank(b));
+  // The methods the agent said it finished (finish_method), by card name: their live state ends there.
+  const finishedNow = new Set<string>();
+  for (const c of finishCalls) {
+    const n = numberOf(c.call);
+    const name = n !== null ? [...numberOfCard.entries()].find(([, v]) => v === n)?.[0] : c.player;
+    if (name) finishedNow.add(name);
+  }
 
-  // The method whose browser streams now: the one with the newest "live" event, while its stream has not ended. The
-  // agent sends "live" each time it moves to a new method, so an earlier method shows its screenshots, then its video.
+  // The live picture goes to the method the agent is on now: the one of its newest action (or, before its first action,
+  // of the newest "live" event). One browser serves every method, so the stream follows the agent's actions, not the
+  // "live" events alone: those came late or not at all when a method used no browser, and the picture stayed on the
+  // method before (Atlassian, 13 December 2026). A method whose actions so far are only code's registration request
+  // has no live picture. A method the agent said it finished is not live.
   const streaming = Object.entries(media)
     .filter(([, m]) => m.live)
     .sort(([, a], [, b]) => b.live!.seq - a.live!.seq)[0];
-  const liveNow = streaming && !streaming[1].ended && !streaming[1].video && !streaming[1].failed ? streaming[0] : null;
-  // The method the agent is on now: the one of its newest call or stream, and the one whose browser streams now.
+  const streamOpen = !!streaming && !streaming[1].ended && !streaming[1].video && !streaming[1].failed;
+  const actions = s.calls.filter((c) => c.call.tool !== "new_route" && c.call.tool !== "finish_method");
   const latest = [
-    ...s.calls.filter((c) => c.call.tool !== "new_route").map((c) => ({ seq: c.seq, name: place(c) })),
+    ...actions.map((c) => ({ seq: c.seq, name: place(c) })),
     ...Object.entries(media).flatMap(([name, m]) => (m.live ? [{ seq: m.live.seq, name }] : [])),
   ].sort((a, b) => b.seq - a.seq)[0]?.name;
+  // Fetching an address, reading a doc and code's registration request are not browser work: a method with only those
+  // has no live picture and no video area, as it gets no clip (Stripe's MCP method, 13 December 2026).
+  const browserUsed = (n: string) => actions.some((c) => place(c) === n && !FETCHES.includes(c.call.tool)) || (actions.length === 0 && !!media[n]?.live);
+  const liveNow = streamOpen && latest && !finishedNow.has(latest) && browserUsed(latest) ? latest : null;
+  const streamUrl = streaming?.[1].live?.url ?? null;
   const working = new Set<string>();
-  if (viewState === "live") {
-    if (latest) working.add(latest);
-    if (liveNow) working.add(liveNow);
-  }
+  if (viewState === "live" && latest && !finishedNow.has(latest)) working.add(latest);
   // When the run failed, the method it stopped: the newest one, unless its stream had already ended.
   const stoppedAt = viewState === "failed" && latest && !media[latest]?.ended ? latest : null;
 
-  const players: WalkPlayer[] = names.map((id) => {
+  const players: WalkPlayer[] = cardNames.map((id) => {
     const mine = frames.filter((f) => f.player === id).map((f, i) => ({ ...f, n: i + 1 }));
     const started = mine.length > 0 || !!media[id];
     const phase: WalkPlayer["phase"] = working.has(id) ? "working" : started || viewState === "done" ? "finished" : "waiting";
@@ -524,17 +685,23 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
           ? lastShot
             ? { kind: "stopped" as const, shot: lastShot }
             : null
-          : mediaOf(media[id], stored.find((v) => v.method === id) ?? null, mine, viewState, s.done?.t ?? null, id === liveNow);
-    return { id, title: id, about: "", frames: mine, status: null, popSeq: null, phase, media: m, stopped };
+          : mediaOf(id === liveNow && streamUrl && !media[id]?.live ? { ...NO_MEDIA, live: { url: streamUrl, seq: 0, t: mine[0] ? (ordered.find((c) => c.call.id === mine[0].id.replace(/-after$/, ""))?.t ?? 0) : 0 } } : media[id], stored.find((v) => v.method === id) ?? null, mine, viewState, s.done?.t ?? null, id === liveNow, working.has(id));
+    // Moved on from while the walkthrough runs, with a picture of its own: keep the area, with its last screenshot.
+    // A method with no screenshot gets no video at all (its clip is cut from its screenshots' moments): its area says so.
+    const hadArea = id !== PLAYERS.create_by_code && (lastShot !== null || (!!media[id]?.live && browserUsed(id)));
+    const later = !m && viewState === "live" && id !== liveNow && !working.has(id) && hadArea;
+    // A method with no screenshot gets no clip: it has no video area at all once it is not live (Aryan, 13 December 2026:
+    // an empty "No video" box on Stripe's MCP method was noise).
+    const noArea = lastShot === null && id !== liveNow && m?.kind !== "video";
+    const shown: WalkMedia | null = noArea ? null : later ? { kind: "later", shot: lastShot } : m;
+    return { id, title: methodTitle(id), about: "", frames: mine, status: null, popSeq: null, phase, media: shown, stopped };
   });
-  // Each method's one status comes from methodStatuses(guide), and only once the walkthrough is done.
-  // A method that holds code's registration request shows code's result when it says more than the method's own.
+  // Each method's one status comes from methodStatuses(guide), and only once the walkthrough is done. A method that
+  // holds code's registration request keeps its own status: code's answer shows inside the card, as its own block, so
+  // the card's chip never says "App created" for a sign-up that was refused (Typeform, 12 December 2026).
   if (w && opts.statuses) {
-    const code = opts.statuses.find((x) => x.name === PLAYERS.create_by_code) ?? null;
     for (const p of players) {
-      const own = opts.statuses.find((x) => x.name === p.id) ?? null;
-      const withCode = code && p.id !== PLAYERS.create_by_code && p.frames.some((f) => f.byCode) ? { ...code, name: p.id } : null;
-      p.status = [own, withCode].filter((x): x is MethodStatus => x !== null).sort((a, b) => STATUS_RANK[a.status] - STATUS_RANK[b.status])[0] ?? null;
+      p.status = opts.statuses.find((x) => x.name === p.id) ?? null;
       if (p.status?.status === "worked") p.popSeq = s.done?.seq ?? 0;
     }
   }
@@ -543,24 +710,27 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
 
   const pages = frames.filter((f) => !f.byCode && f.player !== PLAYERS.create_by_code && f.player !== PLAYERS.sign_up).length;
   // The methods the agent started; one not started (still waiting) was not tried.
-  const tried = players.filter((p) => p.phase !== "waiting").length;
+  // A method the agent's own result calls "Not tried" is not counted, even when it read a page for it.
+  const tried = players.filter((p) => p.phase !== "waiting" && !/^Not tried/.test(p.status?.label ?? "")).length;
   const signUpSteps = frames.filter((f) => f.player === PLAYERS.sign_up).length;
   // "Agent verified" has one source: agentVerifiedSteps(guide), counted by the page from the saved guide.
   const verified = opts.verifiedCount ?? 0;
   const last = frames[frames.length - 1];
   let activity: Activity;
   if (viewState === "live") {
-    activity = last
-      ? {
-          phrase:
-            last.byCode
-              ? `Asked the provider to create an app: ${callLine(ordered[ordered.length - 1].call).result.replace(/ \(HTTP \d+\)$/, "")}`
-              : last.player === PLAYERS.sign_up
-                ? `Signing up: ${last.label}`
-                : `Opened ${last.url ? host(last.url) : "a page"}: ${last.tag}`,
-          tool: "magnifier",
-        }
-      : { phrase: "Opening the guide's pages with no account", tool: "globe" };
+    // One plain line: which method, then what the agent just did (Aryan, 13 December 2026: not "Opened a page: opened").
+    const at = last ? players.findIndex((p) => p.id === last.player) : -1;
+    const who = last ? `Method ${at + 1}, ${methodTitle(last.player).replace(/^The /, "the ")}` : "";
+    const did = !last
+      ? ""
+      : last.byCode
+        ? `asked ${last.url ? host(last.url) : "the provider"} to create an app: ${callLine(ordered[ordered.length - 1].call).result.replace(/ \(HTTP \d+\)$/, "")}`
+        : last.action
+          ? lowerFirst(last.action.replace(/^After: /, ""))
+          : last.line
+            ? `${lowerFirst(last.line.what)}: ${last.line.result}`
+            : lowerFirst(last.label);
+    activity = last ? { phrase: `${who}: ${did}`, tool: "magnifier" } : { phrase: "Starting with the guide's steps", tool: "globe" };
   } else if (viewState === "failed") {
     activity = { phrase: "Stopped before it finished", tool: "warn" };
   } else if (w?.failure) {
@@ -583,7 +753,7 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
     seq: saved ? 0 : (s.first?.seq ?? 0),
   };
   const reason = viewState === "failed" ? stopReason(opts.runError) : null;
-  return { source: saved ? "saved" : "live", state: viewState, attached: finished, players, start, end, reason, agent };
+  return { source: saved ? "saved" : "live", state: viewState, attached: finished, players, start, end, reason, agent, summary: w?.summary?.trim() || null };
 }
 
 /**
@@ -591,8 +761,11 @@ export function walkView(s: WalkState, opts: WalkOptions = {}): WalkView | null 
  * `liveNow`: this method has the newest "live" event. A method the agent has moved on from, with no "live_end" or
  * video yet, has no video area while the walkthrough runs: its screenshots show until its video comes.
  */
-function mediaOf(m: MediaEvents | undefined, stored: { file: string; durationMs: number | null } | null, frames: WalkFrame[], state: WalkView["state"], doneT: number | null, liveNow: boolean): WalkMedia | null {
+function mediaOf(m: MediaEvents | undefined, stored: { file: string; durationMs: number | null } | null, frames: WalkFrame[], state: WalkView["state"], doneT: number | null, liveNow: boolean, working = false): WalkMedia | null {
   if (m?.video) return { kind: "video", url: m.video.url, file: null, durationMs: m.video.durationMs, seq: m.video.seq };
+  // A replay knows the finished guide's videos while a method still runs: the recording stands in for the live picture.
+  // A real run never has them before it ends, so it shows the live browser.
+  if (stored && state === "live" && working && m?.live && !m.ended) return { kind: "replay", file: stored.file, since: m.live.t };
   if (stored) return { kind: "video", url: null, file: stored.file, durationMs: stored.durationMs, seq: 0 };
   const shot = [...frames].reverse().find((f) => f.shot)?.shot ?? null;
   if (m?.failed) return { kind: "failed", shot };
@@ -620,7 +793,7 @@ function waitView(failed: boolean): WalkView {
     counts: null,
     seq: 0,
   };
-  return { source: "live", state: failed ? "failed" : "wait", attached: false, players: [], start: 0, end: null, reason: null, agent };
+  return { source: "live", state: failed ? "failed" : "wait", attached: false, players: [], start: 0, end: null, reason: null, agent, summary: null };
 }
 
 /** The phase strip with "Walk through" before Ready, when the run has a walkthrough. Ready waits while it runs. */

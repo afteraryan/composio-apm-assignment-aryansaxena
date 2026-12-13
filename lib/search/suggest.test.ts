@@ -144,3 +144,16 @@ test("a made-up name gives only the Research row", () => {
   assert.equal(r.guides.length + r.known.length, 0);
   assert.equal(r.research, "Zorblatt");
 });
+
+test("a misspelling with no other match suggests the close library guide, and still offers to research the text", () => {
+  for (const typed of ["notoin", "slak", "dropbx"]) {
+    const r = suggest(typed, LIBRARY, KNOWN);
+    assert.equal(r.guides[0]?.match, "typo", typed);
+    assert.equal(r.research, typed);
+  }
+  assert.equal(suggest("notoin", LIBRARY, KNOWN).guides[0].entry.slug, "notion");
+});
+
+test("no typo suggestions when the text matches something the usual way", () => {
+  assert.ok(suggest("slac", LIBRARY, KNOWN).guides.every((g) => g.match !== "typo"));
+});

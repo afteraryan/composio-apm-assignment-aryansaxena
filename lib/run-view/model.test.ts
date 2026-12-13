@@ -399,3 +399,19 @@ test("time left on a recorded run: during the search of the Figma run", () => {
   assert.equal(minutesLeft(at(20).phases, 20), 6);
   assert.equal(minutesLeft(full.phases, full.lastT), null);
 });
+
+test("a developer docs address from the first check shows as a docs link, never as a console link", () => {
+  seq = 0;
+  const events = [
+    ev(0, "status", "Writing a guide for Skyscanner", { data: { providerName: "Skyscanner", slug: "skyscanner" } }),
+    ev(1, "early_answer", "Composio's list of OAuth apps has no Skyscanner. Developer docs: https://developers.skyscanner.net/.", {
+      data: { providerName: "Skyscanner", composioManagedOAuth: "no", composioToolkitUrl: null, developerConsoleUrl: null, consoleUrlChecked: false, developerDocsUrl: "https://developers.skyscanner.net/" },
+    }),
+  ];
+  const c = deriveRunModel(events).composio;
+  assert.equal(c.state, "answered");
+  if (c.state === "answered") {
+    assert.deepEqual(c.links.map((l) => l.label), ["Skyscanner developer docs"]);
+    assert.ok(!/Developer docs/.test(c.body));
+  }
+});

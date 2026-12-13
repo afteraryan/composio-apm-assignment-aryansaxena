@@ -1,9 +1,12 @@
 /**
  * runGuide: the one entry point used by the HTTP route and the CLI.
  *
- * Flow: free checks (junk input, a guide with this address) -> triage -> (existing guide? return it) -> (run in progress for this slug? attach)
+ * Flow: free checks (junk input, a guide with this address, a misspelling of a library guide: ask) -> triage (one web
+ *   search or two: a misspelling or no such app: ask) -> (existing guide? return it) -> (run in progress for this slug? attach)
  *   -> Composio check (early answer) -> research agent -> quote check -> checker pass
  *   -> correction of claims the checker did not fully support -> computed difficulty -> save guide -> done.
+ * When the searchers found nothing and read the provider's own site, code writes a "no way to connect" page instead,
+ * with no writer and no checks (foundNothing in findings.ts, Aryan, 13 December 2026).
  *
  * One shared run per slug. At most two runs execute at once; a new run that finds both slots busy waits in a first-in
  * first-out queue (in memory, at most RUN_QUEUE_MAX waiting) and starts by itself when a run ends. Every event is saved to data/runs/<runId>.json.
@@ -44,9 +47,11 @@ import { RunContext } from "./context";
 import { researchPrompt } from "./prompt";
 import { RESEARCH_MODEL, runResearch, type ResearchOutcome, type StepRuleContext } from "./research";
 import { runSearch, saveFindings, searchPrompt, type SearchOutcome } from "./searcher";
+import { foundNothing, QUESTION_LABELS, type FindingsStore } from "./findings";
 import { signUpStoppedAtStep } from "../guide/walkthrough";
 import { runWriter } from "./writer";
-import { isCacheable, precheck, slugify, triage, triageKey, type TriageResult } from "./triage";
+import { ASK_MSG, isCacheable, freeMisspelling, precheck, slugify, spellingCandidates, triage, triageKey, type Ask, type TriageResult } from "./triage";
+import { listGuides } from "../guide/store";
 import { isDeployed, MSG, spendConfig } from "../spend/config";
 import { getLedger, type Ledger } from "../spend/ledger";
 import { AuthSourceError, BudgetExceededError, currentMeter, RunMeter, RunTimeoutError, withMeter } from "../spend/meter";
@@ -91,7 +96,8 @@ export type StartResult =
       mode: "started" | "attached" | "cached";
       finished: Promise<RunOutcome>;
     }
-  | { ok: false; error: string; httpStatus: number };
+  /** ask: no run started because the visitor is asked a question first (a spelling, or the app's website). */
+  | { ok: false; error: string; httpStatus: number; ask?: Ask };
 
 // Kept on globalThis so that Next.js route bundles and hot reloads share one registry.
 // `active` holds every run that exists in memory, waiting or executing. `executing` counts the ones that are executing.
@@ -134,10 +140,15 @@ export type RunDeps = {
   /** Sends the activity alerts. Tests replace it. */
   notify: Notifier;
   triageCache: Map<string, TriageResult>;
+  /** Names and slugs of the library's guides, for the free spelling check. */
+  library: () => Promise<{ name: string; slug: string }[]>;
 };
 const balanceOf = (cfg: { dailyNewGuides: number; newGuidesBalanceMax: number }) => ({ perDay: cfg.dailyNewGuides, max: cfg.newGuidesBalanceMax });
 
-const realDeps = (): RunDeps => ({ triage, readGuide, execute, ledger: getLedger(), visitors: getVisitors(), triageCache: triageState.cache, notify: sendNtfy });
+/** The library as the search box shows it: a name without a bracketed note ("Trello" from "Trello (Atlassian)"). */
+const libraryNames = async () => (await listGuides()).map((g) => ({ name: g.name.replace(/\s*\(.*\)\s*$/, "") || g.name, slug: g.slug }));
+
+const realDeps = (): RunDeps => ({ triage, readGuide, execute, ledger: getLedger(), visitors: getVisitors(), triageCache: triageState.cache, notify: sendNtfy, library: libraryNames });
 
 /** Runs executing now (not counting the ones waiting in the queue). */
 export function activeRunCount(): number {
@@ -180,6 +191,8 @@ export async function runGuide(
     visitor?: string | null;
     /** True when the request carried the admin secret. Admin runs skip the visitor limit and may refresh on the server. */
     admin?: boolean;
+    /** The visitor chose "No, research what I typed": no spelling suggestion is offered again. */
+    exact?: boolean;
     deps?: Partial<RunDeps>;
   } = {},
 ): Promise<StartResult> {
@@ -190,6 +203,9 @@ export async function runGuide(
   // What the spend record stores as the visitor: admin runs are marked so the spend page can say so.
   const ledgerVisitor = opts.admin ? "admin" : visitor;
   const fail = (error: string, httpStatus: number): Extract<StartResult, { ok: false }> => ({ ok: false, error, httpStatus });
+  // 409: no run started; the page asks the visitor a question instead.
+  const ask = (error: string, question: Ask): Extract<StartResult, { ok: false }> => ({ ok: false, error, httpStatus: 409, ask: question });
+  const exact = opts.exact === true;
   const cached = (g: Guide): StartResult => ({ ok: true, runId: g.runId, slug: g.slug, mode: "cached", finished: Promise.resolve({ ok: true, guide: g }) });
   // On the server a re-run needs the admin secret. Without it the saved guide is returned, as for any other search.
   const refresh = opts.refresh === true && (!deployed || opts.admin === true);
@@ -205,8 +221,17 @@ export async function runGuide(
 
   // 2. Free: the typed text may already be a guide's address ("slack" for the Slack guide).
   if (!refresh) {
-    const direct = await deps.readGuide(slugify(input));
+    const directSlug = slugify(input);
+    const direct = directSlug ? await deps.readGuide(directSlug) : null;
     if (direct && usable(direct)) return cached(direct);
+  }
+
+  // 2b. Free: the typed text is a misspelling of a library guide ("gronola" for Granola). Ask before paying for triage,
+  // unless the text is exactly an app on Composio's list (a different real app) or the visitor already said no.
+  const library = await deps.library().catch(() => []);
+  if (!refresh && !exact) {
+    const question = freeMisspelling(input, library);
+    if (question?.type === "did_you_mean") return ask(ASK_MSG.didYouMean(question.typed, question.name), question);
   }
 
   // 3. Everything below can cost money. The server must be set up to pay for it with its own key.
@@ -246,17 +271,19 @@ export async function runGuide(
           .catch((e) => console.warn("[spend] could not record triage", e));
       let result: TriageResult;
       try {
-        result = await withMeter(tMeter, () => deps.triage(input));
+        const candidates = spellingCandidates(input, library);
+        result = await withMeter(tMeter, () => deps.triage(input, { exact, candidates, librarySlugs: new Set(library.map((l) => l.slug)) }));
       } catch (e) {
         await record(null, "triage_error");
         if (e instanceof AuthSourceError) return fail(MSG.notConfigured, 503);
         throw e;
       }
-      await record(result.ok ? result.slug : null, result.ok ? "triage_ok" : result.unavailable ? "triage_error" : "triage_rejected");
+      const outcome = result.ok ? "triage_ok" : result.unavailable ? "triage_error" : result.ask?.type === "did_you_mean" ? "triage_typo" : result.ask?.type === "no_app" ? "triage_no_app" : result.ask ? "triage_not_found" : "triage_rejected";
+      await record(result.ok ? result.slug : null, outcome);
       // The model call failed: on the server no run starts, and nothing is remembered, so the next search tries again.
       if (!result.ok && result.unavailable) return fail(result.message, 503);
       if (isCacheable(result)) {
-        deps.triageCache.set(triageKey(input), result);
+        deps.triageCache.set(triageKey(input, exact), result);
         while (deps.triageCache.size > TRIAGE_CACHE_SIZE) deps.triageCache.delete(deps.triageCache.keys().next().value!);
       }
       return result;
@@ -264,13 +291,13 @@ export async function runGuide(
       triageState.inFlight--;
     }
   };
-  let verdict = deps.triageCache.get(triageKey(input));
+  let verdict = deps.triageCache.get(triageKey(input, exact));
   if (!verdict) {
     const paid = await paidTriage();
     if ("httpStatus" in paid) return paid;
     verdict = paid;
   }
-  if (!verdict.ok) return fail(verdict.message, 400);
+  if (!verdict.ok) return verdict.ask ? ask(verdict.message, verdict.ask) : fail(verdict.message, 400);
   const t = verdict;
 
   // 5. A run for this guide is already going: join it. Free and not limited.
@@ -446,10 +473,12 @@ export async function runGuide(
       }
       return;
     }
-    emit("status", `Writing a guide for ${t.name}`, { data: { providerName: t.name, slug: t.slug } });
+    // The first check's answer is kept on this event, so a run's record shows what triage said and why.
+    const triageAnswer = { reason: t.reason ?? null, searches: t.searches ?? [], site: t.site ?? null, website: t.website, docsUrl: t.docsUrlGuess };
+    emit("status", `Writing a guide for ${t.name}`, { data: { providerName: t.name, slug: t.slug, triage: triageAnswer } });
     let work: Promise<Guide>;
     try {
-      work = withMeter(meter, () => deps.execute(record, emit, { name: t.name, website: t.website, consoleUrlGuess: t.consoleUrlGuess, typed: input }));
+      work = withMeter(meter, () => deps.execute(record, emit, { name: t.name, website: t.website, docsUrlGuess: t.docsUrlGuess, typed: input }));
     } catch (e) {
       // execute threw before it returned a promise: the run never started.
       try {
@@ -646,7 +675,7 @@ export const CHECKS_SKIPPED_MSG =
 export async function execute(
   record: RunRecord,
   emit: RunContext["emit"],
-  p: { name: string; website: string | null; consoleUrlGuess: string | null; typed: string },
+  p: { name: string; website: string | null; docsUrlGuess: string | null; typed: string },
   stages: Partial<Stages> = {},
 ): Promise<Guide> {
   const S = { ...realStages, ...stages };
@@ -692,23 +721,34 @@ export async function execute(
   // 1. Early answer from Composio's public pages, within seconds.
   emit("status", "Checking Composio's toolkit page");
   const composio = await S.checkComposio(ctx, record.slug, p.name);
-  const consoleUrl = composio.providerLinks.find((u) => /develop|console|apps|portal/i.test(u)) ?? p.consoleUrlGuess;
+  // A developer console link on Composio's page for this provider.
+  const consoleUrl = composio.providerLinks.find((u) => /develop|console|apps|portal/i.test(u)) ?? null;
   if (!earlyLogo && consoleUrl) startEarlyLogo(consoleUrl);
   let consoleUrlChecked = false;
   if (consoleUrl) {
     const r = await safeGet(consoleUrl).catch(() => null);
     consoleUrlChecked = !!r && r.status < 400;
   }
+  // The first check's guess at the official developer docs is passed on only when it loads as a web page: a wrong
+  // guess would send the searchers to a page that does not exist.
+  let docsUrl: string | null = null;
+  if (p.docsUrlGuess) {
+    const r = await safeGet(p.docsUrlGuess, "text/html").catch(() => null);
+    if (r && r.status >= 200 && r.status < 400 && /html/i.test(r.contentType)) docsUrl = r.finalUrl;
+  }
   const early: EarlyAnswerData = {
     providerName: p.name,
     composioManagedOAuth: composio.answer.managedOAuth,
     composioToolkitUrl: composio.answer.toolkitUrl,
+    composioSupport: composio.answer.support,
+    composioToolkit: composio.answer.toolkit ? { name: composio.answer.toolkit.name, url: composio.answer.toolkit.url, auth: composio.answer.toolkit.auth } : null,
     developerConsoleUrl: consoleUrl,
     consoleUrlChecked,
+    developerDocsUrl: docsUrl,
   };
   emit(
     "early_answer",
-    `${composio.answer.answer}${consoleUrl ? ` Developer console: ${consoleUrl}${consoleUrlChecked ? "" : " (not yet confirmed)"}.` : ""}`,
+    `${composio.answer.answer}${consoleUrl ? ` Developer console: ${consoleUrl}${consoleUrlChecked ? "" : " (not yet confirmed)"}.` : ""}${docsUrl ? ` Developer docs: ${docsUrl}.` : ""}`,
     { data: early },
   );
 
@@ -718,10 +758,14 @@ export async function execute(
   const rules: StepRuleContext = { composioConnects: composioConnects(composio.answer), ownCode: composio.answer.managedOAuth === "no" && !composio.answer.toolkitUrl };
   // A search agent hunts for evidence, then a writer writes the guide from its findings.
   // GUIDE_PIPELINE=single runs the earlier single agent that searches and writes in one go.
-  const promptInput = { name: p.name, typed: p.typed, website: p.website, composio, consoleUrl };
+  const promptInput = { name: p.name, typed: p.typed, website: p.website, composio, consoleUrl, docsUrl };
   const task = researchPrompt(promptInput);
   let search: SearchOutcome | null = null;
   let research: ResearchOutcome;
+  /** The searchers found nothing on a site of the provider's they could read: code writes the page, no writer or checks. */
+  let byCode = false;
+  /** The provider's own registrable domains, for the page code writes when the searchers found nothing. */
+  let ownDomains: string[] = [];
   if (process.env.GUIDE_PIPELINE === "single") {
     research = await runResearch(ctx, task, rules);
   } else {
@@ -737,22 +781,29 @@ export async function execute(
       stopReason: search.stopReason,
       searchers: search.searchers,
     }).catch((e) => emit("warning", `Could not save the findings: ${String(e)}`));
-    // The developer's own code needs the authorize and token URL, which docs pages often leave out.
-    const metadata = rules.ownCode ? await S.findOauthMetadata(ctx, p.name, p.website) : null;
-    if (metadata) {
-      emit("endpoint", `The provider publishes its authorize and token URL: ${metadata.url}`, { url: metadata.url });
-      rules.authUrls = [metadata.authorizeUrl, metadata.tokenUrl];
+    ownDomains = [p.website, consoleUrl].map(providerDomain).filter((d): d is string => d !== null);
+    byCode = foundNothing(search.store, ctx.pageReads, ownDomains);
+    if (byCode) {
+      emit("status", `The searchers found nothing about connecting to ${p.name}. The page lists what they checked; no writer is needed.`);
+      research = { guide: null, problem: null, costUsd: 0, turns: 0, durationMs: 0, stopReason: "searchers_found_nothing" };
+    } else {
+      // The developer's own code needs the authorize and token URL, which docs pages often leave out. Code looks for the
+      // provider's OAuth settings files; the writer gets every one read in this run as evidence and chooses, with no
+      // address forced on it (Granola, 13 December 2026).
+      if (rules.ownCode) await S.findOauthMetadata(ctx, p.name, p.website);
+      const files = rules.ownCode ? [...ctx.oauthFiles.values()] : [];
+      for (const f of files) emit("endpoint", `The provider publishes OAuth server settings: ${f.url}`, { url: f.url });
+      research = await S.runWriter(ctx, task + metadataNote(files), search.store, rules);
     }
-    research = await S.runWriter(ctx, metadata ? task + metadataNote(metadata) : task, search.store, rules);
   }
   // Without a guide, running out of budget fails the run as before. With one, only a wrong login does.
-  if (research.guide) stopForLogin();
+  if (research.guide || byCode) stopForLogin();
   else stop();
   if (research.problem) emit("warning", research.problem);
   await saveTranscript(record.runId, ctx.transcript).catch((e) => emit("warning", `Could not save the agent's transcript: ${String(e)}`));
   // The answer gives each text section its own claims; the stored guide keeps them in one list, textClaims. Each
   // alternate method keeps its own claims, and gets its id and who can try it from code.
-  const written = research.guide ? sectionClaimsToTextClaims(research.guide) : emptyAgentGuide(p.name, consoleUrl);
+  const written = byCode ? foundNothingGuide(p.name, p.website, ctx, siteDescription(ctx, ownDomains)) : research.guide ? sectionClaimsToTextClaims(research.guide) : emptyAgentGuide(p.name, consoleUrl);
   const agentGuide = cleanMarks(written);
   const droppedMarks = countMarks(written) - countMarks(agentGuide);
   if (droppedMarks > 0) emit("warning", `Proof number check: ${droppedMarks} marks pointed to no claim and were removed.`);
@@ -787,7 +838,7 @@ export async function execute(
 
   // 3e. A look at the developer console without signing in. Runs beside the checker pass, and never throws. Read in 4e.
   // Creating an app by code is no longer done here: the walkthrough agent asks for it (step 6).
-  const skip = !research.guide ? "research_unfinished" : research.guide.providerFound?.found === false ? "provider_not_found" : typed.oauth.supported === "no" ? "no_oauth" : null;
+  const skip = byCode ? "no_oauth" : !research.guide ? "research_unfinished" : research.guide.providerFound?.found === false ? "provider_not_found" : typed.oauth.supported === "no" ? "no_oauth" : null;
   const domains = [...new Set([p.website, typed.provider.website, typed.provider.developerDocsUrl, typed.provider.developerConsoleUrl].map(providerDomain).filter((d): d is string => d !== null))];
   const tried = Promise.all([
     skip ? null : S.savedRegistration(domains).catch(() => null),
@@ -891,7 +942,7 @@ export async function execute(
   // The early fetch writes the same file, so it must be over before this one starts.
   if (earlyLogo) await earlyLogo;
   const logo =
-    research.guide && research.guide.providerFound?.found !== false
+    byCode || (research.guide && research.guide.providerFound?.found !== false)
       ? await S.fetchLogo(record.slug, [typed.provider.website, typed.provider.developerDocsUrl, typed.provider.developerConsoleUrl])
       : null;
   emit("status", logo ? `Logo saved from ${logo.sourceUrl}` : "No logo found on the provider's website");
@@ -923,17 +974,17 @@ export async function execute(
   const byLabel = { tested_by_person: 0, quote_confirmed: 0, endpoint_checked: 0, source_cited: 0, unverified: 0 };
   for (const c of allClaims) byLabel[c.evidence.label]++;
 
-  const status: Guide["status"] = !research.guide ? "incomplete" : typed.oauth.supported === "no" ? "no_oauth" : "complete";
+  const status: Guide["status"] = byCode ? "no_oauth" : !research.guide ? "incomplete" : typed.oauth.supported === "no" ? "no_oauth" : "complete";
   const guide: Guide = {
     schemaVersion: 1,
     slug: record.slug,
     input: p.typed,
     status,
     outcome: "guide",
-    providerFound: research.guide?.providerFound,
+    providerFound: byCode ? written.providerFound : research.guide?.providerFound,
     answerDowngrades: answerHolder.answerDowngrades,
     answerWeak: answerHolder.answerWeak,
-    incompleteReason: research.guide ? null : research.problem,
+    incompleteReason: research.guide || byCode ? null : research.problem,
     generatedAt: new Date().toISOString(),
     runId: record.runId,
     provider: typed.provider,
@@ -975,6 +1026,7 @@ export async function execute(
     endpointChecks: ctx.endpointChecks,
     registration,
     consoleLook,
+    searched: byCode && search ? searchedOf(search.store) : undefined,
     pagesRead: ctx.pageReads,
     run: {
       model: RESEARCH_MODEL,
@@ -1029,6 +1081,82 @@ function logoEventData(slug: string, logo: SavedLogo, early: boolean): LogoEvent
 }
 
 /** Shape used when the agent stopped without an answer: everything unknown, nothing invented. */
+/**
+ * What the provider's own website says it is, in its own words: the description its home page declares for search
+ * engines and link previews, else the page's title. Code only, from pages the searchers read. Null when none.
+ */
+export function siteDescription(ctx: Pick<RunContext, "pages">, domains: string[]): string | null {
+  const own = (u: string | null) => {
+    try {
+      const host = new URL(u ?? "").hostname.toLowerCase();
+      return domains.some((d) => host === d || host.endsWith(`.${d}`));
+    } catch {
+      return false;
+    }
+  };
+  const pages = [...ctx.pages.values()].filter((pg) => pg.checkable && (own(pg.finalUrl) || own(pg.url)));
+  // The home page first: its description is about the whole site.
+  pages.sort((a, b) => new URL(a.finalUrl ?? a.url).pathname.length - new URL(b.finalUrl ?? b.url).pathname.length);
+  const clean = (t: string) => t.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&rsquo;/g, "'").replace(/\s+/g, " ").replace(/\s*\u2014\s*/g, ", ").trim();
+  for (const pg of pages) {
+    const meta = pg.raw?.match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]*>/i)?.[0];
+    const content = meta?.match(/content=["']([^"']+)["']/i)?.[1];
+    if (content && clean(content).length > 10) return clean(content).slice(0, 200);
+  }
+  const title = pages[0]?.title ? clean(pages[0].title) : "";
+  return title.length > 10 ? title.slice(0, 200) : null;
+}
+
+/** What the searchers looked for, for a page code wrote because they found nothing (Guide.searched). */
+function searchedOf(store: FindingsStore): NonNullable<Guide["searched"]> {
+  return [...store.closures.values()].map((c) => ({ question: QUESTION_LABELS[c.question], status: c.status, tried: c.verifiedTried, note: c.note }));
+}
+
+/**
+ * The page code writes when the searchers found nothing (no writer, no checks). Every sentence is either a result of
+ * code's own checks (the endpoint answers) or says that something was not found, so nothing needs a source.
+ */
+function foundNothingGuide(name: string, website: string | null, ctx: RunContext, description: string | null): WrittenGuide {
+  const notFound = `No OAuth, API or MCP server for ${name} was found.`;
+  const none: ClaimInput = { text: "No way to connect was found, so this does not apply.", sourceUrl: null, quote: null, endpointUrl: null };
+  // Several searchers may check the same address: one claim per address.
+  const checks = [...new Map(ctx.endpointChecks.map((e) => [e.url, e])).values()];
+  const endpointClaims: ClaimInput[] = checks.map((e) => ({
+    text: e.status === 404 ? "Answered 404: nothing is published at this address." : e.status !== null ? `Answered ${e.status}.` : `Did not answer: ${e.error ?? "no answer"}.`,
+    sourceUrl: null,
+    quote: null,
+    endpointUrl: e.url,
+  }));
+  const est = { handsOn: { range: { min: null, max: null, unit: "hours" as const }, basis: "Does not apply: no way to connect was found." }, waitParts: [] };
+  return {
+    providerFound: { found: true, reason: `Pages of ${name}'s own website were read.` },
+    provider: { name, website, developerDocsUrl: null, developerConsoleUrl: null },
+    summary: `We found no OAuth, API or MCP server for ${name}.${description ? ` Its website describes it as: "${description}"` : ""}`,
+    overview: null,
+    oauth: { supported: "no", notes: notFound, claim: endpointClaims[0] ?? { ...none, text: notFound }, endpointClaims },
+    facts: Object.fromEntries(FACT_KEYS.map((k) => [k, { answer: "unknown", claim: none }])) as WrittenGuide["facts"],
+    stages: [],
+    time: { ownAccount: est, outsideUsers: est },
+    steps: [],
+    beforeYouStart: [],
+    timeNotes: null,
+    costNotes: null,
+    otherWays: null,
+    alternateMethods: [],
+    cost: null,
+    timing: null,
+    overallDifficulty: null,
+    difficultyLines: [],
+    parts: [],
+    textClaims: [],
+    blockers: [],
+    scopes: [],
+    couldNotVerify: [
+      { question: `Whether ${name} gives access to partners on request`, whoToAsk: `${name}'s owners, through the contact details on its website`, whereToLook: website ?? `${name}'s website` },
+    ],
+  };
+}
+
 function emptyAgentGuide(name: string, consoleUrl: string | null): WrittenGuide {
   const none: ClaimInput = { text: "The research did not finish, so this is unknown.", sourceUrl: null, quote: null, endpointUrl: null };
   const est = {

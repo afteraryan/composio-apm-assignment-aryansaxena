@@ -13,7 +13,8 @@ Read this before you write or change any prompt in this project: an agent's inst
 | Correction step and the page search | Haiku | `lib/agent/correct.ts` |
 | Text check (do the claims prove the guide's sentences) | Haiku | `lib/agent/text-check.ts` |
 | Answer check | Haiku | `lib/agent/answers.ts` |
-| Triage (is the input a real provider) | Haiku | `lib/agent/triage.ts` |
+| Triage (is the input a real provider, a misspelling, or not found; up to 2 web searches) | Haiku | `lib/agent/triage.ts` (`SYSTEM`; try it with `scripts/try-triage.ts`) |
+| Walkthrough agent (tries every method of a finished guide in a browser) | Sonnet (`SIGNUP_MODEL`) | Built from several files: see `docs/WALKTHROUGH-PROMPT.md`, printed by `scripts/print-walkthrough-prompt.ts` |
 
 ## Find the cause before you change anything
 
@@ -33,6 +34,8 @@ Read this before you write or change any prompt in this project: an agent's inst
 7. **Structure the prompt in this order:** what the task is for and who reads the result; how to read or do the work; the possible outcomes, defined so that each case fits exactly one; then the rules for each output field.
 8. **Define outcomes that do not overlap.** Every possible case must fall into exactly one verdict or label.
 9. **Plain, literal words.** No em dashes. Headings say what the section says.
+10. **Separate instructions from data in each section.** First the instructions, then the data, introduced by a plain line such as "These are the methods." The instructions only tell the agent how to read and use the data. Data (a guide's steps, a method's description) never carries instructions of its own.
+11. **Say what to do when the data is empty or unusual.** An empty list is written as "none" (for example "Alternate methods: none"), and the instructions say what to do then, and in every other edge case the data can have.
 
 ## Rules for the answer format
 
@@ -59,4 +62,4 @@ Read this before you write or change any prompt in this project: an agent's inst
 2. **Have a stronger, independent model judge the results** (an Opus subagent given the records and the rules, not your conclusion). Count both errors: too strict (a correct claim marked down) and too lenient (an unproven claim passed).
 3. **Then test on fresh items** from guides the change was not written from. A result on the items you fixed proves little.
 4. **Report cost and time** for the measurement and for the change in a real run.
-5. **Ask the owner before any run that costs money** (a guide run or model calls), and run several local guides through one process (the local web app), not several `npm run guide` commands at once: those clash on the spend file.
+5. **Ask Aryan before any run that costs money** (a guide run or model calls), and run several local guides through one process (the local web app), not several `npm run guide` commands at once: those clash on the spend file.

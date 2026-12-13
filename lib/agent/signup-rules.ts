@@ -33,12 +33,13 @@ export type Stop = { reason: PersonReason; text: string };
 export function stopReason(fields: Field[], frames: string[], text: string, botCheckVerdict: boolean): Stop | null {
   if (botCheckVerdict) return { reason: "human_check", text: "a bot check is on the page" };
   if (frames.some((f) => /recaptcha|hcaptcha|turnstile|challenges\.cloudflare|arkose|funcaptcha|captcha/i.test(f))) return { reason: "human_check", text: "a CAPTCHA is on the page" };
-  if (/verify (?:that )?you(?:'re| are) (?:a )?human|are you a robot|complete the captcha|confirm you(?:'re| are) human/i.test(text)) return { reason: "human_check", text: "the page asks to prove you are human" };
+  if (/verify (?:that )?you(?:'re| are) (?:a )?human|are you (?:a )?(?:robot|human)\b|complete the captcha|confirm you(?:'re| are) human/i.test(text)) return { reason: "human_check", text: "the page asks to prove you are human" };
   for (const f of fields) {
     const words = `${f.label} ${f.name} ${f.autocomplete}`;
     const what = f.label || f.name;
     if (f.tag === "input" && f.type === "tel") return { reason: "phone", text: `the page asks for a phone number ("${what}")` };
-    if (/\bphone\b|mobile number|sms/i.test(words) && f.tag !== "a" && f.tag !== "button") return { reason: "phone", text: `the page asks for a phone number ("${what}")` };
+    // A field that takes an email or a phone number (Discord's "Email or Phone Number") does not ask for a phone.
+    if (/\bphone\b|mobile number|sms/i.test(words) && !/e-?mail/i.test(words) && f.tag !== "a" && f.tag !== "button") return { reason: "phone", text: `the page asks for a phone number ("${what}")` };
     if ((/^cc-/.test(f.autocomplete) || /card ?number|\bcvc\b|\bcvv\b|expiry|expiration date|billing address/i.test(words)) && f.tag !== "a" && f.tag !== "button")
       return { reason: "card", text: `the page asks for card or billing details ("${what}")` };
     if (f.tag === "input" && f.type === "file") return { reason: "file_upload", text: "the page asks to upload a file" };
@@ -131,6 +132,8 @@ export const STEPS_WAY = PLAYERS.browser;
 /** The words the walkthrough agent uses for its first two methods. */
 export const STEPS_WORD = "steps";
 export const MAIN_WORD = "main";
+/** The walkthrough's word for the primary method since 13 December 2026 ("main" before). */
+export const PRIMARY_WORD = "primary";
 
 /** The way an action names, kept when it is a short name (1 to 4 words), else null. The call's method is this name. */
 export const routeOf = (r: unknown): string | null => (typeof r === "string" && r.trim() && r.trim().split(/\s+/).length <= 4 ? methodName(r) : null);
@@ -146,9 +149,20 @@ export const sameWay = sameMethod;
 export function wayOf(route: unknown, listed: string[]): string {
   if (typeof route !== "string" || !route.trim()) return MAIN_WAY;
   if (wayKey(route) === STEPS_WORD || wayKey(route) === wayKey(STEPS_WAY)) return STEPS_WAY;
-  if (wayKey(route) === MAIN_WORD || wayKey(route) === "mainmethod" || wayKey(route) === wayKey(MAIN_WAY)) return MAIN_WAY;
+  if ([MAIN_WORD, "mainmethod", PRIMARY_WORD, "primarymethod", wayKey(MAIN_WAY)].includes(wayKey(route))) return MAIN_WAY;
   const hit = listed.find((l) => wayKey(l) === wayKey(route)) ?? listed.find((l) => sameWay(l, route));
   return (hit ? methodName(hit) : routeOf(route)) ?? MAIN_WAY;
+}
+
+/**
+ * The method a walkthrough action names by its number (Aryan, 13 December 2026): 1 is the primary method ("Sign up"),
+ * 2 and on are the listed alternate methods in order, and a higher number is a method the agent found itself.
+ */
+export function wayOfNumber(n: unknown, listed: string[]): string {
+  const k = typeof n === "number" ? n : Number(n);
+  if (k === 1) return MAIN_WAY;
+  if (Number.isInteger(k) && k >= 2 && k <= listed.length + 1) return methodName(listed[k - 2]) ?? `Method ${k}`;
+  return Number.isInteger(k) && k > 0 ? `Method ${k}` : MAIN_WAY;
 }
 
 /** A page's address without its query and hash (and a last slash): code tells pages apart by it for stops. */
@@ -174,19 +188,23 @@ export function recordStop(w: WayStops, way: string, pageUrl: string, stop: Stop
 }
 
 /** Tools that only look, or only move between open tabs: a stop never refuses them. */
-const LOOK_TOOLS = ["screenshot", "zoom", "read_page", "get_page_text", "check_inbox", "list_tabs", "wait", "switch_tab"];
+const LOOK_TOOLS = ["screenshot", "zoom", "read_page", "get_page_text", "check_inbox", "list_tabs", "wait", "switch_tab", "finish_method"];
 /** Tools that leave the page for another address. read_doc and open_address also open their address in the browser, so a person watching sees it. */
 const LEAVE_TOOLS = ["navigate", "open_email_link", "open_address", "read_doc"];
 /** Tools that send code's request without using the browser's page: a blocked page never refuses them. */
 export const FETCH_TOOLS = ["register_app"];
 /** The walkthrough agent's tools beyond the sign-up agent's own. */
-export const WALK_TOOLS = ["open_address", "read_doc", "register_app"];
+export const WALK_TOOLS = ["open_address", "read_doc", "register_app", "finish_method"];
 
-/** What the agent does after a stop: another way from its list when it has one, else its report. */
-const whatNext = (otherWays: boolean) => (otherWays ? "Go on with another way from your list, or write your report when none is left." : "Write your report.");
+/**
+ * What the agent does after a stop. With other methods (the walkthrough, 13 December 2026): the next method; the job
+ * says when to report, so this never invites it to stop. With none (the sign-up agent alone): its report.
+ */
+const whatNext = (otherWays: boolean) => (otherWays ? "Go on with the next method." : "Write your report.");
 
-/** The text the agent gets when code closes a way. */
-export const closedText = (way: string, stop: Stop, otherWays: boolean) => `STOPPED BY RULE: ${stop.text}. The way "${way}" is closed. ${whatNext(otherWays)}`;
+/** The text the agent gets when code closes a method. */
+export const closedText = (way: string, stop: Stop, otherWays: boolean) =>
+  otherWays ? `STOPPED BY RULE: ${stop.text}. Code closed the method "${way}". This method is finished. ${whatNext(otherWays)}` : `STOPPED BY RULE: ${stop.text}. The way "${way}" is closed. ${whatNext(otherWays)}`;
 
 /**
  * Why code refuses an action because of an earlier stop, or null when it may go ahead. `target` is the address a
@@ -196,7 +214,7 @@ export const closedText = (way: string, stop: Stop, otherWays: boolean) => `STOP
 export function stopRefusal(a: { tool: string; way: string; pageUrl: string; target?: string }, w: WayStops, otherWays: boolean): string | null {
   if (LOOK_TOOLS.includes(a.tool)) return null;
   const closed = w.stops[a.way];
-  if (closed) return `Refused: the way "${a.way}" is closed (${closed.text}). ${whatNext(otherWays)}`;
+  if (closed) return `Refused: the ${otherWays ? "method" : "way"} "${a.way}" is closed (${closed.text}). ${whatNext(otherWays)}`;
   if (FETCH_TOOLS.includes(a.tool)) return null;
   if (LEAVE_TOOLS.includes(a.tool)) return a.target && w.blockedPages.has(pageOf(a.target)) ? `Refused: a person is needed on that page. ${whatNext(otherWays)}` : null;
   if (w.blockedPages.has(pageOf(a.pageUrl))) return "Refused: a person is needed on this page. You may only look at it or leave it (navigate to another address, open an email link, or switch tabs).";
@@ -271,4 +289,4 @@ export function tickClock(c: WayClock, way: string, now: number, deadline: numbe
 }
 
 /** The text the agent gets when a method's time is up, and when it acts on such a method again. */
-export const timeUpText = (way: string) => `TIME UP: the time for the method "${way}" is used up, so code closed it. Go on with the next method, or write your report when none is left.`;
+export const timeUpText = (way: string) => `TIME UP: code closed the method "${way}" because its time is used up. This method is finished. Go on with the next method.`;

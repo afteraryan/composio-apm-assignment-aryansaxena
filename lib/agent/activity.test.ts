@@ -43,9 +43,10 @@ function setup(over: { executeThrows?: boolean; notify?: RunDeps["notify"]; cost
     ledger: new Ledger({ dir, notify: async () => {}, enforce: () => true }),
     visitors: new VisitorLimits({ dir }),
     triageCache: new Map(),
+    library: async () => [],
     notify: over.notify ?? (async (t: string, m: string) => void sent.push([t, m])),
     readGuide: async () => null,
-    triage: async (input: string) => ({ ok: true as const, name: input, slug: input.toLowerCase().replace(/[^a-z0-9]+/g, "-"), website: null, consoleUrlGuess: null, costUsd: 0 }),
+    triage: async (input: string) => ({ ok: true as const, name: input, slug: input.toLowerCase().replace(/[^a-z0-9]+/g, "-"), website: null, docsUrlGuess: null, costUsd: 0 }),
     execute: async (_r: unknown, _e: unknown, p: { typed: string }) => {
       const m = currentMeter()!;
       m.grant(1);

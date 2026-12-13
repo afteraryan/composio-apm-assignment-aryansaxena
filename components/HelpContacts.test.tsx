@@ -30,3 +30,8 @@ test("every Composio contact links to a Composio address and names its source", 
     assert.match(c.source, /^https:\/\//);
   }
 });
+
+test("when Composio cannot connect the app, Composio's contacts are left out", () => {
+  const out = renderToStaticMarkup(<HelpContacts providerName="Acme" providerLogo={null} providerContacts={[]} composioToolkitUrl={null} composioShown={false} />);
+  for (const c of COMPOSIO_CONTACTS) assert.ok(!out.includes(c.url), c.url);
+});

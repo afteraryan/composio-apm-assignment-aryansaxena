@@ -22,6 +22,7 @@ import { WalkthroughSchema } from "./walkthrough";
 import { RouteSchema } from "./routes";
 import { ExtraSchema } from "./extras";
 import type { RunUsage } from "../spend/usage";
+import { COMPOSIO_SUPPORT_KINDS, type ComposioSupport } from "./composio-support";
 
 // ---------------------------------------------------------------------------
 // Claims and evidence
@@ -467,6 +468,12 @@ function bodyShape<C extends z.ZodTypeAny>(claim: C) {
           /** Facts the writer chose to add from the docs, each with its own label and type (lib/guide/extras.ts). */
           extras: z.array(ExtraSchema).default([]),
           claims: z.array(claim),
+          /**
+           * How long until the method works with the developer's own account, and what it costs, each a simple value
+           * with its claim (Aryan, 13 December 2026). Null when no source gives one; missing in older guides.
+           */
+          readyToTest: z.object({ range: TimeRangeSchema, claim }).nullable().optional(),
+          cost: z.object({ value: z.string(), claim }).nullable().optional(),
         }),
       )
       .optional(),
@@ -652,6 +659,8 @@ function agentShape() {
           where: z.string(),
           extras: z.array(ExtraSchema).default([]),
           claims,
+          readyToTest: z.object({ range: TimeRangeSchema, claim: ClaimInputSchema }).nullable().default(null).describe("As the alternateMethods rule says."),
+          cost: z.object({ value: z.string(), claim: ClaimInputSchema }).nullable().default(null).describe("As the alternateMethods rule says."),
         }),
       )
       .default([])
@@ -718,8 +727,21 @@ export const ComposioAnswerSchema = z.object({
   claim: ClaimSchema,
   /** The redirect URI from Composio's toolkit page for this provider. Missing in old files. */
   redirectUri: z.string().nullable().optional(),
-  /** Other Composio toolkits for the same provider (for example an MCP toolkit). Missing in old files. */
-  relatedToolkits: z.array(z.object({ name: z.string(), url: z.string(), sharedApp: z.boolean() })).optional(),
+  /**
+   * Other Composio toolkits for the same provider (for example an MCP toolkit): every toolkit that matched, except
+   * the one at toolkitUrl. Missing in old files; `auth` is missing in files written before 13 December 2026.
+   */
+  relatedToolkits: z.array(z.object({ name: z.string(), url: z.string(), sharedApp: z.boolean(), auth: z.array(z.string()).optional() })).optional(),
+  /**
+   * How Composio connects the provider, decided by code from Composio's list of all toolkits (lib/agent/composio.ts).
+   * Missing in files written before 13 December 2026; lib/guide/composio-support.ts works it out for those.
+   */
+  support: z.enum(COMPOSIO_SUPPORT_KINDS).optional(),
+  /** The toolkit the answer names, with its login types as Composio writes them (for example OAUTH2, DCR_OAUTH, API_KEY). */
+  toolkit: z
+    .object({ name: z.string(), slug: z.string(), url: z.string(), auth: z.array(z.string()), sharedApp: z.boolean() })
+    .nullable()
+    .optional(),
 });
 export type ComposioAnswer = z.infer<typeof ComposioAnswerSchema>;
 
@@ -761,7 +783,8 @@ export const GuideSchema = z.object({
   input: z.string(),
   /**
    * complete: the agent finished. incomplete: stopped by budget, turns or time; parts may be empty.
-   * no_oauth: the provider offers no OAuth for third-party apps; the guide says so and stops.
+   * no_oauth: the provider offers no OAuth for third-party apps; the guide says so, and gives the steps for its best
+   * alternate method when it has one.
    */
   status: z.enum(GUIDE_STATUSES),
   /** Plain reason when status is incomplete. */
@@ -821,6 +844,13 @@ export const GuideSchema = z.object({
   routes: z.array(RouteSchema).optional(),
   /** Problems code found when it attached its own results to the alternate methods, in plain words. Missing when there were none. */
   alternateMethodProblems: z.array(z.string()).optional(),
+  /**
+   * What the searchers looked for, per question: the searches and pages code matched to a real search or read in the
+   * run, and the searcher's note. Saved only when the searchers found nothing and code wrote the page (no writer).
+   */
+  searched: z
+    .array(z.object({ question: z.string(), status: z.string(), tried: z.array(z.string()), note: z.string() }))
+    .optional(),
   pagesRead: z.array(PageReadSchema),
   run: z.object({
     model: z.string(),
@@ -885,6 +915,8 @@ export const EVENT_KINDS = [
   "draft",
   "logo",
   "walkthrough",
+  /** The "app" searcher's first answer on whether the provider has OAuth, before the writer decides. */
+  "oauth_verdict",
 ] as const;
 export type EventKind = (typeof EVENT_KINDS)[number];
 
@@ -893,9 +925,14 @@ export type EarlyAnswerData = {
   /** From Composio's toolkit page, checked by code. */
   composioManagedOAuth: Answer;
   composioToolkitUrl: string | null;
+  /** How Composio connects the provider, and the toolkit the answer names. Missing in runs before 13 December 2026. */
+  composioSupport?: ComposioSupport;
+  composioToolkit?: { name: string; url: string; auth?: string[] } | null;
   /** Best known console URL at this point; `consoleUrlChecked` says whether code reached it. */
   developerConsoleUrl: string | null;
   consoleUrlChecked: boolean;
+  /** The first check's guess at the official developer docs, kept only when it loaded as a web page. Missing before 14 December 2026. */
+  developerDocsUrl?: string | null;
 };
 
 export type DoneData = { slug: string; status: GuideStatus; outcome?: GuideOutcome; costUsd: number | null; durationMs: number };

@@ -37,6 +37,23 @@ export function pageLinks(page: PageText): PageLink[] {
   return [...out.values()];
 }
 
+/**
+ * The page's links on its own site, as lines "- text: address", for the end of read_page's first chunk. A menu read as
+ * text shows only words ("- MCP Server"), and searchers guessed the addresses, often wrongly (13 December 2026).
+ */
+export function sameSiteLinkLines(page: PageText, max = 120): string {
+  let host = "";
+  try {
+    host = new URL(page.finalUrl ?? page.url).hostname.replace(/^www\./, "");
+  } catch {
+    return "";
+  }
+  const same = pageLinks(page).filter((l) => l.url.includes(`//${host}`) || l.url.includes(`.${host}`));
+  if (same.length === 0) return "";
+  const lines = same.slice(0, max).map((l) => `- ${l.text || "(no link text)"}: ${l.url}`);
+  return `Links on this page to the same site (${same.length}${same.length > max ? `, first ${max} shown` : ""}):\n${lines.join("\n")}`;
+}
+
 /** Links as lines for the agent: same site first, then other sites. Optional filter on link text or URL. */
 export function formatLinks(page: PageText, filter?: string, max = 150): string {
   let links = pageLinks(page);

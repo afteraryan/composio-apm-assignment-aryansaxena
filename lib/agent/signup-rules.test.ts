@@ -81,7 +81,8 @@ test("a stop closes only its own way, and the first stop on a way wins", () => {
   assert.equal(recordStop(w, "Developer portal", "https://developers.miro.com/apps", PHONE), true, "another way closes on its own stop");
   assert.deepEqual(Object.keys(w.stops), [MAIN_WAY, "Developer portal"]);
   assert.deepEqual([...w.blockedPages], ["https://miro.com/signup", "https://miro.com/onboarding", "https://developers.miro.com/apps"]);
-  assert.match(closedText("Developer portal", PHONE, true), /The way "Developer portal" is closed\. Go on with another way from your list, or write your report when none is left\./);
+  assert.match(closedText("Developer portal", PHONE, true), /Code closed the method "Developer portal"\. This method is finished\. Go on with the next method\.$/);
+  assert.doesNotMatch(closedText("Developer portal", PHONE, true), /report/);
   assert.match(closedText(MAIN_WAY, CAPTCHA, false), /closed\. Write your report\.$/);
 });
 
@@ -92,7 +93,7 @@ test("after a stop, code refuses the closed way and any action on the blocked pa
   // Looking at the blocked page and moving between tabs: always allowed.
   for (const t of ["screenshot", "zoom", "read_page", "get_page_text", "wait", "check_inbox", "list_tabs", "switch_tab"]) assert.equal(on(t, MAIN_WAY), null, t);
   // The closed way: nothing else, wherever the page is.
-  assert.match(on("left_click", MAIN_WAY, undefined, "https://miro.com/pricing")!, /^Refused: the way "Sign up" is closed \(a CAPTCHA is on the page\)/);
+  assert.match(on("left_click", MAIN_WAY, undefined, "https://miro.com/pricing")!, /^Refused: the method "Sign up" is closed \(a CAPTCHA is on the page\)\. Go on with the next method\.$/);
   assert.match(on("navigate", MAIN_WAY, "https://developers.miro.com/")!, /closed/);
   // Another way on the blocked page: only leaving it.
   for (const t of ["left_click", "type", "key", "form_input", "scroll", "scroll_to"]) assert.match(on(t, "Developer portal")!, /^Refused: a person is needed on this page/, t);

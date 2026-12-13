@@ -22,11 +22,11 @@ So the developer searches the **provider's** name in this tool, never their own 
 ## How to use it
 
 1. **Open a library guide** from the home page. The guides differ a lot in difficulty and waiting time:
-   - **Self-serve** (you create the app and anyone can connect): Airtable, Asana, Atlassian, Calendly, Fakturoid, GitHub, Hugging Face, Linear, LinkedIn, Moneybird, Notion, Pipedrive, Salesforce, Slack, Trello, Typeform.
+   - **Self-serve** (you create the app and anyone can connect): Airtable, Asana, Atlassian, Calendly, Fakturoid, GitHub, Hugging Face, Linear, LinkedIn, Moneybird, Notion, Pipedrive, Salesforce, Slack, Stripe, Trello, Typeform.
    - **Capped until review** (a limited number of users can connect before a review): Dropbox.
    - **Review required** (outside users can connect only after the provider reviews the app): Figma, Intercom, Xero, Zoom.
    - **Gated** (a partner programme or a strict review before anyone outside can connect): Gmail, HubSpot, Mercury.
-   - **Not enough evidence to rate** (too many facts could not be confirmed, so no rating is shown): Discord, Stripe.
+   - **Not enough evidence to rate** (too many facts could not be confirmed, so no rating is shown): Discord.
    - **No OAuth** (the guide explains that the provider does not offer it): Plausible Analytics.
 2. **Search any app that uses OAuth**, including one that is not in the library. You watch the agents work live: the research, the guide being written, the checks, and then the walkthrough agent's own browser. A new guide takes a few minutes.
 3. **Click a small number in the text** of a guide. It shows the claim, its evidence label, the quote and the source page.

@@ -293,7 +293,18 @@ export function dropRemoved(g: Guide, lines: Map<Claim, { line: string; where: s
     textClaims: keep(g.textClaims ?? [], "Guide text"),
     steps: g.steps.map((s, i) => ({ ...s, claims: keep(s.claims, `Step ${i + 1}: ${s.title}`) })),
     blockers: g.blockers.map((b) => ({ ...b, claims: keep(b.claims, stripMarks(b.whatYouSee)) })),
-    ...(g.alternateMethods && { alternateMethods: g.alternateMethods.map((m) => ({ ...m, claims: keep(m.claims, `Alternate method: ${m.name}`) })) }),
+    ...(g.alternateMethods && {
+      alternateMethods: g.alternateMethods.map((m) => {
+        // A method's time or cost whose claim a page contradicts is no longer known.
+        const value = <V extends { claim: Claim }>(v: V | null | undefined): V | null => {
+          if (!v) return null;
+          if (!v.claim.removed) return v;
+          bin(v.claim, `Alternate method: ${m.name}`);
+          return null;
+        };
+        return { ...m, claims: keep(m.claims, `Alternate method: ${m.name}`), readyToTest: value(m.readyToTest), cost: value(m.cost) };
+      }),
+    }),
   };
   const guide = mapCitable(lists, (text, claims) =>
     text.replace(REF_MARK, (_, d: string) => {
@@ -374,6 +385,8 @@ export type NumberedGuide = {
   blockerSources: number[][];
   /** Per alternate method, in the guide's order: numbers of its claims that its description does not point to. */
   methodSources: number[][];
+  /** Per method: the proof numbers of its own time and cost, null when it has none. */
+  methodValueRefs: { readyToTest: number | null; cost: number | null }[];
   composio: number;
 };
 
@@ -426,6 +439,11 @@ export function numberGuide(raw: Guide): NumberedGuide {
     leftovers(b.claims, [b.whatYouSee, b.why, b.fix, b.workaround], { group: "What can block you", where: stripMarks(b.whatYouSee) }),
   );
   const methodSources = (sorted.alternateMethods ?? []).map((m) => leftovers(m.claims, [m.description], { group: METHODS, where: `Alternate method: ${stripMarks(m.name)}` }));
+  // Each method's own time and cost carry one proof number each, shown beside the value.
+  const methodValueRefs = (sorted.alternateMethods ?? []).map((m) => {
+    const place = { group: METHODS, where: `Alternate method: ${stripMarks(m.name)}` };
+    return { readyToTest: m.readyToTest ? add(m.readyToTest.claim, place, true) : null, cost: m.cost ? add(m.cost.claim, place, true) : null };
+  });
 
   // Everything else the run recorded.
   const rest = (c: Claim | undefined | null, where: string) => c && add(c, { group: NOT_IN_TEXT, where }, false);
@@ -452,7 +470,7 @@ export function numberGuide(raw: Guide): NumberedGuide {
       seen.add(keyOf(d));
       r.details.push({ label: `${r.n}${String.fromCharCode(97 + r.details.length)}`, claim: d });
     }
-  return { guide, references, stepSources, blockerSources, methodSources, composio };
+  return { guide, references, stepSources, blockerSources, methodSources, methodValueRefs, composio };
 }
 
 /** Every claim of a guide once, details included: the list all counts use. */

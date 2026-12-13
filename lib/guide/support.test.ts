@@ -1,7 +1,7 @@
 // Run with: npm test
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { extractTokens, findCandidates, missingTokens, slotDecision, splitIsLossless, textHasToken } from "./support";
+import { extractTokens, findCandidates, missingTokens, slotDecision, splitIsLossless, textHasToken, unquotedTokens as unquoted } from "./support";
 
 test("extracts numbers, scope names and proper nouns, skipping the provider name and sentence starts", () => {
   const t = extractTokens("Xero allows 5 connections, or 50 for Partners, and needs the accounting.transactions scope.", ["xero"]);
@@ -43,4 +43,34 @@ test("slot rule: about the subject keeps working, otherwise unverified or unknow
   assert.equal(slotDecision({ aboutSubject: true, originalMakesStatement: true }), "keep");
   assert.equal(slotDecision({ aboutSubject: false, originalMakesStatement: true }), "mark_unverified");
   assert.equal(slotDecision({ aboutSubject: false, originalMakesStatement: false }), "set_unknown");
+});
+
+test("a word token is found with a plural ending, and a number keeps the unit written onto it", () => {
+  assert.equal(textHasToken("Our Travel APIs is completely free to use", "api"), true);
+  assert.equal(textHasToken("Read the FAQs first", "faq"), true);
+  assert.equal(textHasToken("A rapid response", "api"), false, "only a plural ending, not any longer word");
+  assert.deepEqual(unquoted("Sites need more than 100k monthly traffic.", "a large audience (more than 100k monthly traffic)"), []);
+  assert.deepEqual(unquoted("Sites need 100 monthly visits.", "a large audience (more than 100k monthly traffic)"), ["100"], "100 is not 100k");
+  assert.deepEqual(extractTokens("It weighs 100kg and costs 5m dollars", [], false), ["100", "5m"]);
+});
+
+test("13 December 2026 fixes, from refused findings an independent judge found true", async () => {
+  const { isInitialsOf } = await import("./support");
+  const { findQuote } = await import("./quote-check");
+  const { routeWhereProblem } = await import("./routes");
+  // A number inside a word is not a number.
+  assert.deepEqual(unquoted("PKCE with S256 is required for every OAuth app.", "Every OAuth app must use Proof Key for Code Exchange (PKCE) with the S256 method."), []);
+  // The subject named just before the quote, or in the page title, counts; a number never does.
+  const before = "The MCP server is available on a case-by-case basis.";
+  assert.deepEqual(unquoted("partners@skyscanner.net is the email for MCP server access.", "please contact your Account Manager or email partners@skyscanner.net", before), []);
+  assert.deepEqual(unquoted("Applicants hear back within 14 days.", "Our team will get back to you soon.", "within 14 days"), ["14"]);
+  // Initials of words the quote spells out.
+  assert.equal(isInitialsOf("Clients use Dynamic Client Registration to register", "DCR"), true);
+  assert.equal(isInitialsOf("Enterprise-Managed Authorization lets admins skip it", "EMA"), true);
+  assert.equal(isInitialsOf("Dynamic registration of clients", "DCR"), false);
+  // List markers on the page do not break a quote, nor does a full stop before " ... ".
+  assert.equal(findQuote("Plans:\n- Business\n- Enterprise\nKeys do not expire.", "Business Enterprise Keys do not expire.").found, true);
+  assert.equal(findQuote("List invitees, and their status. Other scopes. webhooks:write (optional) Recommended for updates.", "List invitees, and their status. ... webhooks:write (optional) Recommended").found, true);
+  // A menu path written with ">" matches one written with an arrow.
+  assert.equal(routeWhereProblem({ where: "Settings > Developer > Tokens" }, "https://x.example/docs", "Tokens can be made.", "Open Settings → Developer → Tokens to make one."), null);
 });

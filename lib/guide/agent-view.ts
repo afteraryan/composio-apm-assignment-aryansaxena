@@ -15,6 +15,9 @@ import { displayOrder, sessionSamples } from "./session-code";
 import { headlineWait, waitLabel } from "./wait";
 import { agentVerifiedSteps, methodStatuses, PERSON_REASONS, signUpReached, type MethodStatus, type Walkthrough } from "./walkthrough";
 import { COMPOSIO_CONTACTS } from "./composio-contacts";
+import { outcomeOf } from "./outcome";
+import { composioSupport } from "./composio-support";
+import { rangeText } from "../ui/format";
 
 /** The labels the agent view uses, explained once at the top of the page. */
 export const LABELS = {
@@ -89,11 +92,27 @@ const GROUP_OF: Record<"worked" | "blocked" | "not_tried" | "neutral", Group> = 
  */
 function waysSection(g: Guide): string[] {
   const name = g.provider.name;
+  // A provider with no OAuth has no app to make in a console: its ways are its alternate methods only.
+  const oauthApp = outcomeOf(g) !== "no_oauth";
+  // Tried means a check really ran: a run that skipped the registration check still saves a "not checked" record.
+  const tried = !!g.walkthrough || (!!g.registration && g.registration.result !== "not_checked");
   const ways: Record<Group, string[]> = { worked: [], stopped: [], other: [] };
   if (g.composio.managedOAuth === "yes")
     ways.worked.push(`- **Composio's shared ${name} app**: works now, with nothing to register at ${name}. Drawback: users see Composio's name on the permission screen, not your product's. Still needs you: a Composio account, and clicking Allow on ${name}'s permission screen. ${LABELS.code}`);
-  const own = consoleWay(g, methodStatuses(g));
-  ways[own.group].push(own.line);
+  if (oauthApp) {
+    const own = consoleWay(g, methodStatuses(g));
+    ways[own.group].push(own.line);
+  }
+  // Each method's own time and cost, with where it comes from (methods written from 13 December 2026 on).
+  const stored = new Map((g.alternateMethods ?? []).map((x) => [x.id, x]));
+  const proofOf = (c: Claim) => (c.evidence.label === "unverified" || !c.sourceUrl ? LABELS.none : c.evidence.label === "endpoint_checked" ? LABELS.code : sources(c.sourceUrl));
+  const valuesOf = (id: string): string => {
+    const x = stored.get(id);
+    if (!x || (x.readyToTest === undefined && x.cost === undefined)) return "";
+    const t = x.readyToTest ? `${rangeText(x.readyToTest.range)} ${proofOf(x.readyToTest.claim)}` : "not published";
+    const c = x.cost ? `${x.cost.value} ${proofOf(x.cost.claim)}` : "not published";
+    return ` Ready to test (works with your own account): ${t}. Cost: ${c}.`;
+  };
   for (const m of methodsView(g)) {
     const r = m.result;
     const docs = m.extras.length ? ` The docs say: ${m.extras.map((e) => `${e.label}: ${extraText(e)}`).join("; ")}.` : "";
@@ -104,13 +123,15 @@ function waysSection(g: Guide): string[] {
     const label = r.by === "code" ? ` ${LABELS.code}` : "";
     const byCode = r.createByCode ? ` Still needs you: signing in and clicking Allow on ${name}'s permission screen when an account connects.` : "";
     const what = stripMarks(m.description).replace(/\s*\n\s*/g, " ").trim();
-    ways[GROUP_OF[r.status]].push(`- **${m.name}**: ${r.label.replace(/\.$/, "")}.${label}${reason} Where: ${m.where || "not given"}.${docs}${found} ${what}${byCode}`.replace(/\s+/g, " ").trim());
+    ways[GROUP_OF[r.status]].push(`- **${m.name}**: ${r.label.replace(/\.$/, "")}.${label}${reason} Where: ${m.where || "not given"}.${docs}${found} ${what}${valuesOf(m.id)}${byCode}`.replace(/\s+/g, " ").trim());
   }
   return [
     "## Ways to get access",
     "",
-    ...(!g.walkthrough && !g.registration ? ["Our agents have not tried this guide yet.", ""] : []),
-    "Grouped by what happened when our agents tried each way. Every way still needs you at some points, at least to sign in to your own account and click Allow; each way says where it can.",
+    ...(!tried ? ["Our agents have not tried this guide yet.", ""] : []),
+    oauthApp
+      ? "Grouped by what happened when our agents tried each way. Every way still needs you at some points, at least to sign in to your own account and click Allow; each way says where it can."
+      : "Grouped by what happened when our agents tried each way.",
     "",
     "### Ways our agents finished on their own",
     "",
@@ -118,7 +139,7 @@ function waysSection(g: Guide): string[] {
     "",
     "### Ways where our agents were stopped",
     "",
-    ...(ways.stopped.length ? ways.stopped : ["- None: our agents were not stopped on any way they tried."]),
+    ...(ways.stopped.length ? ways.stopped : [tried ? "- None: our agents were not stopped on any way they tried." : "- None."]),
     "",
     "### Ways our agents did not try or could not finish",
     "",
@@ -173,7 +194,7 @@ export function agentView(marked: Guide, humanUrl: string): string {
   const L: string[] = [];
 
   L.push(
-    `# ${name}: OAuth setup guide for coding agents`,
+    outcomeOf(g) === "no_oauth" ? `# ${name}: no OAuth app to register. Guide for coding agents` : `# ${name}: OAuth setup guide for coding agents`,
     "",
     `Written ${g.generatedAt.slice(0, 10)}${g.walkthrough ? `, tried by our agents ${g.walkthrough.startedAt.slice(0, 10)}` : ""}. The same guide for people, with its sources and screenshots: ${humanUrl}`,
     "",
@@ -188,19 +209,25 @@ export function agentView(marked: Guide, humanUrl: string): string {
 
   L.push(`## About ${name}`, "", g.summary);
   if (g.overview) L.push("", g.overview.howItWorks, "", `What surprises people: ${g.overview.surprises}`, "", `Decide first: ${g.overview.decideFirst}`);
-  L.push(
-    "",
-    `- Difficulty: ${g.difficulty.headline}`,
-    `- Hands-on time: ${span(g.time.ownAccount.handsOn.range)}`,
-    `- Waiting time before outside users can connect: ${waitLabel(headlineWait(g.time.outsideUsers, g.difficulty.rating))}`,
-    "",
-  );
-
-  L.push(...waysSection(g), ...seenSection(g.walkthrough));
+  // A provider with no OAuth: no difficulty or times are calculated, and with no other way to connect, no ways either.
+  const noOauth = outcomeOf(g) === "no_oauth";
+  const noWay = noOauth && g.steps.length === 0 && methodsView(g).length === 0;
+  if (noOauth) L.push("", "- Difficulty, hands-on time and waiting time: not calculated, because there is no OAuth method.", "");
+  else
+    L.push(
+      "",
+      `- Difficulty: ${g.difficulty.headline}`,
+      `- Hands-on time: ${span(g.time.ownAccount.handsOn.range)}`,
+      `- Waiting time before outside users can connect: ${waitLabel(headlineWait(g.time.outsideUsers, g.difficulty.rating))}`,
+      "",
+    );
+  if (noWay) L.push("## Ways to get access", "", "None was found. What our searchers checked is listed below.", "");
+  else L.push(...waysSection(g));
+  L.push(...seenSection(g.walkthrough));
 
   L.push(`## Links and permissions for ${name}`, "");
   if (g.provider.developerConsoleUrl) L.push(`- Developer console: ${g.provider.developerConsoleUrl}`);
-  if (g.provider.developerDocsUrl) L.push(`- OAuth docs: ${g.provider.developerDocsUrl}`);
+  if (g.provider.developerDocsUrl) L.push(`- Developer docs: ${g.provider.developerDocsUrl}`);
   for (const c of g.oauth.endpointClaims) if (c.endpointUrl) L.push(`- ${c.endpointUrl}: ${c.text}`);
   if (g.composio.redirectUri) L.push(`- If you connect through Composio, the redirect address to add at ${name}: ${g.composio.redirectUri}`);
   if (g.scopes.length) {
@@ -214,7 +241,7 @@ export function agentView(marked: Guide, humanUrl: string): string {
     steps.forEach((s, i) => L.push(...stepLines(s, i + 1, done.get(i + 1))));
   }
 
-  if (g.blockers.length) {
+  if (g.blockers.length && !noOauth) {
     L.push("## Problems people hit, and what to do about each", "");
     for (const b of g.blockers) {
       L.push(`### ${b.whatYouSee}`, `- Why: ${b.why}`, `- Fix: ${b.fix}`);
@@ -230,12 +257,22 @@ export function agentView(marked: Guide, humanUrl: string): string {
     L.push(`${name}:`);
     for (const c of g.contacts) L.push(`- ${c.kind}: ${c.name}, ${c.url}. Bring here: ${c.useFor} ${c.claim.evidence.label === "unverified" ? LABELS.none : sources(c.claim.sourceUrl ?? c.url)}`);
   }
-  L.push("", "Composio, for problems with a Composio auth config or connection:");
-  if (g.composio.toolkitUrl) L.push(`- Docs: Composio's ${name} page, ${g.composio.toolkitUrl}`);
-  for (const c of COMPOSIO_CONTACTS) L.push(`- ${c.kind}: ${c.name}, ${c.url}. Bring here: ${c.useFor}`);
+  // Composio's contacts only where Composio connects the provider in some way (Aryan, 13 December 2026).
+  if (composioSupport(g.composio) !== "not_supported") {
+    L.push("", "Composio, for problems with a Composio auth config or connection:");
+    const composioDocs = g.composio.toolkitUrl ?? g.composio.toolkit?.url ?? null;
+    if (composioDocs) L.push(`- Docs: Composio's ${name} page, ${composioDocs}`);
+    for (const c of COMPOSIO_CONTACTS) L.push(`- ${c.kind}: ${c.name}, ${c.url}. Bring here: ${c.useFor}`);
+  }
   L.push("");
 
-  if (g.couldNotVerify.length) {
+  if (g.searched?.length) {
+    L.push("## What our searchers checked and did not find", "");
+    for (const q of g.searched) L.push(`- ${q.question} ${q.note} ${LABELS.agent}${q.tried.length ? ` Searches and pages: ${q.tried.join("; ")}. ${LABELS.code}` : ""}`);
+    L.push("");
+  }
+
+  if (g.couldNotVerify.length && !noOauth) {
     L.push("## What this guide could not confirm, and who to ask", "");
     for (const q of g.couldNotVerify) L.push(`- ${q.question} Ask: ${q.whoToAsk}. Look: ${q.whereToLook}.`);
     L.push("");

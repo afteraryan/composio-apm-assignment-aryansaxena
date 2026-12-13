@@ -3,7 +3,7 @@
  * (/.well-known/oauth-authorization-server or /.well-known/openid-configuration) that no docs page links to, so a search
  * finds them only by luck. A developer needs both URLs when Composio cannot connect the provider.
  */
-import type { RunContext } from "./context";
+import { oauthFileOf, type OauthFile, type RunContext } from "./context";
 import { safeGet } from "./web";
 
 const PATHS = ["/.well-known/oauth-authorization-server", "/.well-known/openid-configuration"];
@@ -28,43 +28,55 @@ export function metadataHosts(name: string, website: string | null, pages: { url
   if (!site) return [];
   const named = new Set<string>();
   for (const p of pages) for (const m of p.text.matchAll(/https?:\/\/([a-z0-9.-]+)/gi)) if (siteOf(m[1].toLowerCase()) === site) named.add(m[1].toLowerCase());
-  // An MCP server has its own OAuth server, and a sandbox is not where real users sign in.
-  const usable = (h: string) => !/(^|[.-])(mcp|sandbox|staging|test|dev)([.-]|$)/.test(h);
-  const auth = [...named].filter((h) => /oauth|auth|login|account|^id\./.test(h));
+  // A sandbox is not where real users sign in. An MCP server's own OAuth server is kept: for some providers it is the
+  // only one a developer can register with (Granola, 12 December 2026), and the writer chooses among all of them.
+  const usable = (h: string) => !/(^|[.-])(sandbox|staging|test|dev)([.-]|$)/.test(h);
+  const auth = [...named].filter((h) => /oauth|auth|login|account|mcp|^id\./.test(h));
   return [...new Set([...auth, ...PREFIXES.map((x) => (x ? `${x}.${site}` : site))])].filter(usable).slice(0, MAX_HOSTS);
 }
 
-export type OauthMetadata = { url: string; authorizeUrl: string; tokenUrl: string };
-
-/** Ask every host at once and take the first, in order, that publishes both URLs on its own site. */
-export async function findOauthMetadata(ctx: RunContext, name: string, website: string | null): Promise<OauthMetadata | null> {
+/**
+ * Asks every host at once and keeps every settings file that answers on the provider's own site, as evidence for the
+ * writer (ctx.oauthFiles and an endpoint check each). It decides nothing: before 13 December 2026 it kept the first that
+ * answered and the writer had to paste its two addresses, which gave Granola's guide the addresses of the wrong one of
+ * its two servers. Returns how many files it added.
+ */
+export async function findOauthMetadata(ctx: RunContext, name: string, website: string | null): Promise<number> {
   const pages = [...new Set(ctx.pages.values())].map((p) => ({ url: p.finalUrl ?? p.url, text: p.text }));
   const urls = metadataHosts(name, website, pages).flatMap((h) => PATHS.map((p) => `https://${h}${p}`));
   const ask = async (url: string) => {
     const r = await safeGet(url, "application/json").catch(() => null);
     if (!r || r.status !== 200) return null;
-    try {
-      const j = JSON.parse(r.body) as { authorization_endpoint?: unknown; token_endpoint?: unknown };
-      const [a, t] = [j.authorization_endpoint, j.token_endpoint];
-      if (typeof a !== "string" || typeof t !== "string" || !URL.canParse(a) || !URL.canParse(t)) return null;
-      if (siteOf(new URL(a).hostname) !== siteOf(new URL(url).hostname)) return null;
-      return { url, authorizeUrl: a, tokenUrl: t, status: r.status, contentType: r.contentType || null, body: r.body };
-    } catch {
-      return null;
-    }
+    const file = oauthFileOf(url, r.body);
+    // Addresses on another site are not the provider's own server.
+    const own = (u: string | null) => !u || siteOf(new URL(u).hostname) === siteOf(new URL(url).hostname);
+    if (!file || !own(file.authorize) || !own(file.token)) return null;
+    return { file, status: r.status, contentType: r.contentType || null, body: r.body };
   };
   const late = new Promise<null>((done) => setTimeout(() => done(null), WAIT_MS).unref());
-  const hit = (await Promise.all(urls.map((u) => Promise.race([ask(u), late])))).find(Boolean);
-  if (!hit) return null;
-  if (!ctx.findEndpointCheck(hit.url))
-    ctx.endpointChecks.push({ url: hit.url, status: hit.status, contentType: hit.contentType, bodyExcerpt: hit.body.slice(0, 600), error: null, checkedAt: new Date().toISOString() });
-  return { url: hit.url, authorizeUrl: hit.authorizeUrl, tokenUrl: hit.tokenUrl };
+  const hits = (await Promise.all(urls.map((u) => Promise.race([ask(u), late])))).filter((x): x is NonNullable<typeof x> => !!x);
+  let added = 0;
+  for (const hit of hits) {
+    // The same server answers at several names (oauth. and auth. of one site): one file per issuer is enough.
+    const same = [...ctx.oauthFiles.values()].some((f) => f.url === hit.file.url || (f.issuer && f.issuer === hit.file.issuer && f.authorize === hit.file.authorize));
+    if (same) continue;
+    ctx.oauthFiles.set(hit.file.url, hit.file);
+    if (!ctx.findEndpointCheck(hit.file.url))
+      ctx.endpointChecks.push({ url: hit.file.url, status: hit.status, contentType: hit.contentType, bodyExcerpt: hit.body.slice(0, 600), error: null, checkedAt: new Date().toISOString() });
+    added++;
+  }
+  return added;
 }
 
-/** The lines that hand the two URLs to the writer. */
-export const metadataNote = (m: OauthMetadata) =>
-  [
+/** The lines that give the writer every OAuth settings file read in this run, as evidence; empty when there is none. */
+export function metadataNote(files: OauthFile[]): string {
+  if (files.length === 0) return "";
+  const line = (f: OauthFile) =>
+    `- ${f.url}: server ${f.issuer ?? "not named"}; authorize URL ${f.authorize ?? "none"}; token URL ${f.token ?? "none"}; registration address ${f.registration ?? "none"}.`;
+  return [
     "",
-    `Code read the provider's public OAuth server metadata at ${m.url}. It gives this authorize URL: ${m.authorizeUrl} and this token URL: ${m.tokenUrl}.`,
-    `Unless the provider's docs name other addresses for this kind of app, give both in the step where the developer builds the OAuth flow, each in its own paste field. Prove each with a claim of that step that says the metadata lists it, with endpointUrl set to ${m.url} and sourceUrl and quote null. Then do not list these addresses under couldNotVerify.`,
+    `These are the provider's public OAuth server settings files read in this run, with what each lists:`,
+    ...files.map(line),
+    `A provider can have more than one OAuth server. Give the developer the addresses of the server that serves the route your steps describe, as the provider's docs describe it. Prove each address you give with a claim of that step that says the file lists it, with endpointUrl set to that file and sourceUrl and quote null; such an address does not go under couldNotVerify.`,
   ].join("\n");
+}

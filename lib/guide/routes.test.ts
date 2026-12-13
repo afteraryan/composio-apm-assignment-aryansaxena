@@ -26,3 +26,10 @@ test("an action's route name becomes its method, and the method is judged by cod
   assert.deepEqual(statuses.find((s) => s.name === "Sandbox account"), { name: "Sandbox account", status: "worked", label: "App registered" });
   assert.equal(statuses.find((s) => s.name === "Partner form")?.status, "blocked");
 });
+
+test("a route's where may stand anywhere on the page read, not only in the quote", () => {
+  const r = { where: "partners@example.org" };
+  const page = "Our MCP server is available on a case-by-case basis. Email partners@example.org to ask.";
+  assert.equal(routeWhereProblem(r, "https://dev.example.org/docs/mcp", "Our MCP server is available on a case-by-case basis.", page), null);
+  assert.match(routeWhereProblem(r, "https://dev.example.org/docs/mcp", "Our MCP server is available on a case-by-case basis.", "No contact here.") ?? "", /does not appear on the page/);
+});

@@ -68,9 +68,16 @@ html:has(.rl) .site-header .wrap { max-width: none; margin-left: 0; margin-right
 html main.wrap:has(.rl) .rl-guide .guide-rail { position: sticky; top: 12px; width: auto; grid-column: auto; grid-row: auto; margin: 0; }
 html main.wrap:has(.rl) .rl-guide .guide-main { grid-column: auto; grid-row: auto; margin-top: 0; min-width: 0; }
 .rl-guide .guide-side { position: static; max-height: none; }
+/* With the run sidebar open, the facts box stays a column beside the guide as long as the guide has room: a narrower
+   column from 1100px to 1279px, on top of the guide only below 1100px (Aryan, 13 December 2026). */
 @media (max-width: 1279px) {
+  .rl:not(.rl-closed) .rl-guide .guide-layout { grid-template-columns: 180px minmax(0, 1fr); column-gap: 20px; }
+}
+@media (max-width: 1099px) {
   .rl:not(.rl-closed) .rl-guide .guide-layout { display: block; }
-  .rl:not(.rl-closed) .rl-guide .guide-rail { position: static; margin-bottom: 20px; }
+  /* Stacked above the guide, the facts box scrolls with the page. Its sticky rule above has a longer selector, so this
+     one repeats it: without that, the box stuck to the top and covered the guide (Aryan, 13 December 2026). */
+  html main.wrap:has(.rl) .rl:not(.rl-closed) .rl-guide .guide-rail { position: static; margin-bottom: 20px; }
 }
 .lv-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .lv-head h1 { flex: 1; min-width: 220px; }
@@ -128,7 +135,18 @@ html main.wrap:has(.rl) .rl-guide .guide-main { grid-column: auto; grid-row: aut
 .rl-close { margin-left: auto; }
 .rl-close .rl-ic { width: 16px; height: 16px; }
 .rl-walk-body { flex: 1; min-height: 0; display: grid; grid-template-columns: 280px minmax(0, 1fr); }
-.rl-walk-list { border-right: 1px solid var(--line); padding: 12px; display: flex; flex-direction: column; gap: 8px; overflow: auto; }
+.rl-walk-side { border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; overflow: auto; }
+.rl-walk-list { padding: 12px; display: flex; flex-direction: column; gap: 8px; }
+/* The agent's summary as a chat message: who says it, then the text in a bubble with its corner by the agent. */
+.rl-walk-msg { margin: 4px 12px 16px; }
+.rl-walk-msg-who { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.rl-walk-msg-avatar { display: grid; place-items: center; width: 30px; height: 30px; flex: none; border-radius: 50%; border: 1px solid var(--line-2); background: var(--surface); }
+
+/* The robot's drawing has its tool on the right, so its body sits left of the box's centre: shift it, as in the rail. */
+.rl-walk-msg-avatar .lv-bot { transform: translateX(3px); }
+.rl-walk-msg-name { font-size: 13px; font-weight: 600; color: var(--t1); }
+.rl-walk-msg-tag { font-size: 11.5px; color: var(--t3); }
+.rl-walk-msg-text { margin: 0; padding: 10px 12px; border: 1px solid var(--line-2); border-radius: 4px 14px 14px 14px; background: rgba(255,255,255,.045); font-size: 13.5px; line-height: 1.6; color: var(--t1); }
 .rl-walk-m { display: flex; flex-direction: column; gap: 4px; text-align: left; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-in); background: transparent; color: var(--t1); font: inherit; font-size: 13.5px; cursor: pointer; }
 .rl-walk-m.on { border-color: var(--t3); background: var(--surface); }
 .rl-walk-mh { display: flex; align-items: center; gap: 8px; }
@@ -136,6 +154,7 @@ html main.wrap:has(.rl) .rl-guide .guide-main { grid-column: auto; grid-row: aut
 .rl-walk-st.is-worked { color: var(--done); }
 .rl-walk-st.is-blocked { color: var(--warn); }
 .rl-walk-st.is-failed { color: var(--fail); }
+.rl-walk-st.is-working { color: var(--done); }
 .rl-walk-main.rp { max-width: none; margin: 0; padding: 16px 20px 40px; overflow: auto; }
 
 .rl-fixed.rp { max-width: none; margin: 0; }
@@ -176,7 +195,9 @@ html main.wrap:has(.rl) .rl-guide .guide-main { grid-column: auto; grid-row: aut
   .rl-walk { padding: 10px; }
   .rl-walk-card { height: 92vh; }
   .rl-walk-body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
-  .rl-walk-list { flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+  .rl-walk-side { border-right: 0; border-bottom: 1px solid var(--line); overflow: visible; }
+  .rl-walk-list { flex-direction: row; overflow-x: auto; }
+  .rl-walk-msg { display: none; }
   .rl-walk-m { flex: none; }
   .rl-walk-st { padding-left: 0; }
 }
@@ -189,7 +210,10 @@ html main.wrap:has(.rl) .rl-guide .guide-main { grid-column: auto; grid-row: aut
 .dev-replay-sp { margin-left: auto; display: flex; gap: 6px; }
 @media (prefers-reduced-motion: reduce) { .lv-sec, .lv-mark, .lv-line, .rl-walk, .rl-rail, .lv-logo.has, .rl .rp-toast-tick, .rl .rp-toast-tick path, .rl .rp-toast-text, .rl .rp-toast-agent { animation: none !important; } .lv-mark.flash { opacity: 0; } .rl-run, .rl-side, .rl-guide, .rl-rail { transition: none; } }
 .rl-walk-main .wk-body { max-width: 940px; margin: 0 auto; }
-.rl-walk-main video { max-height: 58vh; }
+/* The agent's browser is always 1280 by 860, and so is every clip. In the walkthrough view the box itself takes that
+   shape at the largest size that fits the window, so the picture fills it with no black bands and the play bar stays
+   in view (Aryan, 13 December 2026). */
+.rl-walk-main .wk-video, .rl-walk-main .wk-vbar { width: min(100%, calc(46vh * 1280 / 860)); margin-inline: auto; }
 
 /* The notes: the company logo as a square tile from the top padding to the bottom padding, then the title and, under
    it, the walkthrough agent with one line. Only the X reacts to the pointer. */

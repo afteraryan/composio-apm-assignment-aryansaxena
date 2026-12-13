@@ -29,3 +29,13 @@ export function inputNote(input: string | null | undefined, providerName: string
   if (norm(typed) === norm(providerName)) return null;
   return `You typed "${typed}". We took this to mean ${providerName}.`;
 }
+
+/**
+ * The name as typed when it is written in another alphabet ("钉钉" for DingTalk), so a title can show it next to the
+ * English name. Null for names in Latin letters and when it is the provider's name already.
+ */
+export function otherScriptName(input: string | null | undefined, providerName: string): string | null {
+  const typed = (input ?? "").trim();
+  if (!typed || typed.toLowerCase() === providerName.toLowerCase()) return null;
+  return /[^\p{Script=Latin}\p{N}\p{P}\p{S}\p{Z}]/u.test(typed) ? typed : null;
+}

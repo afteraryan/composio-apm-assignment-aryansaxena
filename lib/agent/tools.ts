@@ -3,14 +3,16 @@
  * read_page replaces the SDK's WebFetch, which returns a model summary instead of the page.
  * Our version returns the page text and keeps it, so quotes can be checked by code later.
  */
+import { formatLinks, sameSiteLinkLines } from "./links";
 import { createSdkMcpServer, tool } from "@anthropic-ai/claude-agent-sdk";
 import { z } from "zod";
-import type { Emit, RunContext } from "./context";
+import { oauthFileOf, type Emit, type RunContext } from "./context";
 import { searchForum } from "./forums";
 import { BlockedUrlError, errText, safeGet, searchRaw } from "./web";
 
 export const MCP_SERVER_NAME = "research";
 export const READ_PAGE_TOOL = `mcp__${MCP_SERVER_NAME}__read_page`;
+export const LIST_LINKS_TOOL = `mcp__${MCP_SERVER_NAME}__list_links`;
 export const CHECK_ENDPOINT_TOOL = `mcp__${MCP_SERVER_NAME}__check_endpoint`;
 export const SEARCH_FORUM_TOOL = `mcp__${MCP_SERVER_NAME}__search_forum`;
 
@@ -37,7 +39,8 @@ function text(t: string) {
  * findings and may look again at those pages, but may not fetch new ones).
  * emit: where this server's events go (default ctx.emit); a searcher or the writer passes one that tags its events.
  */
-export function createResearchServer(ctx: RunContext, opts: { cacheOnly?: boolean; emit?: Emit } = {}) {
+/** links: read_page ends its first chunk with the page's same-site links and their addresses, and list_links is offered (the searchers). */
+export function createResearchServer(ctx: RunContext, opts: { cacheOnly?: boolean; emit?: Emit; links?: boolean } = {}) {
   const emit: Emit = opts.emit ?? ctx.emit;
   const warnedUnreadable = new Set<string>();
   const readPage = tool(
@@ -125,7 +128,19 @@ export function createResearchServer(ctx: RunContext, opts: { cacheOnly?: boolea
         to < page.text.length
           ? `\n\n[Showing characters ${from}-${to} of ${page.text.length}. Call read_page again with offset ${to} for more, or use find.]`
           : "";
-      return text(`${prefix}${header}\n\n${page.text.slice(from, to)}${more}`);
+      const links = opts.links && from === 0 ? sameSiteLinkLines(page) : "";
+      return text(`${prefix}${header}\n\n${page.text.slice(from, to)}${more}${links ? `\n\n${links}` : ""}`);
+    },
+  );
+
+  const listLinks = tool(
+    "list_links",
+    "List the links on a page you have already read with read_page: same-site links first, then links to other sites. Pass filter to keep only links whose text or address contains a word.",
+    { url: z.string().describe("A page you already read."), filter: z.string().optional() },
+    async ({ url, filter }) => {
+      const page = ctx.findPage(url);
+      if (!page) return text(`Read ${url} with read_page first.`);
+      return text(formatLinks(page, filter));
     },
   );
 
@@ -141,7 +156,10 @@ export function createResearchServer(ctx: RunContext, opts: { cacheOnly?: boolea
         const r = await safeGet(url, "application/json,*/*;q=0.5");
         const excerpt = r.body.slice(0, 600);
         ctx.endpointChecks.push({ url, status: r.status, contentType: r.contentType || null, bodyExcerpt: excerpt, error: null, checkedAt });
+        const file = r.status === 200 ? oauthFileOf(url, r.body) : null;
+        if (file) ctx.oauthFiles.set(url, file);
         emit("endpoint", `Endpoint answered ${r.status}: ${url}`, { url, data: { status: r.status } });
+        if (r.status >= 200 && r.status < 300) ctx.addEndpointPage(url, r.finalUrl ?? null, r.status, r.body.slice(0, 3000));
         return text(
           `${prefix}URL: ${url}\nFinal URL: ${r.finalUrl}\nHTTP status: ${r.status}\nContent-Type: ${r.contentType}\nBody (first 3000 characters):\n${r.body.slice(0, 3000)}`,
         );
@@ -180,5 +198,5 @@ export function createResearchServer(ctx: RunContext, opts: { cacheOnly?: boolea
     },
   );
 
-  return createSdkMcpServer({ name: MCP_SERVER_NAME, version: "1.0.0", tools: [readPage, checkEndpoint, searchForumTool], alwaysLoad: true });
+  return createSdkMcpServer({ name: MCP_SERVER_NAME, version: "1.0.0", tools: opts.links ? [readPage, listLinks, checkEndpoint, searchForumTool] : [readPage, checkEndpoint, searchForumTool], alwaysLoad: true });
 }

@@ -30,7 +30,7 @@ export function callLine(c: LoggedCall): string {
     const who = playerOf(c) === PLAYERS.sign_up ? "Sign-up" : playerOf(c) === PLAYERS.browser ? "Checking the guide's steps" : playerOf(c);
     const words: Record<string, string> = {
       open_address: `fetched ${url}`,
-      read_doc: `read ${url}${typeof c.input.find === "string" ? `, looking for "${c.input.find}"` : ""}`, screenshot: "looked at the page", read_page: "read the page's controls", get_page_text: "read the page's text", left_click: "clicked", form_input: "filled a field", type: `typed ${String(c.input.text ?? "").startsWith("{{") ? "the password" : "a value"}`, key: `pressed ${String(c.input.text ?? "a key")}`, scroll: "scrolled", scroll_to: "scrolled to a field", navigate: `opened ${url}`, check_inbox: "checked the inbox", open_email_link: "opened the link in the confirmation email", list_tabs: "listed the tabs", switch_tab: "moved to another tab", zoom: "zoomed in", wait: "waited" };
+      read_doc: `read ${url}${typeof c.input.find === "string" ? `, looking for "${c.input.find}"` : ""}`, screenshot: "looked at the page", read_page: "read the page's controls", get_page_text: "read the page's text", left_click: "clicked", form_input: "filled a field", type: `typed ${String(c.input.text ?? "").startsWith("{{") ? "the password" : "a value"}`, key: `pressed ${String(c.input.text ?? "a key")}`, scroll: "scrolled", scroll_to: "scrolled to a field", navigate: `opened ${url}`, check_inbox: "checked the inbox", open_email_link: "opened the link in the confirmation email", list_tabs: "listed the tabs", switch_tab: "moved to another tab", zoom: "zoomed in", wait: "waited", finish_method: "said this method is finished" };
     if (words[c.tool]) return `${who}: ${words[c.tool]}${stop}`;
   }
   if (c.tool === "look") return `Sign-up: looked at the page${c.output.includes("STOPPED BY RULE") ? ", and a person is needed here" : ""}`;
@@ -52,7 +52,7 @@ export async function walkthroughStage(guide: Guide, runId: string, emit: Emit, 
       emit("warning", "The walkthrough was skipped: too little of the run's time limit was left.");
       return null;
     }
-    emit("status", "Our walkthrough agent is trying the guide: its steps, the main method and every alternate method", { agent: "walkthrough" });
+    emit("status", "Our walkthrough agent is trying every method in the guide, one at a time", { agent: "walkthrough" });
     const dir = path.join(DATA_DIR, "runs", "walkthroughs", runId);
     // Screenshots go to the guide's folder as soon as they are taken, so the page can show them during the run. Old
     // ones are removed only at the end, once this walkthrough has a result, so a run that is cut off leaves them.

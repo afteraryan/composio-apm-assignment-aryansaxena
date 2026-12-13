@@ -14,19 +14,20 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { EVENT_KINDS, type RunEvent } from "@/lib/guide/schema";
-import { inputNote } from "@/lib/guide/outcome";
+import { inputNote, otherScriptName } from "@/lib/guide/outcome";
 import { deriveRunModel, fmt, minutesLeft, sec, type Activity, type AgentView, type FailedView, type FinishedView, type PhaseView, type Row, type RunModel } from "@/lib/run-view/model";
 import { currentRunTime, onTick, reducedMotion, setText, setTimeSource } from "./clock";
 import { BIG, DOUBLE, DROP, Robot, bindBot, botFrame, botTool, type BotState } from "./Robot";
 import { Chevron, ClockIcon, ComposioMark, Mark, RowIcon } from "./RunIcons";
 import { BurstLink } from "./ClickBurst";
 import { QueueChip } from "./QueueChip";
-import { NoOauthCard, NotFoundCard } from "./NoResultCard";
+import { NotFoundCard } from "./NoResultCard";
 import { noResultOf, runSentence, shownName, type NoResultData } from "@/lib/guide/no-result";
 import type { Guide } from "@/lib/guide/schema";
 import { requestRun } from "@/lib/ui/start-run";
-import { agentVerifiedSteps, methodStatuses, type MethodStatus, type Walkthrough } from "@/lib/guide/walkthrough";
+import { PLAYERS, agentVerifiedSteps, methodStatuses, type MethodStatus, type Walkthrough } from "@/lib/guide/walkthrough";
 import { deriveWalkView, doneWalkthrough, withWalkPhase, type StepInfo } from "@/lib/run-view/walkthrough";
+import { deriveLiveGuide } from "@/lib/run-view/live-guide";
 import { WalkthroughBody } from "./WalkthroughPlayers";
 import LiveBot from "./LiveBot";
 import LiveGuidePane from "./LiveGuidePane";
@@ -234,9 +235,17 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
   // undefined until the guide is known: the method named on the register_app call is used until then.
   const [walkCodeMethod, setWalkCodeMethod] = useState<string | null | undefined>(walk?.codeMethod);
   const runEnded = model.finished ? "done" : model.failed ? "error" : null;
+  // The methods the guide plans, known before the walkthrough starts: its own steps, then its alternate methods from
+  // the writer's draft (or the saved guide). Each shows as a waiting card until it starts (Aryan, 13 December 2026).
+  const walkPlanned = useMemo(() => {
+    const fromDraft = deriveLiveGuide(events).text.alternateMethods;
+    const list = (savedGuide?.alternateMethods ?? (Array.isArray(fromDraft) ? fromDraft : [])) as { name?: unknown }[];
+    const names = list.map((m) => (typeof m?.name === "string" ? m.name.trim() : "")).filter(Boolean);
+    return [PLAYERS.sign_up as string, ...names];
+  }, [events, savedGuide]);
   const walkView = useMemo(
-    () => deriveWalkView(events, { saved: walk?.saved ?? null, steps: walkSteps, verifiedCount: walkVerified, statuses: walkStatuses, runEnded, expected: !!walk?.expected, videos: walkVideos, codeMethod: walkCodeMethod }),
-    [events, walk, walkSteps, walkVerified, walkStatuses, runEnded, walkVideos, walkCodeMethod],
+    () => deriveWalkView(events, { saved: walk?.saved ?? null, steps: walkSteps, verifiedCount: walkVerified, statuses: walkStatuses, runEnded, expected: !!walk?.expected, videos: walkVideos, codeMethod: walkCodeMethod, planned: walkPlanned }),
+    [events, walk, walkSteps, walkVerified, walkStatuses, runEnded, walkVideos, walkCodeMethod, walkPlanned],
   );
   // The guide's address name for screenshots: from the page, else the run's first status event (a live run started from
   // the search may not know it when the page loads), else the finished run.
@@ -352,7 +361,12 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
 
   // ---- The browser tab's title follows the run, so a viewer in another tab sees where it is. Rewritten every 5 s (the
   // clock needs it, and Next.js may set the page's own title after this runs); not restored on leaving the page.
-  const titleState = model.failed && !model.failed.notFound ? "failed" : model.waiting ? "waiting" : guideReady ? "ready" : f ? "other" : model.failed ? "other" : "running";
+  // While the walkthrough agent still tries the guide, the tab says so: "ready" only once it has finished (Aryan, 13
+  // December 2026). A run that had already ended when the page opened (a guide from the library) leaves the page's own
+  // title alone.
+  const endedAtLoad = useRef(ended && !replay);
+  const walkRunning = walkView?.state === "live";
+  const titleState = endedAtLoad.current ? "other" : model.failed && !model.failed.notFound ? "failed" : model.waiting ? "waiting" : walkRunning ? "testing" : guideReady ? "ready" : f ? "other" : model.failed ? "other" : "running";
   const pageTitle = useRef<string | null>(null);
   useEffect(() => {
     if (pageTitle.current === null) pageTitle.current = document.title;
@@ -360,6 +374,8 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
       document.title =
         titleState === "running"
           ? `${fmt(currentRunTime())} · ${named ? `Writing the ${guideName}` : "Writing a new guide"}`
+          : titleState === "testing"
+            ? `${fmt(currentRunTime())} · Our agent is testing the ${guideName}`
           : titleState === "ready"
             ? `✓ ${named ? guideName : "The guide"} is ready`
             : titleState === "failed"
@@ -427,24 +443,21 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
   const cost = useRunCost(runId, ended);
   const [costOpen, setCostOpen] = useState(false);
   const costBtn = (variant: "head" | "rail" | "body", tabIndex?: number) => (cost ? <CostButton cost={cost} variant={variant} tabIndex={tabIndex} onOpen={() => setCostOpen(true)} /> : null);
-  const twoPane = !(f && (f.outcome === "not_found" || f.outcome === "no_oauth")) && !model.failed?.notFound;
+  // A provider with no OAuth shows its guide page like any other (Aryan, 13 December 2026); only "no such app" does not.
+  const twoPane = !(f && f.outcome === "not_found") && !model.failed?.notFound;
+  // The "app" searcher's first answer that there is no OAuth, shown in the run until the guide is ready.
+  const verdict = events.find((e) => e.kind === "oauth_verdict");
+  const verdictEl = verdict && !f && !model.failed && (
+    <p className="rp-verdict" role="status">
+      {verdict.message}
+    </p>
+  );
   const running = !ended && !model.waiting;
   const runTool = walkView?.state === "live" ? "globe" : model.phases.find((p) => p.state === "active")?.id === "search" ? "search" : model.phases.find((p) => p.state === "active")?.id === "check" ? "check" : "pencil";
   const phaseLine = model.failed ? "Research stopped" : f ? "Guide is ready" : model.waiting ? "Waiting for a free slot" : walkView?.state === "live" ? "Walkthrough agent: trying the guide" : (model.agents.find((x) => x.state === "live")?.activity.phrase ?? (model.starting.shown ? model.starting.text : (model.phases.find((p) => p.state === "active")?.name ?? "Working")));
 
   const notFoundCard = f && f.outcome === "not_found" && (result || resultTried) && (
     <NotFoundCard typed={shownName(input, model.provider)} summary={runSentence(f)} data={result} arrive={fresh(f.seq)} />
-  );
-  const noOauthCard = f && f.outcome === "no_oauth" && (
-    <NoOauthCard name={model.provider} logo={
-        model.logo ? (
-          <LogoTile url={model.logo.url} name={model.provider} animate={false} small />
-        ) : (
-          <span className="nr-tile nr-initial" aria-hidden="true">
-            {model.provider.trim().charAt(0).toUpperCase()}
-          </span>
-        )
-      } slug={f.slug} took={`Researched, written and checked in ${fmt(f.took)}.`} arrive={fresh(f.seq)} />
   );
   const failedCard = model.failed && <FailedCard f={model.failed} provider={model.provider} input={input} />;
   const toastEl = <ReadyToast shown={!!toast} title={toast?.title ?? ""} note={toast?.note ?? null} agent={toast?.agent ?? null} logo={model.logo?.url ?? null} name={model.provider} onClose={() => setToast(null)} />;
@@ -482,9 +495,8 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
   if (!twoPane) {
     return (
       <div className="rp">
-        <Header model={model} note={note} reconnecting={reconnecting && !ended} fresh={fresh} />
+        <Header model={model} note={note} original={otherScriptName(input, model.provider)} reconnecting={reconnecting && !ended} fresh={fresh} />
         {notFoundCard}
-        {noOauthCard}
         {failedCard}
         {toastEl}
         {phasesEl}
@@ -579,12 +591,13 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
           {failedCard}
           {phasesEl}
           {queueEl}
+          {verdictEl}
           {agentsEl}
         </div>
       </aside>
       </div>
       <section className="rl-guide" aria-label="The guide">
-        <LiveGuidePane events={events} runId={runId} provider={model.provider} logo={model.logo?.url ?? null} slug={walkSlug} composio={<div className="rp rl-composio"><ComposioCard model={model} /></div>} queueAhead={model.queueAhead} savedGuide={savedGuide} />
+        <LiveGuidePane events={events} runId={runId} provider={model.provider} original={otherScriptName(input, model.provider)} logo={model.logo?.url ?? null} slug={walkSlug} composio={<div className="rp rl-composio"><ComposioCard model={model} /></div>} queueAhead={model.queueAhead} savedGuide={savedGuide} />
       </section>
       <div className="rp rl-fixed">{toastEl}</div>
       {walkOpen !== null && walkView && <WalkView view={walkView} slug={walkSlug} fresh={fresh} start={walkOpen} onClose={() => setWalkOpen(null)} />}
@@ -657,7 +670,11 @@ function DrawerIcon({ state }: { state: 0 | 1 | 2 }) {
 /** The walkthrough view: the methods on the left, the chosen method's browser, screenshots or answer on the right. */
 function WalkView({ view, slug, fresh, start, onClose }: { view: WalkViewModel; slug: string | null; fresh: (seq: number) => boolean; start: number; onClose: () => void }) {
   const [pick, setPick] = useState<number>(start);
-  const at = Math.min(pick, Math.max(0, view.players.length - 1));
+  // Opened on the method the agent is working on, the view follows the agent to its next method, until the viewer
+  // picks a method themselves (Aryan, 13 December 2026: the view stayed on a finished method).
+  const workingAt = view.players.findIndex((p) => p.phase === "working");
+  const [follow, setFollow] = useState(view.state === "live" && start === workingAt);
+  const at = Math.min(follow && workingAt >= 0 ? workingAt : pick, Math.max(0, view.players.length - 1));
   const m = view.players[at];
   useEffect(() => {
     const k = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -678,19 +695,48 @@ function WalkView({ view, slug, fresh, start, onClose }: { view: WalkViewModel; 
         </button>
       </div>
       <div className="rl-walk-body">
-        <nav className="rl-walk-list" aria-label="Methods">
-          {view.players.map((p, i) => (
-            <button type="button" key={p.id} className={`rl-walk-m${i === at ? " on" : ""}`} onClick={() => setPick(i)} aria-pressed={i === at}>
-              <span className="rl-walk-mh">
-                <i className={`rl-sq is-${p.status ? p.status.status : p.phase}`} aria-hidden="true" />
-                <span>
-                  Method {i + 1} · {p.title}
+        <div className="rl-walk-side">
+          <nav className="rl-walk-list" aria-label="Methods">
+            {view.players.map((p, i) => {
+              // The square's colour is always said in words next to it (Aryan, 13 December 2026: squares alone meant nothing).
+              const word = p.status ? p.status.label : p.stopped ? "Stopped" : p.phase === "working" && view.state === "live" ? "Working on it now" : p.phase === "waiting" ? "Not started yet" : view.state === "live" ? "Finished, result at the end" : "Finished";
+              const tone = p.status ? p.status.status : p.stopped ? "failed" : p.phase;
+              return (
+                <button type="button" key={p.id} className={`rl-walk-m${i === at ? " on" : ""}`} onClick={() => {
+                    setPick(i);
+                    setFollow(false);
+                  }}
+                  aria-pressed={i === at}
+                >
+                  <span className="rl-walk-mh">
+                    <i className={`rl-sq is-${tone}`} aria-hidden="true" />
+                    <span>
+                      Method {i + 1} · {p.title}
+                    </span>
+                  </span>
+                  {p.phase === "waiting" && view.state === "live" ? (
+                    <span className="rl-walk-skel" aria-label="Not started yet" />
+                  ) : (
+                    <span className={`rl-walk-st is-${tone}`}>{word}</span>
+                  )}
+                </button>
+              );
+            })}
+          </nav>
+          {/* Under the list, once the walkthrough is done: the agent's own summary, shown as a message from the agent. */}
+          {view.summary && (
+            <div className="rl-walk-msg" aria-label="What our agent found">
+              <div className="rl-walk-msg-who">
+                <span className="rl-walk-msg-avatar">
+                  <LiveBot tool="check" state="done" small />
                 </span>
-              </span>
-              {p.status && <span className={`rl-walk-st is-${p.status.status}`}>{p.status.label}</span>}
-            </button>
-          ))}
-        </nav>
+                <span className="rl-walk-msg-name">Walkthrough agent</span>
+                <span className="rl-walk-msg-tag">What I found</span>
+              </div>
+              <p className="rl-walk-msg-text">{view.summary}</p>
+            </div>
+          )}
+        </div>
         <div className="rl-walk-main rp">{m && <WalkthroughBody view={{ ...view, players: [m] }} slug={slug} fresh={fresh} first={at + 1} fixed />}</div>
       </div>
       </div>
@@ -701,7 +747,7 @@ function WalkView({ view, slug, fresh, start, onClose }: { view: WalkViewModel; 
 // ---------------------------------------------------------------------------
 // Header
 
-function Header({ model, note, reconnecting, fresh }: { model: RunModel; note: string | null; reconnecting: boolean; fresh: (seq: number) => boolean }) {
+function Header({ model, note, original, reconnecting, fresh }: { model: RunModel; note: string | null; original: string | null; reconnecting: boolean; fresh: (seq: number) => boolean }) {
   const clock = useRef<HTMLSpanElement>(null);
   const took = model.finished?.took ?? model.failed?.took ?? null;
   useEffect(() => {
@@ -727,7 +773,10 @@ function Header({ model, note, reconnecting, fresh }: { model: RunModel; note: s
     <header className="rp-head">
       <LogoTile url={model.logo?.url ?? null} name={model.provider} animate={!!model.logo && fresh(model.logo.seq)} ended={took !== null} />
       <div className="rp-who">
-        <h1>{model.provider}</h1>
+        <h1>
+          {model.provider}
+          {original && <span className="rp-original"> {original}</span>}
+        </h1>
         <div className="rp-sub">{sub}</div>
         {note && <div className="rp-note">{note}</div>}
       </div>

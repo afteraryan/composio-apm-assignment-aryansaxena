@@ -115,3 +115,36 @@ test("an account our agent made, then a block: both are said, and the console wa
   assert.match(stopped, /After that, our agent was stopped by a phone number \("a phone number is asked"\)/);
   assert.match(agentView({ ...g, walkthrough: { ...w, signUp: { ...w.signUp!, outcome: "needs_person", stop: { reason: "card", text: "card form" }, calls: [] } } } as typeof g, ""), /Getting an account: our agent filled in the sign-up form, and was stopped by card or billing details \("card form"\)/);
 });
+
+test("Skyscanner, no OAuth: no console app, no client secret, no Allow screen, no false 'tried' line; its other ways and steps stay", async () => {
+  const v = await view("skyscanner");
+  assert.match(v, /^# Skyscanner: no OAuth app to register\. Guide for coding agents/);
+  assert.doesNotMatch(v, /OAuth setup guide/);
+  assert.doesNotMatch(v, /Your own app, made in/);
+  assert.doesNotMatch(v, /client secret/);
+  assert.doesNotMatch(v, /click Allow|clicking Allow/);
+  assert.doesNotMatch(v, /not stopped on any way they tried/);
+  assert.doesNotMatch(v, /OAuth docs:/);
+  assert.match(v, /Our agents have not tried this guide yet\./);
+  assert.match(v, /- Developer docs: https:\/\/developers\.skyscanner\.net\/docs\/intro/);
+  assert.match(v, /\*\*Partner API key\*\*/);
+  assert.match(v, /\*\*Partner MCP server\*\*/);
+  assert.match(v, /### Step 5: Use your API key in your backend/);
+});
+
+test("Calendly, an OAuth guide, keeps its console app, its client secret and its Allow screen", async () => {
+  const v = await view("calendly");
+  assert.match(v, /^# Calendly: OAuth setup guide for coding agents/);
+  assert.match(v, /\*\*Your own app, made in Calendly's developer console\*\*/);
+  assert.match(v, /copying the client secret, and clicking Allow/);
+  assert.match(v, /Every way still needs you at some points, at least to sign in to your own account and click Allow/);
+  assert.doesNotMatch(v, /Our agents have not tried this guide yet/);
+});
+
+test("Skyscanner, which Composio cannot connect: no Composio contacts, no blockers or open questions, nothing calculated", async () => {
+  const v = await view("skyscanner");
+  assert.doesNotMatch(v, /Composio, for problems with a Composio auth config/);
+  assert.doesNotMatch(v, /## Problems people hit|## What this guide could not confirm/);
+  assert.match(v, /- Difficulty, hands-on time and waiting time: not calculated, because there is no OAuth method\./);
+  assert.match(v, /Skyscanner Partner Support/);
+});

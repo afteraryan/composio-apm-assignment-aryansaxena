@@ -28,6 +28,22 @@ export const SEARCH_QUESTIONS = {
     "Every route to the provider's users' data other than registering the app in its website, documented or not: the same kind of app registered by an API call, a command-line tool, an SDK or a setup link; a provider MCP server (with dynamic client registration or not); API keys or personal tokens; a partner programme; a marketplace install. For each: what it gives, where it is, what it needs (an account, a person, a review, payment, a phone), and whether Composio supports it.",
 } as const;
 export type QuestionKey = keyof typeof SEARCH_QUESTIONS;
+
+/** A short plain name for each question, for pages that list what the searchers looked for. */
+export const QUESTION_LABELS: Record<QuestionKey, string> = {
+  create_app: "How to create an OAuth app",
+  scopes: "Which permissions (scopes) apps need",
+  own_account: "Whether the app works with your own account at once",
+  user_limits: "Limits on users before review",
+  review_rules: "What a review requires",
+  review_time_official: "How long a review takes, in the provider's words",
+  review_time_reports: "How long a review took for developers",
+  cost: "What it costs",
+  customer_admin: "Whether each customer's admin must approve",
+  contacts: "Where developers get help",
+  composio_redirect: "Composio's redirect address",
+  alternate_methods: "Other ways to connect: API keys, an MCP server, a partner programme",
+};
 export const QUESTION_KEYS = Object.keys(SEARCH_QUESTIONS) as QuestionKey[];
 
 export type StatedBy = "provider_docs" | "provider_staff" | "developer_report" | "third_party" | "composio";
@@ -56,9 +72,32 @@ export type Closure = {
   /** The tried items that code could match to a real search or page read in this run. */
   verifiedTried: string[];
   note: string;
+  /** create_app only: whether outside apps can get an OAuth app from the provider, as the searcher judged it. */
+  oauth?: OauthAnswer;
 };
 
+export const OAUTH_ANSWERS = ["yes", "no", "unclear"] as const;
+export type OauthAnswer = (typeof OAUTH_ANSWERS)[number];
+
 export type DeadEnd = { what: string; why: string };
+
+/**
+ * True when the searchers recorded no finding at all and read at least one page on the provider's own site: then code
+ * writes the page and no writer runs. With no page of the provider's own site read (a site that blocks us, or no
+ * website known), the writer judges as before. Domains are the provider's registrable domains (providerDomain).
+ */
+export function foundNothing(store: FindingsStore, reads: { url: string; finalUrl: string | null; checkable: boolean }[], domains: string[]): boolean {
+  if (store.findings.length > 0 || domains.length === 0) return false;
+  const onOwnSite = (u: string | null) => {
+    try {
+      const host = new URL(u ?? "").hostname.toLowerCase();
+      return domains.some((d) => host === d || host.endsWith(`.${d}`));
+    } catch {
+      return false;
+    }
+  };
+  return reads.some((r) => r.checkable && (onOwnSite(r.finalUrl) || onOwnSite(r.url)));
+}
 
 /** Minimum real attempts before a question may be closed as not found. */
 export const MIN_ATTEMPTS_FOR_NOT_FOUND = 3;
@@ -82,19 +121,24 @@ export class FindingsStore {
     const page = this.ctx.findPage(f.sourceUrl);
     if (!page) return `You have not read ${f.sourceUrl} in this run. Read it with read_page first, then record the finding with a quote copied from it.`;
     if (!page.checkable) return `${f.sourceUrl} has no readable text, so no quote from it can be checked. Find the fact on another page.`;
-    const words = f.quote.trim().split(/\s+/).length;
-    if (words < 4) return "The quote is too short to check. Copy a passage of 5 to 60 words.";
+    // In a JSON answer (an endpoint check) a field and its value count as words, not as one long word.
+    const json = /^\s*[[{]/.test(page.text);
+    const words = f.quote.trim().split(json ? /[\s,:{}[\]"]+/ : /\s+/).filter(Boolean).length;
+    // One JSON field with its value is enough to prove a setting; text needs a passage.
+    if (words < (json ? 2 : 4)) return json ? "The quote is too short to check. Copy at least one whole field with its value." : "The quote is too short to check. Copy a passage of 5 to 60 words.";
     if (!findQuote(page.text, f.quote).found) {
       return `The quote was not found word for word on ${f.sourceUrl}. Copy it exactly from the read_page output. When it joins pieces with " ... ", each piece must be exact, in page order and close together.`;
     }
     // Every number, date and name in the claim must be in its quote, so the finding carries its own proof.
-    const missing = unquotedTokens(f.claim, f.quote);
+    // The page's title and address, and about 300 characters each side of the quote, can name the quote's subject.
+    const around = findQuote(page.text, f.quote, 300).excerpt ?? "";
+    const missing = unquotedTokens(f.claim, f.quote, [page.title ?? "", page.finalUrl ?? "", f.sourceUrl, around].join(" "));
     if (missing.length > 0) {
       return `Your claim has ${missing.map((t) => `"${t}"`).join(", ")}, which the quote does not contain. Quote the passage that shows ${missing.length > 1 ? "them" : "it"} (join pieces of the page with " ... "), write the claim as the quote states it, or record each fact as its own finding.`;
     }
     if (f.route) {
       if (f.question !== "alternate_methods") return "Only alternate_methods findings carry a route. Leave route out for this question.";
-      const p = routeWhereProblem(f.route, f.sourceUrl, f.quote);
+      const p = routeWhereProblem(f.route, f.sourceUrl, f.quote, page.text);
       if (p) return p;
     }
     const dup = this.findings.find((x) => x.question === f.question && x.quote === f.quote && urlKey(x.sourceUrl) === urlKey(f.sourceUrl));
@@ -105,6 +149,7 @@ export class FindingsStore {
   /** Close a question. Tried items are matched against real searches and reads. Returns an error message or null. */
   close(c: Omit<Closure, "verifiedTried">): string | null {
     if (!(c.question in SEARCH_QUESTIONS)) return `Unknown question "${c.question}". Use one of: ${QUESTION_KEYS.join(", ")}.`;
+    if (c.question === "create_app" && !c.oauth) return 'To close "create_app", also give oauth: yes, no or unclear, as the instructions say.';
     const verifiedTried = c.tried.filter((t) => this.wasTried(t));
     if (c.status === "answered" && !this.findings.some((f) => f.question === c.question)) {
       return `"${c.question}" has no recorded finding yet. Record at least one with record_finding (a checked quote), or close it as partly or not_found.`;

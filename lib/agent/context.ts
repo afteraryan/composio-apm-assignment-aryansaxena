@@ -19,6 +19,12 @@ export class RunContext {
   readonly pages = new Map<string, PageText>();
   readonly pageReads: PageRead[] = [];
   readonly endpointChecks: EndpointCheck[] = [];
+  /**
+   * The OAuth server settings files read in this run (by the searchers' check_endpoint or by code), with what each
+   * lists. Kept whole here: a stored endpoint check keeps only the start of the body, which may cut the registration
+   * address off. The writer gets every one of them (lib/agent/oauth-metadata.ts).
+   */
+  readonly oauthFiles = new Map<string, OauthFile>();
   readonly startedAt = Date.now();
   /** Every message of the research agent's conversation (not the streaming deltas), saved next to the run log. */
   readonly transcript: unknown[] = [];
@@ -72,6 +78,19 @@ export class RunContext {
     }
   }
 
+  /**
+   * Keep a check_endpoint answer (the body the agent saw) as a page, so a quote from it can be recorded and checked
+   * like any other (13 December 2026: facts from OAuth metadata could not be recorded). A page already read wins.
+   */
+  addEndpointPage(url: string, finalUrl: string | null, status: number, body: string): void {
+    const key = urlKey(url);
+    if (this.pages.has(key) || !body.trim()) return;
+    const page: PageText = { url, finalUrl, status, title: null, text: body, checkable: true, note: "The answer of an endpoint check (check_endpoint)." };
+    this.pages.set(key, page);
+    if (finalUrl) this.pages.set(urlKey(finalUrl), page);
+    this.pageReads.push({ url, finalUrl, status, chars: body.length, checkable: true, note: page.note, readBy: "agent", method: page.method });
+  }
+
   findPage(url: string): PageText | undefined {
     return this.pages.get(urlKey(url));
   }
@@ -79,5 +98,20 @@ export class RunContext {
   findEndpointCheck(url: string): EndpointCheck | undefined {
     const key = urlKey(url);
     return this.endpointChecks.find((c) => urlKey(c.url) === key);
+  }
+}
+
+/** What one OAuth server settings file lists. Null for a field the file does not have. */
+export type OauthFile = { url: string; issuer: string | null; authorize: string | null; token: string | null; registration: string | null };
+
+/** The OAuth fields of a settings file's body, or null when the body is not one (no authorize and no token address). */
+export function oauthFileOf(url: string, body: string): OauthFile | null {
+  try {
+    const j = JSON.parse(body) as Record<string, unknown>;
+    const str = (k: string) => (typeof j[k] === "string" && URL.canParse(j[k] as string) ? (j[k] as string) : null);
+    const f = { url, issuer: str("issuer"), authorize: str("authorization_endpoint"), token: str("token_endpoint"), registration: str("registration_endpoint") };
+    return f.authorize || f.token ? f : null;
+  } catch {
+    return null;
   }
 }

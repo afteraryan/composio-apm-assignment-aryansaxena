@@ -1,0 +1,3357 @@
+{
+  "schemaVersion": 1,
+  "slug": "dingtalk",
+  "input": "钉钉",
+  "status": "complete",
+  "outcome": "guide",
+  "providerFound": {
+    "found": true,
+    "reason": "DingTalk has public developer docs on help.dingtalk.io and a developer console at open-dev.dingtalk.io.",
+    "similar": []
+  },
+  "answerWeak": {
+    "optionalListingReview": "Claims 6 and 38 show a marketplace listing is reviewed, but none calls it optional; that outside users connect without review rests only on the absence-based claim 5."
+  },
+  "incompleteReason": null,
+  "generatedAt": "2026-12-13T02:12:52.741Z",
+  "runId": "dingtalk-mxl7dn8g",
+  "provider": {
+    "name": "DingTalk",
+    "website": "https://www.dingtalk.com",
+    "developerDocsUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials",
+    "developerConsoleUrl": "https://open-dev.dingtalk.io/"
+  },
+  "summary": "DingTalk lets you create an internal app yourself in its console and run OAuth sign-in with your own code; sensitive permissions need extra approval and each customer admin must authorize third-party apps.",
+  "overview": {
+    "howItWorks": "You create the app yourself in the DingTalk Developer Console with an account that has organization admin or app management permission, then run the OAuth flow with your own code.[[1]][[2]][[13]][[14]]",
+    "surprises": "Sign-in OAuth supports only the scopes openid and openid corpid, and sensitive API permissions do not take effect when the app is activated.[[1]][[2]][[15]][[16]]",
+    "decideFirst": "Decide whether you build an internal app for one organization or a third-party enterprise app that many customers install, because the third-party app uses a SuiteKey and each customer admin must authorize its sensitive permissions.[[1]][[2]][[3]][[17]][[18]]"
+  },
+  "oauth": {
+    "supported": "yes",
+    "notes": "OAuth 2.0 authorization code flow. The authorize page is on login.dingtalk.io and the user token is fetched by a POST to api.dingtalk.io. Composio cannot connect DingTalk, so your own code runs the flow. No OAuth server metadata was found.",
+    "claim": {
+      "text": "DingTalk completes user authorization through the OAuth 2.0 authorization flow.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "quote": "complete authorization through the OAuth 2.0 authorization flow",
+      "endpointUrl": null,
+      "id": "c1",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...direct URI is the address you expect to be redirected to after sign-in authorization. ## Step 2: OAuth sign-in authorization To use DingTalk OpenAPI to read and write resources on behalf of a user, complete authorization through the OAuth 2.0 authorization flow. The OAuth 2.0 authorization flow is illustrated below. ### Use the sign-in authorization page provided by DingTalk Construct the sign-in authorization page. The page parameters are as follows: ##...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says to complete authorization through the OAuth 2.0 authorization flow, which matches the claim.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    "endpointClaims": []
+  },
+  "facts": {
+    "selfServeCreate": {
+      "answer": "yes",
+      "claim": {
+        "text": "A developer creates an internal app in the console on their own.",
+        "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+        "quote": "Click **App Development** > **Internal App** > **DingTalk App** > **Create App**.",
+        "endpointUrl": null,
+        "id": "c2",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": "...creating an app in the DingTalk Developer Console, adding app capabilities, and adding developers. ## Create an app 1. Sign in to the [DingTalk Developer Console](https://open-dev.dingtalk.io/). 2. Click **App Development** > **Internal App** > **DingTalk App** > **Create App**. 3. Fill in the app information. | Field | Required | Description | | - | - | - | | **App name** | Yes | Enter the app name. The minimum length is 2 characters. | | **App description** |...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote gives the console click path for creating an internal app, which shows a developer creates it themselves there.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-13T02:11:28.737Z"
+        }
+      }
+    },
+    "ownAccountWorksImmediately": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No page states whether DingTalk must act before your own account can connect.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c3",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "userCapBeforeReview": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No numeric user or install cap was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c4",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "reviewBeforeOutsideUsers": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No page states that DingTalk must review the app before outside users can connect.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c5",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "optionalListingReview": {
+      "answer": "yes",
+      "claim": {
+        "text": "DingTalk App Marketplace listing is reviewed.",
+        "sourceUrl": "https://help.dingtalk.io/.well-known/search?q=publish third-party app review",
+        "quote": "your product can be listed for promotion in the marketplace after review. Once listed, customers can search, view, install, and purchase the product from the DingTalk App Marketplace.",
+        "endpointUrl": null,
+        "id": "c6",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": "...kes one of two forms: * App Marketplace promotion: if you already have an app product or plan to build one, and your business model is clear and meets the DingTalk App Marketplace listing standards, your product can be listed for promotion in the marketplace after review. Once listed, customers can search, view, install, and purchase the product from the DingTalk App Marketplace. * Self-owned channel promotion: if you already have an app product or plan to build one, use the interfaces provided by DingTalk to generate offline promotion QR Codes and promote the product through...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote says a product can be listed in the marketplace after review, which matches the claim.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-13T02:11:28.737Z"
+        }
+      }
+    },
+    "securityAssessment": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No list of review requirements was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c7",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "paidAudit": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No list of review requirements was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c8",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "businessVerification": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No list of review requirements was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c9",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "privacyPolicyRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "A third-party blog treats skipping the privacy policy as a mistake.",
+        "sourceUrl": "https://dingtalk-global.com/news/explain/cong-ti-jiao-dao-shang-jia-yi-ci-gao-dong-260224",
+        "quote": "Second, skipping the privacy policy entirely, like opening a shop without a business license.",
+        "endpointUrl": null,
+        "id": "c10",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": "...ible yet painful landmines . The top three recurring culprits: First, permission requests like a greedy snake, asking for contacts, photo library, and location access just for a simple check-in tool. Second, skipping the privacy policy entirely, like opening a shop without a business license. Third, showing feature A in screenshots but launching feature B, inviting immediate scrutiny from sharp-eyed reviewers. Even worse, ignoring red flags from security scans is as reasonable as being sto...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "not_supported",
+          "reason": "The quote shows a blog calling a missing privacy policy a mistake, but the passage is empty. It does not show rejection or that no official list exists.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-13T02:11:28.737Z"
+        },
+        "originalText": "A third-party blog names a missing privacy policy as a rejection reason, but no official requirement list was found.",
+        "correctionReason": "The quote shows a blog calling a missing privacy policy a mistake, but the passage is empty. It does not show rejection or that no official list exists.",
+        "correctionKind": "split",
+        "splitOff": [
+          {
+            "id": "c10s1",
+            "text": "The blog names a missing privacy policy as a rejection reason.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-13T02:12:01.362Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          },
+          {
+            "id": "c10s2",
+            "text": "No official requirement list was found.",
+            "sourceUrl": null,
+            "quote": null,
+            "endpointUrl": null,
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_source",
+              "checkedAt": "2026-12-13T02:12:01.362Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "No quote was found for this detail."
+            },
+            "check": null,
+            "splitNote": "No quote was found for this detail. It was part of a claim whose quote supports only the rest."
+          }
+        ]
+      }
+    },
+    "demoVideoRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No list of review requirements was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c11",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "customerAdminApproval": {
+      "answer": "yes",
+      "claim": {
+        "text": "Sensitive permissions need explicit authorization from the customer organization's admin, and standard permissions are granted by the admin on activation.",
+        "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+        "quote": "Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench.",
+        "endpointUrl": null,
+        "id": "c12",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": "...). HTTP 200 indicates that the call succeeded. The developer experience here is the same as that of a standard permission scope. ## Organization Admin experience ### App activation authorization * Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in the OA backend, including \"Accept the app's request for permissions\" and \"Recall permissions prev...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote says standard permissions are granted by the Admin on activation and sensitive ones need the Admin to authorize manually. This matches both parts.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-13T02:11:28.737Z"
+        }
+      }
+    },
+    "partnerOrSalesRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No partner or sales requirement was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c13",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    },
+    "paidPlanRequired": {
+      "answer": "unknown",
+      "claim": {
+        "text": "No fee to create or run an OAuth app was found.",
+        "sourceUrl": null,
+        "quote": null,
+        "endpointUrl": null,
+        "id": "c14",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": null,
+          "endpoint": null,
+          "note": null,
+          "label": "unverified",
+          "reason": "no_source"
+        },
+        "check": null
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "build",
+      "whoCanConnect": "You, with your own DingTalk organization account.",
+      "entryRequirements": [
+        "A DingTalk account with organization admin or app management permission"
+      ],
+      "claims": [
+        {
+          "text": "The currently signed-in account must have organization admin or app management permissions when adding a collaborative member to the app.",
+          "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+          "quote": "The currently signed-in account must have organization admin or app management permissions.",
+          "endpointUrl": null,
+          "id": "c15",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...access to the app by default, ensuring its security. * **Efficient collaboration**: Multiple people can configure and debug the app at the same time, avoiding single-point dependency. > [!NOTE] > > The currently signed-in account must have organization admin or app management permissions. 1. Sign in to the [Developer Console](https://open-dev.dingtalk.io/#/) and click the target app to enter its details page. 2. Click **User Management** > **Add User** to add a collaborative member....",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "The quote states this requirement, but the passage shows it sits in the collaborator-adding section, not the general console sign-in. So it may not apply to every console account.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          },
+          "originalText": "The signed-in console account must have organization admin or app management permissions.",
+          "correctionReason": "The quote states this requirement, but the passage shows it sits in the collaborator-adding section, not the general console sign-in. So it may not apply to every console account.",
+          "correctionKind": "split",
+          "splitOff": []
+        }
+      ]
+    },
+    {
+      "stage": "beta",
+      "whoCanConnect": "Customer organizations whose admin activates and authorizes your app. No numeric cap was found.",
+      "entryRequirements": [
+        "A third-party enterprise app",
+        "Customer admin activation"
+      ],
+      "claims": [
+        {
+          "text": "Standard permissions are granted by the Admin when the app is activated.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench.",
+          "endpointUrl": null,
+          "id": "c16",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...). HTTP 200 indicates that the call succeeded. The developer experience here is the same as that of a standard permission scope. ## Organization Admin experience ### App activation authorization * Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in the OA backend, including \"Accept the app's request for permissions\" and \"Recall permissions prev...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states standard permissions are granted by the Admin when the app is activated.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        }
+      ]
+    },
+    {
+      "stage": "launch",
+      "whoCanConnect": "Customer organizations that install the app; sensitive permissions need DingTalk's evaluation first.",
+      "entryRequirements": [
+        "Sensitive permissions enabled by DingTalk, if your app needs them"
+      ],
+      "claims": [
+        {
+          "text": "Technical support evaluates your business requirements before the platform enables a sensitive permission.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization.",
+          "endpointUrl": null,
+          "id": "c17",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...p to call OpenAPIs under the sensitive permission, Set the management scope for role members. If the sensitive permission scope `qyapi_manage_addresslist` is not available in the Developer Backend, contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization. > After the permission is applied for, the developer must also integrate the DingTalk unified authorization suite to reach out to the Admin of the authorizing organization for authorization. Otherwi...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote says to contact technical support, and after evaluation passes the platform enables the sensitive permission.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        }
+      ]
+    }
+  ],
+  "time": {
+    "ownAccount": {
+      "handsOn": {
+        "range": {
+          "min": 45,
+          "max": 90,
+          "unit": "minutes"
+        },
+        "basis": "Estimate: create the app, set the redirect URI and write the sign-in and token calls."
+      },
+      "waitParts": []
+    },
+    "outsideUsers": {
+      "handsOn": {
+        "range": {
+          "min": 2,
+          "max": 4,
+          "unit": "hours"
+        },
+        "basis": "Estimate: own-account work plus customer activation and a sensitive-permission request."
+      },
+      "waitParts": [
+        {
+          "kind": "review",
+          "gates": "public_launch",
+          "range": {
+            "min": null,
+            "max": null,
+            "unit": "days"
+          },
+          "statedBy": "provider_docs",
+          "sourceDate": null,
+          "claim": {
+            "text": "DingTalk enables a sensitive permission only after technical support evaluates your business requirements; no time is published.",
+            "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+            "quote": "contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization.",
+            "endpointUrl": null,
+            "id": "c18",
+            "evidence": {
+              "label": "unverified",
+              "reason": "no_quote",
+              "checkedAt": "2026-12-13T02:12:01.362Z",
+              "excerpt": null,
+              "endpoint": null,
+              "note": "Its quote supports only part of this statement, and no part could be kept on its own."
+            },
+            "check": {
+              "verdict": "partly_supported",
+              "reason": "The quote shows evaluation after contacting support before enabling. It does not say that no time is published, and absence is not proven.",
+              "model": "sonnet",
+              "checkedAt": "2026-12-13T02:11:28.737Z"
+            },
+            "originalText": "DingTalk enables a sensitive permission only after technical support evaluates your business requirements; no time is published.",
+            "correctionReason": "The quote shows evaluation after contacting support before enabling. It does not say that no time is published, and absence is not proven.",
+            "correctionKind": "unverified"
+          }
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "title": "Sign in to the DingTalk Developer Console",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open the [DingTalk Developer Console](https://open-dev.dingtalk.io/).",
+          "paste": null
+        },
+        {
+          "text": "Sign in with an account that has organization admin or app management permission.[[1]][[2]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the console opens with **App Development** in the menu.",
+      "role": "account",
+      "url": "https://open-dev.dingtalk.io/",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Sign in with the account that will own the app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The currently signed-in account must have organization admin or app management permissions when adding a collaborative member to the app.",
+          "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+          "quote": "The currently signed-in account must have organization admin or app management permissions.",
+          "endpointUrl": null,
+          "id": "c26",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...access to the app by default, ensuring its security. * **Efficient collaboration**: Multiple people can configure and debug the app at the same time, avoiding single-point dependency. > [!NOTE] > > The currently signed-in account must have organization admin or app management permissions. 1. Sign in to the [Developer Console](https://open-dev.dingtalk.io/#/) and click the target app to enter its details page. 2. Click **User Management** > **Add User** to add a collaborative member....",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "The quote states this requirement, but the passage shows it sits in the collaborator-adding section, not the general console sign-in. So it may not apply to every console account.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          },
+          "originalText": "The signed-in account must have organization admin or app management permissions.",
+          "correctionReason": "The quote states this requirement, but the passage shows it sits in the collaborator-adding section, not the general console sign-in. So it may not apply to every console account.",
+          "correctionKind": "split",
+          "splitOff": []
+        },
+        {
+          "id": "u6",
+          "text": "Sign in with an account that has organization admin or app management permission.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-13T02:12:29.893Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Create the app",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Click **App Development** > **Internal App** > **DingTalk App** > **Create App**.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Enter the **App name**, at least 2 characters.[[2]]",
+          "paste": null
+        },
+        {
+          "text": "Enter the **App description**, at least 4 characters.",
+          "paste": null
+        },
+        {
+          "text": "Optionally upload an **App icon**.",
+          "paste": null
+        },
+        {
+          "text": "Click **Save**.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the app details page opens.",
+      "role": "create_app",
+      "url": "https://open-dev.dingtalk.io/",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Decide the app name your users will see and create the app."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 to 10 minutes",
+      "time": {
+        "min": 5,
+        "max": 10,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The path to create an app.",
+          "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+          "quote": "Click **App Development** > **Internal App** > **DingTalk App** > **Create App**.",
+          "endpointUrl": null,
+          "id": "c27",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...creating an app in the DingTalk Developer Console, adding app capabilities, and adding developers. ## Create an app 1. Sign in to the [DingTalk Developer Console](https://open-dev.dingtalk.io/). 2. Click **App Development** > **Internal App** > **DingTalk App** > **Create App**. 3. Fill in the app information. | Field | Required | Description | | - | - | - | | **App name** | Yes | Enter the app name. The minimum length is 2 characters. | | **App description** |...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote gives the exact click path to create an app.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "text": "App name is required with a minimum length of 2 characters.",
+          "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+          "quote": "**App name** | Yes | Enter the app name. The minimum length is 2 characters.",
+          "endpointUrl": null,
+          "id": "c28",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...en-dev.dingtalk.io/). 2. Click **App Development** > **Internal App** > **DingTalk App** > **Create App**. 3. Fill in the app information. | Field | Required | Description | | - | - | - | | **App name** | Yes | Enter the app name. The minimum length is 2 characters. | | **App description** | Yes | Briefly describe the product or service the app provides. The minimum length is 4 characters. | | **App icon** | No | Upload the app icon. The icon must be in JP...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The table row says the app name is required with a minimum length of 2 characters.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Copy the app credentials",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "On the app details page, click **Basic Information** > **Credentials and basic information**.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Copy the AppKey and AppSecret and store them in your server's secret settings.",
+          "paste": null
+        },
+        {
+          "text": "Use the AppKey as `client_id` and the AppSecret as `clientSecret` in the sign-in and token calls in a later step.",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "your server holds the AppKey and AppSecret.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Store the credentials where your code can read them."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "After creation, Basic Information > Credentials and basic information shows the app credentials.",
+          "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+          "quote": "click **Basic Information** > **Credentials and basic information** to view the app credentials and basic information.",
+          "endpointUrl": null,
+          "id": "c29",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...be in JPG/PNG format, at least 240 px \\* 240 px, with a 1:1 aspect ratio, no more than 2 MB, and without rounded corners. | 4. Click **Save** to enter the app details page. After the app is created, click **Basic Information** > **Credentials and basic information** to view the app credentials and basic information. If you have already created an app and want to find it, you can search by app name, creator, or other information. > [!NOTE] > > If other developers also need to view the app, add collaborative mem...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that path shows the app credentials after creation.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Add your callback URL as the redirect URI",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "On the app details page, click **Development Configuration** > **Security Settings**.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Enter your own app's callback URL as the redirect URI (callback domain). Use your own URL, not a Composio one.",
+          "paste": null
+        },
+        {
+          "text": "Save the settings.",
+          "paste": null
+        }
+      ],
+      "why": "The redirect_uri you send when signing in must match the domain registered for the app.[[2]]",
+      "finishedWhen": "your callback URL is saved in **Security Settings**.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Register the callback URL your own code will serve."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "5 minutes",
+      "time": {
+        "min": 5,
+        "max": 5,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Enter the redirect URI (callback domain) in Security Settings.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "quote": "click **Development Configuration** > **Security Settings**, and enter the redirect URI (callback domain).",
+          "endpointUrl": null,
+          "id": "c30",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...e of the app you have created. On the **Basic Information** page, view the app's **SuiteKey/SuiteSecret (Third-party enterprise app) or AppKey/AppSecret (Internal app)**. 3. On the app details page, click **Development Configuration** > **Security Settings**, and enter the redirect URI (callback domain). > The redirect URI is the address you expect to be redirected to after sign-in authorization. ## Step 2: OAuth sign-in authorization To use DingTalk OpenAPI to read and write resources on behal...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states the Security Settings location for entering the redirect URI.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "text": "redirect_uri must match the domain registered for the app.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "quote": "Must match the domain registered for the app.",
+          "endpointUrl": null,
+          "id": "c31",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...ope=openid corpid &state=dddd &prompt=consent ``` | Name | Required | Description | | - | - | - | | redirect\\_uri | Yes | The callback URL after authorization is granted or declined. **Important** Must match the domain registered for the app. | | response\\_type | Yes | A fixed value of code. Returns authCode after authorization is granted. | | client\\_id | Yes | Obtained from the app details created in Step 1. - Internal app: client\\_i...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote is the redirect_uri description row, and the passage shows it belongs to redirect_uri.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+            "quote": "| redirect\\_uri | Yes | The callback URL after authorization is granted or declined. **Important** Must match the domain registered for the app."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Build the sign-in URL in your code",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Build the authorize URL with these parameters, URL-encoded.[[1]][[4]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this authorize URL:",
+          "paste": "https://login.dingtalk.io/oauth2/auth"
+        },
+        {
+          "text": "Send `response_type` as `code`, your AppKey as `client_id`, your callback URL as `redirect_uri`, and `prompt` as `consent`.[[2]][[5]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this scope value:",
+          "paste": "openid corpid"
+        },
+        {
+          "text": "Send only `openid` if you need just the user ID.[[3]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "opening your URL in a browser shows DingTalk's authorization page.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Write the code that sends users to DingTalk's authorization page."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "15 to 30 minutes",
+      "time": {
+        "min": 15,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The authorize page is at login.dingtalk.io/oauth2/auth.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "quote": "Construct the sign-in authorization page. The page parameters are as follows: ... https://login.dingtalk.io/oauth2/auth?",
+          "endpointUrl": null,
+          "id": "c32",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...behalf of a user, complete authorization through the OAuth 2.0 authorization flow. The OAuth 2.0 authorization flow is illustrated below. ### Use the sign-in authorization page provided by DingTalk Construct the sign-in authorization page. The page parameters are as follows: ### Important * For readability, line breaks are added to the following parameter example. Line breaks are not required in actual use. * Parameter values must be URL-encoded. The following example has already been URL-encoded. ```text theme={\"theme\":{\"light\":\"github-light\",\"dark\":\"github-dark\"}} https://login.dingtalk.io/oauth2/auth? redirect_uri=https%3A%2F%2Fwww.aaaaa.com%2Fa%2Fb &response_type=code &client_id=dingbbbbbbb &scope=openid corpid &state=dddd &prompt=consent ``` | Name | Required | Description | | - | - | - | | red...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote shows the sign-in authorization page URL https://login.dingtalk.io/oauth2/auth.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "text": "prompt is required and, when set to consent, the authorization confirmation page is displayed.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "quote": "prompt | Yes | When set to consent, the authorization confirmation page is displayed.",
+          "endpointUrl": null,
+          "id": "c33",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...obtained. - **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space. Note that URL encoding is required. | | prompt | Yes | When set to consent, the authorization confirmation page is displayed. | | state | No | Returned as-is along with the authCode. | | org\\_type | No | Controls the output of a specific type of organization list. org\\_type=management indicates that only organizations with...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "partly_supported",
+            "reason": "Quote shows prompt is required and consent shows the confirmation page, but it does not say prompt must be set to consent; the claim's 'set to consent' is close but the doc only describes the effect of consent.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          },
+          "originalText": "prompt is required and set to consent to show the confirmation page.",
+          "correctionReason": "Quote shows prompt is required and consent shows the confirmation page, but it does not say prompt must be set to consent; the claim's 'set to consent' is close but the doc only describes the effect of consent.",
+          "correctionKind": "split",
+          "splitOff": []
+        },
+        {
+          "text": "Only the scopes openid and openid corpid are supported.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "quote": "Currently, only two values are supported: ... **openid**: After authorization, the user ID is obtained.",
+          "endpointUrl": null,
+          "id": "c34",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...client\\_id is the SuiteKey of the app. | | scope | Yes | The authorization scope. The authorization information displayed on the authorization page is based on the configuration at app registration. Currently, only two values are supported: - **openid**: After authorization, the user ID is obtained. - **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space. Note that URL encoding is required. | | prompt |...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says only two values are supported, and the passage lists them as openid and openid corpid; the quote's own first item plus 'two values' fits.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          },
+          "extraQuote": {
+            "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+            "quote": "- **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space."
+          }
+        },
+        {
+          "id": "u7",
+          "text": "The authorize URL is built with these parameters, URL-encoded.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "quote": "Parameter values must be URL-encoded.",
+          "endpointUrl": null,
+          "check": {
+            "verdict": "supported",
+            "reason": "The page says parameter values for the authorization page must be URL-encoded, which matches the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:12:45.677Z"
+          },
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-13T02:12:49.891Z",
+            "excerpt": "...t Configuration** > **Security Settings**, and enter the redirect URI (callback domain). > The redirect URI is the address you expect to be redirected to after sign-in authorization. ## Step 2: OAuth sign-in authorization To use DingTalk OpenAPI to read and write resources on behalf of a user, complete authorization through the OAuth 2.0 authorization flow. The OAuth 2.0 authorization flow is illustrated below. ### Use the sign-in authorization page provided by DingTalk Construct the sign-in authorization page. The page parameters are as follows: ### Important * For readability, line breaks are added to the following parameter example. Line breaks are not required in actual use. * Parameter values must be URL-encoded. The following example has already been URL-encoded. ```text theme={\"theme\":{\"light\":\"github-light\",\"dark\":\"github-dark\"}} https://login.dingtalk.io/oauth2/auth? redirect_uri=https%3A%2F%2Fwww.aaaaa.com%2Fa%2Fb &response_type=code &client_id=dingbbbbbbb &scope=openid corpid &state=dddd &prompt=consent ``` | Name | Required | Description | | - | - | - | | redirect\\_uri | Yes | The callback URL after authorization is granted or declined. **Important** Must match the domain registered for the app. | | response\\_type | Yes | A fixed value of code. Returns authCode after authorization is granted. | | client\\_id | Yes | Obtained from the app details created in Step 1. - Internal app: client...",
+            "endpoint": null,
+            "note": null
+          }
+        },
+        {
+          "id": "u8",
+          "text": "Send response_type as code and your AppKey as client_id.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-13T02:12:29.894Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Connect your own account",
+      "stage": "build",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Open your sign-in URL in a browser and sign in to DingTalk.",
+          "paste": null
+        },
+        {
+          "text": "Confirm the authorization on the consent page.[[1]]",
+          "paste": null
+        },
+        {
+          "text": "Read the `authCode` from your callback URL.",
+          "paste": null
+        },
+        {
+          "text": "Send a POST request to the token URL with a JSON body.[[2]][[3]]",
+          "paste": null
+        },
+        {
+          "text": "Paste this token URL:",
+          "paste": "https://api.dingtalk.io/v1.0/oauth2/userAccessToken"
+        },
+        {
+          "text": "Send this JSON body, replacing the values with your AppKey, AppSecret and the `authCode`:",
+          "paste": "{\n  \"clientId\": \"YOUR_APPKEY\",\n  \"clientSecret\": \"YOUR_APPSECRET\",\n  \"code\": \"AUTH_CODE\",\n  \"grantType\": \"authorization_code\"\n}"
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the response contains an access token for your account.",
+      "role": "connect_account",
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Sign in once and exchange the code for a user access token."
+        }
+      ],
+      "condition": null,
+      "costText": null,
+      "timeText": "15 to 30 minutes",
+      "time": {
+        "min": 15,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "authCode is returned after authorization is granted.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "quote": "Returns authCode after authorization is granted.",
+          "endpointUrl": null,
+          "id": "c35",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...| | redirect\\_uri | Yes | The callback URL after authorization is granted or declined. **Important** Must match the domain registered for the app. | | response\\_type | Yes | A fixed value of code. Returns authCode after authorization is granted. | | client\\_id | Yes | Obtained from the app details created in Step 1. - Internal app: client\\_id is the App Key of the app. - Third-party enterprise app: client\\_id is the SuiteKey of the app. |...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states response_type code returns authCode after authorization is granted.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "text": "The token request is a POST to /v1.0/oauth2/userAccessToken on api.dingtalk.io.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+          "quote": "POST /v1.0/oauth2/userAccessToken HTTP/1.1 ... Host:api.dingtalk.io",
+          "endpointUrl": null,
+          "id": "c36",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...[Get user token](https://help.dingtalk.io/open/development/obtain-user-token.md) API to obtain the access\\_token. Sample code: ```http theme={\"theme\":{\"light\":\"github-light\",\"dark\":\"github-dark\"}} POST /v1.0/oauth2/userAccessToken HTTP/1.1 Host:api.dingtalk.io x-acs-dingtalk-access-token:BE3xxxx Content-Type:application/json { \"clientId\" : \"dingxxx\", \"clientSecret\" : \"1234\", \"code\" : \"abcd\", \"refreshToken\" : \"abcd\", \"grantType\" : \"authorization_...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "Quote shows POST /v1.0/oauth2/userAccessToken with Host api.dingtalk.io.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "id": "u9",
+          "text": "The token request is sent with a JSON body.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-13T02:12:29.894Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Have the customer admin activate the app",
+      "stage": "beta",
+      "owner": "customer_admin",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Ask the customer's admin to activate your app in their organization.[[1]][[2]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "the admin confirms the app is activated and standard permissions are granted.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "The customer admin activates the app so standard permissions are granted."
+        }
+      ],
+      "condition": "Only for third-party enterprise apps installed by customers",
+      "costText": null,
+      "timeText": "10 to 30 minutes",
+      "time": {
+        "min": 10,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Standard permissions are granted by the Admin when the app is activated.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench.",
+          "endpointUrl": null,
+          "id": "c37",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...). HTTP 200 indicates that the call succeeded. The developer experience here is the same as that of a standard permission scope. ## Organization Admin experience ### App activation authorization * Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in the OA backend, including \"Accept the app's request for permissions\" and \"Recall permissions prev...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states standard permissions are granted by the Admin when the app is activated.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "id": "u10",
+          "text": "The customer's admin activates your app in their organization.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-13T02:12:29.894Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Have the customer admin authorize sensitive permissions",
+      "stage": "beta",
+      "owner": "customer_admin",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Ask the admin with the corresponding role to authorize the sensitive permissions manually in the Workbench.[[1]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "OpenAPI calls for the sensitive permission stop returning 403.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "The admin completes sensitive authorization in the Workbench."
+        }
+      ],
+      "condition": "Only if your app uses sensitive permissions",
+      "costText": null,
+      "timeText": "10 to 30 minutes",
+      "time": {
+        "min": 10,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "The Admin with the corresponding role must manually complete the authorization in the Workbench.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench.",
+          "endpointUrl": null,
+          "id": "c38",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...). HTTP 200 indicates that the call succeeded. The developer experience here is the same as that of a standard permission scope. ## Organization Admin experience ### App activation authorization * Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in the OA backend, including \"Accept the app's request for permissions\" and \"Recall permissions prev...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says the Admin with the corresponding role must manually complete authorization in the Workbench for sensitive permissions, which fits the claim in context.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ask technical support to enable a sensitive permission",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Contact technical support and explain your business requirements.[[1]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "technical support confirms the evaluation was passed.",
+      "role": null,
+      "url": "https://open.dingtalk.com/document/isvapp/isv-cooperation-guide",
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Explain why your app needs the sensitive permission."
+        }
+      ],
+      "condition": "Only if your app needs a sensitive permission",
+      "costText": null,
+      "timeText": "15 to 30 minutes",
+      "time": {
+        "min": 15,
+        "max": 30,
+        "unit": "minutes"
+      },
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "Contact technical support and explain your business requirements before the platform enables a sensitive permission.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization.",
+          "endpointUrl": null,
+          "id": "c39",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...p to call OpenAPIs under the sensitive permission, Set the management scope for role members. If the sensitive permission scope `qyapi_manage_addresslist` is not available in the Developer Backend, contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization. > After the permission is applied for, the developer must also integrate the DingTalk unified authorization suite to reach out to the Admin of the authorizing organization for authorization. Otherwi...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says to contact support and explain business requirements, after which the platform enables the permission.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Wait for DingTalk's evaluation",
+      "stage": "launch",
+      "owner": "provider",
+      "details": "",
+      "clicks": [],
+      "why": null,
+      "finishedWhen": "DingTalk enables the sensitive permission for your developer organization.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "DingTalk evaluates your business requirements."
+        }
+      ],
+      "condition": "Only if your app needs a sensitive permission",
+      "costText": null,
+      "timeText": "No published time",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "After the evaluation is passed, the platform enables the sensitive permission.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization.",
+          "endpointUrl": null,
+          "id": "c40",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...p to call OpenAPIs under the sensitive permission, Set the management scope for role members. If the sensitive permission scope `qyapi_manage_addresslist` is not available in the Developer Backend, contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization. > After the permission is applied for, the developer must also integrate the DingTalk unified authorization suite to reach out to the Admin of the authorizing organization for authorization. Otherwi...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states the platform enables the sensitive permission after the evaluation passes.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Optionally list the app on the DingTalk App Marketplace",
+      "stage": "launch",
+      "owner": "you",
+      "details": "",
+      "clicks": [
+        {
+          "text": "Submit the app for marketplace review through the Open Platform category operator.[[1]][[2]]",
+          "paste": null
+        }
+      ],
+      "why": null,
+      "finishedWhen": "your product is listed and customers can search, install and purchase it.",
+      "role": null,
+      "url": null,
+      "commonMistake": null,
+      "actions": [
+        {
+          "text": "Apply for a marketplace listing if you want customers to find the app there."
+        }
+      ],
+      "condition": "Only if you list on the App Marketplace",
+      "costText": null,
+      "timeText": "No published time",
+      "time": null,
+      "images": [],
+      "draft": null,
+      "claims": [
+        {
+          "text": "After review the product can be listed, and customers can then install and purchase it.",
+          "sourceUrl": "https://help.dingtalk.io/.well-known/search?q=publish third-party app review",
+          "quote": "your product can be listed for promotion in the marketplace after review. Once listed, customers can search, view, install, and purchase the product from the DingTalk App Marketplace.",
+          "endpointUrl": null,
+          "id": "c41",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...kes one of two forms: * App Marketplace promotion: if you already have an app product or plan to build one, and your business model is clear and meets the DingTalk App Marketplace listing standards, your product can be listed for promotion in the marketplace after review. Once listed, customers can search, view, install, and purchase the product from the DingTalk App Marketplace. * Self-owned channel promotion: if you already have an app product or plan to build one, use the interfaces provided by DingTalk to generate offline promotion QR Codes and promote the product through...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says the product can be listed after review, and customers can then install and purchase it.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "id": "u11",
+          "text": "The app is submitted for marketplace review through the Open Platform category operator.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-13T02:12:29.894Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    }
+  ],
+  "beforeYouStart": [
+    "A DingTalk account with organization admin or app management permission.[[11]][[21]]",
+    "Your own app's callback URL (redirect URI).[[12]]"
+  ],
+  "timeNotes": "DingTalk publishes no time for the evaluation of sensitive permissions.\n\n- A DingTalk reseller blog (not an official page) says third-party ISV apps typically fall into the ==2 to 3 business day== range for review: [DingTalk reseller blog](https://dingtalk-global.com/news/explain/cong-ti-jiao-dao-shang-jia-yi-ci-gao-dong-260224).[[8]]\n\nWhat developers report\n\nNo dated first-hand report of a review time was found. A reseller blog says each re-review delays launch by an average of ==10 days==: [DingTalk reseller blog](https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094).[[9]]",
+  "costNotes": "No fee to create or run a DingTalk OAuth app was found, and no marketplace listing fee or assessor fee was found.\n\n- One developer report on V2EX says an add-on pack to solve an API quota shortfall costs ==19,800 yuan a year==: [V2EX thread](https://v2ex.com/t/999302).[[10]][[19]] The official announcement page is no longer valid, so this is unconfirmed.[[20]]",
+  "otherWays": null,
+  "alternateMethods": [
+    {
+      "id": "community-dingtalk-mcp-server",
+      "name": "Community DingTalk MCP server",
+      "description": "A community MCP server, dingtalk-mcp, runs locally with npx and needs a DingTalk app Client ID and Secret from the open platform, so you still create the app yourself.[[1]][[3]] Composio does not support DingTalk.[[2]]",
+      "where": "npx -y dingtalk-mcp@latest",
+      "extras": [],
+      "claims": [
+        {
+          "text": "dingtalk-mcp runs via npx and needs the environment variables DINGTALK_Client_ID and DINGTALK_Client_Secret.",
+          "sourceUrl": "https://mcp.so/servers/dingtalk-mcp-open-dingtalk",
+          "quote": "通过配置MCP客户端（如Claude Desktop）的 mcpServers ，添加名为 dingtalk-mcp 的服务器，使用 npx -y dingtalk-mcp@latest 命令运行，并设置环境变量 DINGTALK_Client_ID 和 DINGTALK_Client_Secret 。",
+          "endpointUrl": null,
+          "id": "c42",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...is 钉钉MCP Server? 钉钉MCP Server是一个基于Model Context Protocol（MCP）的服务器，它将钉钉开放平台的多项API封装为MCP工具，使AI助手能够通过自然语言调用钉钉功能。该服务器面向需要使用AI操作钉钉通讯录、部门、机器人消息、待办、日程、签到、工作通知、应用管理、服务窗等场景的开发者和企业。 How to use 钉钉MCP Server? 通过配置MCP客户端（如Claude Desktop）的 mcpServers ，添加名为 dingtalk-mcp 的服务器，使用 npx -y dingtalk-mcp@latest 命令运行，并设置环境变量 DINGTALK_Client_ID 和 DINGTALK_Client_Secret 。通过 ACTIVE_PROFILES 环境变量激活所需的功能模块（如 dingtalk-contacts,dingtalk-calendar ），设置为 ALL 则激活全部服务。其他可选变量包括 ROBOT_CODE 、 ROBOT_ACCESS_TOKEN 和 DINGTALK_AGENT_ID 。 Key features of 钉钉MCP Server - 提供钉钉通讯录与部门管理工具...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states it runs with npx -y dingtalk-mcp@latest and sets env vars DINGTALK_Client_ID and DINGTALK_Client_Secret.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "text": "Composio has no DingTalk toolkit.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "id": "c43",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": null,
+            "label": "unverified",
+            "reason": "no_source"
+          },
+          "check": null
+        },
+        {
+          "id": "u4",
+          "text": "dingtalk-mcp is a community MCP server, and its Client ID and Secret come from the DingTalk open platform.",
+          "sourceUrl": null,
+          "quote": null,
+          "endpointUrl": null,
+          "check": null,
+          "evidence": {
+            "label": "unverified",
+            "reason": "no_source",
+            "checkedAt": "2026-12-13T02:12:29.893Z",
+            "excerpt": null,
+            "endpoint": null,
+            "note": "The guide says this, but none of its quotes states it."
+          }
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "test": "No fee found",
+    "launch": "No fee found",
+    "items": [],
+    "cases": []
+  },
+  "timing": {
+    "test": {
+      "work": {
+        "min": 45,
+        "max": 90,
+        "unit": "minutes"
+      },
+      "wait": null,
+      "text": "About 1 hour of work, no provider approval found",
+      "short": "45 to 90 min",
+      "cases": [
+        {
+          "when": "if you use an internal app in your own organization",
+          "time": "45 to 90 min"
+        },
+        {
+          "when": "if customers install your third-party app",
+          "time": "1 to 2 hours"
+        }
+      ]
+    },
+    "launch": {
+      "work": {
+        "min": 2,
+        "max": 4,
+        "unit": "hours"
+      },
+      "wait": null,
+      "text": "Hours of work; sensitive permissions need evaluation",
+      "short": "2 to 4 hours",
+      "cases": [
+        {
+          "when": "if you need only standard permissions",
+          "time": "2 to 4 hours"
+        },
+        {
+          "when": "if you also need sensitive permissions (adds DingTalk's evaluation)",
+          "time": "2 to 4 hours or more"
+        }
+      ]
+    }
+  },
+  "timingFlags": [],
+  "overallDifficulty": {
+    "level": "hard",
+    "reason": "Sensitive permissions are enabled only after DingTalk's technical support evaluates your business requirements, so DingTalk can refuse them.[[7]]"
+  },
+  "difficultyLines": [
+    {
+      "goal": "To start",
+      "level": "easy",
+      "reason": "You create the internal app yourself in the console."
+    },
+    {
+      "goal": "To test with customers",
+      "level": "medium",
+      "reason": "Each customer admin must activate the app and authorize any sensitive permissions."
+    },
+    {
+      "goal": "To launch",
+      "level": "hard",
+      "reason": "Sensitive permissions need DingTalk's evaluation, and some are closed to new applications."
+    }
+  ],
+  "parts": [
+    {
+      "stage": "build",
+      "heading": "Get DingTalk sign-in working with your own app",
+      "time": "45 to 90 minutes"
+    },
+    {
+      "stage": "beta",
+      "heading": "Let customer organizations authorize your app",
+      "time": "10 to 30 minutes"
+    },
+    {
+      "stage": "launch",
+      "heading": "Get sensitive permissions enabled by DingTalk",
+      "time": "No published time"
+    }
+  ],
+  "textClaims": [
+    {
+      "text": "A developer creates an app through App Development > Internal App > DingTalk App > Create App.",
+      "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "quote": "Click **App Development** > **Internal App** > **DingTalk App** > **Create App**.",
+      "endpointUrl": null,
+      "id": "c44",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...creating an app in the DingTalk Developer Console, adding app capabilities, and adding developers. ## Create an app 1. Sign in to the [DingTalk Developer Console](https://open-dev.dingtalk.io/). 2. Click **App Development** > **Internal App** > **DingTalk App** > **Create App**. 3. Fill in the app information. | Field | Required | Description | | - | - | - | | **App name** | Yes | Enter the app name. The minimum length is 2 characters. | | **App description** |...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states exactly this navigation path to create an app.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "The currently signed-in account must have organization admin or app management permissions when adding a collaborative member to the app.",
+      "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "quote": "The currently signed-in account must have organization admin or app management permissions.",
+      "endpointUrl": null,
+      "id": "c45",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...access to the app by default, ensuring its security. * **Efficient collaboration**: Multiple people can configure and debug the app at the same time, avoiding single-point dependency. > [!NOTE] > > The currently signed-in account must have organization admin or app management permissions. 1. Sign in to the [Developer Console](https://open-dev.dingtalk.io/#/) and click the target app to enter its details page. 2. Click **User Management** > **Add User** to add a collaborative member....",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "The quote states this requirement, but the passage shows it sits in the collaborator-adding section, not the general console sign-in. So it may not apply to every console account.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      },
+      "originalText": "The signed-in account must have organization admin or app management permissions.",
+      "correctionReason": "The quote states this requirement, but the passage shows it sits in the collaborator-adding section, not the general console sign-in. So it may not apply to every console account.",
+      "correctionKind": "split",
+      "splitOff": []
+    },
+    {
+      "text": "Sign-in authorization supports only the scopes openid and openid corpid.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "quote": "Currently, only two values are supported: ... **openid**: After authorization, the user ID is obtained.",
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...client\\_id is the SuiteKey of the app. | | scope | Yes | The authorization scope. The authorization information displayed on the authorization page is based on the configuration at app registration. Currently, only two values are supported: - **openid**: After authorization, the user ID is obtained. - **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space. Note that URL encoding is required. | | prompt |...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says only two values are supported, and the passage lists them as openid and openid corpid.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+        "quote": "- **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space."
+      }
+    },
+    {
+      "text": "Sensitive permissions do not take effect upon app activation.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "quote": "Sensitive permissions do not take effect upon app activation.",
+      "endpointUrl": null,
+      "id": "c47",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...me as that of a standard permission scope. ## Organization Admin experience ### App activation authorization * Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote repeats the claim word for word from the page.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "Third-party enterprise apps use a SuiteKey and SuiteSecret, internal apps an AppKey and AppSecret.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "quote": "**SuiteKey/SuiteSecret (Third-party enterprise app) or AppKey/AppSecret (Internal app)**",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...app 1. Sign in to the [DingTalk Developer Platform](https://open-dev.dingtalk.io/#/loginMan). 2. Open the details page of the app you have created. On the **Basic Information** page, view the app's **SuiteKey/SuiteSecret (Third-party enterprise app) or AppKey/AppSecret (Internal app)**. 3. On the app details page, click **Development Configuration** > **Security Settings**, and enter the redirect URI (callback domain). > The redirect URI is the address you expect to be redirec...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote pairs SuiteKey/SuiteSecret with third-party enterprise apps and AppKey/AppSecret with internal apps.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "Sensitive permissions need the customer organization's admin to authorize them.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "quote": "Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench.",
+      "endpointUrl": null,
+      "id": "c49",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...). HTTP 200 indicates that the call succeeded. The developer experience here is the same as that of a standard permission scope. ## Organization Admin experience ### App activation authorization * Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in the OA backend, including \"Accept the app's request for permissions\" and \"Recall permissions prev...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says sensitive permissions need the Admin with the right role to authorize manually. The passage places this under the organization Admin experience, so it is the authorizing organization's admin.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "After the evaluation is passed, the platform enables the sensitive permission.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "quote": "contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization.",
+      "endpointUrl": null,
+      "id": "c50",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...p to call OpenAPIs under the sensitive permission, Set the management scope for role members. If the sensitive permission scope `qyapi_manage_addresslist` is not available in the Developer Backend, contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization. > After the permission is applied for, the developer must also integrate the DingTalk unified authorization suite to reach out to the Admin of the authorizing organization for authorization. Otherwi...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states the platform enables the sensitive permission after the evaluation passes.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "A reseller blog says third-party ISV apps typically fall into the 2 to 3 business day range.",
+      "sourceUrl": "https://dingtalk-global.com/news/explain/cong-ti-jiao-dao-shang-jia-yi-ci-gao-dong-260224",
+      "quote": "Internal enterprise apps usually go fastest, often approved within a day; third-party ISV apps, which involve cross-organization permissions and data flows, typically fall into the 2–3 business day range.",
+      "endpointUrl": null,
+      "id": "c51",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...to the official developer documentation, standard app reviews take \" 1–3 business days \", note: “business days,” not calendar days! Weekends, typhoon closures, Mid-Autumn Festival, none of these count. Internal enterprise apps usually go fastest, often approved within a day; third-party ISV apps, which involve cross-organization permissions and data flows, typically fall into the 2–3 business day range. Submitted during system maintenance? Sorry, the review clock pauses. Submitted right before a major holiday? The review team might be busy eating mooncakes, the processing time will automatically ext...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states third-party ISV apps typically take 2-3 business days, and the source is a DingTalk-global blog.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "A reseller blog says each re-review delays launch by an average of 10 days.",
+      "sourceUrl": "https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094",
+      "quote": "each re-review delays launch by an average of 10 days, resulting in over HK$50,000 in lost subscription revenue",
+      "endpointUrl": null,
+      "id": "c52",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...Why Your DingTalk App Keeps Failing at the Final Step Every rejection isn’t just a technical setback, it means losing valuable business opportunities . According to DingTalk’s \"2025 Ecosystem Report,\" each re-review delays launch by an average of 10 days, resulting in over HK$50,000 in lost subscription revenue, enough to strain cash flow for small and medium-sized development teams. Data localization and permission transparency are the most common blind spots. For example, transferring user data from Hong...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote states each re-review delays launch by an average of 10 days, from the blog on dingtalk-global.com.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "A developer says the add-on pack costs 19800 yuan per year.",
+      "sourceUrl": "https://v2ex.com/t/999302",
+      "quote": "解决办法是购买应用开发与酷化增购包, 19800 元/年. 对于普通公司来说, 应该基本满足需求.",
+      "endpointUrl": null,
+      "id": "c53",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...://open.dingtalk.com/document/orgapp/webhook-stream-free-to-commercialization-announcement 收费的: 专业版 5 万次/自然月. 大概每天不超过 1700. 如果算上自定义机器人, 就比较抓襟见肘了. 我们在不同项目, 不同目的上用了各种消息机器人, 只算机器人, 每天 200 到 1000 条左右. 解决办法是购买应用开发与酷化增购包, 19800 元/年. 对于普通公司来说, 应该基本满足需求. --- 不是钉钉股东, 不需要给钉钉出主意. 但作为用户 (尤其是人数少的公司), 可以了解下竞品, 企业微信和飞书还未开始对 API 调用等收费. | | | OranNeo Dec 11, 2023 24 所以你补充的东西说明了什么？ 他跨度再大和你有关系吗？ 既然是 [私企的免费服务] 别人就算把服务直接关掉也不关你什么事啊 你觉得他要收割你，你不要用就是了啊 你是免费用户...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The developer's comment states the add-on pack costs 19800 yuan per year.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "The currently signed-in account must have organization admin or app management permissions when adding a collaborative member to the app.",
+      "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "quote": "The currently signed-in account must have organization admin or app management permissions.",
+      "endpointUrl": null,
+      "id": "c54",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...access to the app by default, ensuring its security. * **Efficient collaboration**: Multiple people can configure and debug the app at the same time, avoiding single-point dependency. > [!NOTE] > > The currently signed-in account must have organization admin or app management permissions. 1. Sign in to the [Developer Console](https://open-dev.dingtalk.io/#/) and click the target app to enter its details page. 2. Click **User Management** > **Add User** to add a collaborative member....",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "partly_supported",
+        "reason": "The quote states this requirement, but the passage shows it sits in the collaborator-adding section, not the general console sign-in. So it may not apply to every console account.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      },
+      "originalText": "The signed-in account must have organization admin or app management permissions.",
+      "correctionReason": "The quote states this requirement, but the passage shows it sits in the collaborator-adding section, not the general console sign-in. So it may not apply to every console account.",
+      "correctionKind": "split",
+      "splitOff": []
+    },
+    {
+      "text": "You enter the redirect URI (callback domain) in Security Settings.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "quote": "click **Development Configuration** > **Security Settings**, and enter the redirect URI (callback domain).",
+      "endpointUrl": null,
+      "id": "c55",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...e of the app you have created. On the **Basic Information** page, view the app's **SuiteKey/SuiteSecret (Third-party enterprise app) or AppKey/AppSecret (Internal app)**. 3. On the app details page, click **Development Configuration** > **Security Settings**, and enter the redirect URI (callback domain). > The redirect URI is the address you expect to be redirected to after sign-in authorization. ## Step 2: OAuth sign-in authorization To use DingTalk OpenAPI to read and write resources on behal...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says to enter the redirect URI (callback domain) under Development Configuration > Security Settings.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "A developer creates an internal app in the console on their own.",
+      "sourceUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "quote": "Click **App Development** > **Internal App** > **DingTalk App** > **Create App**.",
+      "endpointUrl": null,
+      "id": "c2",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...creating an app in the DingTalk Developer Console, adding app capabilities, and adding developers. ## Create an app 1. Sign in to the [DingTalk Developer Console](https://open-dev.dingtalk.io/). 2. Click **App Development** > **Internal App** > **DingTalk App** > **Create App**. 3. Fill in the app information. | Field | Required | Description | | - | - | - | | **App name** | Yes | Enter the app name. The minimum length is 2 characters. | | **App description** |...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote gives the console click path for creating an internal app, which shows a developer creates it themselves there.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "id": "u1",
+      "text": "The app is created with an account that has organization admin or app management permission.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-13T02:12:29.893Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "text": "Only the scopes openid and openid corpid are supported.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "quote": "Currently, only two values are supported: ... **openid**: After authorization, the user ID is obtained.",
+      "endpointUrl": null,
+      "id": "c34",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...client\\_id is the SuiteKey of the app. | | scope | Yes | The authorization scope. The authorization information displayed on the authorization page is based on the configuration at app registration. Currently, only two values are supported: - **openid**: After authorization, the user ID is obtained. - **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space. Note that URL encoding is required. | | prompt |...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says only two values are supported, and the passage lists them as openid and openid corpid; the quote's own first item plus 'two values' fits.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+        "quote": "- **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space."
+      }
+    },
+    {
+      "text": "Sign-in authorization supports only the scopes openid and openid corpid.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "quote": "Currently, only two values are supported: ... **openid**: After authorization, the user ID is obtained.",
+      "endpointUrl": null,
+      "id": "c46",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...client\\_id is the SuiteKey of the app. | | scope | Yes | The authorization scope. The authorization information displayed on the authorization page is based on the configuration at app registration. Currently, only two values are supported: - **openid**: After authorization, the user ID is obtained. - **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space. Note that URL encoding is required. | | prompt |...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says only two values are supported, and the passage lists them as openid and openid corpid.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      },
+      "extraQuote": {
+        "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+        "quote": "- **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space."
+      }
+    },
+    {
+      "text": "Third-party enterprise apps use a SuiteKey and SuiteSecret, internal apps an AppKey and AppSecret.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "quote": "**SuiteKey/SuiteSecret (Third-party enterprise app) or AppKey/AppSecret (Internal app)**",
+      "endpointUrl": null,
+      "id": "c48",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...app 1. Sign in to the [DingTalk Developer Platform](https://open-dev.dingtalk.io/#/loginMan). 2. Open the details page of the app you have created. On the **Basic Information** page, view the app's **SuiteKey/SuiteSecret (Third-party enterprise app) or AppKey/AppSecret (Internal app)**. 3. On the app details page, click **Development Configuration** > **Security Settings**, and enter the redirect URI (callback domain). > The redirect URI is the address you expect to be redirec...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote pairs SuiteKey/SuiteSecret with third-party enterprise apps and AppKey/AppSecret with internal apps.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "text": "Sensitive permissions need the customer organization's admin to authorize them.",
+      "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "quote": "Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench.",
+      "endpointUrl": null,
+      "id": "c49",
+      "evidence": {
+        "checkedAt": "2026-12-13T02:11:28.647Z",
+        "excerpt": "...). HTTP 200 indicates that the call succeeded. The developer experience here is the same as that of a standard permission scope. ## Organization Admin experience ### App activation authorization * Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in the OA backend, including \"Accept the app's request for permissions\" and \"Recall permissions prev...",
+        "endpoint": null,
+        "note": null,
+        "label": "quote_confirmed",
+        "reason": "quote_found"
+      },
+      "check": {
+        "verdict": "supported",
+        "reason": "The quote says sensitive permissions need the Admin with the right role to authorize manually. The passage places this under the organization Admin experience, so it is the authorizing organization's admin.",
+        "model": "sonnet",
+        "checkedAt": "2026-12-13T02:11:28.737Z"
+      }
+    },
+    {
+      "id": "u2",
+      "text": "The add-on pack is meant to solve an API quota shortfall.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-13T02:12:29.893Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "id": "u3",
+      "text": "The official announcement page is no longer valid.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-13T02:12:29.893Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    },
+    {
+      "id": "u5",
+      "text": "A DingTalk account with organization admin or app management permission is required.",
+      "sourceUrl": null,
+      "quote": null,
+      "endpointUrl": null,
+      "check": null,
+      "evidence": {
+        "label": "unverified",
+        "reason": "no_source",
+        "checkedAt": "2026-12-13T02:12:29.893Z",
+        "excerpt": null,
+        "endpoint": null,
+        "note": "The guide says this, but none of its quotes states it."
+      }
+    }
+  ],
+  "blockers": [
+    {
+      "whatYouSee": "A 403 response from an OpenAPI call.[[1]]",
+      "why": "The customer organization has not granted permissions to the app, or has revoked them.[[1]]",
+      "fix": "Ask the customer admin to authorize the permissions in the Workbench.[[2]][[3]]",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "A 403 means the authorizing organization has not granted permissions to the app, or has revoked them.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "A 403 response from an OpenAPI call means that the app's authorizing organization has not granted permissions to the app, or has revoked permissions previously granted to it.",
+          "endpointUrl": null,
+          "id": "c19",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...* Guide the Admin of the authorizing organization to complete manual authorization in the Workbench. * Or integrate the unified authorization suite SDK to enable an automated authorization flow. A 403 response from an OpenAPI call means that the app's authorizing organization has not granted permissions to the app, or has revoked permissions previously granted to it. ### Integrating the authorization component takes development time. What if the developer cannot integrate it in time? Is there a temporary workaround for the 403 issue? Answer: Third-party app dev...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states the 403 meaning in almost the same words as the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "text": "The Admin with the corresponding role must manually complete sensitive authorization in the Workbench.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench.",
+          "endpointUrl": null,
+          "id": "c20",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...). HTTP 200 indicates that the call succeeded. The developer experience here is the same as that of a standard permission scope. ## Organization Admin experience ### App activation authorization * Standard permissions are granted to the app by the Admin when the app is activated. * Sensitive permissions do not take effect upon app activation. The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in the OA backend, including \"Accept the app's request for permissions\" and \"Recall permissions prev...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states that the Admin with the corresponding role must manually complete sensitive authorization in the Workbench.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        },
+        {
+          "id": "u12",
+          "text": "The customer admin authorizes the permissions in the Workbench.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "Guide the Admin of the authorizing organization to complete manual authorization in the Workbench.",
+          "endpointUrl": null,
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote says to guide the authorizing organization's Admin to complete manual authorization in the Workbench, which matches the claim.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:12:45.677Z"
+          },
+          "evidence": {
+            "label": "quote_confirmed",
+            "reason": "quote_found",
+            "checkedAt": "2026-12-13T02:12:49.891Z",
+            "excerpt": "...The Admin with the corresponding role must manually complete the authorization in the Workbench. ### View audit logs in the OA backend You can view organization actions on sensitive permissions in the OA backend, including \"Accept the app's request for permissions\" and \"Recall permissions previously granted to the app\". ## FAQs ### My app's OpenAPI call returns 403. How can I fix it? Possible causes and solutions are as follows: Confirm that the required API permission has been correctly applied for in the Developer Backend. * First, confirm that the API permission has been applied for in the Developer Backend. * Check whether organization-side authorization has been completed: * Guide the Admin of the authorizing organization to complete manual authorization in the Workbench. * Or integrate the unified authorization suite SDK to enable an automated authorization flow. A 403 response from an OpenAPI call means that the app's authorizing organization has not granted permissions to the app, or has revoked permissions previously granted to it. ### Integrating the authorization component takes development time. What if the developer cannot integrate it in time? Is there a temporary workaround for the 403 issue? Answer: Third-party app developers can guide the **Admin of the authorizing organization** to complete manual authorization in the Workbench. This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.",
+            "endpoint": null,
+            "note": null
+          }
+        }
+      ]
+    },
+    {
+      "whatYouSee": "You need AI Table permission scopes but cannot get them.[[1]]",
+      "why": "AI Table scopes are temporarily closed to new applications.[[1]]",
+      "fix": "Contact the product team for special requirements.[[1]]",
+      "workaround": null,
+      "claims": [
+        {
+          "text": "AI Table permission scopes are temporarily not supported for new applications; contact the product team for special requirements.",
+          "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+          "quote": "AI Table permission scopes are being expanded. New applications are temporarily not supported. For special requirements, contact the product team.",
+          "endpointUrl": null,
+          "id": "c21",
+          "evidence": {
+            "checkedAt": "2026-12-13T02:11:28.647Z",
+            "excerpt": "...ligible role** | | - | - | - | | qyapi\\_manage\\_addresslist | Contacts data management permission | Org-wide Contacts Admin | | Notable.Base.Write | DingTalk AI Table write permission. **Important:** AI Table permission scopes are being expanded. New applications are temporarily not supported. For special requirements, contact the product team. | DingTalk Docs (Knowledge Base) Admin | | Notable.Base.Read | DingTalk AI Table read permission. **Important:** AI Table permission scopes are being expanded. New applications are temporarily not su...",
+            "endpoint": null,
+            "note": null,
+            "label": "quote_confirmed",
+            "reason": "quote_found"
+          },
+          "check": {
+            "verdict": "supported",
+            "reason": "The quote states new applications are temporarily not supported for AI Table scopes and to contact the product team for special requirements.",
+            "model": "sonnet",
+            "checkedAt": "2026-12-13T02:11:28.737Z"
+          }
+        }
+      ]
+    }
+  ],
+  "scopes": [
+    {
+      "name": "openid",
+      "purpose": "Returns the user ID after authorization.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "openid returns the user ID.",
+        "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+        "quote": "**openid**: After authorization, the user ID is obtained.",
+        "endpointUrl": null,
+        "id": "c22",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": "...pe | Yes | The authorization scope. The authorization information displayed on the authorization page is based on the configuration at app registration. Currently, only two values are supported: - **openid**: After authorization, the user ID is obtained. - **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space. Note that URL encoding is required. | | prompt |...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote says openid yields the user ID after authorization.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-13T02:11:28.737Z"
+        }
+      }
+    },
+    {
+      "name": "openid corpid",
+      "purpose": "Returns the user ID and the organization ID the user selected at sign-in.",
+      "sensitivity": "normal",
+      "effectOnReview": null,
+      "claim": {
+        "text": "openid corpid returns the user ID and the selected organization ID.",
+        "sourceUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+        "quote": "After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space.",
+        "endpointUrl": null,
+        "id": "c23",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": "...the authorization page is based on the configuration at app registration. Currently, only two values are supported: - **openid**: After authorization, the user ID is obtained. - **openid** corpid: After authorization, the user ID and the organization ID selected by the user during sign-in are obtained, separated by a space. Note that URL encoding is required. | | prompt | Yes | When set to consent, the authorization confirmation page is displayed. | | state | No | Returned as-is along with the authCode. | | org\\_type |...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote states exactly that the user ID and selected organization ID are obtained.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-13T02:11:28.737Z"
+        }
+      }
+    },
+    {
+      "name": "Sensitive API permissions (for example AI Table)",
+      "purpose": "Extra API access that needs the customer admin and DingTalk enablement.",
+      "sensitivity": "sensitive",
+      "effectOnReview": "Technical support evaluates your business need before enabling them.",
+      "claim": {
+        "text": "Sensitive permissions are enabled after technical support evaluation.",
+        "sourceUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+        "quote": "contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization.",
+        "endpointUrl": null,
+        "id": "c24",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": "...p to call OpenAPIs under the sensitive permission, Set the management scope for role members. If the sensitive permission scope `qyapi_manage_addresslist` is not available in the Developer Backend, contact technical support and explain your business requirements. After the evaluation is passed, the platform will enable the sensitive permission for your developer organization. > After the permission is applied for, the developer must also integrate the DingTalk unified authorization suite to reach out to the Admin of the authorizing organization for authorization. Otherwi...",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The quote says that after evaluation by technical support the platform enables the sensitive permission.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-13T02:11:28.737Z"
+        }
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "Support form or email",
+      "name": "Submit ticket (Open Platform docs)",
+      "url": "https://open.dingtalk.com/document/isvapp/isv-cooperation-guide",
+      "useFor": "Questions about the app, its permissions or listing.",
+      "claim": {
+        "text": "The Open Platform doc pages have a submit-ticket entry.",
+        "sourceUrl": "https://open.dingtalk.com/document/isvapp/isv-cooperation-guide",
+        "quote": "[Image: 鼠标选中内容，AI智能解释 | https://gw.alicdn.com/imgextra/i2/O1CN01oWGgE51qji9lhaeEf_!!6000000005532-2-tps-632-254.png] 鼠标选中内容，AI智能解释 选中存在疑惑的内容，即可快速唤起AI解释反馈 好的，知道了 文档反馈 提交工单",
+        "endpointUrl": null,
+        "id": "c25",
+        "evidence": {
+          "checkedAt": "2026-12-13T02:11:28.647Z",
+          "excerpt": "[Image: 钉钉开放平台 | https://gw.alicdn.com/imgextra/i1/O1CN01Flkd9L28UHshAeykK_!!6000000007935-2-tps-360-62.png] 应用中心 开发者文档 开发者后台 登录 文档中心 选择应用类型 第三方企业应用开发 [Image: 鼠标选中内容，AI智能解释 | https://gw.alicdn.com/imgextra/i2/O1CN01oWGgE51qji9lhaeEf_!!6000000005532-2-tps-632-254.png] 鼠标选中内容，AI智能解释 选中存在疑惑的内容，即可快速唤起AI解释反馈 好的，知道了 文档反馈 提交工单 [Image: 开发助手 | https://gw.alicdn.com/imgextra/i2/O1CN01IRtISO1hvJeLvBwMi_!!6000000004339-2-tps-72-72.png] 开发助手 钉钉开发助手",
+          "endpoint": null,
+          "note": null,
+          "label": "quote_confirmed",
+          "reason": "quote_found"
+        },
+        "check": {
+          "verdict": "supported",
+          "reason": "The page text shows a 提交工单 (submit ticket) entry in the doc page UI.",
+          "model": "sonnet",
+          "checkedAt": "2026-12-13T02:11:28.737Z"
+        }
+      }
+    }
+  ],
+  "couldNotVerify": [
+    {
+      "question": "Does DingTalk review the app before outside users can connect, and how long does it take?",
+      "whoToAsk": "DingTalk technical support",
+      "whereToLook": "The ticket entry on the DingTalk Open Platform docs and the ISV cooperation guide"
+    },
+    {
+      "question": "Is there a cap on users or installs before review?",
+      "whoToAsk": "DingTalk technical support",
+      "whereToLook": "The ISV cooperation guide on open.dingtalk.com"
+    },
+    {
+      "question": "What does the App Marketplace listing require (privacy policy, verification, demo)?",
+      "whoToAsk": "The Open Platform category operator",
+      "whereToLook": "https://open.dingtalk.com/document/isvapp/publish-and-install-isvapp"
+    },
+    {
+      "question": "Are there fees to run the app or list it?",
+      "whoToAsk": "DingTalk technical support",
+      "whereToLook": "The DingTalk Open Platform pricing or announcement pages"
+    },
+    {
+      "question": "How does a developer create a third-party enterprise app in the international console?",
+      "whoToAsk": "DingTalk technical support",
+      "whereToLook": "https://help.dingtalk.io/llms.txt"
+    }
+  ],
+  "logo": {
+    "file": "dingtalk.png",
+    "sourceUrl": "https://gw.alicdn.com/imgextra/i3/O1CN014ZbI6ZTEhdC0ttN2_!!6000000003783-2-tps-444-444.png"
+  },
+  "composio": {
+    "managedOAuth": "no",
+    "toolkitUrl": null,
+    "answer": "Composio's list of OAuth apps has no DingTalk, so you cannot connect DingTalk through Composio yet.",
+    "reasonsForOwnApp": [],
+    "claim": {
+      "id": "composio",
+      "text": "Composio's list of OAuth apps does not include DingTalk.",
+      "sourceUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "quote": null,
+      "endpointUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "evidence": {
+        "label": "endpoint_checked",
+        "reason": "endpoint_response",
+        "checkedAt": "2026-12-13T02:06:51.568Z",
+        "excerpt": null,
+        "endpoint": {
+          "url": "https://docs.composio.dev/toolkits/managed-auth",
+          "status": 200,
+          "contentType": null,
+          "bodyExcerpt": "",
+          "error": null,
+          "checkedAt": "2026-12-13T02:06:51.568Z"
+        },
+        "note": null
+      },
+      "check": null
+    },
+    "redirectUri": null,
+    "relatedToolkits": []
+  },
+  "difficulty": {
+    "rating": "Not enough evidence to rate",
+    "confirmedTier": "Self-serve",
+    "couldBeUpTo": "Gated",
+    "headline": "8 key facts are unknown, so this guide does not rate the difficulty. Each customer's admin must also approve the app.",
+    "unknownCount": 8,
+    "needsCustomerAdmin": true,
+    "breakdown": [
+      {
+        "fact": "selfServeCreate",
+        "question": "Can a developer create the OAuth app on their own, without contacting the provider?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Does not raise the tier."
+      },
+      {
+        "fact": "ownAccountWorksImmediately",
+        "question": "Does the app work with the developer's own account without the provider having to act? (A short automatic delay after creation is a wait, not a provider action: answer yes.)",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Review required."
+      },
+      {
+        "fact": "userCapBeforeReview",
+        "question": "Is there a cap on users, installs or workspaces until the provider reviews the app?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Capped until review",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Capped until review."
+      },
+      {
+        "fact": "reviewBeforeOutsideUsers",
+        "question": "Must the provider review the app before any outside user can connect? (A review that is only needed for an optional marketplace or directory listing does not count: answer no.)",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Review required."
+      },
+      {
+        "fact": "optionalListingReview",
+        "question": "Is there an optional public listing (marketplace or app directory) that needs its own review, while outside users can connect without it?",
+        "answer": "yes",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Only an optional marketplace or directory listing is reviewed. Does not change the tier."
+      },
+      {
+        "fact": "securityAssessment",
+        "question": "Does the review require a security assessment or security questionnaire?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Review required."
+      },
+      {
+        "fact": "paidAudit",
+        "question": "Does the review require a paid third-party security audit?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Gated."
+      },
+      {
+        "fact": "businessVerification",
+        "question": "Does the developer need to verify their business or legal entity?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Review required."
+      },
+      {
+        "fact": "privacyPolicyRequired",
+        "question": "Is a public privacy policy URL required?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      },
+      {
+        "fact": "demoVideoRequired",
+        "question": "Is a demo video or screencast required for review?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Review required",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Review required."
+      },
+      {
+        "fact": "customerAdminApproval",
+        "question": "Must each customer's admin approve or install the app before their users can connect?",
+        "answer": "yes",
+        "label": "quote_confirmed",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Each customer's admin must approve, which slows every new customer but is not a provider gate. Does not change the tier."
+      },
+      {
+        "fact": "partnerOrSalesRequired",
+        "question": "Is a partner agreement, an application to a partner programme or a sales contact required before real customers can connect?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": "Gated",
+        "counted": false,
+        "explanation": "Unknown. If it holds, the tier could be Gated."
+      },
+      {
+        "fact": "paidPlanRequired",
+        "question": "Must the developer pay the provider (a paid developer plan or per-connection fees) to serve real customers?",
+        "answer": "unknown",
+        "label": "unverified",
+        "raisesTo": null,
+        "counted": false,
+        "explanation": "Does not change the tier."
+      }
+    ]
+  },
+  "verification": {
+    "totalClaims": 68,
+    "byLabel": {
+      "tested_by_person": 0,
+      "quote_confirmed": 46,
+      "endpoint_checked": 1,
+      "source_cited": 0,
+      "unverified": 21
+    },
+    "pageNotCheckable": 0,
+    "checker": {
+      "model": "sonnet",
+      "sampled": 45,
+      "supported": 38,
+      "partlySupported": 6,
+      "notSupported": 1,
+      "contradicted": 0,
+      "error": null
+    }
+  },
+  "flaggedClaimIds": [],
+  "removedClaims": [],
+  "endpointChecks": [
+    {
+      "url": "https://login.dingtalk.com/.well-known/openid-configuration",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bodyExcerpt": "<!DOCTYPE html><html><head><script type=\"text/javascript\">\n  window.performance &&\n    typeof window.performance.mark === 'function' &&\n    window.performance.mark('Custom_htmlHeaderStart');\n</script>\n\n\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n  <meta content=\"yes\" name=\"apple-mobile-web-app-capable\">\n  <meta content=\"black\" name=\"apple-mobile-web-app-status-bar-style\">\n  <meta content=\"telephone=no\" name=\"format-detection\">\n  <meta content=\"yes\" name=\"apple-touch-fullscreen\">\n  <title>钉钉，AI时代工作方式</title>\n  <meta name=\"author\" content=\"www.dingt",
+      "error": null,
+      "checkedAt": "2026-12-13T02:07:07.038Z"
+    },
+    {
+      "url": "https://login.dingtalk.io/.well-known/openid-configuration",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bodyExcerpt": "<!DOCTYPE html><html><head><script type=\"text/javascript\">\n  window.performance &&\n    typeof window.performance.mark === 'function' &&\n    window.performance.mark('Custom_htmlHeaderStart');\n</script>\n\n\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n  <meta content=\"yes\" name=\"apple-mobile-web-app-capable\">\n  <meta content=\"black\" name=\"apple-mobile-web-app-status-bar-style\">\n  <meta content=\"telephone=no\" name=\"format-detection\">\n  <meta content=\"yes\" name=\"apple-touch-fullscreen\">\n  <title>钉钉，AI时代工作方式</title>\n  <meta name=\"author\" content=\"www.dingt",
+      "error": null,
+      "checkedAt": "2026-12-13T02:07:19.434Z"
+    },
+    {
+      "url": "https://api.dingtalk.com/.well-known/oauth-authorization-server",
+      "status": 200,
+      "contentType": "application/json",
+      "bodyExcerpt": "{\"errcode\":404,\"errmsg\":\"请求的URI地址不存在\"}",
+      "error": null,
+      "checkedAt": "2026-12-13T02:07:49.879Z"
+    }
+  ],
+  "registration": {
+    "result": "not_offered",
+    "reason": null,
+    "addresses": [
+      {
+        "url": "https://login.dingtalk.io/.well-known/openid-configuration",
+        "answer": "none",
+        "status": 200
+      }
+    ],
+    "checkedAt": "2026-12-13T02:14:37.540Z",
+    "metadataUrl": null,
+    "endpoint": null,
+    "status": null,
+    "message": null,
+    "redirectUri": null,
+    "mcpOnly": false,
+    "deleted": false
+  },
+  "consoleLook": {
+    "url": "https://open-dev.dingtalk.io/",
+    "checkedAt": "2026-12-13T02:11:28.736Z",
+    "screenshot": "dingtalk.jpg",
+    "result": "sign_in",
+    "why": "The page shows a sign-in form.",
+    "pageText": null,
+    "finalUrl": "https://login.dingtalk.io/oauth2/challenge.htm",
+    "status": 200,
+    "title": "- DingTalk unified identity authentication"
+  },
+  "pagesRead": [
+    {
+      "url": "https://docs.composio.dev/toolkits/managed-auth",
+      "finalUrl": "https://docs.composio.dev/toolkits/managed-auth",
+      "status": 200,
+      "chars": 44019,
+      "checkable": true,
+      "note": null,
+      "readBy": "composio_check"
+    },
+    {
+      "url": "https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094",
+      "finalUrl": "https://www.dingtalk-global.com/news/explain/dingtalk-approval-secrets-hong-kong-developers-26022094",
+      "status": 200,
+      "chars": 13906,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "finalUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials.md",
+      "status": 200,
+      "chars": 11584,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://dingtalk-global.com/news/explain/cong-ti-jiao-dao-shang-jia-yi-ci-gao-dong-260224",
+      "finalUrl": "https://dingtalk-global.com/news/explain/cong-ti-jiao-dao-shang-jia-yi-ci-gao-dong-260224",
+      "status": 200,
+      "chars": 11757,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/open/development/add-api-permission.md",
+      "finalUrl": "https://help.dingtalk.io/open/development/add-api-permission.md",
+      "status": 200,
+      "chars": 6555,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/open/development/authorization-overview",
+      "finalUrl": "https://help.dingtalk.io/open/development/authorization-overview",
+      "status": 200,
+      "chars": 7046,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://docs.composio.dev/toolkits/dingtalk",
+      "finalUrl": "https://docs.composio.dev/toolkits/dingtalk",
+      "status": 404,
+      "chars": 401,
+      "checkable": false,
+      "note": "No readable text was found. Tried: the page's HTML (HTTP 404); a Markdown copy (none); a headless browser (skipped, the page returned HTTP 404).",
+      "readBy": "agent",
+      "method": "none"
+    },
+    {
+      "url": "https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+      "finalUrl": "https://help.aliyun.com/en/agentidentity/secure-access-to-dingtalk-in-agent",
+      "status": 200,
+      "chars": 10023,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://mcp.so/servers/dingtalk-mcp-open-dingtalk",
+      "finalUrl": "https://mcp.so/servers/dingtalk-mcp-open-dingtalk",
+      "status": 200,
+      "chars": 10981,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/llms.txt",
+      "finalUrl": "https://help.dingtalk.io/llms.txt",
+      "status": 200,
+      "chars": 13008,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "finalUrl": "https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "status": 200,
+      "chars": 7233,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "finalUrl": "https://help.dingtalk.io/_llms/en/developer-docs.txt",
+      "status": 200,
+      "chars": 7233,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "finalUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "status": 200,
+      "chars": 6593,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "finalUrl": "https://help.dingtalk.io/open/development/use-sensitive-permissions.md",
+      "status": 200,
+      "chars": 6593,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "finalUrl": "https://help.dingtalk.io/open/dingstart/create-application.md",
+      "status": 200,
+      "chars": 3983,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/.well-known/search?q=publish third-party app review",
+      "finalUrl": "https://help.dingtalk.io/.well-known/search?q=publish%20third-party%20app%20review",
+      "status": 200,
+      "chars": 33343,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.aliyun.com/ask/606906",
+      "finalUrl": "https://developer.aliyun.com/ask/606906",
+      "status": 200,
+      "chars": 8172,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/.well-known/search?q=technical support contact developer",
+      "finalUrl": "https://help.dingtalk.io/.well-known/search?q=technical%20support%20contact%20developer",
+      "status": 200,
+      "chars": 50939,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/open/development/call-frequency-limit",
+      "finalUrl": "https://help.dingtalk.io/open/development/call-frequency-limit",
+      "status": 200,
+      "chars": 7213,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://v2ex.com/t/999302",
+      "finalUrl": "https://v2ex.com/t/999302",
+      "status": 200,
+      "chars": 5673,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.aliyun.com/en/agentidentity/dingtalk",
+      "finalUrl": "https://help.aliyun.com/en/agentidentity/dingtalk",
+      "status": 200,
+      "chars": 5025,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://open.dingtalk.com/document/isv/isv-cooperation-guide",
+      "finalUrl": "https://open.dingtalk.com/document/isvapp/isv-cooperation-guide",
+      "status": 200,
+      "chars": 448,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the page's HTML (0 characters of text); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://open.dingtalk.com/document/orgapp/webhook-stream-free-to-commercialization-announcement",
+      "finalUrl": "https://open.dingtalk.com/document/orgapp/webhook-stream-free-to-commercialization-announcement",
+      "status": 200,
+      "chars": 503,
+      "checkable": true,
+      "note": "Read with a headless browser, because the plain HTML had no text. Tried first: the page's HTML (0 characters of text); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).",
+      "readBy": "agent",
+      "method": "browser"
+    },
+    {
+      "url": "https://developer.aliyun.com/ask/318247",
+      "finalUrl": "https://developer.aliyun.com/ask/318247",
+      "status": 200,
+      "chars": 8257,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://developer.aliyun.com/article/1599210",
+      "finalUrl": "https://developer.aliyun.com/article/1599210",
+      "status": 200,
+      "chars": 1999,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    },
+    {
+      "url": "https://help.dingtalk.io/open/development/obtain-identity-credentials",
+      "finalUrl": "https://help.dingtalk.io/open/development/obtain-identity-credentials",
+      "status": 200,
+      "chars": 12041,
+      "checkable": true,
+      "note": null,
+      "readBy": "agent",
+      "method": "html"
+    }
+  ],
+  "run": {
+    "model": "sonnet",
+    "costUsd": 2.4624,
+    "durationMs": 361875,
+    "turns": 91,
+    "stopReason": "success"
+  },
+  "walkthrough": {
+    "slug": "dingtalk",
+    "provider": "DingTalk",
+    "startedAt": "2026-12-13T02:12:52.750Z",
+    "model": "sonnet",
+    "calls": [],
+    "durationMs": 104817,
+    "costUsd": 0.1782263,
+    "failure": null,
+    "summary": "The console redirects to a DingTalk login page. I used \"No account yet?\" to start an email sign-up, and entered the test email and accepted the terms. DingTalk then asked for a slide CAPTCHA, which closed the main method, so no app was created. The npm page for the community MCP server hit a bot check, but I read its text. That server needs a Client ID and Secret from an app I could not create. I did not run npx here. The docs page I read matches the guide's authorize address, but a made-up client ID never reached a consent page.",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Sign in to the DingTalk Developer Console",
+        "reached": "sign_in",
+        "guide": "matches",
+        "whatWasTried": "Opened https://open-dev.dingtalk.io/.",
+        "whatHappened": "It redirected to the 'Log In to DingTalk' page at login.dingtalk.io. This is a sign-in page.",
+        "difference": null,
+        "proof": [
+          "s1",
+          "s6"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Create the app",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, because it needs sign-in.",
+        "whatHappened": "No account was available.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 3,
+        "title": "Copy the app credentials",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. The docs page says to view the AppKey/AppSecret on the Basic Information page.",
+        "whatHappened": "The docs mention Basic Information, which agrees with the guide. The console part needs an account.",
+        "difference": null,
+        "proof": [
+          "s3"
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Add your callback URL as the redirect URI",
+        "reached": "needs_account",
+        "guide": "matches",
+        "whatWasTried": "Read the docs page.",
+        "whatHappened": "The docs say 'Development Configuration > Security Settings' and enter the redirect URI (callback domain). This agrees with the guide.",
+        "difference": null,
+        "proof": [
+          "s3"
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Build the sign-in URL in your code",
+        "reached": "opened",
+        "guide": "matches",
+        "whatWasTried": "Read the docs and opened the authorize URL with a made-up client ID.",
+        "whatHappened": "The docs show https://login.dingtalk.io/oauth2/auth with response_type=code, client_id, redirect_uri, scope=openid corpid and prompt=consent. The live URL landed on a login page.",
+        "difference": null,
+        "proof": [
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Connect your own account",
+        "reached": "needs_account",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried, because it needs an app and an account.",
+        "whatHappened": "The token step was not reached.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 7,
+        "title": "Have the customer admin activate the app",
+        "reached": "provider_side",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It is done by a customer admin.",
+        "whatHappened": "Nothing was seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 8,
+        "title": "Have the customer admin authorize sensitive permissions",
+        "reached": "provider_side",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It is done by a customer admin.",
+        "whatHappened": "Nothing was seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 9,
+        "title": "Ask technical support to enable a sensitive permission",
+        "reached": "provider_side",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried.",
+        "whatHappened": "Nothing was seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 10,
+        "title": "Wait for DingTalk's evaluation",
+        "reached": "provider_side",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. DingTalk does this evaluation.",
+        "whatHappened": "Nothing was seen.",
+        "difference": null,
+        "proof": []
+      },
+      {
+        "number": 11,
+        "title": "Optionally list the app on the DingTalk App Marketplace",
+        "reached": "provider_side",
+        "guide": "cannot_tell",
+        "whatWasTried": "Not tried. It is a review done by DingTalk.",
+        "whatHappened": "Nothing was seen.",
+        "difference": null,
+        "proof": []
+      }
+    ],
+    "tries": [
+      {
+        "kind": "allow_page",
+        "target": "https://login.dingtalk.io/oauth2/auth?response_type=code&client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&scope=openid&prompt=consent",
+        "reached": "no_answer",
+        "guide": "cannot_tell",
+        "whatWasTried": "Opened the authorize URL with the made-up client ID and the Composio redirect address.",
+        "whatHappened": "The browser ended at login.dingtalk.io/oauth2/challenge.htm, a login page. The verdict was 'unclear'. No error about the client ID was shown.",
+        "difference": null,
+        "proof": [
+          "s2"
+        ]
+      },
+      {
+        "kind": "sign_up_page",
+        "target": "https://login.dingtalk.io/oauth2/challenge.htm",
+        "reached": "bot_check",
+        "guide": "adds",
+        "whatWasTried": "Clicked 'No account yet?' on the login page and followed the email sign-up.",
+        "whatHappened": "Anyone can start an email sign-up and create an organization. A slide CAPTCHA appeared after the email was submitted.",
+        "difference": "The guide does not say that a developer must first create an account and an organization by email, with a CAPTCHA, before using the console.",
+        "proof": [
+          "s7",
+          "s11",
+          "s19"
+        ]
+      }
+    ],
+    "signUp": {
+      "startUrl": "https://open-dev.dingtalk.io/",
+      "outcome": "needs_person",
+      "stop": {
+        "reason": "human_check",
+        "text": "a CAPTCHA is on the page"
+      },
+      "wayStops": {
+        "Sign up": {
+          "reason": "human_check",
+          "text": "a CAPTCHA is on the page"
+        },
+        "Community DingTalk MCP server": {
+          "reason": "human_check",
+          "text": "a bot check is on the page"
+        }
+      },
+      "label": "Stopped at slide CAPTCHA on email sign-u",
+      "summary": "The console redirects to a DingTalk login page. I used \"No account yet?\" to start an email sign-up, and entered the test email and accepted the terms. DingTalk then asked for a slide CAPTCHA, which closed the main method, so no app was created. The npm page for the community MCP server hit a bot check, but I read its text. That server needs a Client ID and Secret from an app I could not create. I did not run npx here. The docs page I read matches the guide's authorize address, but a made-up client ID never reached a consent page.",
+      "emailsReceived": 0,
+      "emailLinksOpened": 0,
+      "finalUrl": "https://www.dingtalk.com/",
+      "costUsd": 0.1782263,
+      "failure": null,
+      "appCreatedAt": null,
+      "calls": [
+        {
+          "id": "s1",
+          "startedAt": "2026-12-13T02:13:06.823Z",
+          "at": "2026-12-13T02:13:07.175Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Method \"Browser\" starts now: code gives it about 3 minutes.\nScreenshot of https://login.dingtalk.io/oauth2/challenge.htm",
+          "screenshot": "s1.jpg",
+          "method": "Browser"
+        },
+        {
+          "id": "s2",
+          "startedAt": "2026-12-13T02:13:09.300Z",
+          "at": "2026-12-13T02:13:12.530Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://login.dingtalk.io/oauth2/auth?response_type=code&client_id=made-up-client-id-for-a-test&redirect_uri=https://backend.composio.dev/api/v3/toolkits/auth/callback&scope=openid&prompt=consent",
+            "step": 5,
+            "method": "steps"
+          },
+          "output": "Navigated to https://login.dingtalk.io/oauth2/challenge.htm\nCode's verdict on this page: unclear.",
+          "screenshot": "s2.jpg",
+          "verdict": "unclear",
+          "step": 5,
+          "method": "Browser"
+        },
+        {
+          "id": "s3",
+          "startedAt": "2026-12-13T02:13:12.546Z",
+          "at": "2026-12-13T02:13:20.053Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://help.dingtalk.io/open/development/obtain-identity-credentials",
+            "method": "steps"
+          },
+          "output": "Asked for: https://help.dingtalk.io/open/development/obtain-identity-credentials\nEnded at: https://help.dingtalk.io/open/development/obtain-identity-credentials\nHTTP status: 200\nTitle: Obtain the access credential of a signed-in user - DingTalk Help Center\nDocumentation Index\nFetch the complete documentation index at: /llms.txt\nUse this file to discover all available pages before exploring further.\n\nSkip to main content\nAnnouncement: Phone number registration is currently unavailable. Link an email address to your existing account. Learn more\n\nDingTalk Help Center home page English\nDeveloper Docs\n\n⌘ K\n\n- Download\n\n- Download\n\nSearch...\n\nNavigation\nAccess credentials\nObtain the access credential of a signed-in user\n\nDeveloper Guide\nServer API\nYiDA API\n\nAPI calling guide\n\n- API call walkthrough\n\n- Request API permissions\n\n- Data pagination\n\n- Rate limits\n\n- Global error codes\n\nAuthentication & authorization\n\n- Identity authentication (silent login)\n\n- Access credentials\n\n- Overview\n\n- Obtain the access credential of a signed-in user\n\n- Get the API access credential of an app\n\n- User identity credentials\n\n- App identity credentials\n\n- JSAPI authentication\n\nContacts\n\n- Overview\n\n- Tutorials\n\n- Get basic user information\n\n- Get the Contacts permission scope\n\n- Get the contact profile of a user\n\n- User management\n\n- Department management\n\n- Role management\n\n- Enterprise accounts\n\n- Organization management\n\n- Contact ID conversion\n\n- Contact visibility\n\n- Common error codes\n\nCalendar\n\n- Overview\n\n- Tutorials\n\n- User access control\n\n- Calendar\n\n- Event attendees\n\n- Free/busy\n\n- Calendars\n\n- Meeting rooms\n\n- Event FAQs\n\nConferencing\n\n- Overview\n\n- Tutorials\n\n- Conferences\n\n- Smart meeting rooms\n\nAI Table\n\n- Overview\n\n- Data description\n\n- Upload attachments\n\n- Data tables\n\n- Fields\n\n- Records\n\nAttendance\n\n- Overview\n\n- Tutorials\n\n- Attendance groups\n\n- Clock-in\n\n- Shifts\n\n- Scheduling\n\n- Attendance rules\n\n- Attendance statistics\n\n- Leave and attendance approvals\n\n- Leave management\n\n- FAQ\n\nOA Approval\n\n- Overview\n\n- Supplementary Parameter Descriptions\n\n- Tutorials\n\n- Official OA Approval\n\n- Official OA Approval\n\nDocs & files\n\n- Knowledge Base\n\n- Documents\n\n- Spreadsheets\n\n- Drive (formerly DingDrive)\n\n- Search\n\n- Group files\n\n- Media files\n\n- Storage management\n\nIM\n\n- Bots\n\n- Conversations\n\n- Notifications\n\n- Bot FAQs\n\nOn this page\nBack to top\n- Step 1: Create an app\n\n- Step 2: OAuth sign-in authorization\n- Use the sign-in authorization page provided by DingTalk\n\n- Important\n\n- Embedded QR Code sign-in authorization\n\n- Step 3: Obtain the access credential\n\n- Step 4: Call APIs with the access credential\n\nAccess credentials\nObtain the access credential of a signed-in user\nCopy page Copy page\n\nObtain the access credential for an app to call DingTalk OpenAPI on behalf of a signed-in user through four steps: app creation, OAuth authorization, credential retrieval, and API call.\n\nCopy page Copy page\n\nWhen an app needs to call DingTalk OpenAPI on behalf of a signed-in user to operate on resources, follow the procedure in this topic to obtain the access credential for calling APIs.\n\nThe process for internal apps and third-party enterprise apps is similar. This topic uses an internal app as an example.\n\nStep 1: Create an app\n\n-\nSign in to the DingTalk Developer Platform .\n\n-\nOpen the details page of the app you have created. On the Basic Information page, view the app’s SuiteKey/SuiteSecret (Third-party enterprise app) or AppKey/AppSecret (Internal app) .\n\n-\nOn the app details page, click Development Configuration > Security Settings , and enter the redirect URI (callback domain).\n\nThe redirect URI is the address you expect to be redirected to after sign-in authorization.\n\nStep 2: OAuth sign-in authorization\n\nTo use DingTalk OpenAPI to read and write resources on behalf of a user, complete authorization through the OAuth 2.0 authorization flow. The OAuth 2.0 authorization flow is illustrated below.\nUse the sign-in authorization page provided b",
+          "screenshot": "s3.jpg",
+          "verdict": "unclear",
+          "method": "Browser"
+        },
+        {
+          "id": "s4",
+          "startedAt": "2026-12-13T02:13:21.786Z",
+          "at": "2026-12-13T02:13:22.654Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                490,
+                694
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Method \"Sign up\" starts now: code gives it about 12 minutes.\nClicked.",
+          "screenshot": "s4.jpg",
+          "after": "s4-after.jpg",
+          "point": {
+            "x": 490,
+            "y": 694
+          }
+        },
+        {
+          "id": "s5",
+          "startedAt": "2026-12-13T02:13:23.595Z",
+          "at": "2026-12-13T02:13:23.782Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://help.dingtalk.io/open/development/obtain-identity-credentials",
+          "screenshot": "s5.jpg"
+        },
+        {
+          "id": "s6",
+          "startedAt": "2026-12-13T02:13:25.265Z",
+          "at": "2026-12-13T02:13:30.413Z",
+          "tool": "navigate",
+          "input": {
+            "url": "https://open-dev.dingtalk.io/",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Navigated to https://login.dingtalk.io/oauth2/challenge.htm\nCode's verdict on this page: sign in.",
+          "screenshot": "s6.jpg",
+          "verdict": "sign_in",
+          "step": 1
+        },
+        {
+          "id": "s7",
+          "startedAt": "2026-12-13T02:13:31.720Z",
+          "at": "2026-12-13T02:13:32.553Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                490,
+                694
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s7.jpg",
+          "after": "s7-after.jpg",
+          "point": {
+            "x": 490,
+            "y": 694
+          }
+        },
+        {
+          "id": "s8",
+          "startedAt": "2026-12-13T02:13:33.497Z",
+          "at": "2026-12-13T02:13:33.632Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm",
+          "screenshot": "s8.jpg"
+        },
+        {
+          "id": "s9",
+          "startedAt": "2026-12-13T02:13:35.264Z",
+          "at": "2026-12-13T02:13:35.952Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                304
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s9.jpg",
+          "after": "s9-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 304
+          }
+        },
+        {
+          "id": "s10",
+          "startedAt": "2026-12-13T02:13:35.970Z",
+          "at": "2026-12-13T02:13:36.655Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                674
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s10.jpg",
+          "after": "s10-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 674
+          },
+          "step": 1
+        },
+        {
+          "id": "s11",
+          "startedAt": "2026-12-13T02:13:37.845Z",
+          "at": "2026-12-13T02:13:37.954Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm",
+          "screenshot": "s11.jpg"
+        },
+        {
+          "id": "s12",
+          "startedAt": "2026-12-13T02:13:39.452Z",
+          "at": "2026-12-13T02:13:40.149Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                289
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s12.jpg",
+          "after": "s12-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 289
+          }
+        },
+        {
+          "id": "s13",
+          "startedAt": "2026-12-13T02:13:40.167Z",
+          "at": "2026-12-13T02:13:41.153Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Typed.",
+          "screenshot": "s13.jpg",
+          "step": 1
+        },
+        {
+          "id": "s14",
+          "startedAt": "2026-12-13T02:13:41.166Z",
+          "at": "2026-12-13T02:13:41.861Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                448,
+                341
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s14.jpg",
+          "after": "s14-after.jpg",
+          "point": {
+            "x": 448,
+            "y": 341
+          },
+          "step": 1
+        },
+        {
+          "id": "s15",
+          "startedAt": "2026-12-13T02:13:41.878Z",
+          "at": "2026-12-13T02:13:42.796Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                674
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.",
+          "screenshot": "s15.jpg",
+          "after": "s15-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 674
+          }
+        },
+        {
+          "id": "s16",
+          "startedAt": "2026-12-13T02:13:43.820Z",
+          "at": "2026-12-13T02:13:43.954Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm",
+          "screenshot": "s16.jpg"
+        },
+        {
+          "id": "s17",
+          "startedAt": "2026-12-13T02:13:45.405Z",
+          "at": "2026-12-13T02:13:51.280Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                674
+              ]
+            },
+            "step": 1,
+            "method": "main"
+          },
+          "output": "Clicked.\nSTOPPED BY RULE: a CAPTCHA is on the page. The way \"Sign up\" is closed. Go on with another way from your list, or write your report when none is left.",
+          "screenshot": "s17.jpg",
+          "after": "s17-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 674
+          },
+          "key": "A person is needed here"
+        },
+        {
+          "id": "s18",
+          "startedAt": "2026-12-13T02:13:51.297Z",
+          "at": "2026-12-13T02:13:54.313Z",
+          "tool": "wait",
+          "input": {
+            "duration": 3
+          },
+          "output": "Waited."
+        },
+        {
+          "id": "s19",
+          "startedAt": "2026-12-13T02:13:54.325Z",
+          "at": "2026-12-13T02:13:54.466Z",
+          "tool": "screenshot",
+          "input": {},
+          "output": "Screenshot of https://login.dingtalk.io/oauth2/challenge.htm",
+          "screenshot": "s19.jpg"
+        },
+        {
+          "id": "s20",
+          "startedAt": "2026-12-13T02:13:56.458Z",
+          "at": "2026-12-13T02:14:09.713Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://www.npmjs.com/package/dingtalk-mcp",
+            "method": "Community DingTalk MCP server"
+          },
+          "output": "Method \"Community DingTalk MCP server\" starts now: code gives it about 15 minutes.\nAsked for: https://www.npmjs.com/package/dingtalk-mcp\nEnded at: https://www.npmjs.com/package/dingtalk-mcp\nHTTP status: 403\nTitle: dingtalk-mcp - npm\nNote: Read with a headless browser, because the plain HTML had no text. Tried first: the page's HTML (HTTP 403, likely blocks automated readers); text hidden in the HTML (noscript copy, structured data) (none); a Markdown copy (none).\n⚠️ npm tokens that bypass 2FA are being restricted — account changes (Aug 2026) and direct publishing (Jan 2027). Learn how to prepare →\n\n×\n\nskip to: content package search sign in\nLight mode — click for dark\n- Pro\n\n- Teams\n\n- Pricing\n\n- Documentation\n\nnpm\n\nSearch\nSign Up Sign In\n\ndingtalk-mcp\n\n1.1.21 • Public • Published a year ago\n\n- Readme\n\n- Code Beta\n\n- 4 Dependencies\n\n- 0 Dependents\n\n- 35 Versions\n\n钉钉MCP Server\n\n🚀 功能特性\n\n- 钉钉通讯录\n\n- 钉钉部门管理\n\n- 钉钉机器人发消息/DING\n\n- 钉钉企业文化荣誉\n\n- 钉钉待办\n\n- 钉钉日程\n\n- 钉钉签到\n\n- 钉钉工作通知\n\n- 钉钉应用管理\n\n- 钉钉服务窗\n\n如何使用\n\n{\n\"mcpServers\" : {\n\"dingtalk-mcp\" : {\n\"command\" : \" npx \" ,\n\"args\" : [\n\" -y \" ,\n\" dingtalk-mcp@latest \"\n],\n\"env\" : {\n\"DINGTALK_Client_ID\" : \" your dingtalk client id \" ,\n\"DINGTALK_Client_Secret\" : \" your dingtalk client secret \" ,\n\"ACTIVE_PROFILES\" : \" dingtalk-contacts,dingtalk-calendar \"\n}\n}\n}\n}\n\nenv环境变量说明\n\n- DINGTALK_Client_ID\n\n- DINGTALK_Client_Secret\n\n- ACTIVE_PROFILES，激活哪些钉钉MCP服务，逗号风格，如果是ALL则激活全部。可选集合\n\n| ProfileId\n| Description\n| Permission\n\n| dingtalk-contacts\n| 钉钉通讯录，默认激活\n|\n\n| dingtalk-department\n| 钉钉部门管理\n|\n\n| dingtalk-robot-send-message\n| 钉钉机器人发消息/DING，默认激活\n| 需要企业内机器人发送消息权限\n\n| dingtalk-honor\n| 钉钉企业文化荣誉\n|\n\n| dingtalk-tasks\n| 钉钉待办\n| Todo.Todo.WriteTodo.Todo.Read\n\n| dingtalk-calendar\n| 钉钉日程\n|\n\n| dingtalk-checkin\n| 钉钉签到\n|\n\n| dingtalk-notice\n| 钉钉工作通知\n|\n\n| dingtalk-app-manage\n| 钉钉应用管理\n| qyapi_microapp_manageqyapi_get_microapp_list\n\n| dingtalk-service-window\n| 钉钉服务窗\n|\n\n- ROBOT_CODE，用于发消息/DING的机器人Code\n\n- ROBOT_ACCESS_TOKEN，群自定义机器人ACCESS_TOKEN，用于自定义机器人发消息\n\n- DINGTALK_AGENT_ID 用于发送工作通知\n\n如何获取钉钉Client ID和Client Secret\n\n- 成为钉钉开发者\n\n- 创建应用\n\n- 进入应用详情页-凭证与基础信息，获取Client ID和Client Secret\n\n-\n添加权限 ，根据启用的MCP服务添加相关权限点\n\n如何获取ROBOT_CODE\n\n- 参考 如何创建机器人\n\n📞 支持\n\n- 钉钉开放平台: https://open.dingtalk.com\n\n- MCP协议: https://modelcontextprotocol.io\n\n- 欢迎加入钉钉MCP交流群\n\n[Image: 欢迎加入钉钉MCP交流群 | https://camo.githubusercontent.com/[hidden]/[hidden]]\n\nReadme\nKeywords\n\n- mcp\n\n- dingtalk\n\n- con\n\n- cursor\n\n- ai\n\n- typescript\n\n- model-context-protocol\n\n- tasks\n\nPackage Sidebar\nInstall\nnpm i dingtalk-mcp\n\nRepository\ngithub.com/open-dingtalk/dingtalk-mcp\n\nHomepage\nopen.dingtalk.com/document/ai-dev/dingtalk-server-api-mcp-overview\n\nWeekly Downloads\n948\n\nVersion\n1.1.21\n\nLicense\nMIT\n\nLast publish\na year ago\n\nCollaborators\n\n-\nlixjluck\n\nAnalyze security with Socket Check bundle size View package health Explore dependencies\nReport malware\n\nFooter\n\nSupport\n\n- Help\n\n- Advisories\n\n- Status\n\n- Contact npm\n\nCompany\n\n- About\n\n- Blog\n\n- Press\n\nTerms & Policies\n\n- Policies\n\n- Terms of Use\n\n- Code of Conduct\n\n- Privacy\n\nViewing dingtalk-mcp version 1.1.21\nCode's verdict on this page: bot check.\nSTOPPED BY RULE: a bot check is on the page. The way \"Community DingTalk MCP server\" is closed. Go on with another way from your list, or write your report when none is left.",
+          "screenshot": "s20.jpg",
+          "verdict": "bot_check",
+          "key": "A person is needed here",
+          "method": "Community DingTalk MCP server"
+        },
+        {
+          "id": "s21",
+          "startedAt": "2026-12-13T02:14:09.735Z",
+          "at": "2026-12-13T02:14:21.528Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://login.dingtalk.io/.well-known/openid-configuration",
+            "method": "steps"
+          },
+          "output": "Asked for: https://login.dingtalk.io/.well-known/openid-configuration\nEnded at: https://www.dingtalk.com/\nHTTP status: 200\nContent type: text/html; charset=utf-8\nStart of the answer:\n<!DOCTYPE html><html><head><script type=\"text/javascript\">\n  window.performance &&\n    typeof window.performance.mark === 'function' &&\n    window.performance.mark('Custom_htmlHeaderStart');\n</script>\n\n\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n  <meta content=\"yes\" name=\"apple-mobile-web-app-capable\">\n  <meta content=\"black\" name=\"apple-mobile-web-app-status-bar-style\">\n  <meta content=\"telephone=no\" name=\"format-detection\">\n  <meta content=\"yes\" name=\"apple-touch-fullscreen\">\n  <title>钉钉，AI时代工作方式</title>\n  <meta name=\"author\" content=\"www.dingtalk.com\">\n  <link rel=\"shortcut icon\" id=\"favicon\" href=\"https://gw.alicdn.com/imgextra/i3/[hidden]!![hidden].png\" type=\"image/png\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no\">\n  <meta name=\"author\" content=\"www.dingtalk.com\">\n  <meta name=\"spm-id\" content=\"a213l2.13146415\">\n  <meta name=\"description\" content=\"钉钉（Ding Talk）是阿里巴巴集团打造的企业级智能移动办公平台，引领未来新一代工作方式，将陪伴每一个企业成长，是数字经济时代的企业组织协同办公和应用开发平台，是新生产力工具。\">\n  <meta name=\"keywords\" content=\"钉钉、阿里钉钉、考勤、智能考勤、无纸化、无纸化办公、免费电话、电话会议、免费电话会议、直播、办公协同、移动crm、节能环保、企业安全、移动办公、移动办公解决方案、移动办公平台、移动办公软件、移动办公系统、移动审批、云办公平台、免费移动办公、手机办公、手机审批、商务、中小企业、移动OA、手机OA\">\n  <meta property=\"og:title\" content=\"钉钉，AI时代工作方式\">\n  <meta property=\"og:description\" content=\"钉钉（Ding Talk）是阿里巴巴集团打造的企业级智能移动办公平台，引领未来新一代工作方式，将陪伴每一个企业成长，是数字经济时代的企业组织协同办公和应用开发平台，是新生产力工具。\">\n  <meta property=\"og:image\" content=\"https://img.alicdn.com/imgextra/i3/[hidden]!![hidden].png\">\n  <style>\n    *,:after,:before{--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }.\\!visible{visibility:visible!important}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.left-0{left:0}.top-0{top:0}.z-10{z-index:10}.z-\\[-1\\]{z-index:-1}.mx-auto{margin-left:auto;margin-right:auto}.mr-\\[2px\\]{margin-right:2px}.block{display:block}.flex{display:flex}.hidden{display:none}.h-\\[44px\\]{height:44px}.h-\\[80px\\]{height:80px}.h-full{height:100%}.w-fit{width:-moz-fit-conten\nCode's verdict on this page: opened.",
+          "screenshot": "s21.jpg",
+          "verdict": "opened",
+          "method": "Browser"
+        }
+      ],
+      "stoppedAtStep": 1
+    },
+    "methodResults": [
+      {
+        "name": "main",
+        "reason": "Email sign-up reached a slide CAPTCHA ('Please slide to verify') before the email code, so no account or app was made.",
+        "status": "blocked",
+        "extras": [
+          {
+            "label": "Sign-up path",
+            "type": "text",
+            "value": "Login page, 'No account yet?', 'Create an organization', email plus terms box, then a slide CAPTCHA. The next page is 'Enter Email Verification Code'."
+          },
+          {
+            "label": "Docs notice",
+            "type": "text",
+            "value": "The help site shows 'Phone number registration is currently unavailable. Link an email address to your existing account.'"
+          }
+        ],
+        "proof": [
+          "s7",
+          "s11",
+          "s17",
+          "s19"
+        ]
+      },
+      {
+        "name": "Community DingTalk MCP server",
+        "reason": "It needs a DingTalk app Client ID and Secret, and I had no account because sign-up was stopped by a CAPTCHA. I did not run npx here. The npm page also gave a bot check.",
+        "status": "blocked",
+        "extras": [
+          {
+            "label": "Config env vars",
+            "type": "list",
+            "value": "DINGTALK_Client_ID\nDINGTALK_Client_Secret\nACTIVE_PROFILES"
+          },
+          {
+            "label": "Version",
+            "type": "text",
+            "value": "dingtalk-mcp 1.1.21, MIT license, published about a year ago"
+          },
+          {
+            "label": "Readme language",
+            "type": "text",
+            "value": "The readme is in Chinese."
+          }
+        ],
+        "proof": [
+          "s20"
+        ]
+      }
+    ],
+    "stoppedAtStep": 1,
+    "problems": [],
+    "stepShots": [
+      {
+        "step": 1,
+        "callId": "s14",
+        "screenshot": "s14-after.jpg",
+        "method": "Sign up",
+        "atMs": null
+      },
+      {
+        "step": 5,
+        "callId": "s2",
+        "screenshot": "s2.jpg",
+        "method": "Browser",
+        "atMs": null
+      }
+    ]
+  }
+}

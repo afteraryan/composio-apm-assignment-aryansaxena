@@ -4,7 +4,7 @@ Written on 2026-12-10. This is the single document for the deployment work: what
 
 ## The live server as of 2026-12-11
 
-- **Address:** https://composiooauth.afteraryan.com (a CNAME record points it at Railway).
+- **Address:** https://composiooauth.afteraryan.com (a CNAME and a TXT record at GoDaddy point it at Railway).
 - **Host:** Railway, Hobby plan, region US East, one service with one volume mounted at `/data`. It deploys from the `production` branch.
 - **Variables set in Railway:** `ANTHROPIC_API_KEY`, `ADMIN_SECRET`, `NTFY_TOPIC`, `PORT=3000`, `SPEND_CAP_USD=45`, `SPEND_ALERT_USD=25,40`.
 - **Test accounts' passwords:** the walkthrough lists each test account it made in `/data/test-accounts/<slug>/accounts.json` (`lib/agent/account-store.ts`): the email address readable, the password encrypted. The key is the Railway variable `TEST_ACCOUNTS_KEY` (32 random bytes, base64 or hex); without it no password is stored and every run makes a new account. Passwords saved unencrypted before 12 December 2026 are dropped at the start of each run. Only the app's user can read that folder; the browser runs as its own user, `chrome`, which cannot (`scripts/chromium-isolated.sh`, checked by `.github/workflows/browser-isolation.yml`).
@@ -17,7 +17,7 @@ Not yet checked on the server: a phone alert arriving, whether two different vis
 ## Decisions
 
 - **The research agent stays on the Claude Agent SDK**, locally and on the server.
-- **The server uses an Anthropic API key.** It is paid from a prepaid API credit. When the credit runs out, requests stop; the card is not charged unless auto-reload is turned on in the Console.
+- **The server uses an Anthropic API key.** It is paid from the $100 of monthly API credit that comes with Aryan's Max plan. When the credit runs out, requests stop; the card is not charged unless auto-reload is turned on in the Console.
 - **Local runs use the Claude subscription login.** No API key is ever set on the laptop (not in `.env.local`, not in the shell profile), because a key in the environment always wins over the login.
 - **A subscription login is never used on the server.** Anthropic's rules do not allow a public site to run on a personal plan.
 - **Host: Railway, Hobby plan** ($5 a month, which includes $5 of usage). The free plan has 0.5 GB of memory and sleeps, so it cannot run this app.
@@ -63,7 +63,7 @@ A deploy restarts the server. A run that is in progress at that moment is cut of
 |---|---|---|
 | Hard stop for the server's key | $60 | Anthropic Console, workspace spend limit |
 | Stop new runs | $60 total spend | The app's spend record on the disk |
-| Alert to the owner's phone | At $25 and at $50 | The app, through ntfy |
+| Alert to Aryan's phone | At $25 and at $50 | The app, through ntfy |
 | One run | $3.50 across all its queries (`RUN_MAX_USD`), server only | The app |
 | One searcher | At most $0.75 (`SEARCHER_MAX_USD`) | The app |
 | Kept for the checks | $0.80 (`CHECKS_RESERVE_USD`), taken from the writer's share | The app |
@@ -90,9 +90,9 @@ The cost figures the app sees are estimates that the Agent SDK computes from a b
 
 Every figure here is an estimate. The Agent SDK computes `total_cost_usd` from a built-in price table; it is not the bill. The limits protect the server only when `GUIDE_DEPLOYED=1` (the Dockerfile sets it). Locally nothing is limited, but the spend record is still written.
 
-- **Order of checks for a search:** junk input, then a free lookup of the typed text as a guide address, then (server only) the key must be set, then triage (see below), then join a run in progress, then a saved guide, then a check that the queue is not full, then the visitor's daily limit (only when one is set) and the server's daily limit, then the spending cap, then a second look for a run for the same app that started meanwhile, then start (or join the queue when two runs are already going). Saved guides and joining a run cost nothing and are never limited.
+- **Order of checks for a search:** junk input, then a free lookup of the typed text as a guide address, then a free spelling check against the library (a sure misspelling of a library guide, such as "gronola", gets "Did you mean Granola?" and no run), then (server only) the key must be set, then triage (see below; it may also answer with a question instead of a run), then join a run in progress, then a saved guide, then a check that the queue is not full, then the visitor's daily limit (only when one is set) and the server's daily limit, then the spending cap, then a second look for a run for the same app that started meanwhile, then start (or join the queue when two runs are already going). Saved guides and joining a run cost nothing and are never limited.
 - **Saved guides that never finished:** on the server, a saved guide whose status is incomplete is not returned to a visitor. A search for it starts a fresh run, counted against the visitor's limits and the cap like any new run. The admin still gets the saved one. Finished answers such as "this provider has no OAuth" or "no such provider" stay cached.
-- **Triage** is one small model call that names the provider. It is paid for and was the one step with no limit, so on the server it has its own limits, checked in this order. A verdict already known for the same input (trimmed, lower case, spaces collapsed) is reused from memory, up to 500 of them, and costs nothing. Accepted and rejected verdicts are both remembered; a failed model call never is. Otherwise: at most 2 triage calls run at once across the server, else 429 "The server is busy checking other searches"; the spending cap must not already be reached (settled spend plus held amounts), else 429 with the cap message; the visitor must have fewer than 20 paid searches today, else 429. When the triage call itself fails on the server, the search gets 503 "Live research is not available right now" and no run starts. Locally a failed call still falls back to the raw input.
+- **Triage** is one small model call (Haiku, up to 2 web searches, about 1 to 2.5 cents and 10 seconds) that names the provider. Before it, when the text is a website address (typed, or pasted after "could not find"), the server opens that page for free (public addresses only, the same checks as research) and gives triage its title and first lines; a page with almost no text is read again in the headless browser, for sites built with JavaScript. Bare names are never guessed as name.com: guessed pages made typos look like real apps. Triage has five answers: a provider (the run goes on), a likely misspelling ("Did you mean Calendly?"), a real website with nothing to sign in to (the visitor may choose "Research it anyway"), no app found under that name (the visitor is asked for a link to its website), or not an app at all (refused). When triage cannot tell whether people sign in, it answers provider. The two questions return 409 with `ask`, start no run and are remembered like any verdict. After "No, research what I typed" the request carries `exact`, the free spelling check is skipped, and a misspelling answer becomes a request for the website. It is paid for and was the one step with no limit, so on the server it has its own limits, checked in this order. A verdict already known for the same input (trimmed, lower case, spaces collapsed) is reused from memory, up to 500 of them, and costs nothing. Accepted and rejected verdicts are both remembered; a failed model call never is. Otherwise: at most 2 triage calls run at once across the server, else 429 "The server is busy checking other searches"; the spending cap must not already be reached (settled spend plus held amounts), else 429 with the cap message; the visitor must have fewer than 20 paid searches today, else 429. When the triage call itself fails on the server, the search gets 503 "Live research is not available right now" and no run starts. Locally a failed call still falls back to the raw input.
 - **Spend record:** `spend/ledger.json` in the data directory. A run holds `SPEND_RUN_RESERVE_USD` ($3.50) while it runs. A new run is refused when estimated spend plus holds (of runs in progress or waiting) plus its own hold would pass `SPEND_CAP_USD` ($60). When a run ends, in any way, the hold is replaced by the run's estimated cost, counting every query that ran. Triage calls are entries of their own and hold nothing. One process owns the file, with changes queued in memory, so the app cannot run as several instances. The folder `data/spend/` is ignored by git and by Docker.
 - **After a restart:** holds left open by the old process are settled at the full hold amount ($3.50), except holds of runs that were still waiting (zero, see Queue), because queries that were in flight never reported their cost. This can count a little too much, never too little. The spend page can start a new period.
 - **Alerts:** ntfy messages at each of `SPEND_ALERT_USD` the first time the total passes it, and once when the cap first stops a run. What was sent is stored in the file. A failed send is retried once, then logged.
@@ -121,7 +121,7 @@ Opening a saved guide, joining a run, and junk input send nothing. Alerts never 
 
 ### Notes for phase 3
 
-Docker was not installed on the development machine (checked 2026-12-10). Either install Docker Desktop for the local test, or do the test on Railway itself before sharing the link.
+Docker is not installed on Aryan's machine (checked 2026-12-10). Either install Docker Desktop for the local test, or do the test on Railway itself before sharing the link.
 
 ## Choices made in the container
 
@@ -156,7 +156,7 @@ What to expect:
 
 Sources: https://docs.railway.com/quick-start, https://docs.railway.com/guides/volumes, https://docs.railway.com/reference/volumes, https://docs.railway.com/reference/healthchecks, https://docs.railway.com/reference/config-as-code, https://docs.railway.com/deployments/github-autodeploys, https://docs.railway.com/builds/dockerfiles, https://docs.railway.com/reference/pricing/plans
 
-### What the owner does by hand in phase 4
+### What Aryan does himself in phase 4
 
 - Create the Railway account on the Hobby plan.
 - Create the API key in its own Console workspace, with a $60 spend limit, and check that auto-reload is off.
@@ -169,7 +169,7 @@ Sources: https://docs.railway.com/quick-start, https://docs.railway.com/guides/v
 - A way to copy visitor-generated guides from the server back into the repo.
 - Keep runs alive across a deploy.
 - A phone alert fires when requests pass `TRAFFIC_ALERT_REQUESTS` (default 600) in `TRAFFIC_ALERT_MINUTES` (default 5); see `lib/spend/traffic.ts`. It only alerts and blocks nothing.
-- Visitor analytics with PostHog. PostHog was chosen on 2026-12-11, to do later. Railway only shows server numbers (requests, memory, logs), and Vercel Analytics only works for sites hosted on Vercel.
+- Visitor analytics with PostHog. Aryan chose PostHog on 2026-12-11, to do later. Railway only shows server numbers (requests, memory, logs), and Vercel Analytics only works for sites hosted on Vercel.
 - A security review of the whole app. The review so far covered the spending paths and the container. Open points: guide text comes from the web and is shown on our domain, the per-visitor limit depends on the address Railway reports, and a stranger can use up the server's 15 new guides a day.
 - A usage limit in Railway, so a flood of page views cannot run up the hosting bill.
 

@@ -68,7 +68,7 @@ const cut = (t: string) => (t.length > 80 ? `${t.slice(0, 79)}...` : t);
 const TRIED: Record<string, string> = { click: "Tried to click", tick: "Tried to tick a box", choose: "Tried to choose an option", type: "Tried to type", go_to: "Tried to open a page", open_email_link: "Tried to open the email link", look: "Tried to look at the page" };
 
 /** Code's note when a method starts or its time runs out, put before a call's own output: not part of what it returned. */
-export const TIME_NOTE = /^(?:Method "[^"\n]*" starts now:|TIME UP:)[^\n]*\n?/;
+export const TIME_NOTE = /^(?:Method "[^"\n]*" starts now[.:]|TIME UP:)[^\n]*\n?/;
 
 /** The first line of what a call returned, after code's time note. */
 export const firstLine = (c: Pick<LoggedCall, "output">) => c.output.trim().replace(TIME_NOTE, "").trim().split("\n")[0].trim();

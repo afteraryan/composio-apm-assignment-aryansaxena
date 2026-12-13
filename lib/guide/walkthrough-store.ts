@@ -19,7 +19,7 @@ export function withCurrentRules(w: Walkthrough, stepCount: number): Walkthrough
   const announced = new Set(w.calls.filter((c) => c.tool === "new_route").map((c) => methodName(c.input.name)).filter(Boolean));
   const calls = w.calls.map(({ method, ...c }) => (method && announced.has(methodName(method)) ? { ...c, method } : c));
   // The one agent's calls are all in signUp.calls; its step lines point there.
-  return { ...w, calls, tries, stoppedAtStep: stoppedAtStep(w.steps), problems: checkReport(w.steps, tries, [...calls, ...(w.signUp?.calls ?? [])], stepCount) };
+  return { ...w, calls, tries, stoppedAtStep: stoppedAtStep(w.steps), problems: checkReport(w.steps, tries, [...calls, ...(w.signUp?.calls ?? [])], stepCount, !w.primaryWithoutSigningIn) };
 }
 
 /** Copy a run's screenshots to data/walkthroughs/<slug>/, replacing the guide's earlier ones. */
