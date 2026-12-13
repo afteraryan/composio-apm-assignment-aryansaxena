@@ -1,0 +1,5020 @@
+{
+  "runId": "discord-mxlwr45k",
+  "slug": "discord",
+  "input": "Discord",
+  "providerName": "Discord",
+  "status": "done",
+  "startedAt": "2026-12-13T13:57:09.709Z",
+  "finishedAt": "2026-12-13T14:02:22.449Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-13T13:57:09.712Z",
+      "elapsedMs": 3,
+      "kind": "status",
+      "message": "Writing a guide for Discord",
+      "data": {
+        "providerName": "Discord",
+        "slug": "discord",
+        "triage": {
+          "reason": "Discord is a well-known chat and community platform that people sign in to, so a third-party app can access their data with their permission. The text is plainly a product name, so I did not run a search.",
+          "searches": [],
+          "site": null,
+          "website": "https://discord.com",
+          "docsUrl": "https://discord.com/developers/docs/intro"
+        }
+      }
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-13T13:57:09.720Z",
+      "elapsedMs": 11,
+      "kind": "status",
+      "message": "Checking Composio's toolkit page"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-13T13:57:09.989Z",
+      "elapsedMs": 280,
+      "kind": "logo",
+      "message": "Logo found early at https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico",
+      "data": {
+        "url": "/api/logos/discord?v=mxlwr4dh",
+        "sourceUrl": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico",
+        "early": true
+      }
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-13T13:57:11.234Z",
+      "elapsedMs": 1525,
+      "kind": "early_answer",
+      "message": "Composio has a shared Discord app. With it, you skip every step in this guide. Your users will see Composio's name on the 'Allow' screen, and some Discord rate limits are shared with other Composio customers. Use this guide when you want your own Discord app. Composio also has: Discord Bot. Developer docs: https://docs.discord.com/developers/intro.",
+      "data": {
+        "providerName": "Discord",
+        "composioManagedOAuth": "yes",
+        "composioToolkitUrl": "https://docs.composio.dev/toolkits/discord",
+        "composioSupport": "shared_app",
+        "composioToolkit": {
+          "name": "Discord",
+          "url": "https://docs.composio.dev/toolkits/discord",
+          "auth": [
+            "OAUTH2"
+          ]
+        },
+        "developerConsoleUrl": null,
+        "consoleUrlChecked": false,
+        "developerDocsUrl": "https://docs.discord.com/developers/intro"
+      }
+    },
+    {
+      "seq": 5,
+      "at": "2026-12-13T13:57:11.234Z",
+      "elapsedMs": 1525,
+      "kind": "status",
+      "message": "Research started"
+    },
+    {
+      "seq": 6,
+      "at": "2026-12-13T13:57:11.245Z",
+      "elapsedMs": 1536,
+      "kind": "status",
+      "message": "4 searchers started: app, review, reports, cost-and-alternate-methods"
+    },
+    {
+      "seq": 7,
+      "at": "2026-12-13T13:57:11.245Z",
+      "elapsedMs": 1536,
+      "kind": "agent",
+      "message": "Searcher \"app\" started",
+      "data": {
+        "agent": "app",
+        "state": "started"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 8,
+      "at": "2026-12-13T13:57:11.285Z",
+      "elapsedMs": 1576,
+      "kind": "agent",
+      "message": "Searcher \"review\" started",
+      "data": {
+        "agent": "review",
+        "state": "started"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 9,
+      "at": "2026-12-13T13:57:11.295Z",
+      "elapsedMs": 1587,
+      "kind": "agent",
+      "message": "Searcher \"reports\" started",
+      "data": {
+        "agent": "reports",
+        "state": "started"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 10,
+      "at": "2026-12-13T13:57:11.306Z",
+      "elapsedMs": 1597,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" started",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "started"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 11,
+      "at": "2026-12-13T13:57:14.394Z",
+      "elapsedMs": 4685,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/intro",
+      "url": "https://docs.discord.com/developers/intro",
+      "agent": "review"
+    },
+    {
+      "seq": 12,
+      "at": "2026-12-13T13:57:14.561Z",
+      "elapsedMs": 4852,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/intro",
+      "url": "https://docs.discord.com/developers/intro",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 13,
+      "at": "2026-12-13T13:57:14.774Z",
+      "elapsedMs": 5065,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/discord (looking for \"redirect\")",
+      "url": "https://docs.composio.dev/toolkits/discord",
+      "agent": "app"
+    },
+    {
+      "seq": 14,
+      "at": "2026-12-13T13:57:14.819Z",
+      "elapsedMs": 5110,
+      "kind": "endpoint",
+      "message": "Checking endpoint: https://discord.com/.well-known/openid-configuration",
+      "url": "https://discord.com/.well-known/openid-configuration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 15,
+      "at": "2026-12-13T13:57:14.845Z",
+      "elapsedMs": 5136,
+      "kind": "endpoint",
+      "message": "Endpoint answered 200: https://discord.com/.well-known/openid-configuration",
+      "url": "https://discord.com/.well-known/openid-configuration",
+      "data": {
+        "status": 200
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 16,
+      "at": "2026-12-13T13:57:14.851Z",
+      "elapsedMs": 5142,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/topics/oauth2",
+      "url": "https://docs.discord.com/developers/topics/oauth2",
+      "agent": "app"
+    },
+    {
+      "seq": 17,
+      "at": "2026-12-13T13:57:14.865Z",
+      "elapsedMs": 5156,
+      "kind": "search",
+      "message": "Searching: Discord app verification requirements 75 servers review time",
+      "agent": "review"
+    },
+    {
+      "seq": 18,
+      "at": "2026-12-13T13:57:15.074Z",
+      "elapsedMs": 5365,
+      "kind": "search",
+      "message": "Searching: Discord developer support contact form developer help center",
+      "agent": "review"
+    },
+    {
+      "seq": 19,
+      "at": "2026-12-13T13:57:15.104Z",
+      "elapsedMs": 5395,
+      "kind": "search",
+      "message": "Searching: Discord app verification how long did it take approved days",
+      "agent": "reports"
+    },
+    {
+      "seq": 20,
+      "at": "2026-12-13T13:57:15.295Z",
+      "elapsedMs": 5586,
+      "kind": "search",
+      "message": "Searching: Discord developer MCP server official OAuth dynamic client registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 21,
+      "at": "2026-12-13T13:57:15.625Z",
+      "elapsedMs": 5916,
+      "kind": "search",
+      "message": "Searching: Discord developer portal bot token free cost app verification 100 servers fee",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 22,
+      "at": "2026-12-13T13:57:15.650Z",
+      "elapsedMs": 5941,
+      "kind": "search",
+      "message": "Searching: Discord bot verification 75 servers review waiting weeks developer",
+      "agent": "reports"
+    },
+    {
+      "seq": 23,
+      "at": "2026-12-13T13:57:15.963Z",
+      "elapsedMs": 6254,
+      "kind": "search",
+      "message": "Searching: Discord privileged intents approval application took days reddit OR github OR stackoverflow 2025",
+      "agent": "reports"
+    },
+    {
+      "seq": 24,
+      "at": "2026-12-13T13:57:16.936Z",
+      "elapsedMs": 7227,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/discord (looking for \"callback\")",
+      "url": "https://docs.composio.dev/toolkits/discord",
+      "agent": "app"
+    },
+    {
+      "seq": 25,
+      "at": "2026-12-13T13:57:17.421Z",
+      "elapsedMs": 7712,
+      "kind": "search",
+      "message": "Searching: Discord developer portal create application app verification 100 servers limit",
+      "agent": "app"
+    },
+    {
+      "seq": 26,
+      "at": "2026-12-13T13:57:17.910Z",
+      "elapsedMs": 8201,
+      "kind": "search",
+      "message": "Searching: Composio Discord custom auth config redirect URI backend.composio.dev/api/v1/auth-apps/add",
+      "agent": "app"
+    },
+    {
+      "seq": 27,
+      "at": "2026-12-13T13:57:22.398Z",
+      "elapsedMs": 12689,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/platform/oauth2-and-permissions (looking for \"verif\")",
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "agent": "review"
+    },
+    {
+      "seq": 28,
+      "at": "2026-12-13T13:57:22.810Z",
+      "elapsedMs": 13101,
+      "kind": "search",
+      "message": "Searching: support-dev.discord.com App Verification FAQ how long does verification take",
+      "agent": "review"
+    },
+    {
+      "seq": 29,
+      "at": "2026-12-13T13:57:23.722Z",
+      "elapsedMs": 14013,
+      "kind": "read",
+      "message": "Reading: https://support.discord.com/hc/nl/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT",
+      "url": "https://support.discord.com/hc/nl/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT",
+      "agent": "reports"
+    },
+    {
+      "seq": 30,
+      "at": "2026-12-13T13:57:24.425Z",
+      "elapsedMs": 14716,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/platform/oauth2-and-permissions (looking for \"webhook.incoming\")",
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 31,
+      "at": "2026-12-13T13:57:24.691Z",
+      "elapsedMs": 14982,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/docs/auth-configuration/custom-auth-configs (looking for \"callback\")",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 32,
+      "at": "2026-12-13T13:57:25.311Z",
+      "elapsedMs": 15602,
+      "kind": "read",
+      "message": "Reading: https://gofastmcp.com/docs/integrations/discord (looking for \"Dynamic Client Registration\")",
+      "url": "https://gofastmcp.com/docs/integrations/discord",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 33,
+      "at": "2026-12-13T13:57:25.322Z",
+      "elapsedMs": 15613,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "agent": "app"
+    },
+    {
+      "seq": 34,
+      "at": "2026-12-13T13:57:25.665Z",
+      "elapsedMs": 15956,
+      "kind": "read",
+      "message": "Reading: https://docs.composio.dev/toolkits/discordbot (looking for \"Auth\")",
+      "url": "https://docs.composio.dev/toolkits/discordbot",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 35,
+      "at": "2026-12-13T13:57:25.752Z",
+      "elapsedMs": 16043,
+      "kind": "search",
+      "message": "Searching: Discord app verification requirements ID Stripe free \"verification\" support article apps 100 servers",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 36,
+      "at": "2026-12-13T13:57:26.082Z",
+      "elapsedMs": 16373,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "agent": "app"
+    },
+    {
+      "seq": 37,
+      "at": "2026-12-13T13:57:26.115Z",
+      "elapsedMs": 16406,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/quick-start/getting-started",
+      "url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 38,
+      "at": "2026-12-13T13:57:27.257Z",
+      "elapsedMs": 17548,
+      "kind": "read",
+      "message": "Reading: https://discord.com/blog/updated-requirements-to-how-apps-access-data-in-servers",
+      "url": "https://discord.com/blog/updated-requirements-to-how-apps-access-data-in-servers",
+      "agent": "review"
+    },
+    {
+      "seq": 39,
+      "at": "2026-12-13T13:57:28.500Z",
+      "elapsedMs": 18791,
+      "kind": "status",
+      "message": "Read https://support.discord.com/hc/nl/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT with a headless browser",
+      "url": "https://support.discord.com/hc/nl/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT",
+      "agent": "reports"
+    },
+    {
+      "seq": 40,
+      "at": "2026-12-13T13:57:28.541Z",
+      "elapsedMs": 18832,
+      "kind": "read",
+      "message": "Reading: https://gigazine.net/gsc_news/en/20231111-discord-bot-abolished-restrictions (looking for \"two months\")",
+      "url": "https://gigazine.net/gsc_news/en/20231111-discord-bot-abolished-restrictions",
+      "agent": "reports"
+    },
+    {
+      "seq": 41,
+      "at": "2026-12-13T13:57:28.672Z",
+      "elapsedMs": 18963,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/articles/40281523410967 (looking for \"business days\")",
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "agent": "reports"
+    },
+    {
+      "seq": 42,
+      "at": "2026-12-13T13:57:29.312Z",
+      "elapsedMs": 19603,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/articles/40281523410967",
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "agent": "review"
+    },
+    {
+      "seq": 43,
+      "at": "2026-12-13T13:57:29.742Z",
+      "elapsedMs": 20033,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/articles/40281523410967 through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "agent": "reports"
+    },
+    {
+      "seq": 44,
+      "at": "2026-12-13T13:57:30.020Z",
+      "elapsedMs": 20311,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/articles/40281523410967 through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "agent": "review"
+    },
+    {
+      "seq": 45,
+      "at": "2026-12-13T13:57:30.040Z",
+      "elapsedMs": 20331,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "agent": "review"
+    },
+    {
+      "seq": 46,
+      "at": "2026-12-13T13:57:31.759Z",
+      "elapsedMs": 22050,
+      "kind": "search",
+      "message": "Searching: support-dev.discord.com \"How Do I Get My App Verified\" typically reviewed business days",
+      "agent": "review"
+    },
+    {
+      "seq": 47,
+      "at": "2026-12-13T13:57:32.287Z",
+      "elapsedMs": 22578,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/es/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors (looking for \"business days\")",
+      "url": "https://support-dev.discord.com/hc/es/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "reports"
+    },
+    {
+      "seq": 48,
+      "at": "2026-12-13T13:57:32.666Z",
+      "elapsedMs": 22957,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/es/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/es/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "reports"
+    },
+    {
+      "seq": 49,
+      "at": "2026-12-13T13:57:32.684Z",
+      "elapsedMs": 22975,
+      "kind": "read",
+      "message": "Reading: https://support.discord.com/hc/en-us/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT",
+      "url": "https://support.discord.com/hc/en-us/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT",
+      "agent": "reports"
+    },
+    {
+      "seq": 50,
+      "at": "2026-12-13T13:57:33.477Z",
+      "elapsedMs": 23768,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/articles/23926564536471",
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 51,
+      "at": "2026-12-13T13:57:34.085Z",
+      "elapsedMs": 24376,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/articles/23926564536471 through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 52,
+      "at": "2026-12-13T13:57:34.118Z",
+      "elapsedMs": 24409,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 53,
+      "at": "2026-12-13T13:57:34.166Z",
+      "elapsedMs": 24457,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/platform/webhooks (looking for \"token\")",
+      "url": "https://docs.discord.com/developers/platform/webhooks",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 54,
+      "at": "2026-12-13T13:57:35.513Z",
+      "elapsedMs": 25804,
+      "kind": "status",
+      "message": "Read https://support.discord.com/hc/en-us/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT with a headless browser",
+      "url": "https://support.discord.com/hc/en-us/community/posts/6227440882711-Ignored-by-support-for-three-months-URGENT",
+      "agent": "reports"
+    },
+    {
+      "seq": 55,
+      "at": "2026-12-13T13:57:35.693Z",
+      "elapsedMs": 25984,
+      "kind": "search",
+      "message": "Searching https://support-dev.discord.com for: app verification",
+      "url": "https://support-dev.discord.com",
+      "agent": "review"
+    },
+    {
+      "seq": 56,
+      "at": "2026-12-13T13:57:36.699Z",
+      "elapsedMs": 26990,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/platform/webhooks",
+      "url": "https://docs.discord.com/developers/platform/webhooks",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 57,
+      "at": "2026-12-13T13:57:36.984Z",
+      "elapsedMs": 27275,
+      "kind": "status",
+      "message": "Found (composio_redirect): Composio's docs give the callback URL to register as the redirect URI; some toolkit defaults still use the older v1 URL (the Discord toolkit page itself does no",
+      "url": "https://docs.composio.dev/docs/auth-configuration/custom-auth-configs",
+      "agent": "app"
+    },
+    {
+      "seq": 58,
+      "at": "2026-12-13T13:57:37.000Z",
+      "elapsedMs": 27291,
+      "kind": "status",
+      "message": "Found (create_app): Anyone can create an app in the Discord developer portal by entering a name and pressing Create; the app gets a bot user by default; credentials are on General ",
+      "url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 59,
+      "at": "2026-12-13T13:57:37.046Z",
+      "elapsedMs": 27337,
+      "kind": "status",
+      "message": "Found (user_limits): Verification is required to scale an app past 100 servers; owner must verify identity via Stripe.",
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "agent": "app"
+    },
+    {
+      "seq": 60,
+      "at": "2026-12-13T13:57:37.062Z",
+      "elapsedMs": 27353,
+      "kind": "status",
+      "message": "Found (user_limits): Server-installed apps need a member with MANAGE_GUILD to authorize; user-installed apps need no server permission.",
+      "url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 61,
+      "at": "2026-12-13T13:57:37.077Z",
+      "elapsedMs": 27368,
+      "kind": "status",
+      "message": "Found (own_account): Docs tell developers to build and test on their own account and a test server right away, with no approval step mentioned.",
+      "url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "agent": "app"
+    },
+    {
+      "seq": 62,
+      "at": "2026-12-13T13:57:37.123Z",
+      "elapsedMs": 27414,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/platform/app-monetization (looking for \"%\")",
+      "url": "https://docs.discord.com/developers/platform/app-monetization",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 63,
+      "at": "2026-12-13T13:57:38.645Z",
+      "elapsedMs": 28936,
+      "kind": "status",
+      "message": "Found (review_time_official): Discord says bot verification applications are typically reviewed within 4-5 business days.",
+      "url": "https://support-dev.discord.com/hc/es/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "reports"
+    },
+    {
+      "seq": 64,
+      "at": "2026-12-13T13:57:39.656Z",
+      "elapsedMs": 29947,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/en-us/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "agent": "review"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-13T13:57:39.961Z",
+      "elapsedMs": 30252,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/en-us/articles/23926564536471-How-Do-I-Get-My-App-Verified through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "agent": "review"
+    },
+    {
+      "seq": 66,
+      "at": "2026-12-13T13:57:40.144Z",
+      "elapsedMs": 30436,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors (looking for \"business days\")",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "review"
+    },
+    {
+      "seq": 67,
+      "at": "2026-12-13T13:57:40.456Z",
+      "elapsedMs": 30747,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "review"
+    },
+    {
+      "seq": 68,
+      "at": "2026-12-13T13:57:41.859Z",
+      "elapsedMs": 32150,
+      "kind": "status",
+      "message": "Found (create_app): Registering an application gives a client ID and client secret.",
+      "url": "https://docs.discord.com/developers/topics/oauth2",
+      "agent": "app"
+    },
+    {
+      "seq": 69,
+      "at": "2026-12-13T13:57:41.881Z",
+      "elapsedMs": 32172,
+      "kind": "status",
+      "message": "Found (scopes): Partner-only scopes exist, such as rpc and voice.",
+      "url": "https://docs.discord.com/developers/topics/oauth2",
+      "agent": "app"
+    },
+    {
+      "seq": 70,
+      "at": "2026-12-13T13:57:41.907Z",
+      "elapsedMs": 32198,
+      "kind": "status",
+      "message": "Found (scopes): identify returns /users/@me without email; email adds the email.",
+      "url": "https://docs.discord.com/developers/topics/oauth2",
+      "agent": "app"
+    },
+    {
+      "seq": 71,
+      "at": "2026-12-13T13:57:41.927Z",
+      "elapsedMs": 32218,
+      "kind": "status",
+      "message": "Found (alternate_methods): Discord publishes OAuth authorization server metadata.",
+      "url": "https://docs.discord.com/developers/topics/oauth2",
+      "agent": "app"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-13T13:57:41.947Z",
+      "elapsedMs": 32238,
+      "kind": "status",
+      "message": "Found (alternate_methods): Bot users are in every app and use a bot token.",
+      "url": "https://docs.discord.com/developers/topics/oauth2",
+      "agent": "app"
+    },
+    {
+      "seq": 73,
+      "at": "2026-12-13T13:57:42.079Z",
+      "elapsedMs": 32370,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors (looking for \"days\")",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "review"
+    },
+    {
+      "seq": 74,
+      "at": "2026-12-13T13:57:42.080Z",
+      "elapsedMs": 32371,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "review"
+    },
+    {
+      "seq": 75,
+      "at": "2026-12-13T13:57:42.440Z",
+      "elapsedMs": 32731,
+      "kind": "status",
+      "message": "Found (review_time_reports): A developer reported bot verification took more than two months with much back and forth before approval.",
+      "url": "https://gigazine.net/gsc_news/en/20231111-discord-bot-abolished-restrictions",
+      "agent": "reports"
+    },
+    {
+      "seq": 76,
+      "at": "2026-12-13T13:57:42.456Z",
+      "elapsedMs": 32747,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/en-us/articles/6205754771351-How-do-I-get-Privileged-Intents-for-my-bot",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6205754771351-How-do-I-get-Privileged-Intents-for-my-bot",
+      "agent": "review"
+    },
+    {
+      "seq": 77,
+      "at": "2026-12-13T13:57:42.757Z",
+      "elapsedMs": 33048,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/en-us/articles/6205754771351-How-do-I-get-Privileged-Intents-for-my-bot through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6205754771351-How-do-I-get-Privileged-Intents-for-my-bot",
+      "agent": "review"
+    },
+    {
+      "seq": 78,
+      "at": "2026-12-13T13:57:43.918Z",
+      "elapsedMs": 34209,
+      "kind": "status",
+      "message": "Found (alternate_methods): Bot token from the Developer Portal authenticates as the bot user, for Gateway and most REST calls; no user OAuth needed. Composio has a separate Discord Bot to",
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 79,
+      "at": "2026-12-13T13:57:43.924Z",
+      "elapsedMs": 34215,
+      "kind": "status",
+      "message": "Found (cost): Verification (needed to pass 100 servers) requires the team owner to verify identity through Stripe; the article states no fee.",
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 80,
+      "at": "2026-12-13T13:57:43.925Z",
+      "elapsedMs": 34216,
+      "kind": "status",
+      "message": "Found (cost): Verification identity check is done via Stripe and may be repeated periodically.",
+      "url": "https://support-dev.discord.com/hc/articles/23926564536471",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 81,
+      "at": "2026-12-13T13:57:45.287Z",
+      "elapsedMs": 35578,
+      "kind": "status",
+      "message": "Closed review_time_reports as partly",
+      "agent": "reports"
+    },
+    {
+      "seq": 82,
+      "at": "2026-12-13T13:57:45.594Z",
+      "elapsedMs": 35885,
+      "kind": "search",
+      "message": "Searching: Discord \"Getting Started with Privileged Intent Review\" support-dev how long review take",
+      "agent": "review"
+    },
+    {
+      "seq": 83,
+      "at": "2026-12-13T13:57:46.479Z",
+      "elapsedMs": 36770,
+      "kind": "status",
+      "message": "Closed create_app as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 84,
+      "at": "2026-12-13T13:57:46.480Z",
+      "elapsedMs": 36771,
+      "kind": "status",
+      "message": "Closed scopes as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 85,
+      "at": "2026-12-13T13:57:46.480Z",
+      "elapsedMs": 36771,
+      "kind": "status",
+      "message": "Closed own_account as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-13T13:57:46.480Z",
+      "elapsedMs": 36771,
+      "kind": "status",
+      "message": "Closed user_limits as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 87,
+      "at": "2026-12-13T13:57:46.480Z",
+      "elapsedMs": 36771,
+      "kind": "status",
+      "message": "Closed composio_redirect as answered",
+      "agent": "app"
+    },
+    {
+      "seq": 88,
+      "at": "2026-12-13T13:57:47.466Z",
+      "elapsedMs": 37757,
+      "kind": "status",
+      "message": "Found (alternate_methods): Incoming webhooks post into one channel by URL with no bot or connection needed (one-way only).",
+      "url": "https://docs.discord.com/developers/platform/webhooks",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 89,
+      "at": "2026-12-13T13:57:47.470Z",
+      "elapsedMs": 37761,
+      "kind": "status",
+      "message": "Found (alternate_methods): Discord does not support Dynamic Client Registration, per FastMCP docs.",
+      "url": "https://gofastmcp.com/docs/integrations/discord",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 90,
+      "at": "2026-12-13T13:57:49.465Z",
+      "elapsedMs": 39756,
+      "kind": "agent",
+      "message": "Searcher \"reports\" finished",
+      "data": {
+        "agent": "reports",
+        "state": "finished",
+        "durationMs": 38169,
+        "searches": 3,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "reports"
+    },
+    {
+      "seq": 91,
+      "at": "2026-12-13T13:57:49.594Z",
+      "elapsedMs": 39885,
+      "kind": "status",
+      "message": "Closed cost as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 92,
+      "at": "2026-12-13T13:57:50.359Z",
+      "elapsedMs": 40650,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/en-us/articles/6226051178775-Stripe-Identity-Verification-FAQ",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6226051178775-Stripe-Identity-Verification-FAQ",
+      "agent": "review"
+    },
+    {
+      "seq": 93,
+      "at": "2026-12-13T13:57:50.640Z",
+      "elapsedMs": 40931,
+      "kind": "agent",
+      "message": "Searcher \"app\" finished",
+      "data": {
+        "agent": "app",
+        "state": "finished",
+        "durationMs": 39395,
+        "searches": 2,
+        "pages": 5,
+        "stopReason": "success"
+      },
+      "agent": "app"
+    },
+    {
+      "seq": 94,
+      "at": "2026-12-13T13:57:50.715Z",
+      "elapsedMs": 41006,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/en-us/articles/6226051178775-Stripe-Identity-Verification-FAQ through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6226051178775-Stripe-Identity-Verification-FAQ",
+      "agent": "review"
+    },
+    {
+      "seq": 95,
+      "at": "2026-12-13T13:57:51.010Z",
+      "elapsedMs": 41301,
+      "kind": "search",
+      "message": "Searching: Discord create application API CLI programmatically OAuth app registration",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 96,
+      "at": "2026-12-13T13:57:52.132Z",
+      "elapsedMs": 42423,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review",
+      "url": "https://docs.discord.com/developers/gateway/getting-started-with-privileged-intent-review",
+      "agent": "review"
+    },
+    {
+      "seq": 97,
+      "at": "2026-12-13T13:57:52.627Z",
+      "elapsedMs": 42918,
+      "kind": "read",
+      "message": "Reading: https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors (looking for \"review\")",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "review"
+    },
+    {
+      "seq": 98,
+      "at": "2026-12-13T13:57:52.628Z",
+      "elapsedMs": 42919,
+      "kind": "status",
+      "message": "Read https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors through the site's plain-data form",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6275923204375-Bot-Verification-FAQ-for-Parents-Legal-Guardians-and-Other-Sponsors",
+      "agent": "review"
+    },
+    {
+      "seq": 99,
+      "at": "2026-12-13T13:58:01.401Z",
+      "elapsedMs": 51692,
+      "kind": "status",
+      "message": "Closed alternate_methods as partly",
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 100,
+      "at": "2026-12-13T13:58:04.038Z",
+      "elapsedMs": 54329,
+      "kind": "status",
+      "message": "Found (review_rules): App Verification is required to scale past 100 servers; requires meeting a checklist in the Developer Portal, including the team owner's identity verification v",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "agent": "review"
+    },
+    {
+      "seq": 101,
+      "at": "2026-12-13T13:58:04.040Z",
+      "elapsedMs": 54331,
+      "kind": "status",
+      "message": "Found (review_rules): Provider's list of what verification requires: checklist in the App Verification tab, and Stripe ID check of the team owner",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/23926564536471-How-Do-I-Get-My-App-Verified",
+      "agent": "review"
+    },
+    {
+      "seq": 102,
+      "at": "2026-12-13T13:58:04.046Z",
+      "elapsedMs": 54337,
+      "kind": "status",
+      "message": "Found (review_rules): Intent application asks for use case, data security and privacy answers; screenshots or videos are valued",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6205754771351-How-do-I-get-Privileged-Intents-for-my-bot",
+      "agent": "review"
+    },
+    {
+      "seq": 103,
+      "at": "2026-12-13T13:58:04.052Z",
+      "elapsedMs": 54343,
+      "kind": "status",
+      "message": "Found (review_rules): Stripe ID reverification is every three years",
+      "url": "https://support-dev.discord.com/hc/en-us/articles/6226051178775-Stripe-Identity-Verification-FAQ",
+      "agent": "review"
+    },
+    {
+      "seq": 104,
+      "at": "2026-12-13T13:58:04.054Z",
+      "elapsedMs": 54345,
+      "kind": "status",
+      "message": "Found (customer_admin): Bot installs into a server are granted by the server admin; user OAuth2 flow only needs the user to authorize scopes",
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "agent": "review"
+    },
+    {
+      "seq": 105,
+      "at": "2026-12-13T13:58:04.056Z",
+      "elapsedMs": 54347,
+      "kind": "status",
+      "message": "Found (customer_admin): For user tokens, the user themselves authorizes scopes (no admin mentioned)",
+      "url": "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+      "agent": "review"
+    },
+    {
+      "seq": 106,
+      "at": "2026-12-13T13:58:04.060Z",
+      "elapsedMs": 54351,
+      "kind": "status",
+      "message": "Found (review_time_official): Intent review has no stated duration; submissions within the 90-day window keep access while under review",
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "agent": "review"
+    },
+    {
+      "seq": 107,
+      "at": "2026-12-13T13:58:04.065Z",
+      "elapsedMs": 54356,
+      "kind": "status",
+      "message": "Found (contacts): Developer support team is in the developer support center; Discord Developers server for questions",
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "agent": "review"
+    },
+    {
+      "seq": 108,
+      "at": "2026-12-13T13:58:05.721Z",
+      "elapsedMs": 56012,
+      "kind": "agent",
+      "message": "Searcher \"cost-and-alternate-methods\" finished",
+      "data": {
+        "agent": "cost-and-alternate-methods",
+        "state": "finished",
+        "durationMs": 54415,
+        "searches": 4,
+        "pages": 7,
+        "stopReason": "success"
+      },
+      "agent": "cost-and-alternate-methods"
+    },
+    {
+      "seq": 109,
+      "at": "2026-12-13T13:58:07.422Z",
+      "elapsedMs": 57714,
+      "kind": "status",
+      "message": "Found (review_rules): Apps must reapply for privileged intent access once per year",
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "agent": "review"
+    },
+    {
+      "seq": 110,
+      "at": "2026-12-13T13:58:07.427Z",
+      "elapsedMs": 57718,
+      "kind": "status",
+      "message": "Found (review_rules): App Verification and Privileged Intent review are now separate processes",
+      "url": "https://support-dev.discord.com/hc/articles/40281523410967",
+      "agent": "review"
+    },
+    {
+      "seq": 111,
+      "at": "2026-12-13T13:58:07.428Z",
+      "elapsedMs": 57719,
+      "kind": "status",
+      "message": "Found (contacts): Discord's docs point to a Developer Discord server, GitHub for API and SDK issues, and a Developer Help Center with a developer support team",
+      "url": "https://docs.discord.com/developers/intro",
+      "agent": "review"
+    },
+    {
+      "seq": 112,
+      "at": "2026-12-13T13:58:10.385Z",
+      "elapsedMs": 60676,
+      "kind": "status",
+      "message": "Closed review_rules as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 113,
+      "at": "2026-12-13T13:58:10.386Z",
+      "elapsedMs": 60677,
+      "kind": "status",
+      "message": "Closed customer_admin as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 114,
+      "at": "2026-12-13T13:58:10.386Z",
+      "elapsedMs": 60677,
+      "kind": "status",
+      "message": "Closed contacts as answered",
+      "agent": "review"
+    },
+    {
+      "seq": 115,
+      "at": "2026-12-13T13:58:10.386Z",
+      "elapsedMs": 60677,
+      "kind": "status",
+      "message": "Closed review_time_official as partly",
+      "agent": "review"
+    },
+    {
+      "seq": 116,
+      "at": "2026-12-13T13:58:15.002Z",
+      "elapsedMs": 65293,
+      "kind": "agent",
+      "message": "Searcher \"review\" finished",
+      "data": {
+        "agent": "review",
+        "state": "finished",
+        "durationMs": 63717,
+        "searches": 6,
+        "pages": 9,
+        "stopReason": "success"
+      },
+      "agent": "review"
+    },
+    {
+      "seq": 117,
+      "at": "2026-12-13T13:58:15.006Z",
+      "elapsedMs": 65297,
+      "kind": "status",
+      "message": "Writing the guide from the searcher's findings",
+      "agent": "writer"
+    },
+    {
+      "seq": 118,
+      "at": "2026-12-13T13:58:18.823Z",
+      "elapsedMs": 69114,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/quick-start/getting-started",
+      "url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "agent": "writer"
+    },
+    {
+      "seq": 119,
+      "at": "2026-12-13T13:58:19.116Z",
+      "elapsedMs": 69407,
+      "kind": "read",
+      "message": "Reading: https://docs.discord.com/developers/topics/oauth2 (looking for \"redirect\")",
+      "url": "https://docs.discord.com/developers/topics/oauth2",
+      "agent": "writer"
+    },
+    {
+      "seq": 120,
+      "at": "2026-12-13T13:58:50.596Z",
+      "elapsedMs": 100887,
+      "kind": "status",
+      "message": "Writing the guide. This takes about a minute.",
+      "agent": "writer"
+    },
+    {
+      "seq": 121,
+      "at": "2026-12-13T13:58:50.640Z",
+      "elapsedMs": 100931,
+      "kind": "draft",
+      "message": "Writing providerFound",
+      "data": {
+        "phase": "start",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 122,
+      "at": "2026-12-13T13:58:51.008Z",
+      "elapsedMs": 101299,
+      "kind": "draft",
+      "message": "Wrote providerFound",
+      "data": {
+        "phase": "done",
+        "key": "providerFound"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 123,
+      "at": "2026-12-13T13:58:51.009Z",
+      "elapsedMs": 101300,
+      "kind": "draft",
+      "message": "Writing provider",
+      "data": {
+        "phase": "start",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 124,
+      "at": "2026-12-13T13:58:51.435Z",
+      "elapsedMs": 101726,
+      "kind": "draft",
+      "message": "Wrote provider",
+      "data": {
+        "phase": "done",
+        "key": "provider"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 125,
+      "at": "2026-12-13T13:58:51.435Z",
+      "elapsedMs": 101726,
+      "kind": "draft",
+      "message": "Writing summary",
+      "data": {
+        "phase": "start",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 126,
+      "at": "2026-12-13T13:58:51.866Z",
+      "elapsedMs": 102157,
+      "kind": "draft",
+      "message": "Wrote summary",
+      "data": {
+        "phase": "done",
+        "key": "summary"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 127,
+      "at": "2026-12-13T13:58:51.866Z",
+      "elapsedMs": 102157,
+      "kind": "draft",
+      "message": "Writing overview",
+      "data": {
+        "phase": "start",
+        "key": "overview"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 128,
+      "at": "2026-12-13T13:58:54.401Z",
+      "elapsedMs": 104692,
+      "kind": "draft",
+      "message": "Wrote overview",
+      "data": {
+        "phase": "done",
+        "key": "overview",
+        "value": {
+          "howItWorks": "You create the app yourself in the Discord developer portal and it works with your own account straight away; Discord verifies the app only when it needs to grow past 100 servers.[[1]]",
+          "surprises": "The team owner must verify their identity through Stripe, and bot installs into a server need a member with the MANAGE_GUILD permission.[[2]][[3]]",
+          "decideFirst": "Decide whether you need privileged intents or a bot in servers, because privileged intents must be approved before you verify your app.[[4]]",
+          "claims": [
+            {
+              "text": "Anyone can create an app in the developer portal by entering a name and pressing Create.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            },
+            {
+              "text": "The owner of the development team must verify their identity through Stripe.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            },
+            {
+              "text": "Server-installed apps must be authorized by a server member with the MANAGE_GUILD permission.",
+              "sourceUrl": null,
+              "quote": "F4",
+              "endpointUrl": null
+            },
+            {
+              "text": "Privileged intents must be approved before you verify your app.",
+              "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+              "quote": "Privileged intents can be toggled on the Bot page in your app’s settings, but they must be approved before you verify your app",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 129,
+      "at": "2026-12-13T13:58:54.402Z",
+      "elapsedMs": 104693,
+      "kind": "draft",
+      "message": "Writing oauth",
+      "data": {
+        "phase": "start",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 130,
+      "at": "2026-12-13T13:58:55.102Z",
+      "elapsedMs": 105393,
+      "kind": "draft",
+      "message": "Wrote oauth",
+      "data": {
+        "phase": "done",
+        "key": "oauth"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 131,
+      "at": "2026-12-13T13:58:55.102Z",
+      "elapsedMs": 105393,
+      "kind": "draft",
+      "message": "Writing facts",
+      "data": {
+        "phase": "start",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 132,
+      "at": "2026-12-13T13:59:00.303Z",
+      "elapsedMs": 110594,
+      "kind": "draft",
+      "message": "Wrote facts",
+      "data": {
+        "phase": "done",
+        "key": "facts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 133,
+      "at": "2026-12-13T13:59:00.303Z",
+      "elapsedMs": 110594,
+      "kind": "draft",
+      "message": "Writing stages",
+      "data": {
+        "phase": "start",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 134,
+      "at": "2026-12-13T13:59:02.304Z",
+      "elapsedMs": 112595,
+      "kind": "draft",
+      "message": "Wrote stages",
+      "data": {
+        "phase": "done",
+        "key": "stages"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 135,
+      "at": "2026-12-13T13:59:02.305Z",
+      "elapsedMs": 112596,
+      "kind": "draft",
+      "message": "Writing time",
+      "data": {
+        "phase": "start",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 136,
+      "at": "2026-12-13T13:59:04.771Z",
+      "elapsedMs": 115062,
+      "kind": "draft",
+      "message": "Wrote time",
+      "data": {
+        "phase": "done",
+        "key": "time"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 137,
+      "at": "2026-12-13T13:59:04.772Z",
+      "elapsedMs": 115063,
+      "kind": "draft",
+      "message": "Writing overallDifficulty",
+      "data": {
+        "phase": "start",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 138,
+      "at": "2026-12-13T13:59:05.637Z",
+      "elapsedMs": 115928,
+      "kind": "draft",
+      "message": "Wrote overallDifficulty",
+      "data": {
+        "phase": "done",
+        "key": "overallDifficulty"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 139,
+      "at": "2026-12-13T13:59:05.637Z",
+      "elapsedMs": 115928,
+      "kind": "draft",
+      "message": "Writing difficultyLines",
+      "data": {
+        "phase": "start",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 140,
+      "at": "2026-12-13T13:59:06.670Z",
+      "elapsedMs": 116961,
+      "kind": "draft",
+      "message": "Wrote difficultyLines",
+      "data": {
+        "phase": "done",
+        "key": "difficultyLines"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 141,
+      "at": "2026-12-13T13:59:06.670Z",
+      "elapsedMs": 116961,
+      "kind": "draft",
+      "message": "Writing timing",
+      "data": {
+        "phase": "start",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 142,
+      "at": "2026-12-13T13:59:07.771Z",
+      "elapsedMs": 118062,
+      "kind": "draft",
+      "message": "Wrote timing",
+      "data": {
+        "phase": "done",
+        "key": "timing"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 143,
+      "at": "2026-12-13T13:59:07.771Z",
+      "elapsedMs": 118062,
+      "kind": "draft",
+      "message": "Writing timeNotes",
+      "data": {
+        "phase": "start",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 144,
+      "at": "2026-12-13T13:59:10.338Z",
+      "elapsedMs": 120629,
+      "kind": "draft",
+      "message": "Wrote timeNotes",
+      "data": {
+        "phase": "done",
+        "key": "timeNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 145,
+      "at": "2026-12-13T13:59:10.338Z",
+      "elapsedMs": 120629,
+      "kind": "draft",
+      "message": "Writing cost",
+      "data": {
+        "phase": "start",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 146,
+      "at": "2026-12-13T13:59:10.571Z",
+      "elapsedMs": 120862,
+      "kind": "draft",
+      "message": "Wrote cost",
+      "data": {
+        "phase": "done",
+        "key": "cost"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 147,
+      "at": "2026-12-13T13:59:10.571Z",
+      "elapsedMs": 120862,
+      "kind": "draft",
+      "message": "Writing costNotes",
+      "data": {
+        "phase": "start",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 148,
+      "at": "2026-12-13T13:59:11.670Z",
+      "elapsedMs": 121961,
+      "kind": "draft",
+      "message": "Wrote costNotes",
+      "data": {
+        "phase": "done",
+        "key": "costNotes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 149,
+      "at": "2026-12-13T13:59:11.671Z",
+      "elapsedMs": 121962,
+      "kind": "draft",
+      "message": "Writing alternateMethods",
+      "data": {
+        "phase": "start",
+        "key": "alternateMethods"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 150,
+      "at": "2026-12-13T13:59:14.504Z",
+      "elapsedMs": 124795,
+      "kind": "draft",
+      "message": "Wrote alternateMethods",
+      "data": {
+        "phase": "done",
+        "key": "alternateMethods",
+        "value": [
+          {
+            "name": "Bot token",
+            "description": "Every app has a bot user that authenticates with a bot token from the developer portal.[[1]] The token works as the bot user for the Gateway and most REST calls, with no user OAuth.[[2]] Choose it when the bot acts as itself in servers. Composio has a separate Discord Bot toolkit with a shared app.[[3]]",
+            "where": "https://discord.com/developers/applications",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Bot users are added to all apps and use the bot token in the app's settings.",
+                "sourceUrl": null,
+                "quote": "F11",
+                "endpointUrl": null
+              },
+              {
+                "text": "The bot token authenticates as the bot user.",
+                "sourceUrl": null,
+                "quote": "F13",
+                "endpointUrl": null
+              },
+              {
+                "text": "Composio has a Discord Bot toolkit.",
+                "sourceUrl": null,
+                "quote": null,
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          },
+          {
+            "name": "Incoming webhooks",
+            "description": "Incoming webhooks are HTTP endpoints tied to one channel: you POST a payload to the URL and the message appears, with no bot or persistent connection.[[1]] They are one-way only. Choose them to post messages into a channel.",
+            "where": "https://docs.discord.com/developers/platform/webhooks",
+            "extras": [],
+            "claims": [
+              {
+                "text": "Incoming webhooks are HTTP endpoints tied to a channel; no bot or persistent connection is required.",
+                "sourceUrl": null,
+                "quote": "F16",
+                "endpointUrl": null
+              }
+            ],
+            "readyToTest": null,
+            "cost": null
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 151,
+      "at": "2026-12-13T13:59:14.505Z",
+      "elapsedMs": 124796,
+      "kind": "draft",
+      "message": "Writing beforeYouStart",
+      "data": {
+        "phase": "start",
+        "key": "beforeYouStart"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 152,
+      "at": "2026-12-13T13:59:15.873Z",
+      "elapsedMs": 126164,
+      "kind": "draft",
+      "message": "Wrote beforeYouStart",
+      "data": {
+        "phase": "done",
+        "key": "beforeYouStart",
+        "value": {
+          "items": [
+            "A Discord account that will own the developer team.[[1]]",
+            "A test server that others do not use.[[2]]",
+            "For verification, the team owner ready to verify identity through Stripe.[[3]]"
+          ],
+          "claims": [
+            {
+              "text": "Anyone can create an app, so a Discord account is needed.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            },
+            {
+              "text": "Test in a server that is not actively used by others.",
+              "sourceUrl": null,
+              "quote": "F5",
+              "endpointUrl": null
+            },
+            {
+              "text": "The team owner verifies identity through Stripe.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 153,
+      "at": "2026-12-13T13:59:15.873Z",
+      "elapsedMs": 126164,
+      "kind": "draft",
+      "message": "Writing parts",
+      "data": {
+        "phase": "start",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 154,
+      "at": "2026-12-13T13:59:16.572Z",
+      "elapsedMs": 126863,
+      "kind": "draft",
+      "message": "Wrote parts",
+      "data": {
+        "phase": "done",
+        "key": "parts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 155,
+      "at": "2026-12-13T13:59:16.573Z",
+      "elapsedMs": 126864,
+      "kind": "draft",
+      "message": "Writing blockers",
+      "data": {
+        "phase": "start",
+        "key": "blockers"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 156,
+      "at": "2026-12-13T13:59:19.105Z",
+      "elapsedMs": 129396,
+      "kind": "draft",
+      "message": "Wrote blockers",
+      "data": {
+        "phase": "done",
+        "key": "blockers",
+        "value": [
+          {
+            "whatYouSee": "The app cannot grow past 100 servers.[[1]]",
+            "why": "Verification is required to scale past 100 servers, and it needs the team owner's Stripe ID check.[[1]][[2]]",
+            "fix": "Complete the checklist in the App Verification tab and the Stripe ID check, then submit.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Verification is required to scale past 100 servers.",
+                "sourceUrl": null,
+                "quote": "F3",
+                "endpointUrl": null
+              },
+              {
+                "text": "The App Verification tab holds a checklist and the team owner must verify identity through Stripe.",
+                "sourceUrl": null,
+                "quote": "F19",
+                "endpointUrl": null
+              }
+            ]
+          },
+          {
+            "whatYouSee": "A privileged intent is not available to your bot.",
+            "why": "Privileged intents need their own application, and apps must reapply once per year.[[1]]",
+            "fix": "Apply with your use case and data security and privacy answers; add screenshots or videos.[[2]]",
+            "workaround": null,
+            "claims": [
+              {
+                "text": "Apps must reapply for privileged intent access once per year.",
+                "sourceUrl": null,
+                "quote": "F26",
+                "endpointUrl": null
+              },
+              {
+                "text": "The intent application asks for use case, data security and privacy answers; screenshots or videos are valuable.",
+                "sourceUrl": null,
+                "quote": "F20",
+                "endpointUrl": null
+              }
+            ]
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 157,
+      "at": "2026-12-13T13:59:19.105Z",
+      "elapsedMs": 129396,
+      "kind": "draft",
+      "message": "Writing scopes",
+      "data": {
+        "phase": "start",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 158,
+      "at": "2026-12-13T13:59:20.672Z",
+      "elapsedMs": 130963,
+      "kind": "draft",
+      "message": "Wrote scopes",
+      "data": {
+        "phase": "done",
+        "key": "scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 159,
+      "at": "2026-12-13T13:59:20.672Z",
+      "elapsedMs": 130963,
+      "kind": "draft",
+      "message": "Writing couldNotVerify",
+      "data": {
+        "phase": "start",
+        "key": "couldNotVerify"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 160,
+      "at": "2026-12-13T13:59:22.239Z",
+      "elapsedMs": 132530,
+      "kind": "draft",
+      "message": "Wrote couldNotVerify",
+      "data": {
+        "phase": "done",
+        "key": "couldNotVerify",
+        "value": [
+          {
+            "question": "Does a user-OAuth app with no bot still need verification past 100 servers?",
+            "whoToAsk": "Discord developer support",
+            "whereToLook": "Developer Help Center article on App Verification"
+          },
+          {
+            "question": "How long does privileged intent review take?",
+            "whoToAsk": "Discord developer support",
+            "whereToLook": "Getting Started with Privileged Intent Review page in the Discord docs"
+          },
+          {
+            "question": "Is a privacy policy URL required, and is there an optional App Directory listing review?",
+            "whoToAsk": "Discord developer support",
+            "whereToLook": "The App Verification checklist in your app's developer portal"
+          },
+          {
+            "question": "Exact portal menu and field names for redirects and secret",
+            "whoToAsk": "Discord developer support",
+            "whereToLook": "Your app's OAuth2 page in the developer portal"
+          }
+        ]
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 161,
+      "at": "2026-12-13T13:59:22.239Z",
+      "elapsedMs": 132530,
+      "kind": "draft",
+      "message": "Writing contacts",
+      "data": {
+        "phase": "start",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 162,
+      "at": "2026-12-13T13:59:23.538Z",
+      "elapsedMs": 133829,
+      "kind": "draft",
+      "message": "Wrote contacts",
+      "data": {
+        "phase": "done",
+        "key": "contacts"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 163,
+      "at": "2026-12-13T13:59:23.539Z",
+      "elapsedMs": 133830,
+      "kind": "draft",
+      "message": "Writing steps",
+      "data": {
+        "phase": "start",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 164,
+      "at": "2026-12-13T13:59:23.605Z",
+      "elapsedMs": 133896,
+      "kind": "draft",
+      "message": "Writing step 1: Sign in to the Discord developer portal",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Discord developer portal"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 165,
+      "at": "2026-12-13T13:59:24.807Z",
+      "elapsedMs": 135098,
+      "kind": "draft",
+      "message": "Wrote step 1: Sign in to the Discord developer portal",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 1,
+        "title": "Sign in to the Discord developer portal",
+        "value": {
+          "title": "Sign in to the Discord developer portal",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Open the [Discord developer portal](https://discord.com/developers/applications).",
+              "paste": null
+            },
+            {
+              "text": "Sign in with the Discord account that will own the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the portal shows your applications list.",
+          "role": "account",
+          "url": "https://discord.com/developers/applications",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Sign in to the developer portal with the account that will own the app and its team."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "2 minutes",
+          "time": {
+            "min": 2,
+            "max": 2,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 166,
+      "at": "2026-12-13T13:59:24.872Z",
+      "elapsedMs": 135163,
+      "kind": "draft",
+      "message": "Writing step 2: Create the app",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the app"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 167,
+      "at": "2026-12-13T13:59:26.142Z",
+      "elapsedMs": 136433,
+      "kind": "draft",
+      "message": "Wrote step 2: Create the app",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 2,
+        "title": "Create the app",
+        "value": {
+          "title": "Create the app",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Click **New Application**.",
+              "paste": null
+            },
+            {
+              "text": "Enter the app name your users will see, then press **Create**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the app opens on its **General Information** page.",
+          "role": "create_app",
+          "url": "https://discord.com/developers/applications",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Decide the app name your users will see and create the app."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "3 minutes",
+          "time": {
+            "min": 3,
+            "max": 3,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "You enter a name for your app, then press Create.",
+              "sourceUrl": null,
+              "quote": "F2",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 168,
+      "at": "2026-12-13T13:59:26.240Z",
+      "elapsedMs": 136531,
+      "kind": "draft",
+      "message": "Writing step 3: Add the redirect URI and choose scopes",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URI and choose scopes"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 169,
+      "at": "2026-12-13T13:59:28.539Z",
+      "elapsedMs": 138830,
+      "kind": "draft",
+      "message": "Wrote step 3: Add the redirect URI and choose scopes",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 3,
+        "title": "Add the redirect URI and choose scopes",
+        "value": {
+          "title": "Add the redirect URI and choose scopes",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the left menu of your app, click **OAuth2**.",
+              "paste": null
+            },
+            {
+              "text": "Add a redirect URI. Copy the redirect URI shown in your Composio auth config and paste it into the redirect field.",
+              "paste": null
+            },
+            {
+              "text": "Save your changes.",
+              "paste": null
+            },
+            {
+              "text": "Copy the **Client ID** and **Client Secret** for the next step.",
+              "paste": null
+            },
+            {
+              "text": "Decide the scopes your agent needs, for example `identify` and `email`, and note them for the auth config.",
+              "paste": null
+            }
+          ],
+          "why": "The redirect URI must match your Composio auth config character for character.[[1]]",
+          "finishedWhen": "the redirect URI is saved and you have the client ID and secret.",
+          "role": null,
+          "url": "https://discord.com/developers/applications",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Register the Composio redirect URI and copy the client credentials."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "redirect_uri is whatever URL you registered when creating your application.",
+              "sourceUrl": "https://docs.discord.com/developers/topics/oauth2",
+              "quote": "redirect_uri is whatever URL you registered when creating your application, url-encoded.",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 170,
+      "at": "2026-12-13T13:59:28.606Z",
+      "elapsedMs": 138897,
+      "kind": "draft",
+      "message": "Writing step 4: Create the Composio auth config",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 171,
+      "at": "2026-12-13T13:59:29.843Z",
+      "elapsedMs": 140134,
+      "kind": "draft",
+      "message": "Wrote step 4: Create the Composio auth config",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 4,
+        "title": "Create the Composio auth config",
+        "value": {
+          "title": "Create the Composio auth config",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, create an auth config for Discord with your own credentials.",
+              "paste": null
+            },
+            {
+              "text": "Paste the client ID and client secret from the previous step.",
+              "paste": null
+            },
+            {
+              "text": "Check the redirect URI shown in the auth config matches the one you saved in Discord.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the auth config is saved.",
+          "role": "auth_config",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Create the auth config in Composio with your Discord client ID and secret."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": []
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 172,
+      "at": "2026-12-13T13:59:29.872Z",
+      "elapsedMs": 140163,
+      "kind": "draft",
+      "message": "Writing step 5: Connect your own account",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 173,
+      "at": "2026-12-13T13:59:31.206Z",
+      "elapsedMs": 141497,
+      "kind": "draft",
+      "message": "Wrote step 5: Connect your own account",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 5,
+        "title": "Connect your own account",
+        "value": {
+          "title": "Connect your own account",
+          "stage": "build",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In Composio, click Connect for the Discord auth config.",
+              "paste": null
+            },
+            {
+              "text": "Sign in to Discord and click **Authorize**.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "Composio shows the Discord connection as active.",
+          "role": "connect_account",
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Authorize the app with your own Discord account."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The user logs in with Discord and authorizes the app for specific scopes.",
+              "sourceUrl": null,
+              "quote": "F23",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 174,
+      "at": "2026-12-13T13:59:31.273Z",
+      "elapsedMs": 141564,
+      "kind": "draft",
+      "message": "Writing step 6: Let other users connect",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 6,
+        "title": "Let other users connect"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 175,
+      "at": "2026-12-13T13:59:33.107Z",
+      "elapsedMs": 143398,
+      "kind": "draft",
+      "message": "Wrote step 6: Let other users connect",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 6,
+        "title": "Let other users connect",
+        "value": {
+          "title": "Let other users connect",
+          "stage": "beta",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "Share your Composio connect flow with other users; each user authorizes the scopes themselves.",
+              "paste": null
+            },
+            {
+              "text": "For server installs, ask a server member with the MANAGE_GUILD permission to authorize the app.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "a second user's Discord account shows as connected.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Invite other users while the app is under 100 servers."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "5 minutes",
+          "time": {
+            "min": 5,
+            "max": 5,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Server-installed apps must be authorized by a server member with MANAGE_GUILD.",
+              "sourceUrl": null,
+              "quote": "F4",
+              "endpointUrl": null
+            },
+            {
+              "text": "Verification is needed past 100 servers.",
+              "sourceUrl": null,
+              "quote": "F3",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 176,
+      "at": "2026-12-13T13:59:33.172Z",
+      "elapsedMs": 143463,
+      "kind": "draft",
+      "message": "Writing step 7: Apply for privileged intents",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 7,
+        "title": "Apply for privileged intents"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 177,
+      "at": "2026-12-13T13:59:35.073Z",
+      "elapsedMs": 145364,
+      "kind": "draft",
+      "message": "Wrote step 7: Apply for privileged intents",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 7,
+        "title": "Apply for privileged intents",
+        "value": {
+          "title": "Apply for privileged intents",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "On your app's **Bot** page, switch on the privileged intents you need.",
+              "paste": null
+            },
+            {
+              "text": "Submit the intent application with your use case, data security and privacy answers, and screenshots or videos.",
+              "paste": null
+            }
+          ],
+          "why": "Privileged intents must be approved before you verify your app.[[1]]",
+          "finishedWhen": "Discord confirms your application was submitted.",
+          "role": null,
+          "url": "https://discord.com/developers/applications",
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Apply only for the intents your bot really needs."
+            }
+          ],
+          "condition": "Only if your bot needs privileged intents",
+          "costText": null,
+          "timeText": "30 to 60 minutes",
+          "time": {
+            "min": 30,
+            "max": 60,
+            "unit": "minutes"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Privileged intents must be approved before you verify your app.",
+              "sourceUrl": "https://docs.discord.com/developers/quick-start/getting-started",
+              "quote": "Privileged intents can be toggled on the Bot page in your app’s settings, but they must be approved before you verify your app",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 178,
+      "at": "2026-12-13T13:59:35.140Z",
+      "elapsedMs": 145431,
+      "kind": "draft",
+      "message": "Writing step 8: Wait for the intent review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for the intent review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 179,
+      "at": "2026-12-13T13:59:35.940Z",
+      "elapsedMs": 146231,
+      "kind": "draft",
+      "message": "Wrote step 8: Wait for the intent review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 8,
+        "title": "Wait for the intent review",
+        "value": {
+          "title": "Wait for the intent review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Discord tells you the intents are approved.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Discord reviews the intent application."
+            }
+          ],
+          "condition": "Only if your bot needs privileged intents",
+          "costText": null,
+          "timeText": "No published time",
+          "time": null,
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Intent review has no stated duration.",
+              "sourceUrl": null,
+              "quote": "F24",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 180,
+      "at": "2026-12-13T13:59:36.005Z",
+      "elapsedMs": 146296,
+      "kind": "draft",
+      "message": "Writing step 9: Complete the App Verification checklist",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 9,
+        "title": "Complete the App Verification checklist"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 181,
+      "at": "2026-12-13T13:59:37.872Z",
+      "elapsedMs": 148163,
+      "kind": "draft",
+      "message": "Wrote step 9: Complete the App Verification checklist",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 9,
+        "title": "Complete the App Verification checklist",
+        "value": {
+          "title": "Complete the App Verification checklist",
+          "stage": "launch",
+          "owner": "you",
+          "details": "",
+          "clicks": [
+            {
+              "text": "In the developer portal, open your app and click the **App Verification** tab.",
+              "paste": null
+            },
+            {
+              "text": "Work through the checklist of requirements.",
+              "paste": null
+            },
+            {
+              "text": "Have the development team owner verify their identity through Stripe.",
+              "paste": null
+            },
+            {
+              "text": "Submit the app for verification.",
+              "paste": null
+            }
+          ],
+          "why": null,
+          "finishedWhen": "the checklist is complete and the verification request is submitted.",
+          "role": null,
+          "url": "https://discord.com/developers/applications",
+          "commonMistake": "The team owner, not any team member, must pass the Stripe ID check.",
+          "actions": [
+            {
+              "text": "Finish the checklist and the Stripe ID check, then submit."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "1 to 3 hours",
+          "time": {
+            "min": 1,
+            "max": 3,
+            "unit": "hours"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "The App Verification tab holds the checklist and the team owner verifies identity through Stripe.",
+              "sourceUrl": null,
+              "quote": "F19",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 182,
+      "at": "2026-12-13T13:59:37.973Z",
+      "elapsedMs": 148264,
+      "kind": "draft",
+      "message": "Writing step 10: Wait for Discord's verification review",
+      "data": {
+        "phase": "start",
+        "key": "steps",
+        "step": 10,
+        "title": "Wait for Discord's verification review"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 183,
+      "at": "2026-12-13T13:59:38.839Z",
+      "elapsedMs": 149130,
+      "kind": "draft",
+      "message": "Wrote step 10: Wait for Discord's verification review",
+      "data": {
+        "phase": "done",
+        "key": "steps",
+        "step": 10,
+        "title": "Wait for Discord's verification review",
+        "value": {
+          "title": "Wait for Discord's verification review",
+          "stage": "launch",
+          "owner": "provider",
+          "details": "",
+          "clicks": [],
+          "why": null,
+          "finishedWhen": "Discord confirms the app is verified.",
+          "role": null,
+          "url": null,
+          "commonMistake": null,
+          "actions": [
+            {
+              "text": "Discord reviews the verification application."
+            }
+          ],
+          "condition": null,
+          "costText": null,
+          "timeText": "4 to 5 business days",
+          "time": {
+            "min": 4,
+            "max": 5,
+            "unit": "days"
+          },
+          "images": [],
+          "draft": null,
+          "claims": [
+            {
+              "text": "Verification applications are typically reviewed within 4-5 business days.",
+              "sourceUrl": null,
+              "quote": "F6",
+              "endpointUrl": null
+            }
+          ]
+        }
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 184,
+      "at": "2026-12-13T13:59:38.941Z",
+      "elapsedMs": 149232,
+      "kind": "draft",
+      "message": "Wrote steps",
+      "data": {
+        "phase": "done",
+        "key": "steps"
+      },
+      "agent": "writer"
+    },
+    {
+      "seq": 185,
+      "at": "2026-12-13T13:59:39.585Z",
+      "elapsedMs": 149877,
+      "kind": "verify",
+      "message": "Checking 51 quotes against the pages"
+    },
+    {
+      "seq": 186,
+      "at": "2026-12-13T13:59:39.802Z",
+      "elapsedMs": 150093,
+      "kind": "verify",
+      "message": "Quote check: 51 of 51 found",
+      "data": {
+        "found": 51,
+        "total": 51,
+        "pageNotCheckable": 0
+      }
+    },
+    {
+      "seq": 187,
+      "at": "2026-12-13T13:59:39.806Z",
+      "elapsedMs": 150097,
+      "kind": "warning",
+      "message": "Proof number check: Step 1 (\"Sign in to the Discord developer portal\") has no claims. Add the fact or instruction it rests on, with its quote (or null source if no page states it), and mark it in the step's text."
+    },
+    {
+      "seq": 188,
+      "at": "2026-12-13T13:59:39.806Z",
+      "elapsedMs": 150097,
+      "kind": "warning",
+      "message": "Proof number check: Step 2 (\"Create the app\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 189,
+      "at": "2026-12-13T13:59:39.806Z",
+      "elapsedMs": 150097,
+      "kind": "warning",
+      "message": "Proof number check: Step 5 (\"Connect your own account\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 190,
+      "at": "2026-12-13T13:59:39.806Z",
+      "elapsedMs": 150097,
+      "kind": "warning",
+      "message": "Proof number check: Step 6 (\"Let other users connect\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 191,
+      "at": "2026-12-13T13:59:39.807Z",
+      "elapsedMs": 150098,
+      "kind": "warning",
+      "message": "Proof number check: Step 9 (\"Complete the App Verification checklist\") has claims but no mark. Add [[1]] in the click, why or commonMistake that its first claim proves."
+    },
+    {
+      "seq": 192,
+      "at": "2026-12-13T13:59:39.810Z",
+      "elapsedMs": 150101,
+      "kind": "verify",
+      "message": "Second check: asking a separate model whether 46 claims follow from their quotes (12 behind the difficulty facts and time estimates, 34 others)"
+    },
+    {
+      "seq": 193,
+      "at": "2026-12-13T13:59:53.217Z",
+      "elapsedMs": 163508,
+      "kind": "verify",
+      "message": "Second check: 37 supported, 7 partly supported, 7 not supported",
+      "data": {
+        "supported": 37,
+        "partlySupported": 7,
+        "notSupported": 7
+      }
+    },
+    {
+      "seq": 194,
+      "at": "2026-12-13T14:00:34.588Z",
+      "elapsedMs": 204879,
+      "kind": "verify",
+      "message": "Repaired 14 claims: 0 got a better quote, 11 were split, 3 were marked unverified or unknown",
+      "data": {
+        "corrected": 14
+      }
+    },
+    {
+      "seq": 195,
+      "at": "2026-12-13T14:00:46.567Z",
+      "elapsedMs": 216858,
+      "kind": "verify",
+      "message": "Answer check: no answer was set to unknown; 5 kept as probable"
+    },
+    {
+      "seq": 196,
+      "at": "2026-12-13T14:00:54.667Z",
+      "elapsedMs": 224958,
+      "kind": "verify",
+      "message": "Text check: 25 statements checked against the claims their numbers point to; 7 say something no claim proves and got an unverified mark"
+    },
+    {
+      "seq": 197,
+      "at": "2026-12-13T14:01:08.110Z",
+      "elapsedMs": 238401,
+      "kind": "verify",
+      "message": "Proof search: of 7 unproven statements, 2 were found on a page read and 0 are stated the other way round by one"
+    },
+    {
+      "seq": 198,
+      "at": "2026-12-13T14:01:08.227Z",
+      "elapsedMs": 238518,
+      "kind": "status",
+      "message": "Logo saved from https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico"
+    },
+    {
+      "seq": 199,
+      "at": "2026-12-13T14:01:08.228Z",
+      "elapsedMs": 238519,
+      "kind": "logo",
+      "message": "Logo saved from https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico",
+      "data": {
+        "url": "/api/logos/discord?v=mxlww878",
+        "sourceUrl": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico",
+        "early": false
+      }
+    },
+    {
+      "seq": 200,
+      "at": "2026-12-13T14:01:08.229Z",
+      "elapsedMs": 238520,
+      "kind": "endpoint",
+      "message": "Developer console without signing in: sign in. A pop-up on the page asks for sign-in.",
+      "url": "https://discord.com/developers/applications"
+    },
+    {
+      "seq": 201,
+      "at": "2026-12-13T14:01:08.234Z",
+      "elapsedMs": 238525,
+      "kind": "status",
+      "message": "Our walkthrough agent is trying every method in the guide, one at a time",
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 202,
+      "at": "2026-12-13T14:01:24.429Z",
+      "elapsedMs": 254720,
+      "kind": "walkthrough",
+      "message": "primary: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "primary",
+        "url": "/api/walkthrough-live/discord-mxlwr45k"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 203,
+      "at": "2026-12-13T14:01:24.430Z",
+      "elapsedMs": 254721,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s1",
+          "startedAt": "2026-12-13T14:01:24.130Z",
+          "at": "2026-12-13T14:01:24.427Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Method 1 starts now.\nScreenshot of https://discord.com/developers/applications",
+          "screenshot": "s1.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 204,
+      "at": "2026-12-13T14:01:29.118Z",
+      "elapsedMs": 259409,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s2",
+          "startedAt": "2026-12-13T14:01:26.137Z",
+          "at": "2026-12-13T14:01:29.116Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                534,
+                594
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s2.jpg",
+          "after": "s2-after.jpg",
+          "point": {
+            "x": 534,
+            "y": 594
+          },
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 205,
+      "at": "2026-12-13T14:01:30.336Z",
+      "elapsedMs": 260627,
+      "kind": "walkthrough",
+      "message": "Sign-up: read the page's controls",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s3",
+          "startedAt": "2026-12-13T14:01:30.302Z",
+          "at": "2026-12-13T14:01:30.336Z",
+          "tool": "read_page",
+          "input": {
+            "method": 1
+          },
+          "output": "Nothing interactive."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 206,
+      "at": "2026-12-13T14:01:31.713Z",
+      "elapsedMs": 262004,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s4",
+          "startedAt": "2026-12-13T14:01:31.504Z",
+          "at": "2026-12-13T14:01:31.712Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://discord.com/register",
+          "screenshot": "s4.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 207,
+      "at": "2026-12-13T14:01:33.963Z",
+      "elapsedMs": 264254,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s5",
+          "startedAt": "2026-12-13T14:01:33.243Z",
+          "at": "2026-12-13T14:01:33.960Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                181
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s5.jpg",
+          "after": "s5-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 181
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 208,
+      "at": "2026-12-13T14:01:35.042Z",
+      "elapsedMs": 265333,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed a value",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s6",
+          "startedAt": "2026-12-13T14:01:33.984Z",
+          "at": "2026-12-13T14:01:35.041Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s6.jpg",
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 209,
+      "at": "2026-12-13T14:01:35.775Z",
+      "elapsedMs": 266066,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s7",
+          "startedAt": "2026-12-13T14:01:35.056Z",
+          "at": "2026-12-13T14:01:35.774Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                357
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s7.jpg",
+          "after": "s7-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 357
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 210,
+      "at": "2026-12-13T14:01:36.579Z",
+      "elapsedMs": 266870,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed a value",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s8",
+          "startedAt": "2026-12-13T14:01:35.796Z",
+          "at": "2026-12-13T14:01:36.577Z",
+          "tool": "type",
+          "input": {
+            "text": "[hidden]",
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s8.jpg",
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 211,
+      "at": "2026-12-13T14:01:37.321Z",
+      "elapsedMs": 267612,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s9",
+          "startedAt": "2026-12-13T14:01:36.594Z",
+          "at": "2026-12-13T14:01:37.319Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                630,
+                445
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s9.jpg",
+          "after": "s9-after.jpg",
+          "point": {
+            "x": 630,
+            "y": 445
+          }
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 212,
+      "at": "2026-12-13T14:01:37.972Z",
+      "elapsedMs": 268263,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed the password",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s10",
+          "startedAt": "2026-12-13T14:01:37.340Z",
+          "at": "2026-12-13T14:01:37.971Z",
+          "tool": "type",
+          "input": {
+            "text": "{{PASSWORD}}",
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s10.jpg",
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 213,
+      "at": "2026-12-13T14:01:38.756Z",
+      "elapsedMs": 269047,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s11",
+          "startedAt": "2026-12-13T14:01:37.989Z",
+          "at": "2026-12-13T14:01:38.754Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                504,
+                533
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s11.jpg",
+          "after": "s11-after.jpg",
+          "point": {
+            "x": 504,
+            "y": 533
+          },
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 214,
+      "at": "2026-12-13T14:01:39.821Z",
+      "elapsedMs": 270112,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s12",
+          "startedAt": "2026-12-13T14:01:39.737Z",
+          "at": "2026-12-13T14:01:39.821Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://discord.com/register"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 215,
+      "at": "2026-12-13T14:01:42.147Z",
+      "elapsedMs": 272438,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s13",
+          "startedAt": "2026-12-13T14:01:41.395Z",
+          "at": "2026-12-13T14:01:42.145Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                470,
+                581
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s13.jpg",
+          "after": "s13-after.jpg",
+          "point": {
+            "x": 470,
+            "y": 581
+          },
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 216,
+      "at": "2026-12-13T14:01:42.930Z",
+      "elapsedMs": 273221,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s14",
+          "startedAt": "2026-12-13T14:01:42.161Z",
+          "at": "2026-12-13T14:01:42.927Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                650,
+                533
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s14.jpg",
+          "after": "s14-after.jpg",
+          "point": {
+            "x": 650,
+            "y": 533
+          },
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 217,
+      "at": "2026-12-13T14:01:43.026Z",
+      "elapsedMs": 273317,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s15",
+          "startedAt": "2026-12-13T14:01:42.956Z",
+          "at": "2026-12-13T14:01:43.026Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://discord.com/register"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 218,
+      "at": "2026-12-13T14:01:45.575Z",
+      "elapsedMs": 275866,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s16",
+          "startedAt": "2026-12-13T14:01:44.831Z",
+          "at": "2026-12-13T14:01:45.572Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                605,
+                581
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s16.jpg",
+          "after": "s16-after.jpg",
+          "point": {
+            "x": 605,
+            "y": 581
+          },
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 219,
+      "at": "2026-12-13T14:01:46.331Z",
+      "elapsedMs": 276622,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s17",
+          "startedAt": "2026-12-13T14:01:45.594Z",
+          "at": "2026-12-13T14:01:46.329Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                785,
+                533
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s17.jpg",
+          "after": "s17-after.jpg",
+          "point": {
+            "x": 785,
+            "y": 533
+          },
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 220,
+      "at": "2026-12-13T14:01:46.417Z",
+      "elapsedMs": 276708,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s18",
+          "startedAt": "2026-12-13T14:01:46.358Z",
+          "at": "2026-12-13T14:01:46.417Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://discord.com/register"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 221,
+      "at": "2026-12-13T14:01:48.194Z",
+      "elapsedMs": 278485,
+      "kind": "walkthrough",
+      "message": "Sign-up: typed a value",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s19",
+          "startedAt": "2026-12-13T14:01:47.912Z",
+          "at": "2026-12-13T14:01:48.193Z",
+          "tool": "type",
+          "input": {
+            "text": "1992",
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Typed.",
+          "screenshot": "s19.jpg",
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 222,
+      "at": "2026-12-13T14:01:48.564Z",
+      "elapsedMs": 278855,
+      "kind": "walkthrough",
+      "message": "Sign-up: pressed Enter",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s20",
+          "startedAt": "2026-12-13T14:01:48.451Z",
+          "at": "2026-12-13T14:01:48.563Z",
+          "tool": "key",
+          "input": {
+            "text": "Enter",
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Pressed.",
+          "screenshot": "s20.jpg",
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 223,
+      "at": "2026-12-13T14:01:48.650Z",
+      "elapsedMs": 278941,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s21",
+          "startedAt": "2026-12-13T14:01:48.593Z",
+          "at": "2026-12-13T14:01:48.650Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://discord.com/register"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 224,
+      "at": "2026-12-13T14:01:51.120Z",
+      "elapsedMs": 281411,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s22",
+          "startedAt": "2026-12-13T14:01:50.413Z",
+          "at": "2026-12-13T14:01:51.118Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                441,
+                587
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s22.jpg",
+          "after": "s22-after.jpg",
+          "point": {
+            "x": 441,
+            "y": 587
+          },
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 225,
+      "at": "2026-12-13T14:01:51.921Z",
+      "elapsedMs": 282212,
+      "kind": "walkthrough",
+      "message": "Sign-up: clicked",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s23",
+          "startedAt": "2026-12-13T14:01:51.135Z",
+          "at": "2026-12-13T14:01:51.919Z",
+          "tool": "left_click",
+          "input": {
+            "target": {
+              "coordinate": [
+                640,
+                720
+              ]
+            },
+            "stage": "sign up",
+            "step": 1,
+            "method": 1
+          },
+          "output": "Clicked.",
+          "screenshot": "s23.jpg",
+          "after": "s23-after.jpg",
+          "point": {
+            "x": 640,
+            "y": 720
+          },
+          "step": 1,
+          "stage": "sign up"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 226,
+      "at": "2026-12-13T14:01:55.859Z",
+      "elapsedMs": 286151,
+      "kind": "walkthrough",
+      "message": "Sign-up: waited",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s24",
+          "startedAt": "2026-12-13T14:01:51.942Z",
+          "at": "2026-12-13T14:01:55.859Z",
+          "tool": "wait",
+          "input": {
+            "duration": 3,
+            "method": 1
+          },
+          "output": "Waited."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 227,
+      "at": "2026-12-13T14:01:56.190Z",
+      "elapsedMs": 286481,
+      "kind": "walkthrough",
+      "message": "Sign-up: looked at the page, and a person is needed here",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s25",
+          "startedAt": "2026-12-13T14:01:55.892Z",
+          "at": "2026-12-13T14:01:56.189Z",
+          "tool": "screenshot",
+          "input": {
+            "method": 1
+          },
+          "output": "Screenshot of https://discord.com/register\nSTOPPED BY RULE: the page asks to prove you are human. Code closed method 1. This method is finished. Go on with the next method.",
+          "screenshot": "s25.jpg"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 228,
+      "at": "2026-12-13T14:01:57.688Z",
+      "elapsedMs": 287979,
+      "kind": "walkthrough",
+      "message": "Sign-up: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "primary",
+        "call": {
+          "id": "s26",
+          "startedAt": "2026-12-13T14:01:57.676Z",
+          "at": "2026-12-13T14:01:57.688Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 1
+          },
+          "output": "Recorded: this method is finished."
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 229,
+      "at": "2026-12-13T14:02:08.631Z",
+      "elapsedMs": 298922,
+      "kind": "walkthrough",
+      "message": "Bot token: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Bot token",
+        "url": "/api/walkthrough-live/discord-mxlwr45k"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 230,
+      "at": "2026-12-13T14:02:08.631Z",
+      "elapsedMs": 298922,
+      "kind": "walkthrough",
+      "message": "Bot token: read https://docs.discord.com/developers/topics/oauth2, looking for \"bot token\"",
+      "data": {
+        "type": "call",
+        "player": "Bot token",
+        "call": {
+          "id": "s27",
+          "startedAt": "2026-12-13T14:01:59.126Z",
+          "at": "2026-12-13T14:02:08.630Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://docs.discord.com/developers/topics/oauth2",
+            "find": "bot token",
+            "method": 2
+          },
+          "output": "Method 2 starts now.\nAsked for: https://docs.discord.com/developers/topics/oauth2\nEnded at: https://docs.discord.com/developers/topics/oauth2\nHTTP status: 200\nTitle: OAuth2 - Documentation - Discord\ntoken (without a refresh token):\n\nClient Credentials Access Token Response\n\n{\n\"access_token\" : \"[hidden]\" ,\n\"token_type\" : \"Bearer\" ,\n\"expires_in\" : 604800 ,\n\"scope\" : \"identify connections\"\n}\n\nBot Users\n\nDiscord’s API provides bot users, which are a separate type of user dedicated to automation. Bot users are automatically added to all apps, and are authenticated using the bot token found in your app’s settings . Unlike the normal OAuth2 flow, bot users have full access to most API routes without using bearer tokens, and can connect to the Real Time Gateway .\nBot vs User Accounts\n\nDevelopers must abide by the terms of service , which includes refraining from automating standard user accounts (generally called “self-bots”) outside of the OAuth2/bot API.\n\nBot users ha\nCode's verdict on this page: opened.",
+          "screenshot": "s27.jpg",
+          "verdict": "opened",
+          "method": "Bot token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 231,
+      "at": "2026-12-13T14:02:09.021Z",
+      "elapsedMs": 299312,
+      "kind": "walkthrough",
+      "message": "Bot token: fetched https://discord.com/api/v10/users/@me",
+      "data": {
+        "type": "call",
+        "player": "Bot token",
+        "call": {
+          "id": "s28",
+          "startedAt": "2026-12-13T14:02:08.647Z",
+          "at": "2026-12-13T14:02:09.021Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://discord.com/api/v10/users/@me",
+            "method": 2
+          },
+          "output": "Asked for: https://discord.com/api/v10/users/@me\nEnded at: https://discord.com/api/v10/users/@me\nHTTP status: 401\nContent type: application/json\nStart of the answer:\n{\"message\": \"401: Unauthorized\", \"code\": 0}",
+          "method": "Bot token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 232,
+      "at": "2026-12-13T14:02:10.584Z",
+      "elapsedMs": 300875,
+      "kind": "walkthrough",
+      "message": "Bot token: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Bot token",
+        "call": {
+          "id": "s29",
+          "startedAt": "2026-12-13T14:02:10.569Z",
+          "at": "2026-12-13T14:02:10.584Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 2
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Bot token"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 233,
+      "at": "2026-12-13T14:02:13.962Z",
+      "elapsedMs": 304253,
+      "kind": "walkthrough",
+      "message": "Incoming webhooks: you can watch our agent's browser live",
+      "data": {
+        "type": "live",
+        "method": "Incoming webhooks",
+        "url": "/api/walkthrough-live/discord-mxlwr45k"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 234,
+      "at": "2026-12-13T14:02:13.962Z",
+      "elapsedMs": 304253,
+      "kind": "walkthrough",
+      "message": "Incoming webhooks: read https://docs.discord.com/developers/platform/webhooks, looking for \"Incoming Webhooks\"",
+      "data": {
+        "type": "call",
+        "player": "Incoming webhooks",
+        "call": {
+          "id": "s30",
+          "startedAt": "2026-12-13T14:02:12.041Z",
+          "at": "2026-12-13T14:02:13.961Z",
+          "tool": "read_doc",
+          "input": {
+            "url": "https://docs.discord.com/developers/platform/webhooks",
+            "find": "Incoming Webhooks",
+            "method": 3
+          },
+          "output": "Method 3 starts now.\nAsked for: https://docs.discord.com/developers/platform/webhooks\nEnded at: https://docs.discord.com/developers/platform/webhooks\nHTTP status: 200\nTitle: Webhooks - Documentation - Discord\n Social Layer\n\n- Rich Presence\n\n- Activities\n\n- Community Servers\n\nGrowth & Distribution\n\n- App Discovery\n\n- Game Profiles\n\n- Claim Your Game\n\n- Grow Your Game\n\nMonetization\n\n- Premium Apps & Activities\n\n- Social Commerce\n\nTools & Resources\n\n- Community Resources\n\n- Managing Developer Team\n\nPolicies and Agreements\n\n- Developer Policy\n\n- Developer Terms of Service\n\nclose\nOn this page\nBack to top\n- Incoming Webhooks\n\n- Webhook Events\n\n- Further Reading\n\n- App Fundamentals\n\nWebhooks\nCopy page Copy page\n\nSend messages into Discord channels or receive event notifications from Discord delivered to your app over HTTP.\n\nCopy page Copy page\n\nDiscord supports two distinct types of webhooks that work in opposite directions: incoming webhooks for posting messages into Discord, and webhook events for r\n---\nloper Policy\n\n- Developer Terms of Service\n\nclose\nOn this page\nBack to top\n- Incoming Webhooks\n\n- Webhook Events\n\n- Further Reading\n\n- App Fundamentals\n\nWebhooks\nCopy page Copy page\n\nSend messages into Discord channels or receive event notifications from Discord delivered to your app over HTTP.\n\nCopy page Copy page\n\nDiscord supports two distinct types of webhooks that work in opposite directions: incoming webhooks for posting messages into Discord, and webhook events for receiving notifications from Discord when something happens in your app.\nIncoming Webhooks\n\nIncoming webhooks are HTTP endpoints tied to a specific Discord channel. You POST a payload to the URL and the message appears in that channel. No bot or persistent connection required. See the Webhook Resource for the full API refe\n---\nls\n\nWebhooks\nCopy page Copy page\n\nSend messages into Discord channels or receive event notifications from Discord delivered to your app over HTTP.\n\nCopy page Copy page\n\nDiscord supports two distinct types of webhooks that work in opposite directions: incoming webhooks for posting messages into Discord, and webhook events for receiving notifications from Discord when something happens in your app.\nIncoming Webhooks\n\nIncoming webhooks are HTTP endpoints tied to a specific Discord channel. You POST a payload to the URL and the message appears in that channel. No bot or persistent connection required. See the Webhook Resource for the full API reference.\nThis makes them ideal for one-way integrations where an external system needs to push data into Discord:\n\n- CI/CD pipelines posting build resu\n---\nage Copy page\n\nSend messages into Discord channels or receive event notifications from Discord delivered to your app over HTTP.\n\nCopy page Copy page\n\nDiscord supports two distinct types of webhooks that work in opposite directions: incoming webhooks for posting messages into Discord, and webhook events for receiving notifications from Discord when something happens in your app.\nIncoming Webhooks\n\nIncoming webhooks are HTTP endpoints tied to a specific Discord channel. You POST a payload to the URL and the message appears in that channel. No bot or persistent connection required. See the Webhook Resource for the full API reference.\nThis makes them ideal for one-way integrations where an external system needs to push data into Discord:\n\n- CI/CD pipelines posting build results or deployment n\nCode's verdict on this page: opened.",
+          "screenshot": "s30.jpg",
+          "verdict": "opened",
+          "key": "Account created",
+          "method": "Incoming webhooks"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 235,
+      "at": "2026-12-13T14:02:14.407Z",
+      "elapsedMs": 304698,
+      "kind": "walkthrough",
+      "message": "Incoming webhooks: fetched https://discord.com/api/webhooks/0/invalid",
+      "data": {
+        "type": "call",
+        "player": "Incoming webhooks",
+        "call": {
+          "id": "s31",
+          "startedAt": "2026-12-13T14:02:13.974Z",
+          "at": "2026-12-13T14:02:14.407Z",
+          "tool": "open_address",
+          "input": {
+            "url": "https://discord.com/api/webhooks/0/invalid",
+            "method": 3
+          },
+          "output": "Asked for: https://discord.com/api/webhooks/0/invalid\nEnded at: https://discord.com/api/webhooks/0/invalid\nHTTP status: 404\nContent type: application/json\nStart of the answer:\n{\"message\": \"Unknown Webhook\", \"code\": 10015}",
+          "method": "Incoming webhooks"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 236,
+      "at": "2026-12-13T14:02:15.599Z",
+      "elapsedMs": 305890,
+      "kind": "walkthrough",
+      "message": "Incoming webhooks: said this method is finished",
+      "data": {
+        "type": "call",
+        "player": "Incoming webhooks",
+        "call": {
+          "id": "s32",
+          "startedAt": "2026-12-13T14:02:15.594Z",
+          "at": "2026-12-13T14:02:15.599Z",
+          "tool": "finish_method",
+          "input": {
+            "method": 3
+          },
+          "output": "Recorded: this method is finished.",
+          "method": "Incoming webhooks"
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 237,
+      "at": "2026-12-13T14:02:21.663Z",
+      "elapsedMs": 311954,
+      "kind": "walkthrough",
+      "message": "primary: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "primary"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 238,
+      "at": "2026-12-13T14:02:21.664Z",
+      "elapsedMs": 311955,
+      "kind": "walkthrough",
+      "message": "Bot token: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Bot token"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 239,
+      "at": "2026-12-13T14:02:21.664Z",
+      "elapsedMs": 311955,
+      "kind": "walkthrough",
+      "message": "Incoming webhooks: making the video",
+      "data": {
+        "type": "live_end",
+        "method": "Incoming webhooks"
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 240,
+      "at": "2026-12-13T14:02:21.916Z",
+      "elapsedMs": 312207,
+      "kind": "walkthrough",
+      "message": "Bot token: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Bot token",
+        "url": "/api/walkthrough/discord/video-bottoken.mp4",
+        "durationMs": 3250,
+        "bytes": 44281
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 241,
+      "at": "2026-12-13T14:02:22.051Z",
+      "elapsedMs": 312342,
+      "kind": "walkthrough",
+      "message": "Incoming webhooks: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "Incoming webhooks",
+        "url": "/api/walkthrough/discord/video-incomingwebhooks.mp4",
+        "durationMs": 3750,
+        "bytes": 35202
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 242,
+      "at": "2026-12-13T14:02:22.420Z",
+      "elapsedMs": 312711,
+      "kind": "walkthrough",
+      "message": "primary: the video is ready",
+      "data": {
+        "type": "video",
+        "method": "primary",
+        "url": "/api/walkthrough/discord/video-primary.mp4",
+        "durationMs": 33750,
+        "bytes": 132865
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 243,
+      "at": "2026-12-13T14:02:22.445Z",
+      "elapsedMs": 312736,
+      "kind": "walkthrough",
+      "message": "Walkthrough finished: checked without an account, the guide stopped at step 1",
+      "data": {
+        "type": "done",
+        "walkthrough": {
+          "slug": "discord",
+          "provider": "Discord",
+          "startedAt": "2026-12-13T14:01:08.235Z",
+          "model": "sonnet",
+          "calls": [],
+          "durationMs": 73430,
+          "costUsd": 0.1646124,
+          "failure": null,
+          "summary": "I opened the Discord developer portal and it asked me to sign in. I tried to create an account with the given email. Discord showed an \"Are you human?\" check on Create Account and code closed method 1. For methods 2 and 3 I read the docs and fetched public addresses, but I had no account, so I could not get a bot token or a webhook URL.",
+          "steps": [
+            {
+              "number": 1,
+              "title": "Sign in to the Discord developer portal",
+              "reached": "sign_in",
+              "guide": "differs",
+              "whatWasTried": "Followed the steps with no account.",
+              "whatHappened": "The developer portal showed a Welcome dialog asking to Create Account or Log In, so step 1 needs a Discord account.",
+              "difference": "The guide should say that creating a new Discord account at discord.com/register triggers a human check, so a person must create or sign in to the account first.",
+              "proof": [
+                "s1",
+                "s2",
+                "s25"
+              ]
+            }
+          ],
+          "tries": [],
+          "signUp": {
+            "startUrl": "https://discord.com/developers/applications",
+            "outcome": "needs_person",
+            "stop": {
+              "reason": "human_check",
+              "text": "the page asks to prove you are human"
+            },
+            "wayStops": {
+              "primary": {
+                "reason": "human_check",
+                "text": "the page asks to prove you are human"
+              }
+            },
+            "label": null,
+            "summary": "I opened the Discord developer portal and it asked me to sign in. I tried to create an account with the given email. Discord showed an \"Are you human?\" check on Create Account and code closed method 1. For methods 2 and 3 I read the docs and fetched public addresses, but I had no account, so I could not get a bot token or a webhook URL.",
+            "emailsReceived": 0,
+            "emailLinksOpened": 0,
+            "finalUrl": "https://docs.discord.com/developers/platform/webhooks",
+            "costUsd": 0.1646124,
+            "failure": null,
+            "appCreatedAt": null,
+            "calls": [
+              {
+                "id": "s1",
+                "startedAt": "2026-12-13T14:01:24.130Z",
+                "at": "2026-12-13T14:01:24.427Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Method 1 starts now.\nScreenshot of https://discord.com/developers/applications",
+                "screenshot": "s1.jpg"
+              },
+              {
+                "id": "s2",
+                "startedAt": "2026-12-13T14:01:26.137Z",
+                "at": "2026-12-13T14:01:29.116Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      534,
+                      594
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s2.jpg",
+                "after": "s2-after.jpg",
+                "point": {
+                  "x": 534,
+                  "y": 594
+                },
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s3",
+                "startedAt": "2026-12-13T14:01:30.302Z",
+                "at": "2026-12-13T14:01:30.336Z",
+                "tool": "read_page",
+                "input": {
+                  "method": 1
+                },
+                "output": "Nothing interactive."
+              },
+              {
+                "id": "s4",
+                "startedAt": "2026-12-13T14:01:31.504Z",
+                "at": "2026-12-13T14:01:31.712Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://discord.com/register",
+                "screenshot": "s4.jpg"
+              },
+              {
+                "id": "s5",
+                "startedAt": "2026-12-13T14:01:33.243Z",
+                "at": "2026-12-13T14:01:33.960Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      181
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s5.jpg",
+                "after": "s5-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 181
+                }
+              },
+              {
+                "id": "s6",
+                "startedAt": "2026-12-13T14:01:33.984Z",
+                "at": "2026-12-13T14:01:35.041Z",
+                "tool": "type",
+                "input": {
+                  "text": "[hidden]",
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s6.jpg",
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s7",
+                "startedAt": "2026-12-13T14:01:35.056Z",
+                "at": "2026-12-13T14:01:35.774Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      357
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s7.jpg",
+                "after": "s7-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 357
+                }
+              },
+              {
+                "id": "s8",
+                "startedAt": "2026-12-13T14:01:35.796Z",
+                "at": "2026-12-13T14:01:36.577Z",
+                "tool": "type",
+                "input": {
+                  "text": "[hidden]",
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s8.jpg",
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s9",
+                "startedAt": "2026-12-13T14:01:36.594Z",
+                "at": "2026-12-13T14:01:37.319Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      630,
+                      445
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s9.jpg",
+                "after": "s9-after.jpg",
+                "point": {
+                  "x": 630,
+                  "y": 445
+                }
+              },
+              {
+                "id": "s10",
+                "startedAt": "2026-12-13T14:01:37.340Z",
+                "at": "2026-12-13T14:01:37.971Z",
+                "tool": "type",
+                "input": {
+                  "text": "{{PASSWORD}}",
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s10.jpg",
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s11",
+                "startedAt": "2026-12-13T14:01:37.989Z",
+                "at": "2026-12-13T14:01:38.754Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      504,
+                      533
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s11.jpg",
+                "after": "s11-after.jpg",
+                "point": {
+                  "x": 504,
+                  "y": 533
+                },
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s12",
+                "startedAt": "2026-12-13T14:01:39.737Z",
+                "at": "2026-12-13T14:01:39.821Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://discord.com/register"
+              },
+              {
+                "id": "s13",
+                "startedAt": "2026-12-13T14:01:41.395Z",
+                "at": "2026-12-13T14:01:42.145Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      470,
+                      581
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s13.jpg",
+                "after": "s13-after.jpg",
+                "point": {
+                  "x": 470,
+                  "y": 581
+                },
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s14",
+                "startedAt": "2026-12-13T14:01:42.161Z",
+                "at": "2026-12-13T14:01:42.927Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      650,
+                      533
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s14.jpg",
+                "after": "s14-after.jpg",
+                "point": {
+                  "x": 650,
+                  "y": 533
+                },
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s15",
+                "startedAt": "2026-12-13T14:01:42.956Z",
+                "at": "2026-12-13T14:01:43.026Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://discord.com/register"
+              },
+              {
+                "id": "s16",
+                "startedAt": "2026-12-13T14:01:44.831Z",
+                "at": "2026-12-13T14:01:45.572Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      605,
+                      581
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s16.jpg",
+                "after": "s16-after.jpg",
+                "point": {
+                  "x": 605,
+                  "y": 581
+                },
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s17",
+                "startedAt": "2026-12-13T14:01:45.594Z",
+                "at": "2026-12-13T14:01:46.329Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      785,
+                      533
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s17.jpg",
+                "after": "s17-after.jpg",
+                "point": {
+                  "x": 785,
+                  "y": 533
+                },
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s18",
+                "startedAt": "2026-12-13T14:01:46.358Z",
+                "at": "2026-12-13T14:01:46.417Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://discord.com/register"
+              },
+              {
+                "id": "s19",
+                "startedAt": "2026-12-13T14:01:47.912Z",
+                "at": "2026-12-13T14:01:48.193Z",
+                "tool": "type",
+                "input": {
+                  "text": "1992",
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Typed.",
+                "screenshot": "s19.jpg",
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s20",
+                "startedAt": "2026-12-13T14:01:48.451Z",
+                "at": "2026-12-13T14:01:48.563Z",
+                "tool": "key",
+                "input": {
+                  "text": "Enter",
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Pressed.",
+                "screenshot": "s20.jpg",
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s21",
+                "startedAt": "2026-12-13T14:01:48.593Z",
+                "at": "2026-12-13T14:01:48.650Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://discord.com/register"
+              },
+              {
+                "id": "s22",
+                "startedAt": "2026-12-13T14:01:50.413Z",
+                "at": "2026-12-13T14:01:51.118Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      441,
+                      587
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s22.jpg",
+                "after": "s22-after.jpg",
+                "point": {
+                  "x": 441,
+                  "y": 587
+                },
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s23",
+                "startedAt": "2026-12-13T14:01:51.135Z",
+                "at": "2026-12-13T14:01:51.919Z",
+                "tool": "left_click",
+                "input": {
+                  "target": {
+                    "coordinate": [
+                      640,
+                      720
+                    ]
+                  },
+                  "stage": "sign up",
+                  "step": 1,
+                  "method": 1
+                },
+                "output": "Clicked.",
+                "screenshot": "s23.jpg",
+                "after": "s23-after.jpg",
+                "point": {
+                  "x": 640,
+                  "y": 720
+                },
+                "step": 1,
+                "stage": "sign up"
+              },
+              {
+                "id": "s24",
+                "startedAt": "2026-12-13T14:01:51.942Z",
+                "at": "2026-12-13T14:01:55.859Z",
+                "tool": "wait",
+                "input": {
+                  "duration": 3,
+                  "method": 1
+                },
+                "output": "Waited."
+              },
+              {
+                "id": "s25",
+                "startedAt": "2026-12-13T14:01:55.892Z",
+                "at": "2026-12-13T14:01:56.189Z",
+                "tool": "screenshot",
+                "input": {
+                  "method": 1
+                },
+                "output": "Screenshot of https://discord.com/register\nSTOPPED BY RULE: the page asks to prove you are human. Code closed method 1. This method is finished. Go on with the next method.",
+                "screenshot": "s25.jpg"
+              },
+              {
+                "id": "s26",
+                "startedAt": "2026-12-13T14:01:57.676Z",
+                "at": "2026-12-13T14:01:57.688Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 1
+                },
+                "output": "Recorded: this method is finished."
+              },
+              {
+                "id": "s27",
+                "startedAt": "2026-12-13T14:01:59.126Z",
+                "at": "2026-12-13T14:02:08.630Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://docs.discord.com/developers/topics/oauth2",
+                  "find": "bot token",
+                  "method": 2
+                },
+                "output": "Method 2 starts now.\nAsked for: https://docs.discord.com/developers/topics/oauth2\nEnded at: https://docs.discord.com/developers/topics/oauth2\nHTTP status: 200\nTitle: OAuth2 - Documentation - Discord\ntoken (without a refresh token):\n\nClient Credentials Access Token Response\n\n{\n\"access_token\" : \"[hidden]\" ,\n\"token_type\" : \"Bearer\" ,\n\"expires_in\" : 604800 ,\n\"scope\" : \"identify connections\"\n}\n\nBot Users\n\nDiscord’s API provides bot users, which are a separate type of user dedicated to automation. Bot users are automatically added to all apps, and are authenticated using the bot token found in your app’s settings . Unlike the normal OAuth2 flow, bot users have full access to most API routes without using bearer tokens, and can connect to the Real Time Gateway .\nBot vs User Accounts\n\nDevelopers must abide by the terms of service , which includes refraining from automating standard user accounts (generally called “self-bots”) outside of the OAuth2/bot API.\n\nBot users ha\nCode's verdict on this page: opened.",
+                "screenshot": "s27.jpg",
+                "verdict": "opened",
+                "method": "Bot token"
+              },
+              {
+                "id": "s28",
+                "startedAt": "2026-12-13T14:02:08.647Z",
+                "at": "2026-12-13T14:02:09.021Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://discord.com/api/v10/users/@me",
+                  "method": 2
+                },
+                "output": "Asked for: https://discord.com/api/v10/users/@me\nEnded at: https://discord.com/api/v10/users/@me\nHTTP status: 401\nContent type: application/json\nStart of the answer:\n{\"message\": \"401: Unauthorized\", \"code\": 0}",
+                "method": "Bot token"
+              },
+              {
+                "id": "s29",
+                "startedAt": "2026-12-13T14:02:10.569Z",
+                "at": "2026-12-13T14:02:10.584Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 2
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Bot token"
+              },
+              {
+                "id": "s30",
+                "startedAt": "2026-12-13T14:02:12.041Z",
+                "at": "2026-12-13T14:02:13.961Z",
+                "tool": "read_doc",
+                "input": {
+                  "url": "https://docs.discord.com/developers/platform/webhooks",
+                  "find": "Incoming Webhooks",
+                  "method": 3
+                },
+                "output": "Method 3 starts now.\nAsked for: https://docs.discord.com/developers/platform/webhooks\nEnded at: https://docs.discord.com/developers/platform/webhooks\nHTTP status: 200\nTitle: Webhooks - Documentation - Discord\n Social Layer\n\n- Rich Presence\n\n- Activities\n\n- Community Servers\n\nGrowth & Distribution\n\n- App Discovery\n\n- Game Profiles\n\n- Claim Your Game\n\n- Grow Your Game\n\nMonetization\n\n- Premium Apps & Activities\n\n- Social Commerce\n\nTools & Resources\n\n- Community Resources\n\n- Managing Developer Team\n\nPolicies and Agreements\n\n- Developer Policy\n\n- Developer Terms of Service\n\nclose\nOn this page\nBack to top\n- Incoming Webhooks\n\n- Webhook Events\n\n- Further Reading\n\n- App Fundamentals\n\nWebhooks\nCopy page Copy page\n\nSend messages into Discord channels or receive event notifications from Discord delivered to your app over HTTP.\n\nCopy page Copy page\n\nDiscord supports two distinct types of webhooks that work in opposite directions: incoming webhooks for posting messages into Discord, and webhook events for r\n---\nloper Policy\n\n- Developer Terms of Service\n\nclose\nOn this page\nBack to top\n- Incoming Webhooks\n\n- Webhook Events\n\n- Further Reading\n\n- App Fundamentals\n\nWebhooks\nCopy page Copy page\n\nSend messages into Discord channels or receive event notifications from Discord delivered to your app over HTTP.\n\nCopy page Copy page\n\nDiscord supports two distinct types of webhooks that work in opposite directions: incoming webhooks for posting messages into Discord, and webhook events for receiving notifications from Discord when something happens in your app.\nIncoming Webhooks\n\nIncoming webhooks are HTTP endpoints tied to a specific Discord channel. You POST a payload to the URL and the message appears in that channel. No bot or persistent connection required. See the Webhook Resource for the full API refe\n---\nls\n\nWebhooks\nCopy page Copy page\n\nSend messages into Discord channels or receive event notifications from Discord delivered to your app over HTTP.\n\nCopy page Copy page\n\nDiscord supports two distinct types of webhooks that work in opposite directions: incoming webhooks for posting messages into Discord, and webhook events for receiving notifications from Discord when something happens in your app.\nIncoming Webhooks\n\nIncoming webhooks are HTTP endpoints tied to a specific Discord channel. You POST a payload to the URL and the message appears in that channel. No bot or persistent connection required. See the Webhook Resource for the full API reference.\nThis makes them ideal for one-way integrations where an external system needs to push data into Discord:\n\n- CI/CD pipelines posting build resu\n---\nage Copy page\n\nSend messages into Discord channels or receive event notifications from Discord delivered to your app over HTTP.\n\nCopy page Copy page\n\nDiscord supports two distinct types of webhooks that work in opposite directions: incoming webhooks for posting messages into Discord, and webhook events for receiving notifications from Discord when something happens in your app.\nIncoming Webhooks\n\nIncoming webhooks are HTTP endpoints tied to a specific Discord channel. You POST a payload to the URL and the message appears in that channel. No bot or persistent connection required. See the Webhook Resource for the full API reference.\nThis makes them ideal for one-way integrations where an external system needs to push data into Discord:\n\n- CI/CD pipelines posting build results or deployment n\nCode's verdict on this page: opened.",
+                "screenshot": "s30.jpg",
+                "verdict": "opened",
+                "key": "Account created",
+                "method": "Incoming webhooks"
+              },
+              {
+                "id": "s31",
+                "startedAt": "2026-12-13T14:02:13.974Z",
+                "at": "2026-12-13T14:02:14.407Z",
+                "tool": "open_address",
+                "input": {
+                  "url": "https://discord.com/api/webhooks/0/invalid",
+                  "method": 3
+                },
+                "output": "Asked for: https://discord.com/api/webhooks/0/invalid\nEnded at: https://discord.com/api/webhooks/0/invalid\nHTTP status: 404\nContent type: application/json\nStart of the answer:\n{\"message\": \"Unknown Webhook\", \"code\": 10015}",
+                "method": "Incoming webhooks"
+              },
+              {
+                "id": "s32",
+                "startedAt": "2026-12-13T14:02:15.594Z",
+                "at": "2026-12-13T14:02:15.599Z",
+                "tool": "finish_method",
+                "input": {
+                  "method": 3
+                },
+                "output": "Recorded: this method is finished.",
+                "method": "Incoming webhooks"
+              }
+            ],
+            "stoppedAtStep": 1
+          },
+          "methodResults": [
+            {
+              "reason": "The portal needed an account. I filled in the Create Account form and Discord showed a 'Wait! Are you human?' check, which closed the method.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s1",
+                "s4",
+                "s25"
+              ],
+              "name": "primary"
+            },
+            {
+              "reason": "The docs confirm that the bot token comes from the app's settings in the developer portal. That needs a Discord account, which I could not create. The API returned 401 without a token.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s27",
+                "s28"
+              ],
+              "name": "Bot token"
+            },
+            {
+              "reason": "The docs describe incoming webhooks as channel URLs you POST to. Making one needs a server and channel from an account, which I could not create. A made-up webhook URL returned 404 Unknown Webhook.",
+              "status": "blocked",
+              "extras": [],
+              "proof": [
+                "s30",
+                "s31"
+              ],
+              "name": "Incoming webhooks"
+            }
+          ],
+          "primaryWithoutSigningIn": {
+            "finished": false,
+            "accountStep": 1,
+            "pageNote": "The developer portal showed a Welcome dialog asking to Create Account or Log In, so step 1 needs a Discord account.",
+            "pageAsked": "sign_in",
+            "proof": [
+              "s1",
+              "s2"
+            ]
+          },
+          "differences": [
+            {
+              "method": 1,
+              "step": 1,
+              "difference": "The guide should say that creating a new Discord account at discord.com/register triggers a human check, so a person must create or sign in to the account first.",
+              "proof": [
+                "s25"
+              ]
+            }
+          ],
+          "stoppedAtStep": 1,
+          "problems": [],
+          "videos": [
+            {
+              "method": "primary",
+              "file": "video-primary.mp4",
+              "durationMs": 33750,
+              "bytes": 132865,
+              "moments": []
+            },
+            {
+              "method": "Bot token",
+              "file": "video-bottoken.mp4",
+              "durationMs": 3250,
+              "bytes": 44281,
+              "moments": []
+            },
+            {
+              "method": "Incoming webhooks",
+              "file": "video-incomingwebhooks.mp4",
+              "durationMs": 3750,
+              "bytes": 35202,
+              "moments": [
+                {
+                  "callId": "s30",
+                  "key": "Account created",
+                  "atMs": 0,
+                  "step": 1
+                }
+              ]
+            }
+          ],
+          "stepShots": [
+            {
+              "step": 1,
+              "callId": "s23",
+              "screenshot": "s23-after.jpg",
+              "method": "primary",
+              "atMs": 26500
+            }
+          ],
+          "stages": [
+            {
+              "name": "sign up",
+              "step": 1,
+              "callIds": [
+                "s2",
+                "s6",
+                "s8",
+                "s10",
+                "s11",
+                "s13",
+                "s14",
+                "s16",
+                "s17",
+                "s19",
+                "s20",
+                "s22",
+                "s23"
+              ],
+              "screenshot": "s23-after.jpg",
+              "method": "primary",
+              "atMs": 26500
+            }
+          ]
+        }
+      },
+      "agent": "walkthrough"
+    },
+    {
+      "seq": 244,
+      "at": "2026-12-13T14:02:22.446Z",
+      "elapsedMs": 312737,
+      "kind": "endpoint",
+      "message": "Creating an app without signing in: not checked (our walkthrough agent found no registration address in what it read)"
+    },
+    {
+      "seq": 245,
+      "at": "2026-12-13T14:02:22.449Z",
+      "elapsedMs": 312740,
+      "kind": "done",
+      "message": "Guide ready",
+      "data": {
+        "slug": "discord",
+        "status": "complete",
+        "outcome": "guide",
+        "costUsd": 1.701,
+        "durationMs": 312740
+      }
+    }
+  ],
+  "error": null,
+  "apiKeySource": "none",
+  "estimatedCostUsd": 1.701,
+  "usage": {
+    "version": 1,
+    "queries": [
+      {
+        "step": "Verifying the app",
+        "stage": "before",
+        "startedAt": "2026-12-13T13:57:04.874Z",
+        "endedAt": "2026-12-13T13:57:08.832Z",
+        "durationMs": 3958,
+        "costUsd": 0.00080197,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1186,
+            "outputTokens": 507,
+            "cacheReadTokens": 2207,
+            "cacheWriteTokens": 2039,
+            "webSearches": 0,
+            "costUsd": 0.00080197
+          }
+        ]
+      },
+      {
+        "step": "Searcher: reports",
+        "stage": "research",
+        "startedAt": "2026-12-13T13:57:11.299Z",
+        "endedAt": "2026-12-13T13:57:48.979Z",
+        "durationMs": 37680,
+        "costUsd": 0.1564245,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 46609,
+            "outputTokens": 2327,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 3,
+            "costUsd": 0.0358244
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 16,
+            "outputTokens": 2412,
+            "cacheReadTokens": 142441,
+            "cacheWriteTokens": 20551,
+            "webSearches": 0,
+            "costUsd": 0.1206001
+          }
+        ]
+      },
+      {
+        "step": "Searcher: app",
+        "stage": "research",
+        "startedAt": "2026-12-13T13:57:11.275Z",
+        "endedAt": "2026-12-13T13:57:50.148Z",
+        "durationMs": 38873,
+        "costUsd": 0.21340179999999997,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 33690,
+            "outputTokens": 1722,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 2,
+            "costUsd": 0.02423
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 14,
+            "outputTokens": 4264,
+            "cacheReadTokens": 159398,
+            "cacheWriteTokens": 32641,
+            "webSearches": 0,
+            "costUsd": 0.1891718
+          }
+        ]
+      },
+      {
+        "step": "Searcher: cost and alternate methods",
+        "stage": "research",
+        "startedAt": "2026-12-13T13:57:11.310Z",
+        "endedAt": "2026-12-13T13:58:05.168Z",
+        "durationMs": 53858,
+        "costUsd": 0.22185549999999998,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 62728,
+            "outputTokens": 3325,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 4,
+            "costUsd": 0.0479353
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 20,
+            "outputTokens": 4369,
+            "cacheReadTokens": 215462,
+            "cacheWriteTokens": 27161,
+            "webSearches": 0,
+            "costUsd": 0.17392020000000002
+          }
+        ]
+      },
+      {
+        "step": "Searcher: review",
+        "stage": "research",
+        "startedAt": "2026-12-13T13:57:11.289Z",
+        "endedAt": "2026-12-13T13:58:14.502Z",
+        "durationMs": 63213,
+        "costUsd": 0.3605082,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 73596,
+            "outputTokens": 3486,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 5,
+            "costUsd": 0.059102600000000005
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 22,
+            "outputTokens": 5320,
+            "cacheReadTokens": 375936,
+            "cacheWriteTokens": 52642,
+            "webSearches": 0,
+            "costUsd": 0.3014056
+          }
+        ]
+      },
+      {
+        "step": "Writer",
+        "stage": "writing",
+        "startedAt": "2026-12-13T13:58:15.008Z",
+        "endedAt": "2026-12-13T13:59:39.000Z",
+        "durationMs": 83992,
+        "costUsd": 0.3176541,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 33229,
+            "outputTokens": 21,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0033334000000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 4,
+            "outputTokens": 13960,
+            "cacheReadTokens": 59607,
+            "cacheWriteTokens": 42188,
+            "webSearches": 0,
+            "costUsd": 0.3143207
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T13:59:40.085Z",
+        "endedAt": "2026-12-13T13:59:47.565Z",
+        "durationMs": 7480,
+        "costUsd": 0.0419721,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7169,
+            "outputTokens": 18,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0007259
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 620,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 8745,
+            "webSearches": 0,
+            "costUsd": 0.0412462
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T13:59:39.928Z",
+        "endedAt": "2026-12-13T13:59:47.639Z",
+        "durationMs": 7711,
+        "costUsd": 0.04701190000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8317,
+            "outputTokens": 24,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008437
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 653,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9893,
+            "webSearches": 0,
+            "costUsd": 0.046168200000000006
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T13:59:40.004Z",
+        "endedAt": "2026-12-13T13:59:47.994Z",
+        "durationMs": 7990,
+        "costUsd": 0.046267100000000005,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8009,
+            "outputTokens": 20,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008109000000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 705,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 9585,
+            "webSearches": 0,
+            "costUsd": 0.0454562
+          }
+        ]
+      },
+      {
+        "step": "Second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T13:59:39.854Z",
+        "endedAt": "2026-12-13T13:59:52.428Z",
+        "durationMs": 12574,
+        "costUsd": 0.0553837,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 8745,
+            "outputTokens": 18,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0008835
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 1315,
+            "cacheReadTokens": 622,
+            "cacheWriteTokens": 10321,
+            "webSearches": 0,
+            "costUsd": 0.0545002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: better quotes",
+        "stage": "checking",
+        "startedAt": "2026-12-13T13:59:53.997Z",
+        "endedAt": "2026-12-13T13:59:56.535Z",
+        "durationMs": 2538,
+        "costUsd": 0.0010320000000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1819,
+            "outputTokens": 309,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 3478,
+            "webSearches": 0,
+            "costUsd": 0.0010320000000000001
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: quote on topic",
+        "stage": "checking",
+        "startedAt": "2026-12-13T13:59:57.427Z",
+        "endedAt": "2026-12-13T14:00:07.507Z",
+        "durationMs": 10080,
+        "costUsd": 0.00201522,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2722,
+            "outputTokens": 2042,
+            "cacheReadTokens": 702,
+            "cacheWriteTokens": 3575,
+            "webSearches": 0,
+            "costUsd": 0.00201522
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:00:08.138Z",
+        "endedAt": "2026-12-13T14:00:12.645Z",
+        "durationMs": 4507,
+        "costUsd": 0.0011912300000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2318,
+            "outputTokens": 631,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 3171,
+            "webSearches": 0,
+            "costUsd": 0.0011912300000000002
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: splitting",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:00:08.117Z",
+        "endedAt": "2026-12-13T14:00:22.060Z",
+        "durationMs": 13943,
+        "costUsd": 0.00402743,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7642,
+            "outputTokens": 3109,
+            "cacheReadTokens": 973,
+            "cacheWriteTokens": 8495,
+            "webSearches": 0,
+            "costUsd": 0.00402743
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:00:22.674Z",
+        "endedAt": "2026-12-13T14:00:27.936Z",
+        "durationMs": 5262,
+        "costUsd": 0.040098499999999995,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 7471,
+            "outputTokens": 22,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0007581000000000002
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 598,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 8305,
+            "webSearches": 0,
+            "costUsd": 0.0393404
+          }
+        ]
+      },
+      {
+        "step": "Repair of claims: proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:00:30.388Z",
+        "endedAt": "2026-12-13T14:00:33.718Z",
+        "durationMs": 3330,
+        "costUsd": 0.0009644300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1917,
+            "outputTokens": 421,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2770,
+            "webSearches": 0,
+            "costUsd": 0.0009644300000000001
+          }
+        ]
+      },
+      {
+        "step": "Answer check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:00:34.615Z",
+        "endedAt": "2026-12-13T14:00:45.956Z",
+        "durationMs": 11341,
+        "costUsd": 0.0024896000000000002,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3463,
+            "outputTokens": 2231,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 5139,
+            "webSearches": 0,
+            "costUsd": 0.0024896000000000002
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:00:34.606Z",
+        "endedAt": "2026-12-13T14:00:48.525Z",
+        "durationMs": 13919,
+        "costUsd": 0.00274312,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3830,
+            "outputTokens": 2821,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 4683,
+            "webSearches": 0,
+            "costUsd": 0.00274312
+          }
+        ]
+      },
+      {
+        "step": "Text check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:00:34.595Z",
+        "endedAt": "2026-12-13T14:00:54.158Z",
+        "durationMs": 19563,
+        "costUsd": 0.00396732,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 5479,
+            "outputTokens": 4280,
+            "cacheReadTokens": 1302,
+            "cacheWriteTokens": 6332,
+            "webSearches": 0,
+            "costUsd": 0.00396732
+          }
+        ]
+      },
+      {
+        "step": "Proof search",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:00:56.942Z",
+        "endedAt": "2026-12-13T14:01:02.806Z",
+        "durationMs": 5864,
+        "costUsd": 0.0013018300000000001,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 1955,
+            "outputTokens": 1073,
+            "cacheReadTokens": 823,
+            "cacheWriteTokens": 2808,
+            "webSearches": 0,
+            "costUsd": 0.0013018300000000001
+          }
+        ]
+      },
+      {
+        "step": "Proof search, second check",
+        "stage": "checking",
+        "startedAt": "2026-12-13T14:01:03.674Z",
+        "endedAt": "2026-12-13T14:01:07.263Z",
+        "durationMs": 3589,
+        "costUsd": 0.0160767,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 2458,
+            "outputTokens": 25,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.0002583
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 2,
+            "outputTokens": 251,
+            "cacheReadTokens": 1364,
+            "cacheWriteTokens": 3292,
+            "webSearches": 0,
+            "costUsd": 0.0158184
+          }
+        ]
+      },
+      {
+        "step": "Walkthrough agent",
+        "stage": "walkthrough",
+        "startedAt": "2026-12-13T14:01:13.056Z",
+        "endedAt": "2026-12-13T14:02:20.652Z",
+        "durationMs": 67596,
+        "costUsd": 0.1646124,
+        "measured": true,
+        "models": [
+          {
+            "model": "claude-haiku-5-5",
+            "inputTokens": 3255,
+            "outputTokens": 179,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0,
+            "webSearches": 0,
+            "costUsd": 0.00041500000000000006
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "inputTokens": 32,
+            "outputTokens": 3954,
+            "cacheReadTokens": 325054,
+            "cacheWriteTokens": 23022,
+            "webSearches": 0,
+            "costUsd": 0.1641974
+          }
+        ]
+      }
+    ]
+  }
+}
