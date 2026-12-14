@@ -8,7 +8,8 @@ import { logoSlug, logoSrc } from "@/lib/ui/format";
 import { totalMaxMinutes, totalTimeParts } from "@/lib/guide/time-format";
 import { composioSupport } from "@/lib/guide/composio-support";
 import { knownPairs, libraryEntry } from "@/lib/search/entries";
-import { agentFriendly } from "@/lib/guide/agent-friendly";
+import { agentFriendly, mainMethodWorked } from "@/lib/guide/agent-friendly";
+import { GoldStar } from "@/components/GoldStar";
 import { AgentVerifiedIcon } from "@/components/EvidenceIcons";
 import LibraryFilter, { type LibraryItem } from "@/components/LibraryFilter";
 import RecentlyViewed from "@/components/home/RecentlyViewed";
@@ -74,11 +75,14 @@ function Tile({ g }: { g: Guide }) {
   const launch = totalTimeParts(g.timing?.launch);
   const friendly = agentFriendly(g);
   const composio = isComposio(g);
+  const starred = mainMethodWorked(g);
   return (
-    <Link href={`/guides/${g.slug}`} className="tile">
+    <Link href={`/guides/${g.slug}`} className={`tile${starred ? " tile-starred" : ""}`}>
       <div className="tile-head">
         <Logo slug={logoSlug(g.provider.name, g.slug)} name={g.provider.name} size={32} src={logoSrc(g)} />
         <span className="tile-name">{shortName(g.provider.name)}</span>
+        {/* Placed after the name so a screen reader says the name first; CSS puts it at the card's top left corner. */}
+        {starred && <GoldStar className="tile-star" />}
         {(friendly || composio) && (
           // Icons only; the words are in the title and the label.
           <span className="tile-tags">
@@ -134,6 +138,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<Rec
     test: hasTimes(g) ? totalMaxMinutes(g.timing?.test) : null,
     launch: hasTimes(g) ? totalMaxMinutes(g.timing?.launch) : null,
     friendly: agentFriendly(g),
+    starred: mainMethodWorked(g),
     composio: isComposio(g),
     tile: <Tile g={g} />,
     href: `/guides/${g.slug}`,

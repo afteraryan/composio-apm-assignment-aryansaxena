@@ -44,6 +44,14 @@ export function agentFriendly(g: BadgeFacts): boolean {
 }
 
 /**
+ * True when our agent got an OAuth app by following the guide's own main steps (the primary method). These guides come
+ * first on the home page with a gold star (Aryan, 14 December 2026).
+ */
+export function mainMethodWorked(g: BadgeFacts): boolean {
+  return agentFriendlyWays(g).includes(PLAYERS.primary);
+}
+
+/**
  * True when the only app code could create is a client for the provider's MCP server: it works with that server's
  * tools only, not with the main API, so it is shown apart from the badge.
  */

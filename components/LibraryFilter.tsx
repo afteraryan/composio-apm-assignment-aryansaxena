@@ -7,6 +7,7 @@ import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "rea
 import type { DifficultyLevel } from "@/lib/guide/schema";
 import Link from "next/link";
 import { AgentVerifiedIcon } from "@/components/EvidenceIcons";
+import { GoldStar } from "@/components/GoldStar";
 
 export type LibraryItem = {
   key: string;
@@ -16,6 +17,8 @@ export type LibraryItem = {
   test: number | null;
   launch: number | null;
   friendly: boolean;
+  /** Our agent got an OAuth app by the guide's main steps: first under every sort, with a gold star. */
+  starred: boolean;
   composio: boolean;
   tile: ReactNode;
   /** For the list view. */
@@ -68,7 +71,8 @@ function sortItems(items: LibraryItem[], sort: SortId): LibraryItem[] {
     "fastest-launch": (a, b) => byValue(a.launch, b.launch, 1) || byName(a, b),
     "slowest-launch": (a, b) => byValue(a.launch, b.launch, -1) || byName(a, b),
   };
-  return [...items].sort(cmp[sort]);
+  // Starred guides come first whatever the sort (Aryan, 14 December 2026); the sort applies within each group.
+  return [...items].sort((a, b) => Number(b.starred) - Number(a.starred) || cmp[sort](a, b));
 }
 
 /** A button that opens a small panel under it; closes on a click outside or Escape. */
@@ -157,11 +161,12 @@ function ListView({ items }: { items: LibraryItem[] }) {
         </thead>
         <tbody>
           {items.map((i) => (
-            <tr key={i.key}>
+            <tr key={i.key} className={i.starred ? "lib-row-starred" : undefined}>
               <th scope="row">
                 <Link href={i.href} className="lib-row-link">
                   {i.logo}
                   <span>{i.name}</span>
+                  {i.starred && <GoldStar className="lib-star" />}
                 </Link>
               </th>
               <td>{i.difficulty}</td>
