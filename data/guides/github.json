@@ -1605,7 +1605,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "github-app-setup-link",
@@ -1637,7 +1641,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "device-flow",
@@ -1685,7 +1693,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "personal-access-tokens",
@@ -1717,7 +1729,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "github-mcp-server",
@@ -1812,7 +1828,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     }
   ],
   "cost": {

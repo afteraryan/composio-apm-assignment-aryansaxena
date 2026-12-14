@@ -1034,7 +1034,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "restricted-api-keys",
@@ -1103,7 +1107,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     }
   ],
   "cost": {

@@ -1684,7 +1684,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Partner programme",
+        "reach": "Apply first"
+      }
     }
   ],
   "cost": {

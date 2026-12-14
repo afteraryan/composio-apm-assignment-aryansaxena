@@ -1918,7 +1918,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "dingtalk-workspace-cli-dws",
@@ -2019,7 +2023,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "third-party-enterprise-app-and-own-chann",
@@ -2113,7 +2121,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "alibaba-cloud-agent-identity",
@@ -2177,7 +2189,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     }
   ],
   "cost": {

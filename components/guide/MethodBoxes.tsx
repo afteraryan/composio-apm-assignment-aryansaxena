@@ -14,6 +14,7 @@ import { RefLine } from "@/components/Refs";
 import { safeUrl } from "@/lib/guide/safe-url";
 import { shownType, type Extra } from "@/lib/guide/extras";
 import type { CreateByCode, MethodResult, MethodView } from "@/lib/guide/alternate-methods";
+import type { MethodAccess } from "@/lib/guide/method-access";
 
 export type MethodBoxItem = {
   /** Null on the run page before code gives the method its id. */
@@ -35,6 +36,8 @@ export type MethodBoxItem = {
   codeNote?: ReactNode;
   /** The method's own time and cost (Aryan, 13 December 2026), each with its proof number. Missing on older guides. */
   values?: { label: string; value: string; proof: ReactNode }[];
+  /** Whether the method is OAuth and whose data it reaches. Missing in older guides: no chip. */
+  access?: MethodAccess | null;
 };
 
 /** The address without https:// and www., for reading. */
@@ -129,6 +132,12 @@ export default function MethodBoxes({ items }: { items: MethodBoxItem[] }) {
                 <span className="way-n">{i + 1}</span>
                 <h3 className="way-title">
                   {m.name}
+                  {m.access && (
+                    <span className="way-access">
+                      <span className="way-access-kind">{m.access.kind}</span>
+                      <span className="way-access-reach">{m.access.reach}</span>
+                    </span>
+                  )}
                   {foundBy && <span className="way-found">{foundBy}</span>}
                 </h3>
                 {/* A worked method carries the agent-friendly icon; every other result keeps the plain square. */}

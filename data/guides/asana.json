@@ -1735,7 +1735,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "service-account-token",
@@ -1767,7 +1771,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "asana-v2-mcp-server",
@@ -1841,7 +1849,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "asana-cli",
@@ -1873,7 +1885,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     }
   ],
   "cost": {

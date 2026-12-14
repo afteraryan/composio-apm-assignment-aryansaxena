@@ -578,6 +578,10 @@
             "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         }
+      },
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
       }
     },
     {
@@ -758,6 +762,10 @@
             "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         }
+      },
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Each user pastes a key"
       }
     },
     {
@@ -897,6 +905,10 @@
             "checkedAt": "2026-12-13T09:43:06.586Z"
           }
         }
+      },
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
       }
     }
   ],

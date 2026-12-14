@@ -2238,6 +2238,10 @@
             "checkedAt": "2026-12-13T09:44:36.994Z"
           }
         }
+      },
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
       }
     },
     {
@@ -2376,7 +2380,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     }
   ],
   "cost": {

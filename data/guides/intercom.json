@@ -1532,7 +1532,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "intercom-mcp-server",
@@ -1707,6 +1711,10 @@
             "checkedAt": "2026-12-13T09:31:01.989Z"
           }
         }
+      },
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
       }
     }
   ],

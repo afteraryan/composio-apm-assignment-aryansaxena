@@ -1539,6 +1539,10 @@
             "checkedAt": "2026-12-13T08:28:03.775Z"
           }
         }
+      },
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your account only"
       }
     },
     {
@@ -1728,6 +1732,10 @@
             "checkedAt": "2026-12-13T08:28:03.775Z"
           }
         }
+      },
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
       }
     }
   ],

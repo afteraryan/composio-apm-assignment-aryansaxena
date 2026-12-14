@@ -1068,7 +1068,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "official-moneybird-mcp-server",
@@ -1125,7 +1129,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "moneybird-cli",
@@ -1157,7 +1165,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "community-mcp-server",
@@ -1189,7 +1201,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     }
   ],
   "cost": {

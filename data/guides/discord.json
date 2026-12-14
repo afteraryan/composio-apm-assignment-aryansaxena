@@ -1483,7 +1483,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Servers that add your bot"
+      }
     },
     {
       "id": "incoming-webhooks",
@@ -1531,7 +1535,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "One channel only"
+      }
     }
   ],
   "cost": {

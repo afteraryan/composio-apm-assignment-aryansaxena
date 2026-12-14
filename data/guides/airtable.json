@@ -1338,7 +1338,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "airtable-mcp-server",
@@ -1493,6 +1497,10 @@
             "checkedAt": "2026-12-13T07:06:35.467Z"
           }
         }
+      },
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
       }
     }
   ],

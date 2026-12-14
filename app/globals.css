@@ -1075,6 +1075,11 @@ details[data-closing][data-closing][data-closing] > summary .step-chev { transfo
 .way-list li { margin: 0 0 2px; }
 .way-reason { margin: 14px 0 0; font-size: 14px; color: var(--t2); }
 .way-reason-label { color: var(--t3); }
+/* Whether a method is OAuth and whose data it reaches (Aryan, 14 December 2026): one chip after the name, the kind
+   filled, the reach in outline. */
+.way-access { display: inline-flex; vertical-align: 2px; margin-left: 10px; border: 1px solid var(--line-2); border-radius: var(--radius); font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.6; white-space: nowrap; overflow: hidden; }
+.way-access-kind { padding: 0 6px; background: var(--t1); color: var(--bg); }
+.way-access-reach { padding: 0 6px; color: var(--t2); }
 /* A method the guide's sources do not list: a small plain tag after its name. */
 .way-found { margin-left: 10px; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--t3); white-space: nowrap; }
 .way-code { margin-top: 14px; }

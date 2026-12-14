@@ -1991,6 +1991,10 @@
             "checkedAt": "2026-12-13T05:54:57.602Z"
           }
         }
+      },
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your account only"
       }
     },
     {
@@ -2023,7 +2027,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "custom-connections-being-retired",
@@ -2055,7 +2063,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your account only"
+      }
     }
   ],
   "cost": {

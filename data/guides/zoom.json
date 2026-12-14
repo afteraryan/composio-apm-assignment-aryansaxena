@@ -1932,7 +1932,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your account only"
+      }
     },
     {
       "id": "zoom-mcp-server",
@@ -1991,7 +1995,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
+      }
     },
     {
       "id": "zoom-plugin-for-chatgpt",
@@ -2044,7 +2052,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "OAuth",
+        "reach": "Not for your own app"
+      }
     },
     {
       "id": "api-partner-plan",
@@ -2092,7 +2104,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Partner programme",
+        "reach": "Apply first"
+      }
     }
   ],
   "cost": {

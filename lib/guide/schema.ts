@@ -21,6 +21,7 @@ import { RegistrationCheckSchema } from "./registration";
 import { WalkthroughSchema } from "./walkthrough";
 import { RouteSchema } from "./routes";
 import { ExtraSchema } from "./extras";
+import { MethodAccessSchema } from "./method-access";
 import type { RunUsage } from "../spend/usage";
 import { COMPOSIO_SUPPORT_KINDS, type ComposioSupport } from "./composio-support";
 
@@ -474,6 +475,11 @@ function bodyShape<C extends z.ZodTypeAny>(claim: C) {
            */
           readyToTest: z.object({ range: TimeRangeSchema, claim }).nullable().optional(),
           cost: z.object({ value: z.string(), claim }).nullable().optional(),
+          /**
+           * Whether the method is OAuth, and whose data it reaches (Aryan, 14 December 2026): the chip beside the
+           * method's name. Missing in guides written before it.
+           */
+          access: MethodAccessSchema.nullable().optional(),
         }),
       )
       .optional(),
@@ -661,6 +667,18 @@ function agentShape() {
           claims,
           readyToTest: z.object({ range: TimeRangeSchema, claim: ClaimInputSchema }).nullable().default(null).describe("As the alternateMethods rule says."),
           cost: z.object({ value: z.string(), claim: ClaimInputSchema }).nullable().default(null).describe("As the alternateMethods rule says."),
+          access: z
+            .object({
+              kind: z.string().describe('The first label: whether the method is OAuth. Use one of these: "OAuth", "Not OAuth" or "Partner programme". If none of them fits, write your own label that says how the method gives access, never the method\'s name. Keep it under 20 characters.'),
+              reach: z
+                .string()
+                .describe(
+                  'The second label: whose data the developer\'s app can use through this method. Use one of these: "Your users sign in", "Each user pastes a key", "Your account only", "Servers that add your bot", "One channel only", "Not for your own app" or "Apply first". If none of them fits, write your own. Keep it under 30 characters.',
+                ),
+            })
+            .nullable()
+            .default(null)
+            .describe("A chip beside the method's name with two labels. Use the labels that access.kind and access.reach list whenever one fits. A label you write yourself is in plain words, starts with a capital letter and has no full stop. The method's description states the fact behind each label."),
         }),
       )
       .default([])

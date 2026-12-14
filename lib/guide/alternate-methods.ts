@@ -14,13 +14,14 @@ import { cleanExtras, extraText, type Extra } from "./extras";
 import { providerDomain, REGISTRATION_REASONS, type RegistrationCheck } from "./registration";
 import { isPrimary, methodName, PERSON_REASONS, PLAYERS, playerOf, sameMethod, TIME_UP_LABEL, type AgentMethodResult, type SignUp } from "./walkthrough";
 import { stripMarks } from "./references";
+import type { MethodAccess } from "./method-access";
 
 /** A method's own time and cost: a simple value each, with its claim (missing in older guides). */
 type MethodValues<C> = { readyToTest?: { range: TimeRange; claim: C } | null; cost?: { value: string; claim: C } | null };
 /** One method as the writer writes it. */
-export type WriterMethod<C> = { name: string; description: string; where: string; extras?: Extra[]; claims: C[] } & MethodValues<C>;
+export type WriterMethod<C> = { name: string; description: string; where: string; extras?: Extra[]; claims: C[]; access?: MethodAccess | null } & MethodValues<C>;
 /** One method as the guide stores it: what the docs say. */
-export type StoredMethod<C = Claim> = { id: string; name: string; description: string; where: string; extras: Extra[]; claims: C[] } & MethodValues<C>;
+export type StoredMethod<C = Claim> = { id: string; name: string; description: string; where: string; extras: Extra[]; claims: C[]; access?: MethodAccess | null } & MethodValues<C>;
 
 /** A short, stable id from the name: lower-case letters, digits and dashes, unique among `taken`. */
 export function methodId(name: string, taken: Set<string>): string {
@@ -36,7 +37,7 @@ export function methodsFromWriter<C>(list: WriterMethod<C>[]): StoredMethod<C>[]
   const taken = new Set<string>();
   return list.map((m) => {
     const name = m.name.trim().replace(/\s+/g, " ");
-    return { id: methodId(name, taken), name, description: m.description, where: m.where.trim(), extras: cleanExtras(m.extras), claims: m.claims, readyToTest: m.readyToTest ?? null, cost: m.cost ?? null };
+    return { id: methodId(name, taken), name, description: m.description, where: m.where.trim(), extras: cleanExtras(m.extras), claims: m.claims, readyToTest: m.readyToTest ?? null, cost: m.cost ?? null, ...(m.access ? { access: m.access } : {}) };
   });
 }
 

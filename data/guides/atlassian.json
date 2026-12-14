@@ -1544,6 +1544,10 @@
             "quote": "However, enriched API calls into TWG (including through Rovo MCP Server and TWG CLI) consume Rovo credits when they externalize Teamwork Graph context"
           }
         }
+      },
+      "access": {
+        "kind": "OAuth",
+        "reach": "Your users sign in"
       }
     },
     {
@@ -1571,7 +1575,11 @@
         }
       ],
       "readyToTest": null,
-      "cost": null
+      "cost": null,
+      "access": {
+        "kind": "Not OAuth",
+        "reach": "Your account only"
+      }
     }
   ],
   "cost": {
