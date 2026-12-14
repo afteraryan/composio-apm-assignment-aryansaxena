@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { analyticsConfig, hostsFor, keepEventsOnLegacyEndpoint } from "./config";
+import { analyticsConfig, hostsFor, internalMarkFrom, keepEventsOnLegacyEndpoint } from "./config";
 import { aiGenerations, trackRunEnded } from "./server";
 import { scrubLog } from "./logs";
 
@@ -55,4 +55,11 @@ test("the remote config keeps events on /e/, which content blockers do not block
   assert.equal(out.sessionRecording.endpoint, "/s/");
   assert.equal(keepEventsOnLegacyEndpoint("not json"), "not json");
   assert.equal(keepEventsOnLegacyEndpoint('{"analytics":{"endpoint":"/x/"}}'), '{"analytics":{"endpoint":"/x/"}}');
+});
+
+test("?internal=1 marks a browser as internal, ?internal=0 removes the mark", () => {
+  assert.equal(internalMarkFrom("?internal=1"), true);
+  assert.equal(internalMarkFrom("?ref=x&internal=0"), false);
+  assert.equal(internalMarkFrom(""), null);
+  assert.equal(internalMarkFrom("?internal=yes"), null);
 });

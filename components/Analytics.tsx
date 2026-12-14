@@ -3,6 +3,7 @@ import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 import type { PostHog } from "posthog-js";
 import { analyticsOff, analyticsStarted } from "@/lib/analytics/client";
+import { INTERNAL_PROPERTY, internalMarkFrom } from "@/lib/analytics/config";
 
 /** Pages that are never recorded. */
 const noRecording = (path: string | null) => !!path && (path === "/admin" || path.startsWith("/admin/"));
@@ -11,14 +12,15 @@ const noRecording = (path: string | null) => !!path && (path === "/admin" || pat
  * Starts PostHog in the browser when the server passed a key (app/layout.tsx reads POSTHOG_KEY at request time).
  * Without a key it only marks analytics as off: posthog-js is not even downloaded, and no request is made.
  *
- * Privacy choices: nothing is stored in the browser (persistence "memory", so no cookies and no localStorage), no person
- * profiles for anonymous visitors, no surveys, no feature flag request. Events go to /ingest on this site
- * (app/ingest/[...path]/route.ts), which forwards them to PostHog without the visitor's IP address.
+ * Privacy choices: no cookies. PostHog keeps a random visitor id in localStorage (persistence "localStorage"), so one
+ * browser counts as one visitor across reloads and days. With nothing stored, every page load counted as a new visitor;
+ * PostHog's cookieless mode would fix that too, but it turns off session replay. No person profiles for anonymous
+ * visitors, no surveys, no feature flag request. Events go to /ingest on this site (app/ingest/[...path]/route.ts),
+ * which passes the visitor's address to PostHog for the country and city only; PostHog then discards it.
  *
  * Session replay is on, if the PostHog project turns it on: every input is masked, elements with the class "ph-mask"
  * have their text masked, elements with "ph-no-capture" are left out (the live walkthrough browser), no network headers
- * or bodies and no console output are recorded, and /admin pages are never recorded. With "memory" persistence a replay
- * covers one page load: moving between pages inside the site stays in one recording, a full reload starts a new one.
+ * or bodies and no console output are recorded, and /admin pages are never recorded.
  * Replay settings come from PostHog's remote config (a GET of /array/<key>/config through /ingest); flags stay off.
  */
 export default function Analytics({ postHogKey, uiHost }: { postHogKey: string | null; uiHost: string | null }) {
@@ -45,10 +47,16 @@ export default function Analytics({ postHogKey, uiHost }: { postHogKey: string |
     ])
       .then(([{ default: posthog }]) => {
         if (cancelled) return;
+        const internalNow = internalMarkFrom(window.location.search);
         posthog.init(postHogKey, {
+          // The page that sets the internal mark is sent while PostHog starts, before register() below can run.
+          before_send: (event) => {
+            if (event && internalNow === true) event.properties = { ...event.properties, [INTERNAL_PROPERTY]: true };
+            return event;
+          },
           api_host: "/ingest",
           ui_host: uiHost ?? undefined,
-          persistence: "memory",
+          persistence: "localStorage",
           person_profiles: "identified_only",
           // Page views on every client-side route change in the App Router, through the History API.
           capture_pageview: "history_change",
@@ -72,6 +80,12 @@ export default function Analytics({ postHogKey, uiHost }: { postHogKey: string |
           advanced_disable_feature_flags: true,
           advanced_disable_feature_flags_on_first_load: true,
         });
+        // Our own browsers: opening the site once with ?internal=1 marks this browser as internal for good (the mark
+        // is saved with the visitor id in localStorage and sent with every event); ?internal=0 removes it. PostHog's
+        // "Filter out internal and test users" setting then leaves these visits out of every chart.
+        const internal = internalNow;
+        if (internal === true) posthog.register({ [INTERNAL_PROPERTY]: true });
+        if (internal === false) posthog.unregister(INTERNAL_PROPERTY);
         client.current = posthog;
         analyticsStarted(posthog);
       })

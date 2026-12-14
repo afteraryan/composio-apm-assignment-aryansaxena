@@ -63,3 +63,14 @@ export function keepEventsOnLegacyEndpoint(body: string): string {
   }
   return body;
 }
+
+/** The event property that marks our own browsers (set with ?internal=1), filtered out in PostHog. */
+export const INTERNAL_PROPERTY = "internal_user";
+
+/** ?internal=1 marks this browser as internal, ?internal=0 removes the mark, anything else leaves it as it is. */
+export function internalMarkFrom(search: string): boolean | null {
+  const v = new URLSearchParams(search).get("internal");
+  if (v === "1") return true;
+  if (v === "0") return false;
+  return null;
+}

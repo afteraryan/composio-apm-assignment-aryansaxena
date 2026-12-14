@@ -12,7 +12,7 @@ import "./run.css";
 import "./live.css";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode, type RefObject } from "react";
 import { EVENT_KINDS, type RunEvent } from "@/lib/guide/schema";
 import { inputNote, otherScriptName } from "@/lib/guide/outcome";
 import { deriveRunModel, fmt, minutesLeft, sec, type Activity, type AgentView, type FailedView, type FinishedView, type PhaseView, type Row, type RunModel } from "@/lib/run-view/model";
@@ -66,7 +66,7 @@ type Props = {
   /** Development only: play a saved run on its recorded timing. */
   replay?: ReplayOptions | null;
   walk?: WalkInput | null;
-  /** Whether the run sidebar starts open: open while a run is going or just started, minimized for a finished guide. */
+  /** Whether the run sidebar starts open. The guide page always opens it; minimized, it shows only its rail. */
   startOpen?: boolean;
   /** The finished guide of this run, read by the server, so the page never shows the draft first. */
   savedGuide?: Guide | null;
@@ -437,6 +437,8 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
   const [runFull, setRunFull] = useState(false);
   // On narrow screens the run column is a drawer at the bottom: 0 peeking, 1 half open, 2 fully open.
   const [drawer, setDrawer] = useState<0 | 1 | 2>(0);
+  const runEl = useRef<HTMLElement>(null);
+  const sheet = useSheetDrag(runEl, drawer, setDrawer);
   // The walkthrough view: the index of the method it opened on, or null when closed.
   const [walkOpen, setWalkOpen] = useState<number | null>(null);
   // Time and cost of this run: loaded once the run has ended (none for runs saved before usage was recorded).
@@ -547,17 +549,21 @@ export default function RunView({ runId, input, initialEvents, result: initialRe
         <span className="rl-rail-label" aria-hidden="true">RUN</span>
         {costBtn("rail", runOpen ? -1 : 0)}
       </div>
-      <aside className="rl-run" aria-label="The run" aria-hidden={!runOpen}>
+      <aside className="rl-run" aria-label="The run" aria-hidden={!runOpen} ref={runEl}>
         <div className="rl-run-head">
-          <button type="button" className="rl-handle" onClick={() => setDrawer((d) => ((d + 1) % 3) as 0 | 1 | 2)} aria-label={drawer === 0 ? "Open the run" : drawer === 1 ? "Open the run fully" : "Hide the run"}>
+          {/* On a phone the handle is dragged up or down, and a tap opens the run half way or lowers it one step
+              (Aryan, 14 December 2026). The arrow beside it is its own button: up, double up, then down. */}
+          <button type="button" className="rl-handle" {...sheet} aria-label={drawer === 0 ? "Open the run" : "Lower the run"}>
             <span className="rl-grip" aria-hidden="true" />
             <span className="rl-handle-row">
               <LiveBot tool={runTool} state={botState} />
               {/* On a phone the chip takes the phase line's place: the row has no room for both. */}
               {reconnectShown ? <span className="rl-phase">{reconnectChip}</span> : <span className="rl-phase">{phaseLine}</span>}
               <RunClock model={model} />
-              <DrawerIcon state={drawer} />
             </span>
+          </button>
+          <button type="button" className="rl-step" onClick={() => setDrawer((d) => ((d + 1) % 3) as 0 | 1 | 2)} aria-label={drawer === 0 ? "Open the run" : drawer === 1 ? "Open the run fully" : "Hide the run"}>
+            <DrawerIcon state={drawer} />
           </button>
           <div className="rl-run-title">
             <LiveBot tool={runTool} state={botState} />
@@ -656,6 +662,83 @@ const SidebarIcon = () => (
     <path d="M6 2.5v11" />
   </svg>
 );
+/** The phone drawer's three heights in pixels, matching live.css: peeking, half open, fully open. */
+function sheetHeights(): [number, number, number] {
+  const vh = window.innerHeight;
+  return [84, vh * 0.52, vh * 0.88];
+}
+
+/** Drag for the phone drawer's handle. The finger moves the drawer; on release it settles on the height nearest
+ *  where it was heading, and a quick flick always goes at least one step in its direction. A tap without movement
+ *  opens a peeking drawer half way and lowers an open one by one step. Returns the handle's event props. */
+function useSheetDrag(runEl: RefObject<HTMLElement | null>, drawer: 0 | 1 | 2, setDrawer: (d: 0 | 1 | 2) => void) {
+  const drag = useRef<{ id: number; y0: number; h0: number; y: number; t: number; v: number; moved: boolean } | null>(null);
+  const skipClick = useRef(false);
+  const end = (to: 0 | 1 | 2) => {
+    const el = runEl.current;
+    el?.classList.remove("rl-dragging");
+    // Removing the inline height lets the CSS transition carry the drawer from where the finger left it.
+    if (el) el.style.height = "";
+    setDrawer(to);
+  };
+  return {
+    onPointerDown(e: ReactPointerEvent<HTMLButtonElement>) {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      const el = runEl.current;
+      if (!el || getComputedStyle(el).position !== "fixed") return; // only the phone layout is a drawer
+      drag.current = { id: e.pointerId, y0: e.clientY, h0: el.getBoundingClientRect().height, y: e.clientY, t: e.timeStamp, v: 0, moved: false };
+      e.currentTarget.setPointerCapture(e.pointerId);
+    },
+    onPointerMove(e: ReactPointerEvent<HTMLButtonElement>) {
+      const d = drag.current;
+      const el = runEl.current;
+      if (!d || d.id !== e.pointerId || !el) return;
+      if (!d.moved && Math.abs(e.clientY - d.y0) < 6) return;
+      if (!d.moved) {
+        d.moved = true;
+        el.classList.add("rl-dragging");
+      }
+      const dt = Math.max(1, e.timeStamp - d.t);
+      // Speed in pixels per millisecond, upward positive, smoothed over the last few moves.
+      d.v = 0.6 * ((d.y - e.clientY) / dt) + 0.4 * d.v;
+      d.y = e.clientY;
+      d.t = e.timeStamp;
+      const [lo, , hi] = sheetHeights();
+      el.style.height = `${Math.min(hi, Math.max(lo, d.h0 + (d.y0 - e.clientY)))}px`;
+    },
+    onPointerUp(e: ReactPointerEvent<HTMLButtonElement>) {
+      const d = drag.current;
+      const el = runEl.current;
+      if (!d || d.id !== e.pointerId) return;
+      drag.current = null;
+      if (!d.moved || !el) return; // a tap: the click handler below decides
+      skipClick.current = true;
+      setTimeout(() => (skipClick.current = false), 0);
+      const hs = sheetHeights();
+      const h = el.getBoundingClientRect().height;
+      // Where the drawer was heading: its height a fifth of a second on at the release speed.
+      const aim = h + d.v * 200;
+      let to = hs.reduce((best, x, i) => (Math.abs(x - aim) < Math.abs(hs[best] - aim) ? i : best), 0) as 0 | 1 | 2;
+      // A flick moves at least one step from where the drag began.
+      if (Math.abs(d.v) > 0.3) {
+        if (d.v > 0 && to <= drawer) to = Math.min(2, drawer + 1) as 0 | 1 | 2;
+        if (d.v < 0 && to >= drawer) to = Math.max(0, drawer - 1) as 0 | 1 | 2;
+      }
+      end(to);
+    },
+    onPointerCancel(e: ReactPointerEvent<HTMLButtonElement>) {
+      const d = drag.current;
+      if (!d || d.id !== e.pointerId) return;
+      drag.current = null;
+      if (d.moved) end(drawer);
+    },
+    onClick() {
+      if (skipClick.current) return;
+      setDrawer(drawer === 0 ? 1 : ((drawer - 1) as 0 | 1));
+    },
+  };
+}
+
 /** The drawer handle's icon: up (open half), double up (open fully), down (hide). */
 function DrawerIcon({ state }: { state: 0 | 1 | 2 }) {
   return (

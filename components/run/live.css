@@ -33,7 +33,7 @@ html:has(.rl) .site-header .wrap { max-width: none; margin-left: 0; margin-right
 .rl-phase-line { margin-top: 8px; font-size: 13px; color: var(--warn); }
 .rl-run-body.rp { flex: 1; min-height: 0; overflow: auto; max-width: none; margin: 0; padding: 12px; font-size: 14px; }
 @media (min-width: 900px) { .rl:not(.rl-full) .rl-run-body .rp-phases { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; row-gap: 10px; } }
-.rl-handle { display: none; }
+.rl-handle, .rl-step { display: none; }
 /* Agent rows in the narrow column: the run page's phone layout (name, time and arrow, then the phrase below). */
 .rl:not(.rl-full) .rl-run-body .rp-dh { flex-wrap: wrap; height: auto; min-height: 40px; padding: 8px 12px !important; row-gap: 0; }
 .rl:not(.rl-full) .rl-run-body .rp-drawer.is-wait .rp-dh { height: auto; min-height: 32px; padding: 6px 12px !important; }
@@ -174,16 +174,21 @@ html main.wrap:has(.rl) .rl-guide .guide-main { grid-column: auto; grid-row: aut
   .rl { display: block; }
   .rl-rail { display: none; }
   .rl-side { position: static; width: auto; border: 0; background: none; overflow: visible; transition: none; }
-  .rl-guide { margin-left: 0; transition: none; }
+  /* .rl-closed too: the desktop rail's 56px gap pushed the guide right on phones. */
+  .rl-guide, .rl-closed .rl-guide { margin-left: 0; transition: none; }
   .rl-run { min-width: 0; background: var(--surface); border: 1px solid var(--line-2); }
   .rl-closed .rl-run { display: flex; opacity: 1; pointer-events: auto; }
   .rl-full .rl-guide { display: block; }
   .rl-run, .rl-full .rl-run { position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 40; width: auto; height: 84px; margin: 0; border-radius: 16px 16px 0 0; border-bottom: 0; box-shadow: 0 -10px 28px rgba(0,0,0,.55); transition: height .32s var(--ease); }
   .rl-d1 .rl-run { height: 52vh; }
   .rl-d2 .rl-run { height: 88vh; }
-  .rl-run-head { padding: 0; }
+  .rl-run.rl-dragging { transition: none; }
+  .rl-dragging .rl-run-body { display: block; }
+  .rl-run-head { position: relative; padding: 0; }
   .rl-run-title, .rl-phase-line { display: none; }
-  .rl-handle { display: block; width: 100%; padding: 8px 14px 12px; border: 0; background: none; color: var(--t1); font: inherit; cursor: pointer; }
+  /* touch-action: none so a finger on the handle moves the drawer, not the page. */
+  .rl-handle { display: block; width: 100%; padding: 8px 54px 12px 14px; border: 0; background: none; color: var(--t1); font: inherit; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+  .rl-step { position: absolute; right: 6px; bottom: 4px; width: 44px; height: 40px; display: grid; place-items: center; padding: 0; border: 0; background: none; color: var(--t2); cursor: pointer; }
   .rl-grip { display: block; width: 44px; height: 4px; margin: 0 auto 10px; border-radius: 2px; background: var(--t3); }
   .rl-handle-row { display: flex; align-items: center; gap: 10px; font-size: 13.5px; }
   .rl-phase { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }

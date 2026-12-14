@@ -5,14 +5,18 @@
  *
  * Safe by construction: it only ever calls the two PostHog hosts from lib/analytics/config.ts, never a host taken from
  * the request. /ingest/static/... and /ingest/array/... (scripts and the project's remote config, which session replay
- * needs) go to the assets host, everything else to the ingestion host, as in PostHog's own proxy setup. Cookies and the
- * visitor's IP address (X-Forwarded-For and similar) are not passed on. With no POSTHOG_KEY it answers 404.
+ * needs) go to the assets host, everything else to the ingestion host, as in PostHog's own proxy setup. Cookies are not passed
+ * on. The visitor's address is sent as one X-Forwarded-For value, taken the same way as for the daily limits
+ * (lib/spend/visitor.ts), so PostHog can look up the country and city; the project's "Discard client IP data" setting
+ * makes PostHog drop the address after that lookup. Without it every visitor showed this server's location.
+ * With no POSTHOG_KEY it answers 404.
  */
 import { analyticsConfig, keepEventsOnLegacyEndpoint } from "@/lib/analytics/config";
+import { clientIp } from "@/lib/spend/visitor";
 
 export const dynamic = "force-dynamic";
 
-/** Request headers PostHog needs. Everything else (cookies, IP headers, auth) stays here. */
+/** Request headers PostHog needs. Everything else (cookies, auth, the visitor's own IP headers) stays here. */
 const PASS_REQUEST = ["content-type", "content-encoding", "accept", "accept-language", "user-agent"];
 /** Response headers passed back. Not content-encoding or content-length: fetch has already decoded the body. */
 const PASS_RESPONSE = ["content-type", "cache-control", "etag", "last-modified"];
@@ -42,6 +46,9 @@ async function forward(req: Request): Promise<Response> {
     const v = req.headers.get(h);
     if (v) headers.set(h, v);
   }
+  // One value only, set here: whatever the visitor put in their own X-Forwarded-For is never passed on.
+  const ip = clientIp(req.headers);
+  if (ip !== "unknown") headers.set("x-forwarded-for", ip);
 
   let body: ArrayBuffer | undefined;
   if (req.method !== "GET" && req.method !== "HEAD") {
