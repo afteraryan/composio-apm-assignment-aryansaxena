@@ -8,7 +8,7 @@
  * needs) go to the assets host, everything else to the ingestion host, as in PostHog's own proxy setup. Cookies and the
  * visitor's IP address (X-Forwarded-For and similar) are not passed on. With no POSTHOG_KEY it answers 404.
  */
-import { analyticsConfig } from "@/lib/analytics/config";
+import { analyticsConfig, keepEventsOnLegacyEndpoint } from "@/lib/analytics/config";
 
 export const dynamic = "force-dynamic";
 
@@ -18,6 +18,9 @@ const PASS_REQUEST = ["content-type", "content-encoding", "accept", "accept-lang
 const PASS_RESPONSE = ["content-type", "cache-control", "etag", "last-modified"];
 const MAX_BODY_BYTES = 5 * 1024 * 1024;
 const TIMEOUT_MS = 10_000;
+/** PostHog's remote config for this project, e.g. /array/phc_x/config. */
+const REMOTE_CONFIG = /^\/array\/[^/]+\/config$/;
+
 
 async function forward(req: Request): Promise<Response> {
   const cfg = analyticsConfig();
@@ -56,6 +59,9 @@ async function forward(req: Request): Promise<Response> {
     for (const h of PASS_RESPONSE) {
       const v = res.headers.get(h);
       if (v) out.set(h, v);
+    }
+    if (req.method === "GET" && res.ok && REMOTE_CONFIG.test(rest)) {
+      return new Response(keepEventsOnLegacyEndpoint(await res.text()), { status: res.status, headers: out });
     }
     return new Response(res.body, { status: res.status, headers: out });
   } catch {

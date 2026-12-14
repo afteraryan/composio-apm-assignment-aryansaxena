@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { analyticsConfig, hostsFor } from "./config";
+import { analyticsConfig, hostsFor, keepEventsOnLegacyEndpoint } from "./config";
 import { aiGenerations, trackRunEnded } from "./server";
 import { scrubLog } from "./logs";
 
@@ -47,4 +47,12 @@ test("log copies have secrets and email addresses replaced", () => {
   const out = scrubLog("login s3cret-value-123 for someone@example.com with abcd efgh", env);
   assert.equal(out, "login [ADMIN_SECRET] for [email] with [GMAIL_APP_PASSWORD]");
   assert.ok(scrubLog("x".repeat(9000), {}).endsWith("[cut]"));
+});
+
+test("the remote config keeps events on /e/, which content blockers do not block", () => {
+  const out = JSON.parse(keepEventsOnLegacyEndpoint(JSON.stringify({ analytics: { endpoint: "/i/v0/e/" }, sessionRecording: { endpoint: "/s/" } })));
+  assert.equal(out.analytics.endpoint, "/e/");
+  assert.equal(out.sessionRecording.endpoint, "/s/");
+  assert.equal(keepEventsOnLegacyEndpoint("not json"), "not json");
+  assert.equal(keepEventsOnLegacyEndpoint('{"analytics":{"endpoint":"/x/"}}'), '{"analytics":{"endpoint":"/x/"}}');
 });

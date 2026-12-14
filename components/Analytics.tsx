@@ -34,8 +34,16 @@ export default function Analytics({ postHogKey, uiHost }: { postHogKey: string |
       return;
     }
     let cancelled = false;
-    import("posthog-js")
-      .then(({ default: posthog }) => {
+    // The recorder, web vitals and dead-click code are bundled into this site's own scripts, as PostHog recommends.
+    // posthog-js would otherwise download them as separate files (posthog-recorder.js and others), which content
+    // blockers stop by file name even through /ingest. Each import registers itself on window for posthog-js to find.
+    Promise.all([
+      import("posthog-js"),
+      import("posthog-js/dist/posthog-recorder"),
+      import("posthog-js/dist/web-vitals-with-attribution"),
+      import("posthog-js/dist/dead-clicks-autocapture"),
+    ])
+      .then(([{ default: posthog }]) => {
         if (cancelled) return;
         posthog.init(postHogKey, {
           api_host: "/ingest",

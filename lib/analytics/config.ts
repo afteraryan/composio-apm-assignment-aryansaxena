@@ -44,3 +44,22 @@ export function analyticsConfig(env: Record<string, string | undefined> = proces
   if (url.protocol !== "https:") return null;
   return { key, ...hostsFor(url.origin) };
 }
+
+/**
+ * PostHog's remote config tells the browser to send events to /i/v0/e/, an address pattern that content blockers
+ * block even on this site's own domain. Events then fail for every visitor with a blocker. /e/ is PostHog's older event
+ * address, still accepted, and not on the block lists, so the config is changed to keep events there. Anything that
+ * cannot be read is passed on unchanged.
+ */
+export function keepEventsOnLegacyEndpoint(body: string): string {
+  try {
+    const config = JSON.parse(body);
+    if (config?.analytics?.endpoint === "/i/v0/e/") {
+      config.analytics.endpoint = "/e/";
+      return JSON.stringify(config);
+    }
+  } catch {
+    /* not JSON: pass it on as it came */
+  }
+  return body;
+}
