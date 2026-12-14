@@ -157,7 +157,7 @@ export default function ProofWalkthrough({ slug, blocks }: { slug: string; block
             {b.status && <MethodStatusTag status={b.status} />}
           </div>
           {b.code.map((text, i) => (
-            <pre key={i} className="walk-output mb-code">
+            <pre key={i} className="walk-output mb-code ph-mask">
               {text}
             </pre>
           ))}

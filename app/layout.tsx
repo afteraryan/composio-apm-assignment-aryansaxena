@@ -1,8 +1,11 @@
 import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { connection } from "next/server";
 import { Geist, JetBrains_Mono } from "next/font/google";
 import SmoothDetails from "@/components/SmoothDetails";
+import Analytics from "@/components/Analytics";
+import { analyticsConfig } from "@/lib/analytics/config";
 import "./globals.css";
 
 const sans = Geist({ subsets: ["latin"], weight: ["300", "400", "500"], variable: "--font-sans" });
@@ -19,7 +22,11 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: "OAuth setup guides", description },
 };
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default async function RootLayout({ children }: { children: ReactNode }) {
+  // Render at request time, so POSTHOG_KEY is read from the server's environment then (a Railway variable that the
+  // Docker build does not see) and never frozen into a page built ahead. Every page is already dynamic; this makes sure.
+  await connection();
+  const analytics = analyticsConfig();
   return (
     <html lang="en" className={`${sans.variable} ${mono.variable}`}>
       <body>
@@ -36,6 +43,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </header>
         <main className="wrap">{children}</main>
         <SmoothDetails />
+        <Analytics postHogKey={analytics?.key ?? null} uiHost={analytics?.ui ?? null} />
       </body>
     </html>
   );

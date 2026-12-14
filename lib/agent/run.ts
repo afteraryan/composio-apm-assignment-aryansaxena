@@ -58,6 +58,7 @@ import { AuthSourceError, BudgetExceededError, currentMeter, RunMeter, RunTimeou
 import type { QueryUsage, RunUsage } from "../spend/usage";
 import { activityEnabled, finishedText, refusalAlert, sendActivity, startedText, visitorTag } from "../spend/activity";
 import { sendNtfy, type Notifier } from "../spend/notify";
+import { trackRunEnded } from "../analytics/server";
 import { getVisitors, type VisitorLimits } from "../spend/visitor";
 import { verifyClaims } from "./verify";
 import { safeGet } from "./web";
@@ -530,6 +531,8 @@ export async function runGuide(
         .settle(runId, { costUsd: meter.spentUsd, parts: meter.breakdown(), outcome: label, apiKeySource: meter.apiKeySource, durationMs: Date.now() - t0, unmeasuredQueries: meter.unmeasured, slug: t.slug, visitor: ledgerVisitor })
         .catch((e) => console.error("[spend] could not settle the run in the spend record", e));
       void finishedAlert(deps, t.name, result, Date.now() - t0, meter.spentUsd);
+      // PostHog, only when POSTHOG_KEY is set. Never throws, never waits.
+      trackRunEnded({ ok: result.ok, app: t.name, appSlug: t.slug, runId, estimatedCostUsd: meter.spentUsd, durationMs: Date.now() - t0, outcome: label, guideStatus: result.ok ? result.guide.status : undefined, error: result.ok ? undefined : result.error, admin: opts.admin === true, usage: record.usage });
       // A run that failed before any paid research does not use up the daily slot.
       if (!result.ok && meter.queriesStarted === 0) await giveSlotBack();
     } catch (e) {
@@ -564,6 +567,7 @@ export async function runGuide(
     await saveRun(record).catch(() => {});
     await deps.ledger.release(runId).catch(() => {});
     await giveSlotBack();
+    trackRunEnded({ ok: false, app: t.name, appSlug: t.slug, runId, estimatedCostUsd: meter.spentUsd, durationMs: 0, outcome: "could_not_start", error: message, admin: opts.admin === true, usage: record.usage });
     resolveFinished({ ok: false, error: message });
   };
 

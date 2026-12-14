@@ -9,6 +9,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import SearchBox, { Dots } from "@/components/SearchBox";
+import { track } from "@/lib/analytics/client";
 import Logo from "@/components/Logo";
 import type { Ask } from "@/lib/agent/triage";
 import type { LibraryEntry } from "@/lib/search/suggest";
@@ -220,6 +221,7 @@ export default function StartFlow({
     const key = `${name}|${refresh}|${exact}`;
     if (!name || sent.current === key) return;
     sent.current = key;
+    track("new_app_searched", { query: name, refresh, exact });
     setAnswer(null);
     void requestRun(name, { refresh, exact }).then((r) => {
       if (r.ok) router.replace(r.href);

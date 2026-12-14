@@ -373,7 +373,7 @@ function LiveView({ url, since, title }: { url: string; since: number; title: st
       </div>
     );
   return (
-    <div ref={box} className={`wk-video wk-live${lost ? " is-lost" : ""}${ended ? " is-ended" : ""}`}>
+    <div ref={box} className={`wk-video wk-live ph-no-capture${lost ? " is-lost" : ""}${ended ? " is-ended" : ""}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       {shown && !ended && <img key={src} ref={img} src={src} alt={`${title}: our agent's browser, live`} onError={(e) => onError(e.currentTarget)} />}
       <canvas ref={still} className="wk-live-still" aria-hidden="true" />

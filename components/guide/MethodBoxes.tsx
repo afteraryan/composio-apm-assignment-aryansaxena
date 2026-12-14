@@ -171,7 +171,7 @@ export default function MethodBoxes({ items }: { items: MethodBoxItem[] }) {
                       Created by our code, with no account
                       {m.codeRef}
                     </p>
-                    <pre>{codeText(m.result.createByCode)}</pre>
+                    <pre className="ph-mask">{codeText(m.result.createByCode)}</pre>
                     {m.codeNote}
                   </div>
                 )}

@@ -7,6 +7,7 @@
 import { useEffect, useRef, useState } from "react";
 import { OwnerIcon } from "./SideIcons";
 import { agentMenuItems, nextFocus, PROMPT_LABEL, type AgentMenuItem } from "@/lib/guide/agent-menu";
+import { track } from "@/lib/analytics/client";
 import "./agent-menu.css";
 
 const ART = {
@@ -57,6 +58,7 @@ export default function AgentMenu({ slug, promptHint }: { slug: string; promptHi
     try {
       await copyFrom(item.copyFrom);
       setCopied({ id: item.id, ok: true });
+      track("agent_prompt_copied", { app_slug: slug, item: item.id });
     } catch {
       setCopied({ id: item.id, ok: false });
     }

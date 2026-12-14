@@ -107,6 +107,7 @@ Both are cases where reading the docs alone would have given the wrong answer.
 6. **The agent works on its own, but code stops it wherever a real person is needed.** A robot check or CAPTCHA, a phone number, card details or a document stop that method at once, and the guide says a person is needed there. These rules are in code, because a web page can argue with an agent's instructions but not with code.
 7. **Guides are written for a developer who connects through Composio.** If Composio already has a shared app for the provider, the guide says the developer can skip the setup. Otherwise the redirect address is Composio's, one step creates the auth config in Composio, and there are no steps for writing OAuth code, because Composio runs the sign-in flow.
 8. **Two times, not one.** The guide gives the time until your own account can connect, and the time until anyone can connect. A wait the provider states and a wait developers report are kept apart, because they often differ.
+9. **Analytics (optional).** To learn whether the guides help developers: which apps they open, which apps they search for that the library does not have yet (what to add next), whether they hand a guide to their AI agent by copying its prompt, and where live runs fail or cost too much. Recordings show where a reader gets stuck on a guide page.
 
 ## Limitations
 
