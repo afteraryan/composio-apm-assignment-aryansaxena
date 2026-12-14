@@ -1,7 +1,7 @@
 // Run with: npm test. The rule for the Agent-friendly tag: our agent got an OAuth app for the main API.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { agentFriendly, agentFriendlyWays, mcpServerOnly } from "./agent-friendly";
+import { agentFriendly, agentFriendlyWays, mainMethodWorked, mcpServerOnly, stoppedSteps } from "./agent-friendly";
 import { upgradeAccountMarks, type Walkthrough } from "./walkthrough";
 
 const reg = (result: string, mcpOnly = false) => ({ result, mcpOnly });
@@ -67,4 +67,27 @@ test("an Account created mark on a page opened by address, or on another method,
   upgradeAccountMarks(p);
   assert.equal(p.signUp.calls[0].key, "Account created");
   assert.equal(p.signUp.outcome, "account_created");
+});
+
+test("the gold star needs the main steps to work with no step where our agent stopped", () => {
+  const steps = [{ title: "Sign in" }, { title: "Register your client" }, { title: "Build the flow" }, { title: "Connect your own account" }];
+  const g = (stoppedAtStep: number | null, reached = "needs_account") =>
+    ({
+      steps,
+      provider: { name: "Granola" },
+      registration: null,
+      walkthrough: walk(null, {
+        problems: [],
+        methodResults: [{ name: "primary", status: "worked" }],
+        stoppedAtStep,
+        steps: [{ number: 4, reached }],
+      }),
+    }) as never;
+  // Granola, 14 December 2026: the agent said the main steps worked, but step 4 says "Agent stopped".
+  assert.deepEqual(stoppedSteps(g(4)), [4]);
+  assert.equal(agentFriendlyWays(g(4)).includes("primary"), true);
+  assert.equal(mainMethodWorked(g(4)), false);
+  // A step that only opened is no stop.
+  assert.deepEqual(stoppedSteps(g(4, "opened")), []);
+  assert.equal(mainMethodWorked(g(null)), true);
 });

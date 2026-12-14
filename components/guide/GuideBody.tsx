@@ -40,7 +40,7 @@ import { PERSON_REASONS, PLAYERS, accountStep, isPrimary, primaryName, agentVeri
 import MethodStatusTag from "@/components/MethodStatusTag";
 import MethodBoxes from "@/components/guide/MethodBoxes";
 import { methodsView, type MethodView } from "@/lib/guide/alternate-methods";
-import { agentFriendly, agentFriendlyWays, createByCodeOpened, mcpServerOnly } from "@/lib/guide/agent-friendly";
+import { agentFriendly, agentFriendlyWays, createByCodeOpened, mainMethodWorked, mcpServerOnly } from "@/lib/guide/agent-friendly";
 import { LiveSection, type LiveGuide } from "@/components/guide/LiveSection";
 
 /** The provider's name without a bracketed note, for example "Acme" from "Acme (Acme Cloud Platform)". */
@@ -1263,9 +1263,8 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
   }));
   // The Steps heading is marked agent-friendly only when the main route worked and no step says our agent stopped
   // (Aryan, 13 December 2026: a green heading over a yellow "Agent stopped" step contradicted itself).
-  const mainWorked =
-    agentFriendlyWays(raw).includes(PLAYERS.primary) &&
-    !walks.some((x) => x?.stopped || x?.stopNote);
+  // The same rule gives a guide its gold star on the home page (mainMethodWorked).
+  const mainWorked = mainMethodWorked(raw);
   return (
     <RefsProvider items={items} evidenceHref={`/guides/${g.slug}/evidence`}>
       {head ?? (

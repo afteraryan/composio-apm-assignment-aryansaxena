@@ -3,7 +3,8 @@
  * success (a client ID for the MCP server only, an account, a personal token, a plugin) is not enough (Aryan,
  * 14 December 2026: 11 of 15 badges came from those, so the badge did not mean the guide's app could be made).
  */
-import { PLAYERS, isPrimary, methodStatuses, type TryLine, type Walkthrough } from "./walkthrough";
+import { PLAYERS, accountStep, agentVerifiedSteps, isPrimary, methodStatuses, type TryLine, type Walkthrough } from "./walkthrough";
+import type { Guide } from "./schema";
 
 /** The walkthrough's create-by-code try, when it opened and code found no problem with it. Null otherwise. */
 export function createByCodeOpened(w: Pick<Walkthrough, "tries" | "problems"> | null | undefined): TryLine | null {
@@ -43,12 +44,50 @@ export function agentFriendly(g: BadgeFacts): boolean {
   return agentFriendlyWays(g).length > 0;
 }
 
+/** The step results that show "Agent stopped" on the guide page (GuideBody's STOP_REASON). */
+const STOP_REACHED = new Set(["sign_in", "bot_check", "broken", "needs_account"]);
+
 /**
- * True when our agent got an OAuth app by following the guide's own main steps (the primary method). These guides come
- * first on the home page with a gold star (Aryan, 14 December 2026).
+ * The guide's steps (numbers in the saved guide's order) that the guide page tags "Agent stopped", by the same three
+ * rules GuideBody uses to build each step's tag:
+ *  1. the sign-up agent was stopped (a person was needed, or the email was refused) at a step it did not finish;
+ *  2. otherwise, the walkthrough's own stop step, when it ended on a sign-in, a bot check, a broken page or an account;
+ *  3. the main method needed an account and did not finish: its account step, when code stopped nothing else.
+ * A step our agent did (agentVerifiedSteps) never counts as stopped.
  */
-export function mainMethodWorked(g: BadgeFacts): boolean {
-  return agentFriendlyWays(g).includes(PLAYERS.primary);
+export function stoppedSteps(g: Pick<Guide, "steps" | "walkthrough" | "registration" | "provider">): number[] {
+  const w = g.walkthrough;
+  if (!w) return [];
+  const n = g.steps.length;
+  const inRange = (k: number | null | undefined): k is number => !!k && k >= 1 && k <= n;
+  const done = new Set(agentVerifiedSteps(g).map((d) => d.step));
+  const state = new Map<number, "done" | "stopped">();
+  const su = w.signUp;
+  const signedUp = su?.outcome === "account_created" || su?.outcome === "app_created";
+  const account = signedUp ? accountStep(g.steps) : null;
+  if (inRange(account) && done.has(account)) state.set(account, "done");
+  // 1. Where the sign-up agent was stopped, with a reason the page can name.
+  const blockedAt = su && (su.outcome === "needs_person" || su.outcome === "email_refused") ? (su.stoppedAtStep ?? accountStep(g.steps)) : null;
+  if (inRange(blockedAt) && (su!.outcome === "email_refused" || su!.stop) && state.get(blockedAt) !== "done") state.set(blockedAt, "stopped");
+  // 2. The walkthrough's own stop step; a step our agent did is done instead.
+  for (const s of w.steps ?? []) {
+    if (!inRange(s.number) || s.number === account) continue;
+    if (done.has(s.number)) state.set(s.number, "done");
+    else if (!blockedAt && s.number === w.stoppedAtStep && STOP_REACHED.has(s.reached)) state.set(s.number, "stopped");
+  }
+  // 3. The main method needed an account it did not have, and code stopped nothing on the sign-up.
+  const p = w.primaryWithoutSigningIn;
+  if (p && !p.finished && inRange(p.accountStep) && p.pageNote?.trim() && !su?.stop && !state.has(p.accountStep)) state.set(p.accountStep, "stopped");
+  return [...state].filter(([, v]) => v === "stopped").map(([k]) => k).sort((a, b) => a - b);
+}
+
+/**
+ * True when our agent got an OAuth app by following the guide's own main steps (the primary method) and no step of
+ * them says "Agent stopped". The guide page marks its Steps heading by this, and the home page gives these guides
+ * first place and a gold star (Aryan, 14 December 2026: Granola got the star while its step 4 said "Agent stopped").
+ */
+export function mainMethodWorked(g: BadgeFacts & Pick<Guide, "steps" | "walkthrough" | "registration" | "provider">): boolean {
+  return agentFriendlyWays(g).includes(PLAYERS.primary) && stoppedSteps(g).length === 0;
 }
 
 /**
