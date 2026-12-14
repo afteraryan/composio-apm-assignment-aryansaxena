@@ -31,6 +31,15 @@ export function totalTimeParts(m: Milestone | null | undefined): { value: string
   return v ? { value: v, note: null } : null;
 }
 
+/** The longest total time to a moment in minutes, for sorting guides; null when it is not known. */
+export function totalMaxMinutes(m: Milestone | null | undefined): number | null {
+  if (!m) return null;
+  if (m.wait && m.wait.min === null && m.wait.max === null) return null;
+  const work = (m.work.max ?? m.work.min ?? 0) * MIN[m.work.unit];
+  const wait = m.wait ? (m.wait.max ?? m.wait.min ?? 0) * MIN[m.wait.unit] : 0;
+  return work + wait;
+}
+
 export function totalTime(m: Milestone | null | undefined): string | null {
   if (!m) return null;
   const workMin = (m.work.min ?? m.work.max ?? 0) * MIN[m.work.unit];

@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import RecordVisit from "@/components/home/RecordVisit";
 import { readGuide } from "@/lib/guide/store";
 import { NotFoundCard } from "@/components/run/NoResultCard";
 import RunView from "@/components/run/RunView";
@@ -38,9 +39,19 @@ export default async function GuidePage({ params, searchParams }: { params: Prom
   const shown = runId ? await runProps(runId).catch(() => null) : null;
   if (shown?.run) {
     const open = !!asked || shown.run.status === "running";
-    return <RunView runId={shown.run.runId} input={shown.run.input} initialEvents={shown.events} result={shown.result} walk={shown.walk} startOpen={open} savedGuide={shown.run.status === "running" ? null : raw} />;
+    return (
+      <>
+        {raw && <RecordVisit slug={slug} />}
+        <RunView runId={shown.run.runId} input={shown.run.input} initialEvents={shown.events} result={shown.result} walk={shown.walk} startOpen={open} savedGuide={shown.run.status === "running" ? null : raw} />
+      </>
+    );
   }
   if (!raw) notFound();
   if (outcomeOf(raw) === "provider_not_found") return <NotFoundCard typed={shownName(raw.input, raw.provider.name)} data={noResultOf(raw)} headingLevel={1} />;
-  return <GuideBody raw={raw} />;
+  return (
+    <>
+      <RecordVisit slug={slug} />
+      <GuideBody raw={raw} />
+    </>
+  );
 }

@@ -17,11 +17,21 @@ test("a guide with an empty list says no contact was found", () => {
   assert.match(html([]), /No developer contact for Acme was found/);
 });
 
-test("provider contacts are listed with what to use them for, and Composio's page for the app comes first in its group", () => {
-  const out = html([{ kind: "Forum", name: "Acme forum", url: "https://forum.acme.test", useFor: "How-to questions.", source: "https://acme.test/support" }], "https://docs.composio.dev/toolkits/acme");
+test("provider contacts show their kind and link but not what to use them for, and Composio's page for the app comes first in its group", () => {
+  const out = html([{ kind: "Q and A forum", name: "Acme forum", url: "https://forum.acme.test", useFor: "How-to questions.", source: "https://acme.test/support" }], "https://docs.composio.dev/toolkits/acme");
   assert.ok(out.includes('href="https://forum.acme.test"'));
-  assert.ok(out.includes("How-to questions."));
+  assert.ok(out.includes("Q and A forum"));
+  assert.ok(!out.includes("How-to questions."));
   assert.ok(out.indexOf("toolkits/acme") < out.indexOf(COMPOSIO_CONTACTS[0].url));
+});
+
+test("every contact kind gets its own icon, and an unknown kind gets the 'other' icon", () => {
+  const kinds = ["Review team", "Q and A forum", "Community chat", "Bug report", "Support form or email", "Paid support", "Status page", "Other"];
+  const out = html(kinds.map((kind, i) => ({ kind, name: `c${i}`, url: `https://acme.test/${i}`, useFor: "", source: "https://acme.test" })), "https://docs.composio.dev/toolkits/acme");
+  const icons = [...out.matchAll(/data-icon="([a-z]+)"/g)].map((m) => m[1]);
+  // 8 provider kinds, then Composio's docs page and its 5 own contacts.
+  assert.deepEqual(icons, ["shield", "forum", "chat", "bug", "form", "paid", "status", "other", "docs", "mail", "chat", "bug", "alert", "status"]);
+  assert.match(html([{ kind: "Something new", name: "x", url: "https://acme.test", useFor: "", source: "https://acme.test" }]), /data-icon="other"/);
 });
 
 test("every Composio contact links to a Composio address and names its source", () => {

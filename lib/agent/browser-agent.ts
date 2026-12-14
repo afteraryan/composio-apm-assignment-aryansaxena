@@ -30,7 +30,7 @@ import { browserEnv, executablePath, extraBrowserArgs, IP_ADDRESS, READ_SIGNS, t
 import { withoutRequest, type RegistrationCheck } from "../guide/registration";
 import { addressKey, addressesIn, bare, isMcpOnly, readSettings, registerFor, registrationRefusal, savedRegistration, withoutOffer, type Looked, type Offer } from "./registration";
 import { WalkReportSchema, type WalkReport } from "./walk-report";
-import { PLAYERS } from "../guide/walkthrough";
+import { ADDRESS_TOOLS, PLAYERS } from "../guide/walkthrough";
 import { fetchPageText, safeGet } from "./web";
 import { judgeLook } from "./console-look";
 import { gmailInbox, readGmail } from "./gmail-inbox";
@@ -476,6 +476,8 @@ export async function runBrowserAgent(
                   messages: ((await page.evaluate(PAGE_MESSAGES).catch(() => [])) as string[]) ?? [],
                   hasLoginFields: ((await page.evaluate("!!document.querySelector('input[type=password],input[type=email]')").catch(() => false)) as boolean) ?? false,
                   passwordTyped,
+                  primary: way === PLAYERS.primary,
+                  openedByAddress: ADDRESS_TOOLS.includes(name),
                 },
                 given,
               );

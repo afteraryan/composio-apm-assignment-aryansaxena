@@ -66,7 +66,7 @@ test("the page script is valid JavaScript and carries the known values", () => {
   assert.ok(js.includes(JSON.stringify(["dev@inbox.test"])));
 });
 
-const facts = (o: Partial<MomentFacts>): MomentFacts => ({ failed: false, stoppedNow: false, clientIdNow: false, openedEmailLink: false, codePending: false, urlChanged: false, url: "https://admin.typeform.com/signup", messages: [], hasLoginFields: true, passwordTyped: false, ...o });
+const facts = (o: Partial<MomentFacts>): MomentFacts => ({ failed: false, stoppedNow: false, clientIdNow: false, openedEmailLink: false, codePending: false, urlChanged: false, url: "https://admin.typeform.com/signup", messages: [], hasLoginFields: true, passwordTyped: false, primary: true, openedByAddress: false, ...o });
 
 test("code marks the key moments, once each, and never failures or plain steps", () => {
   const none = new Set<string>();
@@ -79,6 +79,10 @@ test("code marks the key moments, once each, and never failures or plain steps",
   assert.equal(keyMoment(facts({ codePending: true, urlChanged: true, messages: ["Wrong code"] }), none), null);
   assert.equal(keyMoment(facts({ messages: ["This email address is not allowed. Use your work email."] }), none), KEY_LABELS.emailRefused);
   assert.equal(keyMoment(facts({ passwordTyped: true, urlChanged: true, url: "https://admin.typeform.com/workspaces", hasLoginFields: false }), none), KEY_LABELS.accountCreated);
+  // Gmail, 13 December 2026: a page the agent opened by address, or an action on another method, is never an account.
+  const after = { passwordTyped: true, urlChanged: true, url: "https://console.cloud.google.com/apis/library", hasLoginFields: false };
+  assert.equal(keyMoment(facts({ ...after, openedByAddress: true }), none), null);
+  assert.equal(keyMoment(facts({ ...after, primary: false }), none), null);
   assert.equal(keyMoment(facts({ passwordTyped: true, urlChanged: true, url: "https://admin.typeform.com/verify-email", hasLoginFields: false }), none), null);
   assert.equal(keyMoment(facts({ failed: true, openedEmailLink: true }), none), null);
   assert.equal(keyMoment(facts({ urlChanged: true, url: "https://admin.typeform.com/workspaces", hasLoginFields: false }), none), null);
@@ -134,6 +138,43 @@ test("in a real page: a label pairs with the value beside it, and with an ID-lik
     assert.deepEqual(values, ["1234567890123456", "157730590492196864", "abcdEFGHijkl", "x1y2z3w4v5"].sort());
     const all = (await page.evaluate("window.__agentBlur.values()")) as string[];
     for (const word of ["scope", "token_type", "expires_in"]) assert.ok(!all.includes(word), `${word} stays readable`);
+  } finally {
+    await browser.close();
+  }
+});
+
+test("phone numbers and card numbers are private; IDs, dates, prices and timestamps are not (14 December 2026)", () => {
+  for (const s of ["Call +1 415 555 0132", "We sent a code to +91 98765 43210", "(415) 555-0132", "415-555-0132", "4242 4242 4242 4242", "5555-5555-5555-4444", "4000056655665556"]) assert.ok(looksPrivate(s), s);
+  for (const s of ["157730590492196864", "1765700000000", "2026-12-14", "$1,299.00", "version 1.65.2", "Code 482913"]) assert.equal(looksPrivate(s), false, s);
+  for (const l of ["Phone", "Phone number", "Mobile number:", "Card number", "Credit card", "CVC", "CVV", "Expiry date", "MM / YY", "Name on card", "Cardholder name"]) assert.ok(isPrivateLabel(l), l);
+  for (const l of ["Add a phone number to secure your account", "Payment method", "Billing address"]) assert.equal(isPrivateLabel(l), false, l);
+  const out = hidePrivate("Phone: 98765 43210\nCard ending 4242 4242 4242 4242\nDiscord app 157730590492196864\nPosted at 1765700000000");
+  assert.ok(!out.includes("98765 43210"));
+  assert.ok(!out.includes("4242 4242 4242 4242"));
+  assert.ok(out.includes("157730590492196864"));
+  assert.ok(out.includes("1765700000000"));
+});
+
+test("in a real page: phone and card fields are blurred, by type, autocomplete, name or label", { skip: !executablePath() && "no browser on this machine" }, async () => {
+  const { chromium } = await import("playwright-core");
+  const browser = await chromium.launch({ executablePath: executablePath()!, headless: true });
+  try {
+    const page = await browser.newPage();
+    await page.setContent(`
+      <input id="a" type="tel" value="+1 415 555 0132">
+      <input id="b" autocomplete="cc-number" value="4242424242424242">
+      <input id="c" name="cvc" value="123">
+      <label>Expiry date <input id="d" value="12/29"></label>
+      <input id="e" name="company" value="Acme">
+      <p id="f">We texted +44 7700 900123</p>
+      <p id="g">Discord app 157730590492196864</p>
+    `);
+    await page.evaluate(BLUR_SCRIPT([]));
+    const blurred = (await page.evaluate("[...document.querySelectorAll('[data-agent-private]')].map((e) => e.id)")) as string[];
+    assert.deepEqual(blurred.sort(), ["a", "b", "c", "d"]);
+    const all = (await page.evaluate("window.__agentBlur.values()")) as string[];
+    assert.ok(all.includes("+44 7700 900123"));
+    assert.ok(!all.some((v) => v.includes("157730590492196864")));
   } finally {
     await browser.close();
   }

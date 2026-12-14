@@ -1,7 +1,9 @@
 import type { ReactNode } from "react";
 import { COMPOSIO_CONTACTS, type HelpContact } from "@/lib/guide/composio-contacts";
+import { ContactKindIcon } from "@/components/ContactIcons";
 
-/** One group of contacts: a company and the channels it offers. */
+/** One group of contacts: a company and the channels it offers, as a grid of tiles (icon and kind, then the link).
+ * What each contact is for (useFor) is not shown here; the agent prompt still carries it. */
 function ContactGroup({ title, icon, contacts, empty }: { title: string; icon: ReactNode; contacts: HelpContact[]; empty: string }) {
   return (
     <div className="contacts-group">
@@ -12,16 +14,16 @@ function ContactGroup({ title, icon, contacts, empty }: { title: string; icon: R
       {contacts.length === 0 ? (
         <p className="muted">{empty}</p>
       ) : (
-        <ul className="contacts-list">
+        <ul className="contacts-tiles">
           {contacts.map((c, i) => (
             <li key={i}>
-              <span className="label contacts-kind">{c.kind}</span>
-              <span className="contacts-main">
-                <a href={c.url} target="_blank" rel="noreferrer">
-                  {c.name}
-                </a>
-                <span className="contacts-use">{c.useFor}</span>
+              <span className="label contacts-kind">
+                <ContactKindIcon kind={c.kind} />
+                {c.kind}
               </span>
+              <a href={c.url} target="_blank" rel="noreferrer">
+                {c.name}
+              </a>
             </li>
           ))}
         </ul>

@@ -15,8 +15,20 @@
 const EMAIL_SRC = String.raw`[A-Za-z0-9._%+\-]+@(?!(?:example|company|domain|email|yourcompany|acme)\.)[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.[A-Za-z]{2,}`;
 /** A long random code: 20 or more letters, digits, "-" or "_" in one run, with at least one letter and one digit. */
 const LONG_SRC = String.raw`(?<![A-Za-z0-9_\-])(?=[A-Za-z0-9_\-]*[0-9])(?=[A-Za-z0-9_\-]*[A-Za-z])[A-Za-z0-9_\-]{20,}(?![A-Za-z0-9_\-])`;
+/**
+ * A card number: 13 to 19 digits, in groups split by single spaces or "-". Only a run that passes the card digit check
+ * (Luhn) and starts with 2 to 6, as every card brand's numbers do, counts. So long IDs and timestamps (which start
+ * with 1) stay readable (Aryan, 14 December 2026).
+ */
+const CARD_SRC = String.raw`(?<![\d\-])[2-6](?:[ \-]?\d){12,18}(?![\d\-])`;
+/**
+ * A phone number: one that starts with "+" and a country code (at least 8 digits), or a US-style number
+ * ("(415) 555-0132", "415-555-0132"). Plain digit runs are not phone numbers by look; a phone field or a phone label
+ * marks those (Aryan, 14 December 2026).
+ */
+const PHONE_SRC = String.raw`(?<![\w+])(?:\+\d{1,3}(?:[ .\-]?\(?\d{1,5}\)?){2,5}|\(\d{3}\) ?\d{3}[ .\-]\d{4}|\d{3}[.\-]\d{3}[.\-]\d{4})(?![\w])`;
 /** A short label that names a private value. Matched against the whole label, with an optional colon or star. */
-const LABEL_SRC = String.raw`^(?:(?:oauth |app |application |api )?client[ _\-]?(?:id|secret|key)|consumer (?:key|secret)|(?:app|application) (?:key|secret)|(?:api|access|secret|private|signing|app)[ _\-]?(?:keys?|tokens?|secrets?)|(?:access|refresh|bearer|bot|auth|verification|personal access) tokens?|tokens?|secrets?|password|user[ _\-]?name|login|account name|e-?mail(?: address)?|(?:verification|confirmation|one[ \-]time|security|login|2fa|otp) code|otp|passcode)\s*[:*]?\s*$`;
+const LABEL_SRC = String.raw`^(?:(?:oauth |app |application |api )?client[ _\-]?(?:id|secret|key)|consumer (?:key|secret)|(?:app|application) (?:key|secret)|(?:api|access|secret|private|signing|app)[ _\-]?(?:keys?|tokens?|secrets?)|(?:access|refresh|bearer|bot|auth|verification|personal access) tokens?|tokens?|secrets?|password|user[ _\-]?name|login|account name|e-?mail(?: address)?|(?:verification|confirmation|one[ \-]time|security|login|2fa|otp) code|otp|passcode|(?:(?:mobile|cell|work|home) )?(?:phone|mobile)(?: number| no\.?)?|telephone(?: number)?|(?:credit |debit )?card(?: number| no\.?)?|(?:credit|debit) card|cvc|cvv|cvc2|cvv2|card (?:security code|verification code|code)|expiry(?: date)?|expiration(?: date)?|exp\.?(?: date)?|mm ?\/ ?yy|(?:name on card|cardholder(?: name)?|card ?holder(?: name)?))\s*[:*]?\s*$`;
 /** A label of the app's client ID: when one is shown with a value, the app was created. */
 const CLIENT_ID_SRC = String.raw`^(?:oauth |app |application )?client[ _\-]?(?:id|key)\s*[:*]?\s*$|^consumer key\s*[:*]?\s*$`;
 /** Words on buttons that sit beside a private value. They are not the value. */
@@ -24,6 +36,31 @@ const ACTION_SRC = String.raw`^(?:show|hide|copy|copied|reveal|edit|regenerate|g
 
 const EMAIL = new RegExp(EMAIL_SRC, "g");
 const LONG = new RegExp(LONG_SRC, "g");
+const CARD = new RegExp(CARD_SRC, "g");
+const PHONE = new RegExp(PHONE_SRC, "g");
+
+/** The card digit check (Luhn) on the digits of a text. Also used inside the page script, so it is plain JavaScript. */
+function luhnOk(s: string): boolean {
+  const d = s.replace(/\D/g, "");
+  if (d.length < 13 || d.length > 19) return false;
+  let sum = 0;
+  for (let i = 0; i < d.length; i++) {
+    let n = d.charCodeAt(d.length - 1 - i) - 48;
+    if (i % 2 === 1) { n *= 2; if (n > 9) n -= 9; }
+    sum += n;
+  }
+  return sum % 10 === 0;
+}
+
+/** A phone number by look has at least 8 digits; fewer is a code, a price or a part of a date. */
+function phoneOk(s: string): boolean {
+  return s.replace(/\D/g, "").length >= 8;
+}
+
+/** A card number or a phone number by look, with their checks. */
+function isCardOrPhone(s: string): boolean {
+  return (new RegExp(`^${CARD_SRC}$`).test(s) && luhnOk(s)) || (new RegExp(`^${PHONE_SRC}$`).test(s) && phoneOk(s));
+}
 const LABEL = new RegExp(LABEL_SRC, "i");
 const CLIENT_ID = new RegExp(CLIENT_ID_SRC, "i");
 const ACTION = new RegExp(ACTION_SRC, "i");
@@ -43,9 +80,9 @@ export function isPrivateLabel(s: string): boolean {
   return t.length > 0 && t.length <= 40 && LABEL.test(t);
 }
 
-/** A piece of text that is private by its look alone: an email address or a long random code. */
+/** A piece of text that is private by its look alone: an email address, a long random code, a card number or a phone number. */
 export function looksPrivate(s: string): boolean {
-  return new RegExp(EMAIL_SRC).test(s) || new RegExp(LONG_SRC).test(s);
+  return new RegExp(EMAIL_SRC).test(s) || new RegExp(LONG_SRC).test(s) || [...s.matchAll(CARD), ...s.matchAll(PHONE)].some((m) => isCardOrPhone(m[0]));
 }
 
 export type LabelPair = { label: string; value: string };
@@ -88,6 +125,7 @@ export function hidePrivate(text: string, known: Iterable<string> = []): string 
   let out = text;
   for (const v of [...new Set(known)].filter((k) => k && k.trim().length >= 3).sort((a, b) => b.length - a.length)) out = out.split(v).join(HIDDEN);
   out = out.replace(EMAIL, HIDDEN).replace(LONG, HIDDEN);
+  out = out.replace(CARD, (m) => (luhnOk(m) ? HIDDEN : m)).replace(PHONE, (m) => (phoneOk(m) ? HIDDEN : m));
   const values = labelPairsInText(out)
     .map((p) => p.value)
     .filter((v) => v !== HIDDEN);
@@ -119,10 +157,13 @@ export function hidePrivateDeep<T>(value: T, known: Iterable<string>): T {
 export const BLUR_SCRIPT = (known: string[]) => `(() => {
   if (window.__agentBlur) return;
   const known = new Set(${JSON.stringify(known)});
-  const EMAIL = ${JSON.stringify(EMAIL_SRC)}, LONG = ${JSON.stringify(LONG_SRC)};
+  const EMAIL = ${JSON.stringify(EMAIL_SRC)}, LONG = ${JSON.stringify(LONG_SRC)}, CARD = ${JSON.stringify(CARD_SRC)}, PHONE = ${JSON.stringify(PHONE_SRC)};
+  // The card digit check (Luhn) and the phone digit count, as in luhnOk and phoneOk above.
+  const luhnOk = (s) => { const d = s.replace(/\\D/g, ""); if (d.length < 13 || d.length > 19) return false; let sum = 0; for (let i = 0; i < d.length; i++) { let n = d.charCodeAt(d.length - 1 - i) - 48; if (i % 2 === 1) { n *= 2; if (n > 9) n -= 9; } sum += n; } return sum % 10 === 0; };
+  const phoneOk = (s) => s.replace(/\\D/g, "").length >= 8;
   const LABEL = new RegExp(${JSON.stringify(LABEL_SRC)}, "i");
   const ACTION = new RegExp(${JSON.stringify(ACTION_SRC)}, "i");
-  const FIELD_NAME = /e-?mail|user[_-]?name|^user$|login|otp|passcode|one-time-code|token|secret|api[_-]?key|client[_-]?(?:id|secret)/i;
+  const FIELD_NAME = /e-?mail|user[_-]?name|^user$|login|otp|passcode|one-time-code|token|secret|api[_-]?key|client[_-]?(?:id|secret)|phone|mobile|\\btel\\b|cc-?(?:number|csc|exp|name)|card[_-]?(?:number|no|holder)|cardnumber|cvc|cvv|\\bcsc\\b/i;
   const BLUR = "blur(6px) brightness(0.72)";
   const MAX_WORDS = ${MAX_WORDS};
   const SEPARATOR_ONLY = new RegExp(${JSON.stringify(SEPARATOR_ONLY_SRC)});
@@ -137,6 +178,8 @@ export const BLUR_SCRIPT = (known: string[]) => `(() => {
     const out = [];
     for (const k of known) { if (k.length < 3) continue; let i = t.indexOf(k); while (i >= 0) { out.push([i, i + k.length]); i = t.indexOf(k, i + k.length); } }
     for (const src of [EMAIL, LONG]) for (const m of t.matchAll(new RegExp(src, "g"))) out.push([m.index, m.index + m[0].length]);
+    for (const m of t.matchAll(new RegExp(CARD, "g"))) if (luhnOk(m[0])) out.push([m.index, m.index + m[0].length]);
+    for (const m of t.matchAll(new RegExp(PHONE, "g"))) if (phoneOk(m[0])) out.push([m.index, m.index + m[0].length]);
     return out;
   };
   const scanText = (node) => {
@@ -157,8 +200,8 @@ export const BLUR_SCRIPT = (known: string[]) => `(() => {
     if (/^(hidden|submit|button|checkbox|radio|file|image|reset|range|color)$/.test(type)) return;
     const label = labelOfInput(el);
     const value = el.value || "";
-    const named = FIELD_NAME.test([el.name, el.id, el.getAttribute("autocomplete")].join(" ")) || /password|new-password|current-password|username|email|one-time-code/.test((el.getAttribute("autocomplete") || "").toLowerCase());
-    if (type === "password" || type === "email" || named || isLabel(label) || (value && matchesIn(value).length)) blurEl(el);
+    const named = FIELD_NAME.test([el.name, el.id, el.getAttribute("autocomplete")].join(" ")) || /password|new-password|current-password|username|email|one-time-code|\\btel|cc-/.test((el.getAttribute("autocomplete") || "").toLowerCase());
+    if (type === "password" || type === "email" || type === "tel" || named || isLabel(label) || (value && matchesIn(value).length)) blurEl(el);
     if (value && isLabel(label)) pairs.set(el, { label, value });
   };
   // The text between two siblings: words there mean the second one is not the first one's value.

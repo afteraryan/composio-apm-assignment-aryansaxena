@@ -1,6 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { useEffect, useId, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import Logo from "@/components/Logo";
 import Meter from "@/components/Meter";
 import type { DifficultyLevel } from "@/lib/guide/schema";
@@ -80,6 +80,19 @@ export default function SearchBox({
   // Nothing matched as typed, only names a few letters away: they show as "Did you mean?" and the first is
   // highlighted, so Enter opens it. The Research row stays below for a name that is spelled right.
   const typoMode = rows.some((r) => r.kind !== "research" && r.typo);
+  // "/" anywhere on the page, outside a text field, jumps to the search box.
+  const inputRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      e.preventDefault();
+      inputRef.current?.focus();
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
   useEffect(() => {
     if (typoMode) setActive(0);
   }, [input, typoMode]);
@@ -245,6 +258,7 @@ export default function SearchBox({
       <div className="search-row">
         <div className="search-field">
           <input
+            ref={inputRef}
             id={`${id}-input`}
             role="combobox"
             aria-expanded={showList}
@@ -273,6 +287,11 @@ export default function SearchBox({
             spellCheck={false}
             required
           />
+          {!input && (
+            <kbd className="search-kbd" aria-hidden="true" title="Press / to search">
+              /
+            </kbd>
+          )}
           <div className={`sugg-pop${busy ? " is-busy" : ""}`} hidden={!showList}>
             <div id={listId} role="listbox" aria-label="Suggestions" className={`sugg-list${both ? " has-both" : ""}`}>
               {typoMode && (

@@ -27,10 +27,11 @@ export function LiveSection({ live, id, title, children, partial, rail }: { live
     v.line || showMark ? (
       <span className="lv-head-r">
         {v.line && (
-          <span key={v.line} className={`lv-line${v.idle || v.quiet ? " idle" : ""}`} title={v.line}>
-            {/* A run that stopped has no agent at work on this section: no robot. */}
+          <span className={`lv-line${v.idle || v.quiet ? " idle" : ""}`} title={v.line}>
+            {/* A run that stopped has no agent at work on this section: no robot. The robot stays mounted when the
+                sentence changes; only the text is keyed, so a new sentence fades in softly and the robot does not blink. */}
             {v.state !== "stopped" && <LiveBot tool={v.tool} state={v.idle ? "wait" : "live"} small />}
-            <span className="lv-line-t">{v.line}</span>
+            <span key={v.line} className="lv-line-t">{v.line}</span>
           </span>
         )}
         {showMark && (

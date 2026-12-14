@@ -381,6 +381,52 @@ export const MILESTONES = ["Email verified", "Account created", "App registered"
 export type Milestone = (typeof MILESTONES)[number];
 
 /**
+ * Tools where the agent chose the address itself. A page it opened by address proves nothing about an account: a
+ * public console page has no login form either (Gmail, 13 December 2026: a Cloud Console page opened after the email
+ * code was marked "Account created", though sign-up failed at the terms step and no account was made).
+ */
+export const ADDRESS_TOOLS: readonly string[] = ["navigate", "read_doc"];
+
+/**
+ * Whether an "Account created" mark holds by today's rule: given on the primary method, after an action on the page
+ * (a click, typing, an email link), not on a page the agent opened by address. Asana and Typeform, 13 December 2026:
+ * a docs page read for another method got the mark.
+ */
+export function accountMarkHolds(c: Pick<LoggedCall, "tool" | "method"> & { key?: string }): boolean {
+  return c.key === "Account created" && playerOf(c) === PLAYERS.primary && !ADDRESS_TOOLS.includes(c.tool);
+}
+
+/**
+ * Re-judge a saved run's "Account created" marks by accountMarkHolds, once, on load (upgradeGuide in store.ts and the
+ * run page's saved events), so every page reads the same facts. A mark that fails is removed. When the run's outcome
+ * "account_created" came only from such a mark, it becomes what the agent's own report says of the primary method:
+ * "blocked" when it was blocked, else "stuck". Changes the object it is given.
+ */
+export function upgradeAccountMarks(w: unknown): void {
+  const x = w as {
+    signUp?: { outcome?: unknown; appCreatedAt?: unknown; calls?: unknown };
+    methodResults?: { name?: unknown; status?: unknown }[];
+    videos?: { moments?: { callId?: unknown; key?: unknown }[] }[];
+  } | null;
+  const s = x && typeof x === "object" ? x.signUp : null;
+  if (!s || typeof s !== "object" || !Array.isArray(s.calls)) return;
+  const calls = s.calls as (Pick<LoggedCall, "tool" | "method"> & { key?: string })[];
+  const removed = new Set<string>();
+  for (const c of calls) {
+    if (c && c.key === "Account created" && !accountMarkHolds(c)) {
+      delete c.key;
+      removed.add((c as { id?: string }).id ?? "");
+    }
+  }
+  // The videos' key moments are copies of the marks: the same ones go.
+  for (const v of x?.videos ?? []) if (v && Array.isArray(v.moments)) v.moments = v.moments.filter((m) => !(m?.key === "Account created" && removed.has(String(m.callId))));
+  if (!removed.size || s.outcome !== "account_created" || s.appCreatedAt) return;
+  if (calls.some((c) => c?.key === "Account created" || c?.key === "App registered")) return;
+  const own = (x?.methodResults ?? []).find((r) => typeof r?.name === "string" && isPrimary(r.name));
+  s.outcome = own?.status === "blocked" ? "blocked" : "stuck";
+}
+
+/**
  * What the sign-up agent reached, by code's own proof, kept apart from what stopped it (Aryan, 12 December 2026): the
  * milestones code marked on its calls. A registered app implies the account. Guides saved before the marks existed
  * fall back to their outcome.

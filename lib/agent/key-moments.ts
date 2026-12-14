@@ -44,6 +44,14 @@ export type MomentFacts = {
   hasLoginFields: boolean;
   /** The password was typed earlier in the run. */
   passwordTyped: boolean;
+  /** The action is on the primary method, the only one that signs up. */
+  primary: boolean;
+  /**
+   * The agent chose the address itself (navigate, read_doc). Such a page never proves an account: Gmail, 13 December
+   * 2026, a Cloud Console page opened by address had no login form and was marked "Account created" though no account
+   * was made. See accountMarkHolds in lib/guide/walkthrough.ts, which applies the same rule to saved runs.
+   */
+  openedByAddress: boolean;
 };
 
 const SIGNUP_PATH = /sign[-_]?up|sign[-_]?in|log[-_]?in|register|verify|confirm|auth|password|join|create[-_]?account/i;
@@ -67,7 +75,7 @@ export function keyMoment(f: MomentFacts, given: ReadonlySet<string>): KeyLabel 
   } catch {
     return null;
   }
-  if ((f.passwordTyped || given.has(KEY_LABELS.emailVerified)) && f.urlChanged && !f.hasLoginFields && !SIGNUP_PATH.test(path)) return first(KEY_LABELS.accountCreated);
+  if (f.primary && !f.openedByAddress && (f.passwordTyped || given.has(KEY_LABELS.emailVerified)) && f.urlChanged && !f.hasLoginFields && !SIGNUP_PATH.test(path)) return first(KEY_LABELS.accountCreated);
   return null;
 }
 

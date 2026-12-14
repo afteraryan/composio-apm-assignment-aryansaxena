@@ -12,7 +12,7 @@
  */
 import type { GuideStep, RunEvent } from "../guide/schema";
 import { displayOrder } from "../guide/session-code";
-import { PLAYERS, isPrimary, methodTitle, playerOf, primaryName, sameMethod, upgradeMethodNames, wasTried, type Line, type LoggedCall, type MethodStatus, type Player, type Walkthrough, type WalkthroughEventData } from "../guide/walkthrough";
+import { PLAYERS, isPrimary, methodTitle, playerOf, primaryName, accountMarkHolds, sameMethod, upgradeAccountMarks, upgradeMethodNames, wasTried, type Line, type LoggedCall, type MethodStatus, type Player, type Walkthrough, type WalkthroughEventData } from "../guide/walkthrough";
 import { REACHED_SHORT, callSummary as shownOutput } from "../../components/ProofWalkthrough";
 import { SIGN_UP_TAG, TIME_NOTE, firstLine, signUpLabel, stopTextOf } from "../guide/signup-view";
 import { host, sec, type Activity, type AgentView, type PhaseView } from "./model";
@@ -220,6 +220,7 @@ export function reduceWalk(s: WalkState, e: RunEvent): WalkState {
   if (d.type === "done") {
     if (!d.walkthrough) return s;
     upgradeMethodNames(d.walkthrough);
+    upgradeAccountMarks(d.walkthrough);
     return { ...s, first, done: { walkthrough: d.walkthrough, seq: e.seq, t: sec(e) } };
   }
   if (!d.call?.id) return s;
@@ -227,7 +228,9 @@ export function reduceWalk(s: WalkState, e: RunEvent): WalkState {
   // them as today's names.
   const legacy: Record<string, string> = { create_by_code: PLAYERS.create_by_code, browser: PLAYERS.browser, sign_up: PLAYERS.primary };
   const named = d.player ? (legacy[d.player] ?? primaryName(d.player)) : playerOf(d.call);
-  const c: WalkCall = { call: d.call, player: named, seq: e.seq, t: sec(e), message: e.message || null };
+  // An "Account created" mark that fails today's rule (accountMarkHolds) is not shown, the same as on the guide page.
+  const call = d.call.key === "Account created" && !accountMarkHolds(d.call) ? { ...d.call, key: undefined } : d.call;
+  const c: WalkCall = { call, player: named, seq: e.seq, t: sec(e), message: e.message || null };
   return { ...s, first, calls: [...s.calls.filter((x) => x.call.id !== d.call.id), c] };
 }
 

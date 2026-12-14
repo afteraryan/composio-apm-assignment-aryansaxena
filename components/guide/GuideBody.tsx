@@ -40,7 +40,7 @@ import { PERSON_REASONS, PLAYERS, accountStep, isPrimary, primaryName, agentVeri
 import MethodStatusTag from "@/components/MethodStatusTag";
 import MethodBoxes from "@/components/guide/MethodBoxes";
 import { methodsView, type MethodView } from "@/lib/guide/alternate-methods";
-import { agentFriendly, agentReportedWorked, createByCodeOpened } from "@/lib/guide/agent-friendly";
+import { agentFriendly, agentFriendlyWays, createByCodeOpened, mcpServerOnly } from "@/lib/guide/agent-friendly";
 import { LiveSection, type LiveGuide } from "@/components/guide/LiveSection";
 
 /** The provider's name without a bracketed note, for example "Acme" from "Acme (Acme Cloud Platform)". */
@@ -839,6 +839,7 @@ function Sidebar({ g, contactsShown, agentFoundShown }: { g: Guide; contactsShow
         </a>
       </div>
       {agentFriendly(g) && <AgentFriendlyChip g={g} methods={methods} />}
+      {mcpServerOnly(g) && <McpOnlyNote g={g} methods={methods} />}
       <div className="side-block">
         <p className="side-label">
           {noOauth ? (
@@ -951,36 +952,52 @@ function methodAnchor(name: string, methods: MethodView[] | null): string {
 }
 
 /**
- * The agent-friendly chip: hovering or focusing it lists the ways our agent got through; each, and the chip itself,
- * goes to that way on this page (Aryan, 12 December 2026), not to the evidence page.
+ * The agent-friendly chip: hovering or focusing it lists the ways our agent got an OAuth app for the main API
+ * (agentFriendlyWays); each, and the chip itself, goes to that way on this page (Aryan, 12 December 2026), not to the
+ * evidence page. A code result shown inside a method's box takes that box's name.
  */
 function AgentFriendlyChip({ g, methods }: { g: Guide; methods: MethodView[] | null }) {
-  // Every method that worked for our agent, by name only (Aryan, 12 December 2026): the main route and any alternate
-  // method, whether code checked it or the agent reported it. A code result shown inside a method's box takes that
-  // box's name.
-  const names: string[] = [];
-  const add = (n: string) => !names.includes(n) && names.push(n);
-  for (const m of methodStatuses(g).filter((x) => x.status === "worked")) {
-    const box = m.name === PLAYERS.create_by_code ? methods?.find((x) => x.result?.createByCode) : undefined;
-    add(box ? box.name : primaryName(m.name));
-  }
-  for (const m of methods ?? []) if (m.result?.status === "worked") add(m.name);
-  for (const n of agentReportedWorked(g)) add(primaryName(n));
-  const anchor = (name: string) => methodAnchor(name, methods);
+  // Code's open registration is named for what it did, not for the method box it is shown in: that box may be named
+  // after the MCP server even when the registration was at the main login server (Typeform, 14 December 2026).
+  const ways = agentFriendlyWays(g).map((n) => {
+    if (n !== PLAYERS.create_by_code) return { text: methodTitle(primaryName(n)), href: methodAnchor(primaryName(n), methods) };
+    const box = methods?.find((x) => x.result?.createByCode);
+    return { text: "Registered by our code, with no account", href: box ? methodAnchor(box.name, methods) : "#other-ways" };
+  });
   return (
     <div className="side-block side-row af-wrap">
-      <a className="side-agent-friendly" href={names[0] ? anchor(names[0]) : "#steps"} aria-describedby="af-ways">
+      <a className="side-agent-friendly" href={ways[0]?.href ?? "#steps"} aria-describedby="af-ways">
         <AgentVerifiedTag text="Agent-friendly" />
       </a>
       <div className="af-pop" id="af-ways" role="tooltip">
-        <p className="af-title">What worked for our agent</p>
+        <p className="af-title">How our agent got an OAuth app</p>
         <ul>
-          {names.map((n) => (
-            <li key={n}>
-              <a href={anchor(n)}>{methodTitle(n)}</a>
+          {ways.map((w) => (
+            <li key={w.text}>
+              <a href={w.href}>{w.text}</a>
             </li>
           ))}
         </ul>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * "MCP checked", apart from the badge (Aryan, 14 December 2026): the provider's MCP server gave our agent a client ID
+ * with no account. That client works with the MCP server's tools, not with the main API the guide's steps set up, so it
+ * does not earn the Agent-friendly badge. Wording chosen by Aryan: short chip, the tested fact on hover.
+ */
+function McpOnlyNote({ g, methods }: { g: Guide; methods: MethodView[] | null }) {
+  const box = methods?.find((x) => x.result?.createByCode);
+  return (
+    <div className="side-block side-row af-wrap">
+      <a className="side-mcp-only" href={box ? methodAnchor(box.name, methods) : "#other-ways"} aria-describedby="mcp-only-why">
+        <span className="tag">MCP checked</span>
+      </a>
+      <div className="af-pop" id="mcp-only-why" role="tooltip">
+        <p className="af-title">What we checked</p>
+        <p className="af-text">{g.provider.name}&apos;s MCP server gives any app a client ID, with no account. Tested by our agent.</p>
       </div>
     </div>
   );
@@ -1231,6 +1248,9 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
   const contactsShown = composioShown || g.contacts === null || (g.contacts ?? []).length > 0;
   const methodItems = (methods ?? []).map((m) => ({
     ...m,
+    // With no walkthrough (never started: a guide with no OAuth, too little time left, or it failed), nobody tried
+    // any method, so a box shows no chip rather than "Not tried" (Aryan, 14 December 2026). A result from our code stays.
+    result: !raw.walkthrough && m.result.by === null ? null : m.result,
     sources: sourcesOf.get(m.id) ?? [],
     values: valuesOf.get(m.id),
     codeRef: !tested && byCodeN !== null ? <WalkRef slug={g.slug} n={byCodeN} /> : null,
@@ -1244,7 +1264,7 @@ export default function GuideBody({ raw, live = null, head = null }: { raw: Guid
   // The Steps heading is marked agent-friendly only when the main route worked and no step says our agent stopped
   // (Aryan, 13 December 2026: a green heading over a yellow "Agent stopped" step contradicted itself).
   const mainWorked =
-    (methodStatuses(raw).some((m) => m.name === PLAYERS.primary && m.status === "worked") || agentReportedWorked(raw).some((n) => isPrimary(n))) &&
+    agentFriendlyWays(raw).includes(PLAYERS.primary) &&
     !walks.some((x) => x?.stopped || x?.stopNote);
   return (
     <RefsProvider items={items} evidenceHref={`/guides/${g.slug}/evidence`}>
