@@ -1,5 +1,6 @@
 import { promises as fs } from "node:fs";
 import path from "node:path";
+import { isHiddenGuide } from "@/lib/guide/adult";
 import { isSafeId } from "@/lib/guide/store";
 import { WALKTHROUGHS_DIR } from "@/lib/guide/walkthrough-store";
 
@@ -12,7 +13,7 @@ const VIDEO = /^video-[a-z0-9]{1,80}\.mp4$/;
 /** Serves a screenshot or a method's video our walkthrough agent saved for a guide. Read only. Videos answer range requests, so players can seek. */
 export async function GET(req: Request, { params }: { params: Promise<{ slug: string; file: string }> }) {
   const { slug, file } = await params;
-  const kind = !isSafeId(slug) ? null : SCREENSHOT.test(file) ? "image/jpeg" : VIDEO.test(file) ? "video/mp4" : null;
+  const kind = !isSafeId(slug) || isHiddenGuide(slug) ? null : SCREENSHOT.test(file) ? "image/jpeg" : VIDEO.test(file) ? "video/mp4" : null;
   const data = kind ? await fs.readFile(path.join(WALKTHROUGHS_DIR, slug, file)).catch(() => null) : null;
   if (!kind || !data) return new Response("Not found", { status: 404 });
   const headers: Record<string, string> = { "content-type": kind, "cache-control": "public, max-age=300", "x-content-type-options": "nosniff" };

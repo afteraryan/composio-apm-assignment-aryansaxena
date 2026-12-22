@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import RecordVisit from "@/components/home/RecordVisit";
+import { ADULT_MESSAGE, isAdultName } from "@/lib/guide/adult";
 import { readGuide } from "@/lib/guide/store";
+import { RefusedGuide } from "@/components/StartFlow";
 import { NotFoundCard } from "@/components/run/NoResultCard";
 import RunView from "@/components/run/RunView";
 import GuideBody from "@/components/guide/GuideBody";
@@ -8,11 +10,15 @@ import { noResultOf, shownName } from "@/lib/guide/no-result";
 import { outcomeOf } from "@/lib/guide/outcome";
 import { activeRunForSlug } from "@/lib/agent/run";
 import { runProps } from "@/lib/run-view/run-props";
+import { knownPairs, libraryEntry } from "@/lib/search/entries";
+import { readAllGuides } from "@/lib/ui/claims";
+import { logoSrc } from "@/lib/ui/format";
 
 export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  if (isAdultName(slug)) return { title: "Adult content is not supported", robots: { index: false } };
   const g = await readGuide(slug).catch(() => null);
   if (g && outcomeOf(g) === "provider_not_found") return { title: `No app called ${shownName(g.input, g.provider.name)} was found` };
   if (!g) return { title: activeRunForSlug(slug) ? "Research in progress - OAuth setup guides" : "Guide not found" };
@@ -32,6 +38,14 @@ const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
  */
 export default async function GuidePage({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<Search> }) {
   const { slug } = await params;
+  if (isAdultName(slug)) {
+    const library = (await readAllGuides()).map((g) => libraryEntry(g, logoSrc(g)));
+    return (
+      <div className="wrap start-page">
+        <RefusedGuide message={ADULT_MESSAGE} library={library} known={knownPairs} />
+      </div>
+    );
+  }
   const asked = one((await searchParams).run) ?? null;
   const raw = await readGuide(slug).catch(() => null);
   const running = activeRunForSlug(slug);

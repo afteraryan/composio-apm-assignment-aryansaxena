@@ -198,6 +198,25 @@ function Refusal({ message }: { message: string }) {
   );
 }
 
+const GoHome = () => (
+  <p className="ask-home">
+    <Link className="btn btn-light ask-btn" href="/">
+      Go back to home
+    </Link>
+  </p>
+);
+
+/** A guide address that is refused (an adult website): the search box, the reason and the way home, as after a refused search. */
+export function RefusedGuide({ message, library, known }: { message: string; library: LibraryEntry[]; known: [string, string][] }) {
+  return (
+    <>
+      <SearchBox library={library} known={known} />
+      <Refusal message={message} />
+      <GoHome />
+    </>
+  );
+}
+
 export default function StartFlow({
   name,
   refresh,
@@ -249,11 +268,7 @@ export default function StartFlow({
       ) : (
         <Refusal message={answer.error} />
       )}
-      <p className="ask-home">
-        <Link className="btn btn-light ask-btn" href="/">
-          Go back to home
-        </Link>
-      </p>
+      <GoHome />
     </>
   );
 }

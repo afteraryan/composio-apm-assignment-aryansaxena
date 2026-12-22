@@ -80,6 +80,7 @@ export const dataDir = (): string => process.env.GUIDES_DATA_DIR ?? `${process.c
 
 export const MSG = {
   capReached: "Live research has reached its spending limit for now. The guides in the library still work.",
+  hiddenGuide: "This guide is not available.",
   notConfigured: "Live research is not configured on this server.",
   visitorSearchLimit: (n: number) => `You have searched for ${n} new apps today, which is the limit for this demo. Guides that already exist still open.`,
   dailyLimit: "This demo has reached its limit of new guides for today. The guides in the library still work. Try again tomorrow.",

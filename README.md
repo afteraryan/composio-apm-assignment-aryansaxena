@@ -124,6 +124,18 @@ Both are cases where reading the docs alone would have given the wrong answer.
 - **The server is one instance.** Runs in progress live in memory, so a deploy cuts off a run in progress.
 - **Per-visitor limits depend on the client address** the host reports; this has not been tested with many real visitors at once.
 
+## Adult websites are refused: what happened and how it was fixed
+
+On 23 December 2026, starting at 3:12 am IST, visitors to the live site generated guides for three adult websites. The tool had no rule against it, so it researched them like any other app and published the guides, two of them with a recording of the agent's browser.
+
+- **3:12 am IST:** the first guide was requested. Two more followed at 3:16 am IST.
+- **3:19 am IST:** I saw it and started on a fix.
+- **3:40 am IST:** the fix was live, 21 minutes later.
+
+Known adult websites are now refused before any research starts. For websites not on the list, the AI check that runs before research also decides whether the site is adult. It was tested on five real adult websites that are not on the list and on the page text of six made-up ones, three adult and three harmless, and got all 11 right. The three guides are removed from the website.
+
+What can still get through: a website whose page does not look adult and that web search knows nothing about.
+
 ## Run it locally
 
 You need Node 24 (the version the server uses; Node 20 or newer should work) and a logged-in Claude Code on the same machine. Local runs use that login, so no API key is needed.

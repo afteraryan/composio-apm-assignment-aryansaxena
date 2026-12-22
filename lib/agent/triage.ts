@@ -2,6 +2,7 @@
  * Cheap first step: reject junk before spending, and resolve the provider's name and slug.
  */
 import { z } from "zod";
+import { ADULT_MESSAGE, isAdultName } from "../guide/adult";
 import { isDeployed, MSG } from "../spend/config";
 import { oneShot } from "./sdk";
 import { probeSite, type SitePage } from "./site-probe";
@@ -50,6 +51,7 @@ const TriageSchema = z.object({
     .string()
     .nullable()
     .describe("The address of the official documentation for developers of the product named in canonicalName, as the instructions say."),
+  adultContent: z.boolean().describe("Whether the product or site named in canonicalName is an adult one, as the instructions say."),
 });
 
 export const SYSTEM = `You check one piece of text that a visitor typed into the search box of a tool that writes OAuth app setup guides. A guide explains how a developer registers an OAuth app with a provider: a software product, online service or website whose users' data a third-party app can access with the user's permission. Your answer decides whether a full research run starts for this text. That run costs about forty cents, so it should start only for a real product. When no run starts, the visitor sees your answer and can correct the spelling, give the product's website, or ask for the research anyway.
@@ -72,6 +74,7 @@ Outcomes (choose exactly one)
 Fields
 - canonicalName: for provider, the product's name written the way the product writes it, using its Latin-letter name when it has one. Without extra words the visitor added, unless they name a separate product. For website_no_app, the site's name. For typo, the name of the product the visitor most likely meant. For not_found and not_provider, the text as typed.
 - developerDocsUrl: for provider, the address of the product's official documentation for developers, from your searches, the page or what you already know; null when you know of none.
+- adultContent: true when the main purpose of the product or site named in canonicalName is pornography or other sexually explicit content or services, judged from your searches, the page or what you already know. False for everything else, including general platforms where some users post such content, dating, and health or education about sex. It never changes the outcome you choose.
 Write plain text with no em dashes.`;
 
 export function slugify(name: string): string {
@@ -175,6 +178,10 @@ export async function triage(input: string, opts: TriageOptions = {}): Promise<T
     return { ok: true, name, slug, website: null, docsUrlGuess: null, costUsd: r.costUsd, fallback: true };
   }
   const d = r.data;
+  // Whatever the outcome: no research, no "Did you mean" and no "Research it anyway" for an adult site.
+  if (d.adultContent || isAdultName(d.canonicalName) || isAdultName(d.website)) {
+    return { ok: false, message: ADULT_MESSAGE, costUsd: r.costUsd, reason: d.reason, searches: r.searches, site: site?.url ?? null };
+  }
   if (d.verdict === "not_provider") {
     return {
       ok: false,

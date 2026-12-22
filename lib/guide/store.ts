@@ -6,6 +6,7 @@
 import { primaryName, upgradeAccountMarks, upgradeMethodNames } from "./walkthrough";
 import { promises as fs } from "node:fs";
 import path from "node:path";
+import { isHiddenGuide } from "./adult";
 import { outcomeOf } from "./outcome";
 import { GuideSchema, type Guide, type GuideSummary, type RunRecord } from "./schema";
 
@@ -84,8 +85,9 @@ export function upgradeGuide(raw: unknown): unknown {
   return g;
 }
 
+/** Null also for a hidden guide (lib/guide/adult.ts), so no page, list or address shows it. */
 export async function readGuide(slug: string): Promise<Guide | null> {
-  if (!isSafeId(slug)) return null;
+  if (!isSafeId(slug) || isHiddenGuide(slug)) return null;
   const raw = upgradeGuide(await readJson(path.join(GUIDES_DIR, `${slug}.json`)));
   if (!raw) return null;
   const parsed = GuideSchema.safeParse(raw);

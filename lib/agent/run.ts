@@ -17,6 +17,7 @@ import { walkthroughOn, walkthroughStage } from "./walkthrough-stage";
 import { lookAtConsole, saveScreenshot } from "./console-look";
 import { registrationLine, withoutRequest, REGISTRATION_REASONS, type RegistrationCheck } from "../guide/registration";
 import { consoleLine, noLook } from "../guide/console-look";
+import { ADULT_MESSAGE, isAdultName, isHiddenGuide } from "../guide/adult";
 import { deriveOutcome, finishedStatus } from "../guide/outcome";
 import { computeDifficulty } from "../guide/difficulty";
 import {
@@ -125,7 +126,7 @@ export function activeRunForSlug(slug: string): string | null {
  */
 export function subscribe(runId: string, listener: Listener): { unsubscribe: () => void; finished: Promise<RunOutcome> } | null {
   const run = registry.active.get(runId);
-  if (!run) return null;
+  if (!run || isHiddenGuide(run.record.slug)) return null;
   for (const e of run.record.events) listener(e);
   run.listeners.add(listener);
   return { unsubscribe: () => run.listeners.delete(listener), finished: run.finished };
@@ -214,6 +215,8 @@ export async function runGuide(
   // 1. Free: no model, no disk.
   const pre = precheck(input);
   if (pre) return fail(pre, 400);
+  // Known adult sites: refused here, for free, for everyone. Triage refuses the ones this list does not know.
+  if (isAdultName(input)) return fail(ADULT_MESSAGE, 400);
 
   // A saved guide that never finished must not freeze its app on the server: a visitor's search for it starts a fresh
   // run (counted and capped like any new run). The admin still gets the saved one. no_oauth and provider_not_found are
@@ -300,6 +303,8 @@ export async function runGuide(
   }
   if (!verdict.ok) return verdict.ask ? ask(verdict.message, verdict.ask) : fail(verdict.message, 400);
   const t = verdict;
+  // A guide hidden by hand (HIDDEN_GUIDES): no new run starts for it.
+  if (isHiddenGuide(t.slug)) return fail(MSG.hiddenGuide, 400);
 
   // 5. A run for this guide is already going: join it. Free and not limited.
   const attach = (activeId: string): StartResult => {
@@ -617,7 +622,8 @@ function scheduleSave(run: ActiveRun) {
 
 /** Read a run from memory or disk. */
 export async function loadRun(runId: string): Promise<RunRecord | null> {
-  return registry.active.get(runId)?.record ?? (await readRun(runId));
+  const record = registry.active.get(runId)?.record ?? (await readRun(runId));
+  return record && isHiddenGuide(record.slug) ? null : record;
 }
 
 export type RunUsageView = {
@@ -640,7 +646,7 @@ export type RunUsageView = {
 export async function loadRunUsage(runId: string): Promise<RunUsageView | null> {
   const active = registry.active.get(runId);
   const record = active?.record ?? (await readRun(runId));
-  if (!record) return null;
+  if (!record || isHiddenGuide(record.slug)) return null;
   const usage = active ? active.usage() : record.usage;
   if (!usage) return null;
   const totalUsd = Math.round(usage.queries.reduce((a, q) => a + q.costUsd, 0) * 10000) / 10000;
