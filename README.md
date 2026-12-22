@@ -175,4 +175,4 @@ More detail is in `docs/DEPLOYMENT.md`.
 
 ## How it was built
 
-I built this with Claude Code, over 496 commits and 110 merged pull requests in a private repository. This public repository is a clean copy of that code. How I used agents to build it, and how the agents inside the product work, is shown in the video for the reviewers (link at the top).
+I built this with Claude Code, over 503 commits and 112 merged pull requests in a private repository. This public repository is a clean copy of that code. How I used agents to build it, and how the agents inside the product work, is shown in the video for the reviewers (link at the top).
